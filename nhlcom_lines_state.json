@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-11-28T16:29:21.548Z",
+ "article_updated": "2026-11-28T16:49:58.488Z",
  "lineups": {
   "2026-11-25:ANA": {
    "article_updated": "2026-11-26T21:55:27.647Z",
@@ -2885,6 +2885,54 @@
     "Clay Stevenson"
    ]
   },
+  "2026-11-28:CAR": {
+   "article_updated": "2026-11-28T16:49:58.488Z",
+   "defense": [
+    [
+     "Jaccob Slavin",
+     "Jalen Chatfield"
+    ],
+    [
+     "K'Andre Miller",
+     "Sean Walker"
+    ],
+    [
+     "Shayne Gostisbehere",
+     "Alexander Nikishin"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "William Carrier",
+     "Sebastian Aho",
+     "Andrei Svechnikov"
+    ],
+    [
+     "Taylor Hall",
+     "Logan Stankoven",
+     "Jackson Blake"
+    ],
+    [
+     "Jordan Martinook",
+     "Jordan Staal",
+     "Seth Jarvis"
+    ],
+    [
+     "Eric Robinson",
+     "Mark Jankowski",
+     "Nicolas Deslauriers"
+    ]
+   ],
+   "goalies": [
+    "Pyotr Kochetkov",
+    "Brandon Bussi"
+   ],
+   "scratched": [
+    "Juuso Välimäki",
+    "Jesperi Kotkaniemi"
+   ]
+  },
   "2026-11-28:CGY": {
    "article_updated": "2026-11-28T14:58:25.715Z",
    "defense": [
@@ -3169,6 +3217,55 @@
    "scratched": [
     "Matthew Robertson",
     "Juuso Parssinen"
+   ]
+  },
+  "2026-11-28:OTT": {
+   "article_updated": "2026-11-28T16:49:58.488Z",
+   "defense": [
+    [
+     "Jake Sanderson",
+     "Artem Zub"
+    ],
+    [
+     "Thomas Chabot",
+     "Jordan Spence"
+    ],
+    [
+     "Tyler Kleven",
+     "Nikolas Matinpalo"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Fabian Zetterlund",
+     "Tim Stützle",
+     "Dylan Cozens"
+    ],
+    [
+     "Philip Tomasino",
+     "Shane Pinto",
+     "Drake Batherson"
+    ],
+    [
+     "Michael Amadio",
+     "Ridly Greig",
+     "Claude Giroux"
+    ],
+    [
+     "Andre Burakovsky",
+     "Stephen Halliday",
+     "Nick Cousins"
+    ]
+   ],
+   "goalies": [
+    "Samuel Ersson",
+    "Linus Ullmark"
+   ],
+   "scratched": [
+    "Carter Yakemchuk",
+    "Tyler Boucher",
+    "Sammy Blais"
    ]
   },
   "2026-11-28:PHI": {
@@ -3464,6 +3561,100 @@
  "rosters": {
   "date": "2026-11-28",
   "teams": {
+   "CAR": [
+    [
+     "Sebastian Aho",
+     "C"
+    ],
+    [
+     "Jackson Blake",
+     "R"
+    ],
+    [
+     "William Carrier",
+     "L"
+    ],
+    [
+     "Nicolas Deslauriers",
+     "L"
+    ],
+    [
+     "Nikolaj Ehlers",
+     "L"
+    ],
+    [
+     "Taylor Hall",
+     "L"
+    ],
+    [
+     "Mark Jankowski",
+     "L"
+    ],
+    [
+     "Seth Jarvis",
+     "R"
+    ],
+    [
+     "Jesperi Kotkaniemi",
+     "C"
+    ],
+    [
+     "Jordan Martinook",
+     "L"
+    ],
+    [
+     "Eric Robinson",
+     "L"
+    ],
+    [
+     "Jordan Staal",
+     "C"
+    ],
+    [
+     "Logan Stankoven",
+     "C"
+    ],
+    [
+     "Andrei Svechnikov",
+     "R"
+    ],
+    [
+     "Jalen Chatfield",
+     "D"
+    ],
+    [
+     "Shayne Gostisbehere",
+     "D"
+    ],
+    [
+     "K'Andre Miller",
+     "D"
+    ],
+    [
+     "Alexander Nikishin",
+     "D"
+    ],
+    [
+     "Jaccob Slavin",
+     "D"
+    ],
+    [
+     "Juuso Välimäki",
+     "D"
+    ],
+    [
+     "Sean Walker",
+     "D"
+    ],
+    [
+     "Brandon Bussi",
+     "G"
+    ],
+    [
+     "Pyotr Kochetkov",
+     "G"
+    ]
+   ],
    "CGY": [
     [
      "Mikael Backlund",
@@ -4077,6 +4268,100 @@
     ],
     [
      "Igor Shesterkin",
+     "G"
+    ]
+   ],
+   "OTT": [
+    [
+     "Michael Amadio",
+     "R"
+    ],
+    [
+     "Drake Batherson",
+     "R"
+    ],
+    [
+     "Andre Burakovsky",
+     "L"
+    ],
+    [
+     "Nick Cousins",
+     "C"
+    ],
+    [
+     "Dylan Cozens",
+     "C"
+    ],
+    [
+     "William Eklund",
+     "L"
+    ],
+    [
+     "Warren Foegele",
+     "L"
+    ],
+    [
+     "Claude Giroux",
+     "R"
+    ],
+    [
+     "Ridly Greig",
+     "C"
+    ],
+    [
+     "Stephen Halliday",
+     "C"
+    ],
+    [
+     "Hayden Hodgson",
+     "R"
+    ],
+    [
+     "Shane Pinto",
+     "C"
+    ],
+    [
+     "Tim Stützle",
+     "C"
+    ],
+    [
+     "Philip Tomasino",
+     "R"
+    ],
+    [
+     "Fabian Zetterlund",
+     "L"
+    ],
+    [
+     "Thomas Chabot",
+     "D"
+    ],
+    [
+     "Tyler Kleven",
+     "D"
+    ],
+    [
+     "Nikolas Matinpalo",
+     "D"
+    ],
+    [
+     "Jake Sanderson",
+     "D"
+    ],
+    [
+     "Jordan Spence",
+     "D"
+    ],
+    [
+     "Artem Zub",
+     "D"
+    ],
+    [
+     "Samuel Ersson",
+     "G"
+    ],
+    [
+     "Linus Ullmark",
      "G"
     ]
    ],

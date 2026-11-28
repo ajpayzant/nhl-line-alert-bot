@@ -4917,6 +4917,50 @@
     "via": "@smclaughlin9"
    }
   },
+  "CAR": {
+   "nhlcom": {
+    "at": "2026-11-28T16:51:21+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Martinook",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Deslauriers"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-11-28T16:49:58+00:00"
+   }
+  },
   "CGY": {
    "dfo": {
     "at": "2026-11-28T13:00:56+00:00",
@@ -5495,6 +5539,48 @@
     "info_at": "2026-11-27T19:39:25+00:00",
     "ref": "2126400522718413212",
     "via": "Ottawa Senators"
+   },
+   "nhlcom": {
+    "at": "2026-11-28T16:51:21+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zetterlund",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Tomasino",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Burakovsky",
+      "Halliday",
+      "Cousins"
+     ]
+    ],
+    "goalie": "Ersson",
+    "info_at": "2026-11-28T16:49:58+00:00"
    }
   },
   "PHI": {
