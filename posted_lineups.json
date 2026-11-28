@@ -5588,6 +5588,48 @@
     "info_at": "2026-11-27T18:35:43+00:00",
     "ref": "2126384489794322728",
     "via": "Matthew DeFranks"
+   },
+   "nhlcom": {
+    "at": "2026-11-28T15:57:26+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Jiricek"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Holloway"
+     ],
+     [
+      "Stenberg",
+      "McTavish",
+      "McMichael"
+     ],
+     [
+      "Kaskimaki",
+      "Buchnevich",
+      "Berggren"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Dvorsky"
+     ]
+    ],
+    "goalie": "Binnington",
+    "info_at": "2026-11-28T15:55:54+00:00"
    }
   },
   "TBL": {
@@ -5814,6 +5856,48 @@
     "info_at": "2026-11-27T19:34:18+00:00",
     "ref": "2126399232445645050",
     "via": "Sammi Silber"
+   },
+   "nhlcom": {
+    "at": "2026-11-28T15:57:26+00:00",
+    "defense": [
+     [
+      "Chychrun",
+      "Roy"
+     ],
+     [
+      "Fehérváry",
+      "Liljegren"
+     ],
+     [
+      "Hutson",
+      "Desharnais"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Wilson"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Tuch"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Jenner",
+      "Sourdif",
+      "Miroshnichenko"
+     ]
+    ],
+    "goalie": "Lindgren",
+    "info_at": "2026-11-28T15:55:54+00:00"
    }
   }
  }
