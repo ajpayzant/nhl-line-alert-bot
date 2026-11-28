@@ -4871,6 +4871,48 @@
     "info_at": "2026-11-27T17:38:15+00:00",
     "ref": "2126370027905716251",
     "via": "Derek Wills"
+   },
+   "nhlcom": {
+    "at": "2026-11-28T14:59:25+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Farabee",
+      "Strome",
+      "Klapka"
+     ],
+     [
+      "Gridin",
+      "Castagna",
+      "Suniev"
+     ],
+     [
+      "Tsyplakov",
+      "Frost",
+      "Othmann"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-11-28T14:58:25+00:00"
    }
   },
   "EDM": {
@@ -4963,6 +5005,48 @@
     "info_at": "2026-11-27T17:27:05+00:00",
     "ref": "2126367217407205578",
     "via": "Jameson Olive"
+   },
+   "nhlcom": {
+    "at": "2026-11-28T14:59:25+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Kulikov",
+      "Gudas"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Verhaeghe",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Tkachuk",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Imama",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Schmid",
+    "info_at": "2026-11-28T14:58:25+00:00"
    }
   },
   "LAK": {
@@ -5009,6 +5093,50 @@
     "info_at": "2026-11-27T20:37:00+00:00",
     "ref": "2126415014244540495",
     "via": "Jared Shafran"
+   }
+  },
+  "MTL": {
+   "nhlcom": {
+    "at": "2026-11-28T14:59:25+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Dobson"
+     ],
+     [
+      "Engstrom",
+      "Carrier"
+     ],
+     [
+      "Xhekaj",
+      "Reinbacher"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Newhook",
+      "Suzuki",
+      "Demidov"
+     ],
+     [
+      "Caufield",
+      "Larkin",
+      "Slafkovský"
+     ],
+     [
+      "Bolduc",
+      "Danault",
+      "Texier"
+     ],
+     [
+      "Kapanen",
+      "Evans",
+      "Beck"
+     ]
+    ],
+    "goalie": "Dobes",
+    "info_at": "2026-11-28T14:58:25+00:00"
    }
   },
   "NSH": {
@@ -5101,6 +5229,48 @@
     "info_at": "2026-11-27T22:07:19+00:00",
     "ref": "2126437742884368615",
     "via": "Mollie Walker"
+   },
+   "nhlcom": {
+    "at": "2026-11-28T14:59:25+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Schneider",
+      "Morrow"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Raddysh",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Cuylle",
+      "Miller",
+      "Kartye"
+     ],
+     [
+      "Tolvanen",
+      "Sasson",
+      "Chmelar"
+     ],
+     [
+      "Gawdin",
+      "Laba",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2026-11-28T14:58:25+00:00"
    }
   },
   "OTT": {
@@ -5334,6 +5504,50 @@
     "via": "Matthew DeFranks"
    }
   },
+  "TBL": {
+   "nhlcom": {
+    "at": "2026-11-28T14:59:25+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "Hedman",
+      "Moser"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Hagel",
+      "Cirelli",
+      "Kucherov"
+     ],
+     [
+      "Guentzel",
+      "Point",
+      "Gourde"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Goncalves"
+     ],
+     [
+      "Viel",
+      "O'Reilly",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Vasilevskiy",
+    "info_at": "2026-11-28T14:58:25+00:00"
+   }
+  },
   "UTA": {
    "dfo": {
     "at": "2026-11-28T13:00:56+00:00",
@@ -5378,6 +5592,50 @@
     "info_at": "2026-11-27T17:45:47+00:00",
     "ref": "2126371923777159346",
     "via": "Utah Mammoth"
+   }
+  },
+  "VGK": {
+   "nhlcom": {
+    "at": "2026-11-28T14:59:25+00:00",
+    "defense": [
+     [
+      "Theodore",
+      "McNabb"
+     ],
+     [
+      "Lauzon",
+      "Andersson"
+     ],
+     [
+      "Wotherspoon",
+      "Coghlan"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Howden",
+      "Eichel",
+      "Stone"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Barbashev",
+      "Hertl",
+      "Olofsson"
+     ],
+     [
+      "Bowman",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hill",
+    "info_at": "2026-11-28T14:58:25+00:00"
    }
   },
   "WPG": {
