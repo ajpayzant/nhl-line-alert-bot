@@ -151,8 +151,8 @@
       "Whitecloud"
     ],
     "signature": "[[[\"Sharangovich\", \"Backlund\", \"Coronato\"], [\"Farabee\", \"Strome\", \"Klapka\"], [\"Gridin\", \"Castagna\", \"Suniev\"], [\"Tsyplakov\", \"Frost\", \"Othmann\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Wolf\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"]]",
-    "source": "https://x.com/dwillsnhl/status/2126370027905716251",
-    "updated_at": "2026-11-27T17:47:10.548Z"
+    "source": "https://www.nhl.com/gamecenter/2026020401",
+    "updated_at": "2026-11-28T16:18:25.180Z"
   },
   "CHI": {
     "goalie": "Knight",
@@ -384,7 +384,7 @@
     "updated_at": "2026-11-28T01:44:36.029Z"
   },
   "NJD": {
-    "goalie": "Allen",
+    "goalie": "Hellebuyck",
     "players": [
       "Boqvist",
       "Bratt",
@@ -404,9 +404,9 @@
       "Siegenthaler",
       "Silayev"
     ],
-    "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Bratt\"], [\"Noesen\", \"Rodrigues\", \"Evangelista\"], [\"Boqvist\", \"Glass\", \"Lombardi\"]], [[\"Hughes\", \"Pesce\"], [\"Siegenthaler\", \"Hamilton\"], [\"Silayev\", \"Kolyachonok\"]], [\"Allen\"], [\"Bratt\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
-    "source": "https://x.com/mikemorrealeNHL/status/2126370530940928447",
-    "updated_at": "2026-11-27T17:45:34.284Z"
+    "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Bratt\"], [\"Noesen\", \"Rodrigues\", \"Evangelista\"], [\"Boqvist\", \"Glass\", \"Lombardi\"]], [[\"Hughes\", \"Pesce\"], [\"Siegenthaler\", \"Hamilton\"], [\"Silayev\", \"Kolyachonok\"]], [\"Hellebuyck\"], [\"Bratt\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020401",
+    "updated_at": "2026-11-28T16:19:12.561Z"
   },
   "NSH": {
     "goalie": "Annunen",
@@ -716,9 +716,9 @@
       "Weegar",
       "Yamamoto"
     ],
-    "signature": "[[[\"Keller\", \"Trocheck\", \"Crouse\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"McBain\", \"Hayton\", \"Yamamoto\"], [\"O'Brien\", \"Stenlund\", \"But\"]], [[\"Sergachev\", \"Peeke\"], [\"Simashev\", \"Weegar\"], [\"Biber\", \"Jones\"]], [\"Cossa\"], [\"Cooley\", \"Trocheck\", \"Keller\", \"Sergachev\", \"Guenther\"]]",
-    "source": "https://x.com/utahmammoth/status/2126371923777159346",
-    "updated_at": "2026-11-27T17:53:39.136Z"
+    "signature": "[[[\"Keller\", \"Trocheck\", \"Crouse\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"McBain\", \"Hayton\", \"Yamamoto\"], [\"O'Brien\", \"Stenlund\", \"But\"]], [[\"Sergachev\", \"Biber\"], [\"Simashev\", \"Peeke\"], [\"Weegar\", \"Jones\"]], [\"Cossa\"], [\"Cooley\", \"Trocheck\", \"Keller\", \"Sergachev\", \"Guenther\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020402",
+    "updated_at": "2026-11-28T16:20:23.867Z"
   },
   "VAN": {
     "goalie": "Lankinen",
