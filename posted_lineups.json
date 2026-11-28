@@ -4828,6 +4828,50 @@
  },
  "2026-11-28": {
   "BOS": {
+   "dfo": {
+    "at": "2026-11-28T16:15:49+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Zadorov",
+      "Borgen"
+     ],
+     [
+      "Lindholm",
+      "Lohrei"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Peterka",
+      "Zacha",
+      "Geekie"
+     ],
+     [
+      "Mittelstadt",
+      "Lindholm",
+      "Hagens"
+     ],
+     [
+      "Khusnutdinov",
+      "Minten",
+      "Poitras"
+     ],
+     [
+      "Jeannot",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "Swayman",
+    "info_at": "2026-11-28T16:05:52+00:00",
+    "ref": "2126709167276847605",
+    "via": "Scott McLaughlin"
+   },
    "gameday": {
     "at": "2026-11-28T16:11:30+00:00",
     "defense": [
