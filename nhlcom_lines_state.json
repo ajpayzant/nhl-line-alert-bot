@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-11-28T18:53:54.724Z",
+ "article_updated": "2026-11-28T19:06:48.43Z",
  "lineups": {
   "2026-11-25:ANA": {
    "article_updated": "2026-11-26T21:55:27.647Z",
@@ -3030,6 +3030,53 @@
     "Ben Jones"
    ]
   },
+  "2026-11-28:COL": {
+   "article_updated": "2026-11-28T19:06:48.43Z",
+   "defense": [
+    [
+     "Devon Toews",
+     "Sam Malinski"
+    ],
+    [
+     "Brett Kulak",
+     "Cale Makar"
+    ],
+    [
+     "Mike Reilly",
+     "Brent Burns"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Artturi Lehkonen",
+     "Brock Nelson",
+     "T.J. Hughes"
+    ],
+    [
+     "Gabriel Landeskog",
+     "Nazem Kadri",
+     "Nicolas Roy"
+    ],
+    [
+     "Jaden Schwartz",
+     "Fedor Svechkov",
+     "Adam Beckman"
+    ],
+    [
+     "Taylor Makar",
+     "Parker Kelly",
+     "Logan O'Connor"
+    ]
+   ],
+   "goalies": [
+    "Scott Wedgewood",
+    "Mackenzie Blackwood"
+   ],
+   "scratched": [
+    "Noah Juulsen"
+   ]
+  },
   "2026-11-28:DAL": {
    "article_updated": "2026-11-28T17:38:46.469Z",
    "defense": [
@@ -3607,6 +3654,54 @@
     "Andrei Kuzmenko",
     "Justin Brazeau",
     "Spencer Stastney"
+   ]
+  },
+  "2026-11-28:SJS": {
+   "article_updated": "2026-11-28T19:06:48.43Z",
+   "defense": [
+    [
+     "Darnell Nurse",
+     "Luca Cagnoni"
+    ],
+    [
+     "Nolan Allan",
+     "Sam Dickinson"
+    ],
+    [
+     "Dmitry Orlov",
+     "Michael Kesselring"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Ivar Stenberg",
+     "Macklin Celebrini",
+     "Will Smith"
+    ],
+    [
+     "Michael Misa",
+     "Alexander Wennberg",
+     "Tyler Toffoli"
+    ],
+    [
+     "Mason Marchment",
+     "Ty Dellandrea",
+     "Collin Graf"
+    ],
+    [
+     "Barclay Goodrow",
+     "Zack Ostapchuk",
+     "Adam Gaudette"
+    ]
+   ],
+   "goalies": [
+    "Alex Nedeljkovic",
+    "Yaroslav Askarov"
+   ],
+   "scratched": [
+    "Eric Pohlkamp",
+    "Cam Lund"
    ]
   },
   "2026-11-28:STL": {
@@ -4244,6 +4339,116 @@
     ],
     [
      "Dustin Wolf",
+     "G"
+    ]
+   ],
+   "COL": [
+    [
+     "Adam Beckman",
+     "L"
+    ],
+    [
+     "Gavin Brindley",
+     "C"
+    ],
+    [
+     "T.J. Hughes",
+     "R"
+    ],
+    [
+     "Nazem Kadri",
+     "C"
+    ],
+    [
+     "Parker Kelly",
+     "C"
+    ],
+    [
+     "Zachary L'Heureux",
+     "L"
+    ],
+    [
+     "Gabriel Landeskog",
+     "L"
+    ],
+    [
+     "Artturi Lehkonen",
+     "L"
+    ],
+    [
+     "Nathan MacKinnon",
+     "C"
+    ],
+    [
+     "Taylor Makar",
+     "L"
+    ],
+    [
+     "Martin Necas",
+     "C"
+    ],
+    [
+     "Brock Nelson",
+     "C"
+    ],
+    [
+     "Logan O'Connor",
+     "R"
+    ],
+    [
+     "Nicolas Roy",
+     "C"
+    ],
+    [
+     "Jaden Schwartz",
+     "L"
+    ],
+    [
+     "Fedor Svechkov",
+     "C"
+    ],
+    [
+     "Brent Burns",
+     "D"
+    ],
+    [
+     "Noah Juulsen",
+     "D"
+    ],
+    [
+     "Brett Kulak",
+     "D"
+    ],
+    [
+     "Cale Makar",
+     "D"
+    ],
+    [
+     "Sam Malinski",
+     "D"
+    ],
+    [
+     "Josh Manson",
+     "D"
+    ],
+    [
+     "Mike Reilly",
+     "D"
+    ],
+    [
+     "Devon Toews",
+     "D"
+    ],
+    [
+     "Mackenzie Blackwood",
+     "G"
+    ],
+    [
+     "Trent Miner",
+     "G"
+    ],
+    [
+     "Scott Wedgewood",
      "G"
     ]
    ],
@@ -5464,6 +5669,108 @@
     ],
     [
      "Arturs Silovs",
+     "G"
+    ]
+   ],
+   "SJS": [
+    [
+     "Macklin Celebrini",
+     "C"
+    ],
+    [
+     "Igor Chernyshov",
+     "L"
+    ],
+    [
+     "Ty Dellandrea",
+     "C"
+    ],
+    [
+     "Adam Gaudette",
+     "R"
+    ],
+    [
+     "Barclay Goodrow",
+     "C"
+    ],
+    [
+     "Collin Graf",
+     "R"
+    ],
+    [
+     "Cam Lund",
+     "C"
+    ],
+    [
+     "Mason Marchment",
+     "L"
+    ],
+    [
+     "Michael Misa",
+     "C"
+    ],
+    [
+     "Zack Ostapchuk",
+     "C"
+    ],
+    [
+     "Kiefer Sherwood",
+     "L"
+    ],
+    [
+     "Will Smith",
+     "C"
+    ],
+    [
+     "Ivar Stenberg",
+     "L"
+    ],
+    [
+     "Tyler Toffoli",
+     "C"
+    ],
+    [
+     "Alexander Wennberg",
+     "C"
+    ],
+    [
+     "Nolan Allan",
+     "D"
+    ],
+    [
+     "Luca Cagnoni",
+     "D"
+    ],
+    [
+     "Sam Dickinson",
+     "D"
+    ],
+    [
+     "Michael Kesselring",
+     "D"
+    ],
+    [
+     "Darnell Nurse",
+     "D"
+    ],
+    [
+     "Dmitry Orlov",
+     "D"
+    ],
+    [
+     "Eric Pohlkamp",
+     "D"
+    ],
+    [
+     "Jacob Trouba",
+     "D"
+    ],
+    [
+     "Yaroslav Askarov",
+     "G"
+    ],
+    [
+     "Alex Nedeljkovic",
      "G"
     ]
    ],

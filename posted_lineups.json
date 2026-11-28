@@ -5121,6 +5121,50 @@
     "info_at": "2026-11-28T17:58:37+00:00"
    }
   },
+  "COL": {
+   "nhlcom": {
+    "at": "2026-11-28T19:07:26+00:00",
+    "defense": [
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Reilly",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Roy"
+     ],
+     [
+      "Schwartz",
+      "Svechkov",
+      "Beckman"
+     ],
+     [
+      "Makar",
+      "Kelly",
+      "O'Connor"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-11-28T19:06:48+00:00"
+   }
+  },
   "DAL": {
    "nhlcom": {
     "at": "2026-11-28T17:40:40+00:00",
@@ -6048,6 +6092,48 @@
     "info_at": "2026-11-27T20:35:52+00:00",
     "ref": "2126414728536740320",
     "via": "Max Miller"
+   },
+   "nhlcom": {
+    "at": "2026-11-28T19:07:26+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Cagnoni"
+     ],
+     [
+      "Allan",
+      "Dickinson"
+     ],
+     [
+      "Orlov",
+      "Kesselring"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Misa",
+      "Wennberg",
+      "Toffoli"
+     ],
+     [
+      "Marchment",
+      "Dellandrea",
+      "Graf"
+     ],
+     [
+      "Goodrow",
+      "Ostapchuk",
+      "Gaudette"
+     ]
+    ],
+    "goalie": "Nedeljkovic",
+    "info_at": "2026-11-28T19:06:48+00:00"
    }
   },
   "STL": {
