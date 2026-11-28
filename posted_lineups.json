@@ -5035,7 +5035,7 @@
     "via": "Derek Wills"
    },
    "nhlcom": {
-    "at": "2026-11-28T14:59:25+00:00",
+    "at": "2026-11-28T18:00:46+00:00",
     "defense": [
      [
       "Middleton",
@@ -5053,28 +5053,28 @@
     "extra": [],
     "forwards": [
      [
-      "Sharangovich",
+      "Farabee",
       "Backlund",
       "Coronato"
      ],
      [
-      "Farabee",
-      "Strome",
+      "Gridin",
+      "Pospisil",
+      "Strome"
+     ],
+     [
+      "Sharangovich",
+      "Frost",
       "Klapka"
      ],
      [
-      "Gridin",
+      "Tsyplakov",
       "Castagna",
       "Suniev"
-     ],
-     [
-      "Tsyplakov",
-      "Frost",
-      "Othmann"
      ]
     ],
     "goalie": "Wolf",
-    "info_at": "2026-11-28T14:58:25+00:00"
+    "info_at": "2026-11-28T17:58:37+00:00"
    }
   },
   "DAL": {

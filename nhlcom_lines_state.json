@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-11-28T17:47:58.893Z",
+ "article_updated": "2026-11-28T17:58:37.518Z",
  "lineups": {
   "2026-11-25:ANA": {
    "article_updated": "2026-11-26T21:55:27.647Z",
@@ -2934,7 +2934,7 @@
    ]
   },
   "2026-11-28:CGY": {
-   "article_updated": "2026-11-28T14:58:25.715Z",
+   "article_updated": "2026-11-28T17:58:37.518Z",
    "defense": [
     [
      "Jake Middleton",
@@ -2952,24 +2952,24 @@
    "extra": [],
    "forwards": [
     [
-     "Yegor Sharangovich",
+     "Joel Farabee",
      "Mikael Backlund",
      "Matt Coronato"
     ],
     [
-     "Joel Farabee",
-     "Ryan Strome",
+     "Matvei Gridin",
+     "Martin Pospisil",
+     "Ryan Strome"
+    ],
+    [
+     "Yegor Sharangovich",
+     "Morgan Frost",
      "Adam Klapka"
     ],
     [
-     "Matvei Gridin",
+     "Maxim Tsyplakov",
      "Jonathan Castagna",
      "Aydar Suniev"
-    ],
-    [
-     "Maxim Tsyplakov",
-     "Morgan Frost",
-     "Brennan Othmann"
     ]
    ],
    "goalies": [
