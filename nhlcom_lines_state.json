@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-11-28T22:18:37.244Z",
+ "article_updated": "2026-11-28T22:20:18.888Z",
  "lineups": {
   "2026-11-25:ANA": {
    "article_updated": "2026-11-26T21:55:27.647Z",
@@ -4183,7 +4183,7 @@
    ]
   },
   "2026-11-28:WSH": {
-   "article_updated": "2026-11-28T15:55:54.563Z",
+   "article_updated": "2026-11-28T22:20:18.888Z",
    "defense": [
     [
      "Jakob Chychrun",
@@ -4222,13 +4222,13 @@
     ]
    ],
    "goalies": [
-    "Charlie Lindgren",
+    "Clay Stevenson",
     "Logan Thompson"
    ],
    "scratched": [
     "Ethen Frank",
     "Jack St. Ivany",
-    "Clay Stevenson"
+    "Charlie Lindgren"
    ]
   }
  },
