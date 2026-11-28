@@ -283,7 +283,7 @@
     "updated_at": "2026-11-27T16:51:24.813Z"
   },
   "FLA": {
-    "goalie": "Schmid",
+    "goalie": "Markstrom",
     "players": [
       "Barkov",
       "Bennett",
@@ -291,7 +291,7 @@
       "Eller",
       "Forsling",
       "Gudas",
-      "Hathaway",
+      "Imama",
       "Jones",
       "Kulikov",
       "Lundell",
@@ -303,9 +303,9 @@
       "Verhaeghe",
       "Vilmanis"
     ],
-    "signature": "[[[\"Verhaeghe\", \"Barkov\", \"Reinhart\"], [\"Tkachuk\", \"Bennett\", \"Tkachuk\"], [\"Luostarinen\", \"Lundell\", \"Marchand\"], [\"Hathaway\", \"Eller\", \"Vilmanis\"]], [[\"Forsling\", \"Ekblad\"], [\"Mikkola\", \"Jones\"], [\"Kulikov\", \"Gudas\"]], [\"Schmid\"], [\"Tkachuk\", \"Reinhart\", \"Verhaeghe\", \"Jones\", \"Tkachuk\"]]",
-    "source": "https://x.com/JamesonCoop/status/2126367217407205578",
-    "updated_at": "2026-11-27T18:21:17.597Z"
+    "signature": "[[[\"Verhaeghe\", \"Barkov\", \"Reinhart\"], [\"Tkachuk\", \"Bennett\", \"Tkachuk\"], [\"Luostarinen\", \"Lundell\", \"Marchand\"], [\"Imama\", \"Eller\", \"Vilmanis\"]], [[\"Forsling\", \"Ekblad\"], [\"Mikkola\", \"Jones\"], [\"Kulikov\", \"Gudas\"]], [\"Markstrom\"], [\"Tkachuk\", \"Reinhart\", \"Verhaeghe\", \"Jones\", \"Tkachuk\"]]",
+    "source": "",
+    "updated_at": "2026-11-28T16:09:30.036Z"
   },
   "LAK": {
     "goalie": "Forsberg",
