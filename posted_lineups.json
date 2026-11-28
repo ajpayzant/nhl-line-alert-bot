@@ -5339,6 +5339,48 @@
     "info_at": "2026-11-27T16:47:44+00:00",
     "ref": "2126357313502273906",
     "via": "Bob Stauffer"
+   },
+   "nhlcom": {
+    "at": "2026-11-28T19:55:41+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Walman",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Jones",
+      "Michaels",
+      "Frederic"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-11-28T19:54:20+00:00"
    }
   },
   "FLA": {
@@ -6088,6 +6130,50 @@
     ],
     "goalie": "Silovs",
     "info_at": "2026-11-28T17:47:58+00:00"
+   }
+  },
+  "SEA": {
+   "nhlcom": {
+    "at": "2026-11-28T19:55:41+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Larsson"
+     ],
+     [
+      "Evans",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Mahura"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stephenson",
+      "Catton",
+      "Eberle"
+     ],
+     [
+      "Kakko",
+      "Beniers",
+      "Samoskevich"
+     ],
+     [
+      "McMann",
+      "Gaudreau",
+      "Wood"
+     ],
+     [
+      "Winterton",
+      "Meyers",
+      "Melanson"
+     ]
+    ],
+    "goalie": "Daccord",
+    "info_at": "2026-11-28T19:54:20+00:00"
    }
   },
   "SJS": {
