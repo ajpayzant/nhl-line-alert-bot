@@ -5604,6 +5604,50 @@
     "ref": "2126778519971918330",
     "via": "Arpon Basu"
    },
+   "gameday": {
+    "at": "2026-11-28T20:46:32+00:00",
+    "defense": [
+     [
+      "Xhekaj",
+      "Carrier"
+     ],
+     [
+      "Engstrom",
+      "Dobson"
+     ],
+     [
+      "Hutson",
+      "Reinbacher"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Newhook",
+      "Suzuki",
+      "Evans"
+     ],
+     [
+      "Caufield",
+      "Larkin",
+      "Slafkovský"
+     ],
+     [
+      "Bolduc",
+      "Danault",
+      "Texier"
+     ],
+     [
+      "Xhekaj",
+      "Kapanen",
+      "Beck"
+     ]
+    ],
+    "goalie": "Dobes",
+    "info_at": "2026-11-28T20:42:25+00:00",
+    "ref": "2126778763031740922",
+    "via": "@ArponBasu"
+   },
    "nhlcom": {
     "at": "2026-11-28T14:59:25+00:00",
     "defense": [
@@ -6660,6 +6704,50 @@
     "info_at": "2026-11-28T20:40:13+00:00",
     "ref": "2126778209777893775",
     "via": "Hannah Kirkell"
+   },
+   "gameday": {
+    "at": "2026-11-28T20:46:31+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Coghlan"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Bowman"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Howden",
+      "Hertl",
+      "Olofsson"
+     ],
+     [
+      "Lavoie",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hill",
+    "info_at": "2026-11-28T20:42:00+00:00",
+    "ref": "2126778660627824854",
+    "via": "@h_kirk6"
    },
    "nhlcom": {
     "at": "2026-11-28T14:59:25+00:00",
