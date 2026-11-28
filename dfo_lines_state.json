@@ -669,8 +669,9 @@
     "updated_at": "2026-11-27T19:39:51.298Z"
   },
   "TOR": {
-    "goalie": "Stolarz",
+    "goalie": "Bobrovsky",
     "players": [
+      "Blankenburg",
       "Blueger",
       "Cowan",
       "Duhaime",
@@ -687,12 +688,11 @@
       "Rielly",
       "Sissons",
       "Stecher",
-      "Tanev",
       "Tavares"
     ],
-    "signature": "[[[\"Paul\", \"Matthews\", \"Marchenko\"], [\"McKenna\", \"Sissons\", \"Tavares\"], [\"Cowan\", \"Raty\", \"Nylander\"], [\"Duhaime\", \"Blueger\", \"MacEwen\"]], [[\"McCabe\", \"Raddysh\"], [\"Ekman-Larsson\", \"Tanev\"], [\"Rielly\", \"Stecher\"]], [\"Stolarz\"], [\"Marchenko\", \"Tavares\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
-    "source": "https://x.com/davidalter/status/2126370182159585655",
-    "updated_at": "2026-11-27T17:41:11.536Z"
+    "signature": "[[[\"Paul\", \"Matthews\", \"Marchenko\"], [\"McKenna\", \"Sissons\", \"Tavares\"], [\"Cowan\", \"Raty\", \"Nylander\"], [\"Duhaime\", \"Blueger\", \"MacEwen\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Ekman-Larsson\", \"Blankenburg\"]], [\"Bobrovsky\"], [\"Marchenko\", \"Tavares\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
+    "source": "",
+    "updated_at": "2026-11-28T15:48:08.405Z"
   },
   "UTA": {
     "goalie": "Cossa",
