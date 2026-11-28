@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-11-28T21:51:28.54Z",
+ "article_updated": "2026-11-28T22:01:11.28Z",
  "lineups": {
   "2026-11-25:ANA": {
    "article_updated": "2026-11-26T21:55:27.647Z",
@@ -3898,7 +3898,7 @@
    ]
   },
   "2026-11-28:TBL": {
-   "article_updated": "2026-11-28T14:58:25.715Z",
+   "article_updated": "2026-11-28T22:01:11.28Z",
    "defense": [
     [
      "Charle-Edouard D'Astous",
@@ -3906,17 +3906,17 @@
     ],
     [
      "Ryan McDonagh",
-     "Erik Cernak"
+     "Max Crozier"
     ],
     [
-     "Victor Hedman",
+     "Emil Lilleberg",
      "J.J. Moser"
     ]
    ],
    "extra": [],
    "forwards": [
     [
-     "Brandon Hagel",
+     "Lucas Mercuri",
      "Anthony Cirelli",
      "Nikita Kucherov"
     ],
@@ -3940,10 +3940,7 @@
     "Andrei Vasilevskiy",
     "Dennis Hildeby"
    ],
-   "scratched": [
-    "Max Crozier",
-    "Emil Lilleberg"
-   ]
+   "scratched": []
   },
   "2026-11-28:TOR": {
    "article_updated": "2026-11-28T17:47:58.893Z",
