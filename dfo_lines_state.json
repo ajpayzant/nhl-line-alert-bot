@@ -232,7 +232,7 @@
     "updated_at": "2026-11-27T18:56:21.820Z"
   },
   "DET": {
-    "goalie": "Gibson",
+    "goalie": "Tarasov",
     "players": [
       "Appleton",
       "Arvidsson",
@@ -252,9 +252,9 @@
       "Raymond",
       "Seider"
     ],
-    "signature": "[[[\"DeBrincat\", \"Copp\", \"Raymond\"], [\"Kasper\", \"Finnie\", \"Arvidsson\"], [\"Brandsegg-Nyg\\u00e5rd\", \"Dach\", \"Compher\"], [\"Appleton\", \"Rasmussen\", \"Kolesar\"]], [[\"Chiarot\", \"Seider\"], [\"Johansson\", \"Faulk\"], [\"Englund\", \"Johansson\"]], [\"Gibson\"], [\"Arvidsson\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020394",
-    "updated_at": "2026-11-26T14:57:10.622Z"
+    "signature": "[[[\"DeBrincat\", \"Copp\", \"Raymond\"], [\"Kasper\", \"Finnie\", \"Arvidsson\"], [\"Brandsegg-Nyg\\u00e5rd\", \"Dach\", \"Compher\"], [\"Appleton\", \"Rasmussen\", \"Kolesar\"]], [[\"Chiarot\", \"Seider\"], [\"Johansson\", \"Faulk\"], [\"Englund\", \"Johansson\"]], [\"Tarasov\"], [\"Arvidsson\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020407",
+    "updated_at": "2026-11-28T16:35:06.930Z"
   },
   "EDM": {
     "goalie": "Levi",
@@ -534,9 +534,9 @@
       "York",
       "Zegras"
     ],
-    "signature": "[[[\"Foerster\", \"Dvorak\", \"Konecny\"], [\"Zegras\", \"Barkey\"], [\"Bunting\", \"Cates\", \"Martone\"], [\"Knuble\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Seeler\", \"Benoit\"]], [\"Woll\"], [\"Martone\", \"Barkey\", \"Foerster\", \"Zegras\", \"Drysdale\"], [\"Jiricek\"]]",
-    "source": "https://x.com/jackiespiegel93/status/2126400156803502495",
-    "updated_at": "2026-11-27T19:44:15.257Z"
+    "signature": "[[[\"Foerster\", \"Dvorak\", \"Konecny\"], [\"Zegras\", \"Barkey\", \"Knuble\"], [\"Bunting\", \"Cates\", \"Martone\"], [\"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Seeler\", \"Benoit\"]], [\"Woll\"], [\"Martone\", \"Barkey\", \"Bunting\", \"Zegras\", \"Drysdale\"], [\"Jiricek\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020405",
+    "updated_at": "2026-11-28T16:31:20.751Z"
   },
   "PIT": {
     "goalie": "Silovs",
