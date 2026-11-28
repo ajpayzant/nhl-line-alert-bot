@@ -5428,6 +5428,50 @@
     "ref": "2126367217407205578",
     "via": "Jameson Olive"
    },
+   "gameday": {
+    "at": "2026-11-28T22:41:27+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Verhaeghe",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Tkachuk",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Imama",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Schmid",
+    "info_at": "2026-11-28T22:36:19+00:00",
+    "ref": "2126807426506830169",
+    "via": "@JamesonCoop"
+   },
    "nhlcom": {
     "at": "2026-11-28T14:59:25+00:00",
     "defense": [
