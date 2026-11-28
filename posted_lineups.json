@@ -5049,6 +5049,50 @@
     "info_at": "2026-11-28T14:58:25+00:00"
    }
   },
+  "DAL": {
+   "nhlcom": {
+    "at": "2026-11-28T17:40:40+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Burroughs",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Steel",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Seguin",
+      "Hryckowian",
+      "Benn"
+     ],
+     [
+      "Bäck",
+      "Faksa",
+      "Blackwell"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-11-28T17:38:46+00:00"
+   }
+  },
   "DET": {
    "nhlcom": {
     "at": "2026-11-28T17:14:24+00:00",
@@ -6026,6 +6070,48 @@
     "info_at": "2026-11-27T17:45:47+00:00",
     "ref": "2126371923777159346",
     "via": "Utah Mammoth"
+   },
+   "nhlcom": {
+    "at": "2026-11-28T17:40:40+00:00",
+    "defense": [
+     [
+      "Sergachev",
+      "Peeke"
+     ],
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Biber",
+      "Jones"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Trocheck",
+      "Crouse"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "Yamamoto"
+     ],
+     [
+      "O'Brien",
+      "Stenlund",
+      "But"
+     ]
+    ],
+    "goalie": "Cossa",
+    "info_at": "2026-11-28T17:38:46+00:00"
    }
   },
   "VGK": {
