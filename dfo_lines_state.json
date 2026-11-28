@@ -140,17 +140,17 @@
       "Kuznetsov",
       "Middleton",
       "Nemec",
-      "Othmann",
       "Parekh",
+      "Pospisil",
       "Sharangovich",
       "Strome",
       "Suniev",
       "Tsyplakov",
       "Whitecloud"
     ],
-    "signature": "[[[\"Sharangovich\", \"Backlund\", \"Coronato\"], [\"Farabee\", \"Strome\", \"Klapka\"], [\"Gridin\", \"Castagna\", \"Suniev\"], [\"Tsyplakov\", \"Frost\", \"Othmann\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Wolf\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020401",
-    "updated_at": "2026-11-28T16:18:25.180Z"
+    "signature": "[[[\"Sharangovich\", \"Backlund\", \"Coronato\"], [\"Farabee\", \"Pospisil\", \"Strome\"], [\"Suniev\", \"Frost\", \"Klapka\"], [\"Tsyplakov\", \"Castagna\", \"Gridin\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Wolf\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"]]",
+    "source": "https://x.com/dwillsnhl/status/2126825179846475926?a=MPN0jztUC_LAa3MjAOg&s=20",
+    "updated_at": "2026-11-28T23:51:19.675Z"
   },
   "CHI": {
     "goalie": "Knight",
@@ -387,13 +387,13 @@
       "Boqvist",
       "Bratt",
       "Brown",
+      "Chisholm",
       "Evangelista",
       "Glass",
       "Gritsyuk",
       "Hamilton",
       "Hischier",
       "Hughes",
-      "Kolyachonok",
       "Lombardi",
       "Meier",
       "Noesen",
@@ -402,9 +402,9 @@
       "Siegenthaler",
       "Silayev"
     ],
-    "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Bratt\"], [\"Noesen\", \"Rodrigues\", \"Evangelista\"], [\"Boqvist\", \"Glass\", \"Lombardi\"]], [[\"Hughes\", \"Pesce\"], [\"Siegenthaler\", \"Hamilton\"], [\"Silayev\", \"Kolyachonok\"]], [\"Hellebuyck\"], [\"Bratt\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020401",
-    "updated_at": "2026-11-28T16:19:12.561Z"
+    "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Bratt\"], [\"Noesen\", \"Rodrigues\", \"Evangelista\"], [\"Boqvist\", \"Glass\", \"Lombardi\"]], [[\"Hughes\", \"Pesce\"], [\"Siegenthaler\", \"Hamilton\"], [\"Silayev\", \"Chisholm\"]], [\"Hellebuyck\"], [\"Bratt\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
+    "source": "https://x.com/NJDevils/status/2126826173258723458?a=gop9LKYCpZU9bUfDGto&s=20",
+    "updated_at": "2026-11-28T23:52:17.049Z"
   },
   "NSH": {
     "goalie": "Annunen",
@@ -621,10 +621,10 @@
       "Berggren",
       "Broberg",
       "Buchnevich",
-      "Dvorsky",
       "Fowler",
       "Holloway",
       "Ji\u0159\u00ed\u010dek",
+      "Johnston",
       "Kaskimaki",
       "Mailloux",
       "McMichael",
@@ -636,9 +636,9 @@
       "Thomas",
       "Toropchenko"
     ],
-    "signature": "[[[\"Neighbours\", \"Thomas\", \"Holloway\"], [\"Stenberg\", \"McTavish\", \"McMichael\"], [\"Kaskimaki\", \"Buchnevich\", \"Berggren\"], [\"Toropchenko\", \"Suter\", \"Dvorsky\"]], [[\"Broberg\", \"Mailloux\"], [\"Fowler\", \"Parayko\"], [\"Barron\", \"Ji\\u0159\\u00ed\\u010dek\"]], [\"Binnington\"], [\"Holloway\", \"McTavish\", \"Neighbours\", \"Thomas\", \"Broberg\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020403",
-    "updated_at": "2026-11-28T16:24:31.665Z"
+    "signature": "[[[\"Neighbours\", \"Thomas\", \"Holloway\"], [\"Stenberg\", \"McTavish\", \"McMichael\"], [\"Kaskimaki\", \"Buchnevich\", \"Berggren\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Mailloux\"], [\"Fowler\", \"Parayko\"], [\"Barron\", \"Ji\\u0159\\u00ed\\u010dek\"]], [\"Binnington\"], [\"Holloway\", \"McTavish\", \"Neighbours\", \"Thomas\", \"Broberg\"]]",
+    "source": "https://x.com/lkorac10/status/2126822411387748702?a=vPRHQY06EmMulVGJR-g&s=20",
+    "updated_at": "2026-11-28T23:54:11.893Z"
   },
   "TBL": {
     "goalie": "Vasilevskiy",

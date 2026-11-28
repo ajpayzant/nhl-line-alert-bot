@@ -5165,7 +5165,7 @@
   },
   "CGY": {
    "dfo": {
-    "at": "2026-11-28T13:00:56+00:00",
+    "at": "2026-11-28T23:55:39+00:00",
     "defense": [
      [
       "Middleton",
@@ -5189,23 +5189,23 @@
      ],
      [
       "Farabee",
-      "Strome",
+      "Pospisil",
+      "Strome"
+     ],
+     [
+      "Suniev",
+      "Frost",
       "Klapka"
      ],
      [
-      "Gridin",
-      "Castagna",
-      "Suniev"
-     ],
-     [
       "Tsyplakov",
-      "Frost",
-      "Othmann"
+      "Castagna",
+      "Gridin"
      ]
     ],
     "goalie": "Wolf",
-    "info_at": "2026-11-27T17:38:15+00:00",
-    "ref": "2126370027905716251",
+    "info_at": "2026-11-28T23:46:52+00:00",
+    "ref": "2126825179846475926",
     "via": "Derek Wills"
    },
    "gameday": {
@@ -5912,6 +5912,50 @@
    }
   },
   "NJD": {
+   "dfo": {
+    "at": "2026-11-28T23:55:39+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Pesce"
+     ],
+     [
+      "Siegenthaler",
+      "Hamilton"
+     ],
+     [
+      "Silaev",
+      "Chisholm"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Bratt"
+     ],
+     [
+      "Noesen",
+      "Rodrigues",
+      "Evangelista"
+     ],
+     [
+      "Boqvist",
+      "Glass",
+      "Lombardi"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-11-28T23:50:48+00:00",
+    "ref": "2126826173258723458",
+    "via": "New Jersey Devils"
+   },
    "nhlcom": {
     "at": "2026-11-28T22:20:38+00:00",
     "defense": [
@@ -6662,7 +6706,7 @@
   },
   "STL": {
    "dfo": {
-    "at": "2026-11-28T13:00:57+00:00",
+    "at": "2026-11-28T23:55:39+00:00",
     "defense": [
      [
       "Broberg",
@@ -6697,13 +6741,13 @@
      [
       "Toropchenko",
       "Suter",
-      "Dvorsky"
+      "Johnston"
      ]
     ],
     "goalie": "Binnington",
-    "info_at": "2026-11-27T18:35:43+00:00",
-    "ref": "2126384489794322728",
-    "via": "Matthew DeFranks"
+    "info_at": "2026-11-28T23:35:51+00:00",
+    "ref": "2126822411387748702",
+    "via": "Lou Korac"
    },
    "gameday": {
     "at": "2026-11-28T23:47:27+00:00",
