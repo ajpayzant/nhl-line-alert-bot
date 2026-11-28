@@ -5185,6 +5185,50 @@
     "via": "Alex Daugherty"
    }
   },
+  "NYI": {
+   "nhlcom": {
+    "at": "2026-11-28T15:06:24+00:00",
+    "defense": [
+     [
+      "Pelech",
+      "Schaefer"
+     ],
+     [
+      "Stanley",
+      "DeAngelo"
+     ],
+     [
+      "Hutton",
+      "Kessel"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Horvat",
+      "Barzal"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Duclair",
+      "Pageau",
+      "Ritchie"
+     ],
+     [
+      "Palat",
+      "Cizikas",
+      "Maccelli"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-11-28T15:04:50+00:00"
+   }
+  },
   "NYR": {
    "dfo": {
     "at": "2026-11-28T13:00:58+00:00",
@@ -5364,6 +5408,48 @@
     "info_at": "2026-11-27T19:37:58+00:00",
     "ref": "2126400156803502495",
     "via": "Jackie Spiegel"
+   },
+   "nhlcom": {
+    "at": "2026-11-28T15:06:24+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Seeler",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Foerster",
+      "Dvorak",
+      "Konecny"
+     ],
+     [
+      "Zegras",
+      "Barkey",
+      "Knuble"
+     ],
+     [
+      "Michkov",
+      "Cates",
+      "Martone"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-11-28T15:04:50+00:00"
    }
   },
   "PIT": {
