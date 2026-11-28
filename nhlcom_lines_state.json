@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-11-28T22:01:11.28Z",
+ "article_updated": "2026-11-28T22:18:37.244Z",
  "lineups": {
   "2026-11-25:ANA": {
    "article_updated": "2026-11-26T21:55:27.647Z",
@@ -3415,7 +3415,7 @@
    ]
   },
   "2026-11-28:NJD": {
-   "article_updated": "2026-11-28T16:26:33.486Z",
+   "article_updated": "2026-11-28T22:18:37.244Z",
    "defense": [
     [
      "Luke Hughes",
@@ -3426,7 +3426,7 @@
      "Dougie Hamilton"
     ],
     [
-     "Anton Silaev",
+     "Declan Chisholm",
      "Vladislav Kolyachonok"
     ]
    ],
@@ -3458,7 +3458,8 @@
     "Jake Allen"
    ],
    "scratched": [
-    "David Rittich"
+    "David Rittich",
+    "Anton Silaev"
    ]
   },
   "2026-11-28:NSH": {
