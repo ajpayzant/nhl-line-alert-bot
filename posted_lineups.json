@@ -4827,6 +4827,50 @@
   }
  },
  "2026-11-28": {
+  "ANA": {
+   "nhlcom": {
+    "at": "2026-11-28T18:55:39+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Helleson"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Moore"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Killorn",
+      "Granlund",
+      "Terry"
+     ],
+     [
+      "Gauthier",
+      "Poehling",
+      "Sennecke"
+     ],
+     [
+      "Malott",
+      "McQueen",
+      "Caulfield"
+     ],
+     [
+      "Vatrano",
+      "Washe",
+      "Nesterenko"
+     ]
+    ],
+    "goalie": "Dostal",
+    "info_at": "2026-11-28T18:53:54+00:00"
+   }
+  },
   "BOS": {
    "dfo": {
     "at": "2026-11-28T16:15:49+00:00",
@@ -5343,6 +5387,48 @@
     "info_at": "2026-11-27T20:37:00+00:00",
     "ref": "2126415014244540495",
     "via": "Jared Shafran"
+   },
+   "nhlcom": {
+    "at": "2026-11-28T18:55:39+00:00",
+    "defense": [
+     [
+      "Anderson",
+      "Doughty"
+     ],
+     [
+      "Dumoulin",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Ceci"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Turcotte",
+      "Perry"
+     ]
+    ],
+    "goalie": "Forsberg",
+    "info_at": "2026-11-28T18:53:54+00:00"
    }
   },
   "MTL": {
