@@ -6440,6 +6440,50 @@
     "ref": "2126384489794322728",
     "via": "Matthew DeFranks"
    },
+   "gameday": {
+    "at": "2026-11-28T22:57:24+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Jiricek"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Holloway"
+     ],
+     [
+      "Stenberg",
+      "McTavish",
+      "McMichael"
+     ],
+     [
+      "Kaskimaki",
+      "Buchnevich",
+      "Berggren"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Binnington",
+    "info_at": "2026-11-28T22:55:51+00:00",
+    "ref": "2126812344605179909",
+    "via": "@MDeFranks"
+   },
    "nhlcom": {
     "at": "2026-11-28T15:57:26+00:00",
     "defense": [
