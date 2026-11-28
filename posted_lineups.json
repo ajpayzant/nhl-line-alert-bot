@@ -5229,6 +5229,50 @@
     "info_at": "2026-11-28T14:58:25+00:00"
    }
   },
+  "NJD": {
+   "nhlcom": {
+    "at": "2026-11-28T16:27:29+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Pesce"
+     ],
+     [
+      "Siegenthaler",
+      "Hamilton"
+     ],
+     [
+      "Silaev",
+      "?Kolyachonok"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Bratt"
+     ],
+     [
+      "Rodrigues",
+      "Lombardi",
+      "Evangelista"
+     ],
+     [
+      "Boqvist",
+      "Glass",
+      "Noesen"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-11-28T16:26:33+00:00"
+   }
+  },
   "NSH": {
    "dfo": {
     "at": "2026-11-28T13:00:56+00:00",
@@ -5900,6 +5944,48 @@
     "info_at": "2026-11-27T16:37:16+00:00",
     "ref": "2126354680850595878",
     "via": "Mitchell Clinton"
+   },
+   "nhlcom": {
+    "at": "2026-11-28T16:27:29+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Vilardi"
+     ],
+     [
+      "Perfetti",
+      "Yager",
+      "Mercer"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Björck"
+     ],
+     [
+      "Koepke",
+      "Barron",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Daws",
+    "info_at": "2026-11-28T16:26:33+00:00"
    }
   },
   "WSH": {
