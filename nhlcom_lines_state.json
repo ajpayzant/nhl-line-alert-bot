@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-11-28T19:54:20.826Z",
+ "article_updated": "2026-11-28T21:51:28.54Z",
  "lineups": {
   "2026-11-25:ANA": {
    "article_updated": "2026-11-26T21:55:27.647Z",
@@ -3704,7 +3704,7 @@
    ]
   },
   "2026-11-28:PIT": {
-   "article_updated": "2026-11-28T17:47:58.893Z",
+   "article_updated": "2026-11-28T21:51:28.54Z",
    "defense": [
     [
      "Erik Karlsson",
@@ -3722,7 +3722,7 @@
    "extra": [],
    "forwards": [
     [
-     "Rickard Rakell",
+     "Justin Brazeau",
      "Sidney Crosby",
      "Evgeni Malkin"
     ],
@@ -3748,7 +3748,6 @@
    ],
    "scratched": [
     "Andrei Kuzmenko",
-    "Justin Brazeau",
     "Spencer Stastney"
    ]
   },
