@@ -515,7 +515,6 @@
     "players": [
       "Acciari",
       "Barkey",
-      "Benoit",
       "Bunting",
       "Cates",
       "Couturier",
@@ -526,15 +525,16 @@
       "Knuble",
       "Konecny",
       "Martone",
+      "Michkov",
       "Ristolainen",
       "Sanheim",
       "Seeler",
       "York",
       "Zegras"
     ],
-    "signature": "[[[\"Foerster\", \"Dvorak\", \"Konecny\"], [\"Zegras\", \"Barkey\", \"Knuble\"], [\"Bunting\", \"Cates\", \"Martone\"], [\"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Seeler\", \"Benoit\"]], [\"Woll\"], [\"Martone\", \"Barkey\", \"Bunting\", \"Zegras\", \"Drysdale\"], [\"Jiricek\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020405",
-    "updated_at": "2026-11-28T16:31:20.751Z"
+    "signature": "[[[\"Foerster\", \"Dvorak\", \"Konecny\"], [\"Zegras\", \"Barkey\", \"Knuble\"], [\"Martone\", \"Cates\", \"Michkov\"], [\"Bunting\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Seeler\", \"Jiricek\"]], [\"Woll\"], [\"Martone\", \"Barkey\", \"Bunting\", \"Zegras\", \"Drysdale\"]]",
+    "source": "",
+    "updated_at": "2026-11-28T20:21:51.168Z"
   },
   "PIT": {
     "goalie": "Silovs",
