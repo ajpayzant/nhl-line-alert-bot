@@ -6134,7 +6134,7 @@
   },
   "PIT": {
    "dfo": {
-    "at": "2026-11-28T13:00:58+00:00",
+    "at": "2026-11-28T21:35:43+00:00",
     "defense": [
      [
       "Korczak",
@@ -6152,12 +6152,12 @@
     "extra": [],
     "forwards": [
      [
-      "Malkin",
+      "Novak",
       "Crosby",
-      "Rakell"
+      "Brazeau"
      ],
      [
-      "Novak",
+      "Malkin",
       "Kindel",
       "Hayes"
      ],
@@ -6173,9 +6173,8 @@
      ]
     ],
     "goalie": "Silovs",
-    "info_at": "2026-11-28T00:44:28+00:00",
-    "ref": "2126477290137612637",
-    "via": "Pittsburgh Penguins"
+    "info_at": "2026-11-28T21:33:37+00:00",
+    "via": "Projected"
    },
    "nhlcom": {
     "at": "2026-11-28T17:48:30+00:00",

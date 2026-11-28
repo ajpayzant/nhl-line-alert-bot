@@ -539,6 +539,7 @@
   "PIT": {
     "goalie": "Silovs",
     "players": [
+      "Brazeau",
       "Calvert",
       "Carlile",
       "Crosby",
@@ -555,12 +556,11 @@
       "Malkin",
       "McGroarty",
       "Novak",
-      "Rakell",
       "van Riemsdyk"
     ],
-    "signature": "[[[\"Novak\", \"Crosby\", \"Rakell\"], [\"Malkin\", \"Kindel\", \"Hayes\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Calvert\"]], [[\"Korczak\", \"Karlsson\"], [\"Girard\", \"van Riemsdyk\"], [\"Carlile\", \"Letang\"]], [\"Silovs\"], [\"Rakell\", \"Malkin\", \"Novak\", \"Karlsson\", \"Crosby\"]]",
+    "signature": "[[[\"Novak\", \"Crosby\", \"Brazeau\"], [\"Malkin\", \"Kindel\", \"Hayes\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Calvert\"]], [[\"Korczak\", \"Karlsson\"], [\"Girard\", \"van Riemsdyk\"], [\"Carlile\", \"Letang\"]], [\"Silovs\"], [\"Kindel\", \"Malkin\", \"Novak\", \"Karlsson\", \"Crosby\"]]",
     "source": "https://www.nhl.com/gamecenter/2026020413",
-    "updated_at": "2026-11-28T16:47:06.541Z"
+    "updated_at": "2026-11-28T21:33:37.709Z"
   },
   "SEA": {
     "goalie": "Daccord",
