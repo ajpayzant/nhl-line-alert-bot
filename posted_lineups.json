@@ -5385,7 +5385,7 @@
   },
   "FLA": {
    "dfo": {
-    "at": "2026-11-28T13:00:56+00:00",
+    "at": "2026-11-28T22:45:40+00:00",
     "defense": [
      [
       "Forsling",
@@ -5396,8 +5396,8 @@
       "Jones"
      ],
      [
-      "Kulikov",
-      "Gudas"
+      "Balinskis",
+      "Kulikov"
      ]
     ],
     "extra": [],
@@ -5418,14 +5418,14 @@
       "Marchand"
      ],
      [
-      "Hathaway",
+      "Imama",
       "Eller",
       "Vilmanis"
      ]
     ],
-    "goalie": "Schmid",
-    "info_at": "2026-11-27T17:27:05+00:00",
-    "ref": "2126367217407205578",
+    "goalie": "Markstrom",
+    "info_at": "2026-11-28T22:35:26+00:00",
+    "ref": "2126807204514669040",
     "via": "Jameson Olive"
    },
    "gameday": {
