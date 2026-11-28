@@ -5208,6 +5208,50 @@
     "ref": "2126370027905716251",
     "via": "Derek Wills"
    },
+   "gameday": {
+    "at": "2026-11-28T23:52:32+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Farabee",
+      "Pospisil",
+      "Strome"
+     ],
+     [
+      "Suniev",
+      "Frost",
+      "Klapka"
+     ],
+     [
+      "Tsyplakov",
+      "Castagna",
+      "Gridin"
+     ]
+    ],
+    "goalie": "Cooley",
+    "info_at": "2026-11-28T23:48:25+00:00",
+    "ref": "2126825572244578507",
+    "via": "@dwillsnhl"
+   },
    "nhlcom": {
     "at": "2026-11-28T18:00:46+00:00",
     "defense": [
@@ -7320,6 +7364,50 @@
     "info_at": "2026-11-28T23:42:21+00:00",
     "ref": "2126824045643448719",
     "via": "Mitchell Clinton"
+   },
+   "gameday": {
+    "at": "2026-11-28T23:52:30+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Fleury",
+      "Ferraro"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Vilardi"
+     ],
+     [
+      "Perfetti",
+      "Yager",
+      "Mercer"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Björck"
+     ],
+     [
+      "Koepke",
+      "Barron",
+      "Niederreiter"
+     ]
+    ],
+    "goalie": "Daws",
+    "info_at": "2026-11-28T23:47:11+00:00",
+    "ref": "2126825259672494252",
+    "via": "@MitchellClinton"
    },
    "nhlcom": {
     "at": "2026-11-28T16:27:29+00:00",
