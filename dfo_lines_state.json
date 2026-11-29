@@ -696,6 +696,7 @@
     "goalie": "Cossa",
     "players": [
       "Biber",
+      "Borikov",
       "But",
       "Cooley",
       "Crouse",
@@ -705,7 +706,6 @@
       "Keller",
       "Lee",
       "McBain",
-      "O'Brien",
       "Peeke",
       "Sergachev",
       "Simashev",
@@ -714,9 +714,9 @@
       "Weegar",
       "Yamamoto"
     ],
-    "signature": "[[[\"Keller\", \"Trocheck\", \"Crouse\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"McBain\", \"Hayton\", \"Yamamoto\"], [\"O'Brien\", \"Stenlund\", \"But\"]], [[\"Sergachev\", \"Biber\"], [\"Simashev\", \"Peeke\"], [\"Weegar\", \"Jones\"]], [\"Cossa\"], [\"Cooley\", \"Trocheck\", \"Keller\", \"Sergachev\", \"Guenther\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020402",
-    "updated_at": "2026-11-28T16:20:23.867Z"
+    "signature": "[[[\"Keller\", \"Trocheck\", \"Crouse\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"McBain\", \"Hayton\", \"Yamamoto\"], [\"Borikov\", \"Stenlund\", \"But\"]], [[\"Sergachev\", \"Peeke\"], [\"Simashev\", \"Weegar\"], [\"Biber\", \"Jones\"]], [\"Cossa\"], [\"Cooley\", \"Trocheck\", \"Keller\", \"Sergachev\", \"Guenther\"]]",
+    "source": "https://x.com/utahmammoth/status/2126841014187085861?a=g4x77RkTOrtrm3_Ej2k&s=20",
+    "updated_at": "2026-11-29T00:55:19.190Z"
   },
   "VAN": {
     "goalie": "Lankinen",
