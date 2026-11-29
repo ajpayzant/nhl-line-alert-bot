@@ -6219,6 +6219,50 @@
     "ref": "2126830345131835490",
     "via": "Andrew Gross"
    },
+   "gameday": {
+    "at": "2026-11-29T00:17:25+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "DeAngelo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Schenn",
+      "Horvat",
+      "Eklund"
+     ],
+     [
+      "Heineman",
+      "Barzal",
+      "Holmstrom"
+     ],
+     [
+      "Maccelli",
+      "Pageau",
+      "Duclair"
+     ],
+     [
+      "Palat",
+      "Cizikas",
+      "Ritchie"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-11-29T00:10:38+00:00",
+    "ref": "2126831161808941184",
+    "via": "@AGrossNewsday"
+   },
    "nhlcom": {
     "at": "2026-11-28T15:06:24+00:00",
     "defense": [
@@ -7542,48 +7586,27 @@
     "via": "Mitchell Clinton"
    },
    "gameday": {
-    "at": "2026-11-28T23:52:30+00:00",
+    "at": "2026-11-29T00:17:26+00:00",
     "defense": [
-     [
-      "Morrissey",
-      "Salomonsson"
-     ],
      [
       "Samberg",
       "Pionk"
      ],
      [
+      "Ferraro",
+      "Salomonsson"
+     ],
+     [
       "Fleury",
-      "Ferraro"
+      "Thrun"
      ]
     ],
     "extra": [],
-    "forwards": [
-     [
-      "Connor",
-      "Scheifele",
-      "Vilardi"
-     ],
-     [
-      "Perfetti",
-      "Yager",
-      "Mercer"
-     ],
-     [
-      "Iafallo",
-      "Lowry",
-      "Björck"
-     ],
-     [
-      "Koepke",
-      "Barron",
-      "Niederreiter"
-     ]
-    ],
-    "goalie": "Daws",
-    "info_at": "2026-11-28T23:47:11+00:00",
-    "ref": "2126825259672494252",
-    "via": "@MitchellClinton"
+    "forwards": [],
+    "goalie": "",
+    "info_at": "2026-11-29T00:11:48+00:00",
+    "ref": "2126831457159336204",
+    "via": "@WiebesWorld"
    },
    "nhlcom": {
     "at": "2026-11-28T16:27:29+00:00",
