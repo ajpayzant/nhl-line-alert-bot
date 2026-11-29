@@ -4828,6 +4828,50 @@
  },
  "2026-11-28": {
   "ANA": {
+   "gameday": {
+    "at": "2026-11-29T01:41:32+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Gauthier",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Malott",
+      "Washe",
+      "Colangelo"
+     ],
+     [
+      "Nesterenko",
+      "McQueen",
+      "Terry"
+     ]
+    ],
+    "goalie": "Dostal",
+    "info_at": "2026-11-29T01:39:24+00:00",
+    "ref": "2126853502161014816",
+    "via": "@Derek_Lee27"
+   },
    "nhlcom": {
     "at": "2026-11-28T18:55:39+00:00",
     "defense": [
@@ -5339,6 +5383,50 @@
     "info_at": "2026-11-29T00:14:36+00:00",
     "via": "Dfo Projection"
    },
+   "gameday": {
+    "at": "2026-11-29T01:41:31+00:00",
+    "defense": [
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Juulsen",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Roy"
+     ],
+     [
+      "Schwartz",
+      "Svechkov",
+      "Beckman"
+     ],
+     [
+      "Makar",
+      "Kelly",
+      "O'Connor"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-11-29T01:37:35+00:00",
+    "ref": "2126853043429966154",
+    "via": "@baileyycurtis"
+   },
    "nhlcom": {
     "at": "2026-11-28T19:07:26+00:00",
     "defense": [
@@ -5843,6 +5931,50 @@
     "info_at": "2026-11-27T20:37:00+00:00",
     "ref": "2126415014244540495",
     "via": "Jared Shafran"
+   },
+   "gameday": {
+    "at": "2026-11-29T01:41:31+00:00",
+    "defense": [
+     [
+      "Anderson",
+      "Doughty"
+     ],
+     [
+      "Dumoulin",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Ceci"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Turcotte",
+      "Perry"
+     ]
+    ],
+    "goalie": "Forsberg",
+    "info_at": "2026-11-29T01:37:26+00:00",
+    "ref": "2126853005056286737",
+    "via": "@DooleyLAK"
    },
    "nhlcom": {
     "at": "2026-11-28T18:55:39+00:00",
@@ -6901,6 +7033,50 @@
     "info_at": "2026-11-27T20:35:52+00:00",
     "ref": "2126414728536740320",
     "via": "Max Miller"
+   },
+   "gameday": {
+    "at": "2026-11-29T01:41:30+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Allan",
+      "Dickinson"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Gaudette"
+     ],
+     [
+      "Misa",
+      "Wennberg",
+      "Toffoli"
+     ],
+     [
+      "Marchment",
+      "Dellandrea",
+      "Smith"
+     ],
+     [
+      "Goodrow",
+      "Ostapchuk",
+      "Graf"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-11-29T01:37:18+00:00",
+    "ref": "2126852972655341970",
+    "via": "@Real_Max_Miller"
    },
    "nhlcom": {
     "at": "2026-11-28T19:07:26+00:00",
