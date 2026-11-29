@@ -7026,7 +7026,7 @@
  "2026-11-29": {
   "BOS": {
    "dfo": {
-    "at": "2026-11-29T13:40:43+00:00",
+    "at": "2026-11-29T21:40:39+00:00",
     "defense": [
      [
       "Aspirot",
@@ -7065,9 +7065,9 @@
      ]
     ],
     "goalie": "DiPietro",
-    "info_at": "2026-11-28T16:10:47+00:00",
-    "ref": "2126710403715449303",
-    "via": "Jack Studley"
+    "info_at": "2026-11-29T21:35:30+00:00",
+    "ref": "2127154512045502808",
+    "via": "Scott McLaughlin"
    },
    "nhlcom": {
     "at": "2026-11-29T14:58:19+00:00",
@@ -7495,6 +7495,50 @@
    }
   },
   "VAN": {
+   "dfo": {
+    "at": "2026-11-29T21:40:40+00:00",
+    "defense": [
+     [
+      "Buium",
+      "Hronek"
+     ],
+     [
+      "Oleksiak",
+      "Willander"
+     ],
+     [
+      "?Pettersson",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrusk",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "Ohgren",
+      "Quillan",
+      "Lekkerimäki"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Reinhardt"
+     ]
+    ],
+    "goalie": "Meriläinen",
+    "info_at": "2026-11-29T21:38:43+00:00",
+    "ref": "2127155320241959144",
+    "via": "Thomas Drance"
+   },
    "nhlcom": {
     "at": "2026-11-29T14:58:19+00:00",
     "defense": [
