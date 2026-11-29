@@ -5383,6 +5383,50 @@
    }
   },
   "DAL": {
+   "dfo": {
+    "at": "2026-11-29T00:40:42+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Burroughs",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Steel",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Seguin",
+      "Benn"
+     ],
+     [
+      "Bäck",
+      "Faksa",
+      "Blackwell"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-11-29T00:36:10+00:00",
+    "ref": "2126837588019339297",
+    "via": "Robert Tiffin"
+   },
    "nhlcom": {
     "at": "2026-11-28T17:40:40+00:00",
     "defense": [

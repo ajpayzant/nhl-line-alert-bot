@@ -208,6 +208,7 @@
     "players": [
       "Back",
       "Benn",
+      "Blackwell",
       "Burroughs",
       "Faksa",
       "Harley",
@@ -219,15 +220,14 @@
       "Lindell",
       "Lundkvist",
       "Myers",
-      "Perron",
       "Rantanen",
       "Robertson",
       "Seguin",
       "Steel"
     ],
-    "signature": "[[[\"Steel\", \"Hintz\", \"Rantanen\"], [\"Robertson\", \"Johnston\", \"Hyry\"], [\"Hryckowian\", \"Seguin\", \"Benn\"], [\"Back\", \"Faksa\", \"Perron\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Burroughs\", \"Myers\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Rantanen\", \"Heiskanen\", \"Robertson\"]]",
-    "source": "",
-    "updated_at": "2026-11-27T18:56:21.820Z"
+    "signature": "[[[\"Steel\", \"Johnston\", \"Rantanen\"], [\"Robertson\", \"Hintz\", \"Hyry\"], [\"Hryckowian\", \"Seguin\", \"Benn\"], [\"Back\", \"Faksa\", \"Blackwell\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Burroughs\", \"Myers\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Rantanen\", \"Heiskanen\", \"Robertson\"]]",
+    "source": "https://x.com/RobertTiffin/status/2126837588019339297?a=BGgxO5c6dFRlPeIZxLI&s=20",
+    "updated_at": "2026-11-29T00:37:49.414Z"
   },
   "DET": {
     "goalie": "Tarasov",
