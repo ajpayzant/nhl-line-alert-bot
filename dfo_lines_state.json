@@ -720,11 +720,10 @@
     "updated_at": "2026-11-29T02:35:10.065Z"
   },
   "VAN": {
-    "goalie": "Lankinen",
+    "goalie": "Merilainen",
     "players": [
       "Boeser",
       "Buium",
-      "Chytil",
       "Cotter",
       "DeBrusk",
       "Hronek",
@@ -739,11 +738,12 @@
       "Reinhardt",
       "Rossi",
       "Schenn",
-      "Willander"
+      "Willander",
+      "Wouters"
     ],
-    "signature": "[[[\"DeBrusk\", \"Chytil\", \"Lekkerimaki\"], [\"Ohgren\", \"Rossi\", \"Boeser\"], [\"O'Connor\", \"Mueller\", \"Karlsson\"], [\"Cotter\", \"Quillan\", \"Reinhardt\"]], [[\"Buium\", \"Hronek\"], [\"Oleksiak\", \"Willander\"], [\"Nils Pettersson\", \"Schenn\"]], [\"Lankinen\"], [\"DeBrusk\", \"Rossi\", \"Boeser\", \"Lekkerimaki\", \"Hronek\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020405",
-    "updated_at": "2026-11-28T16:29:30.943Z"
+    "signature": "[[[\"Ohgren\", \"Rossi\", \"Boeser\"], [\"DeBrusk\", \"Quillan\", \"Lekkerimaki\"], [\"O'Connor\", \"Mueller\", \"Karlsson\"], [\"Cotter\", \"Wouters\", \"Reinhardt\"]], [[\"Buium\", \"Hronek\"], [\"Oleksiak\", \"Willander\"], [\"Nils Pettersson\", \"Schenn\"]], [\"Merilainen\"], [\"DeBrusk\", \"Rossi\", \"Boeser\", \"Lekkerimaki\", \"Hronek\"]]",
+    "source": "",
+    "updated_at": "2026-11-29T13:45:26.956Z"
   },
   "VGK": {
     "goalie": "Hill",
