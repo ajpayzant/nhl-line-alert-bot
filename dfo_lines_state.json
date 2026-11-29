@@ -515,26 +515,26 @@
     "players": [
       "Acciari",
       "Barkey",
+      "Benoit",
+      "Bonk",
       "Bunting",
       "Cates",
       "Couturier",
       "Drysdale",
       "Dvorak",
       "Foerster",
-      "Jiricek",
       "Knuble",
       "Konecny",
       "Martone",
-      "Michkov",
       "Ristolainen",
       "Sanheim",
       "Seeler",
       "York",
       "Zegras"
     ],
-    "signature": "[[[\"Foerster\", \"Dvorak\", \"Konecny\"], [\"Zegras\", \"Barkey\", \"Knuble\"], [\"Martone\", \"Cates\", \"Michkov\"], [\"Bunting\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Seeler\", \"Jiricek\"]], [\"Woll\"], [\"Martone\", \"Barkey\", \"Bunting\", \"Zegras\", \"Drysdale\"]]",
-    "source": "",
-    "updated_at": "2026-11-28T20:21:51.168Z"
+    "signature": "[[[\"Foerster\", \"Dvorak\", \"Konecny\"], [\"Zegras\", \"Barkey\", \"Knuble\"], [\"Martone\", \"Cates\", \"Bunting\"], [\"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Seeler\", \"Bonk\"]], [\"Woll\"], [\"Martone\", \"Barkey\", \"Bunting\", \"Zegras\", \"Drysdale\"], [\"Benoit\"]]",
+    "source": "https://x.com/wmjsports/status/2126829995360149529?a=6c9jm4f9JvaZ0FErzYM&s=20",
+    "updated_at": "2026-11-29T00:08:53.366Z"
   },
   "PIT": {
     "goalie": "Silovs",
