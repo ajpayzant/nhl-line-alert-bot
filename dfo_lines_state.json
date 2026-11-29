@@ -358,7 +358,7 @@
     "updated_at": "2026-11-28T16:38:30.754Z"
   },
   "MTL": {
-    "goalie": "Dobes",
+    "goalie": "Fowler",
     "players": [
       "Beck",
       "Bolduc",
@@ -378,9 +378,9 @@
       "Texier",
       "Xhekaj"
     ],
-    "signature": "[[[\"Newhook\", \"Suzuki\", \"Evans\"], [\"Caufield\", \"Larkin\", \"Slafkovsky\"], [\"Bolduc\", \"Danault\", \"Texier\"], [\"Xhekaj\", \"Kapanen\", \"Beck\"]], [[\"Hutson\", \"Reinbacher\"], [\"Engstrom\", \"Dobson\"], [\"Xhekaj\", \"Carrier\"]], [\"Dobes\"], [\"Larkin\", \"Suzuki\", \"Slafkovsky\", \"Caufield\", \"Hutson\"]]",
-    "source": "https://x.com/ArponBasu/status/2126778519971918330",
-    "updated_at": "2026-11-28T20:44:42.592Z"
+    "signature": "[[[\"Newhook\", \"Suzuki\", \"Evans\"], [\"Caufield\", \"Larkin\", \"Slafkovsky\"], [\"Bolduc\", \"Danault\", \"Texier\"], [\"Xhekaj\", \"Kapanen\", \"Beck\"]], [[\"Hutson\", \"Reinbacher\"], [\"Engstrom\", \"Dobson\"], [\"Xhekaj\", \"Carrier\"]], [\"Fowler\"], [\"Larkin\", \"Suzuki\", \"Slafkovsky\", \"Caufield\", \"Hutson\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020415",
+    "updated_at": "2026-11-29T15:20:05.995Z"
   },
   "NJD": {
     "goalie": "Hellebuyck",
