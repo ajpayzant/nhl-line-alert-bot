@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-11-29T18:43:22.222Z",
+ "article_updated": "2026-11-29T18:48:54.887Z",
  "lineups": {
   "2026-11-27:ANA": {
    "article_updated": "2026-11-27T14:01:47.165Z",
@@ -2886,7 +2886,7 @@
    ]
   },
   "2026-11-29:MIN": {
-   "article_updated": "2026-11-29T14:56:15.689Z",
+   "article_updated": "2026-11-29T18:48:54.887Z",
    "defense": [
     [
      "Jonas Brodin",
@@ -2909,19 +2909,19 @@
      "Matt Boldy"
     ],
     [
-     "Maxim Shabanov",
-     "Danila Yurov",
-     "Yakov Trenin"
-    ],
-    [
      "Blake Coleman",
      "Michael McCarron",
      "Bobby Brink"
     ],
     [
-     "Marcus Foligno",
+     "Maxim Shabanov",
      "Ryan Hartman",
      "Nick Foligno"
+    ],
+    [
+     "Marcus Foligno",
+     "Nico Sturm",
+     "Yakov Trenin"
     ]
    ],
    "goalies": [
@@ -2929,7 +2929,6 @@
     "Filip Gustavsson"
    ],
    "scratched": [
-    "Nico Sturm",
     "Viking Gustafsson Nyberg"
    ]
   },

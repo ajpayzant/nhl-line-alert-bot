@@ -7419,7 +7419,7 @@
     "via": "@JoeSmithNHL"
    },
    "nhlcom": {
-    "at": "2026-11-29T14:58:19+00:00",
+    "at": "2026-11-29T18:49:20+00:00",
     "defense": [
      [
       "Brodin",
@@ -7442,23 +7442,23 @@
       "Boldy"
      ],
      [
-      "Shabanov",
-      "Yurov",
-      "Trenin"
-     ],
-     [
       "Coleman",
       "McCarron",
       "Brink"
      ],
      [
-      "Foligno",
+      "Shabanov",
       "Hartman",
       "Foligno"
+     ],
+     [
+      "Foligno",
+      "Sturm",
+      "Trenin"
      ]
     ],
     "goalie": "Wallstedt",
-    "info_at": "2026-11-29T14:56:15+00:00"
+    "info_at": "2026-11-29T18:48:54+00:00"
    }
   },
   "VAN": {
