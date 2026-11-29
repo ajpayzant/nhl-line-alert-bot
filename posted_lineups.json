@@ -7069,6 +7069,50 @@
     "ref": "2127154512045502808",
     "via": "Scott McLaughlin"
    },
+   "gameday": {
+    "at": "2026-11-29T21:41:27+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Zadorov",
+      "Borgen"
+     ],
+     [
+      "Lindholm",
+      "Lohrei"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Peterka",
+      "Zacha",
+      "Geekie"
+     ],
+     [
+      "Mittelstadt",
+      "Lindholm",
+      "Hagens"
+     ],
+     [
+      "Khusnutdinov",
+      "Minten",
+      "Poitras"
+     ],
+     [
+      "Jeannot",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "DiPietro",
+    "info_at": "2026-11-29T21:37:35+00:00",
+    "ref": "2127155035847201242",
+    "via": "@smclaughlin9"
+   },
    "nhlcom": {
     "at": "2026-11-29T14:58:19+00:00",
     "defense": [
@@ -7538,6 +7582,45 @@
     "info_at": "2026-11-29T21:38:43+00:00",
     "ref": "2127155320241959144",
     "via": "Thomas Drance"
+   },
+   "gameday": {
+    "at": "2026-11-29T21:41:28+00:00",
+    "defense": [
+     [
+      "Buium",
+      "Hronek"
+     ],
+     [
+      "Oleksiak",
+      "Willander"
+     ],
+     [
+      "?Petey",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrusk",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "?DOC",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Reinhardt",
+      "Wouters",
+      "Cotter"
+     ]
+    ],
+    "goalie": "Meriläinen",
+    "info_at": "2026-11-29T21:39:43+00:00",
+    "ref": "2127155571937968312",
+    "via": "@ThomasDrance"
    },
    "nhlcom": {
     "at": "2026-11-29T14:58:19+00:00",
