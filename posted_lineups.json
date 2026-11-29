@@ -7156,6 +7156,45 @@
     "info_at": "2026-11-29T16:22:50+00:00",
     "ref": "2127075826873327671",
     "via": "Aaron Portzline"
+   },
+   "gameday": {
+    "at": "2026-11-29T17:12:31+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Fabbro"
+     ],
+     [
+      "Christiansen",
+      "Gudbranson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Nichushkin",
+      "Fantilli",
+      "Voronkov"
+     ],
+     [
+      "Monahan",
+      "Coyle",
+      "Sillinger"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-11-29T17:06:36+00:00",
+    "ref": "2127086840205525228",
+    "via": "@BrianHedger"
    }
   },
   "CHI": {
