@@ -150,8 +150,8 @@
       "Whitecloud"
     ],
     "signature": "[[[\"Sharangovich\", \"Backlund\", \"Coronato\"], [\"Farabee\", \"Pospisil\", \"Strome\"], [\"Suniev\", \"Frost\", \"Klapka\"], [\"Tsyplakov\", \"Castagna\", \"Gridin\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Wolf\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"]]",
-    "source": "https://x.com/dwillsnhl/status/2126825179846475926?a=MPN0jztUC_LAa3MjAOg&s=20",
-    "updated_at": "2026-11-28T23:51:19.675Z"
+    "source": "https://www.nhl.com/gamecenter/2026020419",
+    "updated_at": "2026-11-29T15:27:31.640Z"
   },
   "CHI": {
     "goalie": "Knight",
@@ -404,8 +404,8 @@
       "Silayev"
     ],
     "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Bratt\"], [\"Noesen\", \"Rodrigues\", \"Evangelista\"], [\"Boqvist\", \"Glass\", \"Lombardi\"]], [[\"Hughes\", \"Pesce\"], [\"Siegenthaler\", \"Hamilton\"], [\"Silayev\", \"Chisholm\"]], [\"Hellebuyck\"], [\"Bratt\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
-    "source": "https://x.com/NJDevils/status/2126826173258723458?a=gop9LKYCpZU9bUfDGto&s=20",
-    "updated_at": "2026-11-28T23:52:17.049Z"
+    "source": "https://www.nhl.com/gamecenter/2026020418",
+    "updated_at": "2026-11-29T15:26:52.532Z"
   },
   "NSH": {
     "goalie": "Saros",
@@ -482,8 +482,8 @@
       "Zibanejad"
     ],
     "signature": "[[[\"Kartye\", \"Miller\", \"Zibanejad\"], [\"Cuylle\", \"Sasson\", \"Lafreni\\u00e8re\"], [\"Tolvanen\", \"Laba\", \"Chmelar\"], [\"Raddysh\", \"Gawdin\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Schneider\", \"Morrow\"]], [\"Korpisalo\"], [\"Kartye\", \"Miller\", \"Lafreni\\u00e8re\", \"Zibanejad\", \"Fox\"]]",
-    "source": "https://x.com/vzmercogliano/status/2126824266448740617?a=AzKrfthcgvd_u6NFQa0&s=20",
-    "updated_at": "2026-11-28T23:46:14.641Z"
+    "source": "https://www.nhl.com/gamecenter/2026020419",
+    "updated_at": "2026-11-29T15:28:10.434Z"
   },
   "OTT": {
     "goalie": "Ersson",
@@ -560,8 +560,8 @@
       "van Riemsdyk"
     ],
     "signature": "[[[\"Novak\", \"Crosby\", \"Hayes\"], [\"Malkin\", \"Kindel\", \"Brazeau\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Calvert\"]], [[\"Korczak\", \"Karlsson\"], [\"Girard\", \"van Riemsdyk\"], [\"Carlile\", \"Letang\"]], [\"Silovs\"], [\"Kindel\", \"Malkin\", \"Novak\", \"Karlsson\", \"Crosby\"]]",
-    "source": "https://x.com/penguins/status/2126823648275173579?a=otDYtX-r9xYE7yKjiZ0&s=20",
-    "updated_at": "2026-11-28T23:42:39.785Z"
+    "source": "https://www.nhl.com/gamecenter/2026020420",
+    "updated_at": "2026-11-29T15:29:58.646Z"
   },
   "SEA": {
     "goalie": "Daccord",
@@ -668,7 +668,7 @@
     "updated_at": "2026-11-29T15:21:30.905Z"
   },
   "TOR": {
-    "goalie": "Bobrovsky",
+    "goalie": "Stolarz",
     "players": [
       "Blueger",
       "Cowan",
@@ -689,9 +689,9 @@
       "Stecher",
       "Tavares"
     ],
-    "signature": "[[[\"Cowan\", \"Matthews\", \"Roslovic\"], [\"Marchenko\", \"Paul\", \"Nylander\"], [\"McKenna\", \"Sissons\", \"Tavares\"], [\"Duhaime\", \"Blueger\", \"Raty\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Ekman-Larsson\", \"Mermis\"]], [\"Bobrovsky\"], [\"Marchenko\", \"Tavares\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
-    "source": "https://x.com/markhmasters/status/2126824472195813504?a=Spi7rdMexrBhC3rDjaU&s=20",
-    "updated_at": "2026-11-28T23:47:53.938Z"
+    "signature": "[[[\"Cowan\", \"Matthews\", \"Roslovic\"], [\"Marchenko\", \"Paul\", \"Nylander\"], [\"McKenna\", \"Sissons\", \"Tavares\"], [\"Duhaime\", \"Blueger\", \"Raty\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Ekman-Larsson\"], [\"Stecher\", \"Mermis\"]], [\"Stolarz\"], [\"Marchenko\", \"Tavares\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020420",
+    "updated_at": "2026-11-29T15:29:10.210Z"
   },
   "UTA": {
     "goalie": "Cossa",
@@ -794,8 +794,8 @@
       "Yager"
     ],
     "signature": "[[[\"Connor\", \"Scheifele\", \"Vilardi\"], [\"Perfetti\", \"Yager\", \"Mercer\"], [\"Iafallo\", \"Lowry\", \"Bj\\u00f6rck\"], [\"Koepke\", \"Barron\", \"Niederreiter\"]], [[\"Samberg\", \"Pionk\"], [\"Ferraro\", \"Salomonsson\"], [\"Fleury\", \"Thrun\"]], [\"Daws\"], [\"Vilardi\", \"Scheifele\", \"Perfetti\", \"Pionk\", \"Connor\"]]",
-    "source": "https://x.com/MitchellClinton/status/2126824045643448719?a=7xKvvR5v1M9upBseu-c&s=20",
-    "updated_at": "2026-11-28T23:44:08.746Z"
+    "source": "https://www.nhl.com/gamecenter/2026020418",
+    "updated_at": "2026-11-29T15:26:11.733Z"
   },
   "WSH": {
     "goalie": "Stevenson",
