@@ -163,8 +163,8 @@
       "Frondell",
       "Glendening",
       "Greene",
+      "Kaiser",
       "Kantserov",
-      "Korchinski",
       "Levshunov",
       "Mangiapane",
       "Moore",
@@ -175,9 +175,9 @@
       "Teravainen",
       "Vlasic"
     ],
-    "signature": "[[[\"Donato\", \"Frondell\", \"Kantserov\"], [\"Moore\", \"Nazar\", \"Teravainen\"], [\"Boucher\", \"Greene\", \"Mangiapane\"], [\"Smith\", \"Glendening\", \"Slaggert\"]], [[\"Vlasic\", \"Rinzel\"], [\"Cole\", \"Del Mastro\"], [\"Korchinski\", \"Levshunov\"]], [\"Knight\"], [\"Kantserov\", \"Nazar\", \"Greene\", \"Rinzel\", \"Frondell\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020411",
-    "updated_at": "2026-11-28T16:44:09.970Z"
+    "signature": "[[[\"Teravainen\", \"Frondell\", \"Kantserov\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Boucher\", \"Greene\", \"Slaggert\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Vlasic\", \"Rinzel\"], [\"Cole\", \"Levshunov\"], [\"Kaiser\", \"Del Mastro\"]], [\"Knight\"], [\"Kantserov\", \"Nazar\", \"Greene\", \"Rinzel\", \"Frondell\"]]",
+    "source": "https://x.com/BenPopeCST/status/2127109507964887486",
+    "updated_at": "2026-11-29T18:38:05.074Z"
   },
   "COL": {
     "goalie": "Wedgewood",
