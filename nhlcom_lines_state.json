@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-11-28T22:20:18.888Z",
+ "article_updated": "2026-11-29T00:17:38.55Z",
  "lineups": {
   "2026-11-25:ANA": {
    "article_updated": "2026-11-26T21:55:27.647Z",
@@ -4631,6 +4631,112 @@
      "G"
     ]
    ],
+   "CHI": [
+    [
+     "Connor Bedard",
+     "C"
+    ],
+    [
+     "Tyler Bertuzzi",
+     "L"
+    ],
+    [
+     "Dillon Boucher",
+     "L"
+    ],
+    [
+     "Ryan Donato",
+     "C"
+    ],
+    [
+     "Anton Frondell",
+     "C"
+    ],
+    [
+     "Luke Glendening",
+     "C"
+    ],
+    [
+     "Ryan Greene",
+     "C"
+    ],
+    [
+     "Jordan Greenway",
+     "L"
+    ],
+    [
+     "Patrick Kane",
+     "R"
+    ],
+    [
+     "Roman Kantserov",
+     "R"
+    ],
+    [
+     "Andrew Mangiapane",
+     "L"
+    ],
+    [
+     "Oliver Moore",
+     "C"
+    ],
+    [
+     "Frank Nazar",
+     "C"
+    ],
+    [
+     "Landon Slaggert",
+     "L"
+    ],
+    [
+     "Cole Smith",
+     "R"
+    ],
+    [
+     "Teuvo Teravainen",
+     "C"
+    ],
+    [
+     "Bowen Byram",
+     "D"
+    ],
+    [
+     "Ian Cole",
+     "D"
+    ],
+    [
+     "Ethan Del Mastro",
+     "D"
+    ],
+    [
+     "Wyatt Kaiser",
+     "D"
+    ],
+    [
+     "Kevin Korchinski",
+     "D"
+    ],
+    [
+     "Artyom Levshunov",
+     "D"
+    ],
+    [
+     "Sam Rinzel",
+     "D"
+    ],
+    [
+     "Alex Vlasic",
+     "D"
+    ],
+    [
+     "Drew Commesso",
+     "G"
+    ],
+    [
+     "Spencer Knight",
+     "G"
+    ]
+   ],
    "COL": [
     [
      "Adam Beckman",
@@ -5248,6 +5354,104 @@
     ],
     [
      "Darcy Kuemper",
+     "G"
+    ]
+   ],
+   "MIN": [
+    [
+     "Matt Boldy",
+     "L"
+    ],
+    [
+     "Bobby Brink",
+     "R"
+    ],
+    [
+     "Blake Coleman",
+     "L"
+    ],
+    [
+     "Joel Eriksson Ek",
+     "C"
+    ],
+    [
+     "Marcus Foligno",
+     "L"
+    ],
+    [
+     "Nick Foligno",
+     "L"
+    ],
+    [
+     "Ryan Hartman",
+     "R"
+    ],
+    [
+     "Kirill Kaprizov",
+     "L"
+    ],
+    [
+     "Michael McCarron",
+     "C"
+    ],
+    [
+     "Maxim Shabanov",
+     "R"
+    ],
+    [
+     "Nico Sturm",
+     "C"
+    ],
+    [
+     "Yakov Trenin",
+     "C"
+    ],
+    [
+     "Danila Yurov",
+     "R"
+    ],
+    [
+     "Zach Bogosian",
+     "D"
+    ],
+    [
+     "Jonas Brodin",
+     "D"
+    ],
+    [
+     "Brock Faber",
+     "D"
+    ],
+    [
+     "Quinn Hughes",
+     "D"
+    ],
+    [
+     "Matt Kiersted",
+     "D"
+    ],
+    [
+     "Olli Maatta",
+     "D"
+    ],
+    [
+     "David Spacek",
+     "D"
+    ],
+    [
+     "Jared Spurgeon",
+     "D"
+    ],
+    [
+     "Filip Gustavsson",
+     "G"
+    ],
+    [
+     "Calvin Pickard",
+     "G"
+    ],
+    [
+     "Jesper Wallstedt",
      "G"
     ]
    ],
