@@ -7112,6 +7112,52 @@
     "info_at": "2026-11-29T14:56:15+00:00"
    }
   },
+  "CBJ": {
+   "dfo": {
+    "at": "2026-11-29T16:30:42+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Fabbro"
+     ],
+     [
+      "Christiansen",
+      "Gudbranson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Nichushkin",
+      "Fantilli",
+      "Voronkov"
+     ],
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Monahan",
+      "Coyle",
+      "Sillinger"
+     ],
+     [
+      "Williams",
+      "Lundeström",
+      "Pyyhtia"
+     ]
+    ],
+    "goalie": "Greaves",
+    "info_at": "2026-11-29T16:22:50+00:00",
+    "ref": "2127075826873327671",
+    "via": "Aaron Portzline"
+   }
+  },
   "CHI": {
    "nhlcom": {
     "at": "2026-11-29T14:58:19+00:00",
