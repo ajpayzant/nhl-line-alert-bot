@@ -5296,6 +5296,49 @@
    }
   },
   "COL": {
+   "dfo": {
+    "at": "2026-11-29T00:15:45+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Juulsen",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Roy"
+     ],
+     [
+      "Schwartz",
+      "Svechkov",
+      "Makar"
+     ],
+     [
+      "Beckman",
+      "Kelly",
+      "O'Connor"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-11-29T00:14:36+00:00",
+    "via": "Dfo Projection"
+   },
    "nhlcom": {
     "at": "2026-11-28T19:07:26+00:00",
     "defense": [
@@ -6132,6 +6175,50 @@
    }
   },
   "NYI": {
+   "dfo": {
+    "at": "2026-11-29T00:15:45+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "DeAngelo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Schenn",
+      "Horvat",
+      "Eklund"
+     ],
+     [
+      "Heineman",
+      "Barzal",
+      "Holmstrom"
+     ],
+     [
+      "Duclair",
+      "Pageau",
+      "Maccelli"
+     ],
+     [
+      "Palat",
+      "Cizikas",
+      "Ritchie"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-11-29T00:07:23+00:00",
+    "ref": "2126830345131835490",
+    "via": "Andrew Gross"
+   },
    "nhlcom": {
     "at": "2026-11-28T15:06:24+00:00",
     "defense": [
@@ -7411,18 +7498,18 @@
   },
   "WPG": {
    "dfo": {
-    "at": "2026-11-28T23:45:37+00:00",
+    "at": "2026-11-29T00:15:45+00:00",
     "defense": [
      [
-      "Morrissey",
+      "Samberg",
       "Salomonsson"
      ],
      [
-      "Samberg",
+      "Fleury",
       "Pionk"
      ],
      [
-      "Fleury",
+      "Thrun",
       "Ferraro"
      ]
     ],
