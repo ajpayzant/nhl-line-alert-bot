@@ -7242,6 +7242,50 @@
     "ref": "2127109507964887486",
     "via": "Ben Pope"
    },
+   "gameday": {
+    "at": "2026-11-29T18:47:21+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Cole",
+      "Levshunov"
+     ],
+     [
+      "Kaiser",
+      "Del Mastro"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Teravainen",
+      "Kantserov",
+      "Frondell"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Boucher",
+      "Greene",
+      "Slaggert"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2026-11-29T18:41:22+00:00",
+    "ref": "2127110688577552765",
+    "via": "@kalenalumpkins"
+   },
    "nhlcom": {
     "at": "2026-11-29T18:45:43+00:00",
     "defense": [
@@ -7329,6 +7373,50 @@
     "info_at": "2026-11-29T18:41:43+00:00",
     "ref": "2127110774468284704",
     "via": "Joe Smith"
+   },
+   "gameday": {
+    "at": "2026-11-29T18:47:22+00:00",
+    "defense": [
+     [
+      "Brodin",
+      "Faber"
+     ],
+     [
+      "Kiersted",
+      "Spurgeon"
+     ],
+     [
+      "Bogosian",
+      "Spacek"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Shabanov",
+      "Hartman",
+      "Foligno"
+     ],
+     [
+      "Foligno",
+      "Sturm",
+      "Trenin"
+     ]
+    ],
+    "goalie": "Gustavsson",
+    "info_at": "2026-11-29T18:42:40+00:00",
+    "ref": "2127111014164623409",
+    "via": "@JoeSmithNHL"
    },
    "nhlcom": {
     "at": "2026-11-29T14:58:19+00:00",
