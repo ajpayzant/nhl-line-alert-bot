@@ -5385,7 +5385,7 @@
   },
   "COL": {
    "dfo": {
-    "at": "2026-11-29T00:15:45+00:00",
+    "at": "2026-11-29T01:50:36+00:00",
     "defense": [
      [
       "Kulak",
@@ -5415,17 +5415,18 @@
      [
       "Schwartz",
       "Svechkov",
-      "Makar"
+      "Beckman"
      ],
      [
-      "Beckman",
+      "Makar",
       "Kelly",
       "O'Connor"
      ]
     ],
     "goalie": "Wedgewood",
-    "info_at": "2026-11-29T00:14:36+00:00",
-    "via": "Dfo Projection"
+    "info_at": "2026-11-29T01:36:34+00:00",
+    "ref": "2126852790425473344",
+    "via": "Bailey Curtis"
    },
    "gameday": {
     "at": "2026-11-29T01:41:31+00:00",
