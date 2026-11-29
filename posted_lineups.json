@@ -6441,6 +6441,51 @@
     "ref": "2126829995360149529",
     "via": "Will James"
    },
+   "gameday": {
+    "at": "2026-11-29T00:12:34+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Seeler",
+      "Bonk"
+     ]
+    ],
+    "extra": [
+     "Benoit"
+    ],
+    "forwards": [
+     [
+      "Foerster",
+      "Dvorak",
+      "Konecny"
+     ],
+     [
+      "Zegras",
+      "Barkey",
+      "Knuble"
+     ],
+     [
+      "Bunting",
+      "Cates",
+      "Martone"
+     ],
+     [
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-11-29T00:07:27+00:00",
+    "ref": "2126830359996485878",
+    "via": "@SGNolan"
+   },
    "nhlcom": {
     "at": "2026-11-28T15:06:24+00:00",
     "defense": [
