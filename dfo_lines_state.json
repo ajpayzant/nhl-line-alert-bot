@@ -259,27 +259,27 @@
     "goalie": "Levi",
     "players": [
       "Bouchard",
-      "Dach",
       "Dickinson",
       "Draisaitl",
       "Ekholm",
       "Emberson",
       "Formenton",
       "Frederic",
+      "Howard",
       "Jones",
       "Joseph",
       "Kapanen",
       "McDavid",
       "Michaels",
+      "Mukhamadullin",
       "Murphy",
       "Nugent-Hopkins",
       "Podkolzin",
-      "Shea",
-      "Walman"
+      "Shea"
     ],
-    "signature": "[[[\"Podkolzin\", \"McDavid\", \"Draisaitl\"], [\"Dach\", \"Nugent-Hopkins\", \"Kapanen\"], [\"Formenton\", \"Dickinson\", \"Joseph\"], [\"Jones\", \"Michaels\", \"Frederic\"]], [[\"Ekholm\", \"Bouchard\"], [\"Shea\", \"Murphy\"], [\"Walman\", \"Emberson\"]], [\"Levi\"], [\"Kapanen\", \"Nugent-Hopkins\", \"Draisaitl\", \"McDavid\", \"Bouchard\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020414",
-    "updated_at": "2026-11-28T16:49:50.583Z"
+    "signature": "[[[\"Podkolzin\", \"McDavid\", \"Draisaitl\"], [\"Howard\", \"Nugent-Hopkins\", \"Kapanen\"], [\"Formenton\", \"Dickinson\", \"Joseph\"], [\"Jones\", \"Michaels\", \"Frederic\"]], [[\"Ekholm\", \"Bouchard\"], [\"Shea\", \"Murphy\"], [\"Mukhamadullin\", \"Emberson\"]], [\"Levi\"], [\"Kapanen\", \"Nugent-Hopkins\", \"Draisaitl\", \"McDavid\", \"Bouchard\"]]",
+    "source": "https://x.com/Bob_Stauffer/status/2126868217880883300?a=9YiZ3U98xeDv88PMobU&s=20",
+    "updated_at": "2026-11-29T02:45:51.799Z"
   },
   "FLA": {
     "goalie": "Markstrom",
