@@ -5427,6 +5427,50 @@
     "ref": "2126837588019339297",
     "via": "Robert Tiffin"
    },
+   "gameday": {
+    "at": "2026-11-29T00:41:22+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Burroughs",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Steel",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Seguin",
+      "Hryckowian",
+      "Benn"
+     ],
+     [
+      "Bäck",
+      "Faksa",
+      "Blackwell"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-11-29T00:36:47+00:00",
+    "ref": "2126837741988254143",
+    "via": "@RobertTiffin"
+   },
    "nhlcom": {
     "at": "2026-11-28T17:40:40+00:00",
     "defense": [
@@ -5692,48 +5736,25 @@
     "via": "Jameson Olive"
    },
    "gameday": {
-    "at": "2026-11-28T22:41:27+00:00",
-    "defense": [
-     [
-      "Forsling",
-      "Ekblad"
-     ],
-     [
-      "Mikkola",
-      "Jones"
-     ],
-     [
-      "Balinskis",
-      "Kulikov"
-     ]
-    ],
+    "at": "2026-11-29T00:41:23+00:00",
+    "defense": [],
     "extra": [],
     "forwards": [
      [
-      "Verhaeghe",
+      "Tkachuk",
       "Barkov",
       "Reinhart"
      ],
      [
-      "Tkachuk",
+      "Verhaeghe",
       "Bennett",
       "Tkachuk"
-     ],
-     [
-      "Luostarinen",
-      "Lundell",
-      "Marchand"
-     ],
-     [
-      "Imama",
-      "Eller",
-      "Vilmanis"
      ]
     ],
-    "goalie": "Schmid",
-    "info_at": "2026-11-28T22:36:19+00:00",
-    "ref": "2126807426506830169",
-    "via": "@JamesonCoop"
+    "goalie": "",
+    "info_at": "2026-11-29T00:37:07+00:00",
+    "ref": "2126837829699527083",
+    "via": "@Mandoman12"
    },
    "nhlcom": {
     "at": "2026-11-28T14:59:25+00:00",
