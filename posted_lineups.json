@@ -7542,19 +7542,19 @@
   },
   "WPG": {
    "dfo": {
-    "at": "2026-11-29T00:15:45+00:00",
+    "at": "2026-11-29T00:20:41+00:00",
     "defense": [
      [
       "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
       "Salomonsson"
      ],
      [
       "Fleury",
-      "Pionk"
-     ],
-     [
-      "Thrun",
-      "Ferraro"
+      "Thrun"
      ]
     ],
     "extra": [],
