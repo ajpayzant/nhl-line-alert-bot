@@ -7461,6 +7461,39 @@
     "info_at": "2026-11-29T18:48:54+00:00"
    }
   },
+  "MTL": {
+   "gameday": {
+    "at": "2026-11-29T19:31:29+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Newhook",
+      "Suzuki",
+      "Demidov"
+     ],
+     [
+      "Caufield",
+      "Larkin",
+      "Slafkovský"
+     ],
+     [
+      "Texier",
+      "Danault",
+      "Evans"
+     ],
+     [
+      "Xhekaj",
+      "Kapanen",
+      "Beck"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-11-29T19:26:46+00:00",
+    "ref": "2127122111798153228",
+    "via": "@ArponBasu"
+   }
+  },
   "VAN": {
    "nhlcom": {
     "at": "2026-11-29T14:58:19+00:00",
