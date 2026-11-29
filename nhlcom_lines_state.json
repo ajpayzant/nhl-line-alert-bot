@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-11-29T14:56:15.689Z",
+ "article_updated": "2026-11-29T18:43:22.222Z",
  "lineups": {
   "2026-11-27:ANA": {
    "article_updated": "2026-11-27T14:01:47.165Z",
@@ -2839,7 +2839,7 @@
    ]
   },
   "2026-11-29:CHI": {
-   "article_updated": "2026-11-29T14:56:15.689Z",
+   "article_updated": "2026-11-29T18:43:22.222Z",
    "defense": [
     [
      "Alex Vlasic",
@@ -2857,24 +2857,24 @@
    "extra": [],
    "forwards": [
     [
+     "Teuvo Teravainen",
+     "Roman Kantserov",
+     "Anton Frondell"
+    ],
+    [
      "Oliver Moore",
      "Frank Nazar",
-     "Andrew Mangiapane"
+     "Ryan Donato"
     ],
     [
-     "Ryan Donato",
-     "Roman Kantserov",
-     "Tyler Bertuzzi"
-    ],
-    [
+     "Dillon Boucher",
      "Ryan Greene",
-     "Anton Frondell",
-     "Teuvo Teravainen"
+     "Landon Slaggert"
     ],
     [
      "Cole Smith",
      "Luke Glendening",
-     "Dillon Boucher"
+     "Andrew Mangiapane"
     ]
    ],
    "goalies": [

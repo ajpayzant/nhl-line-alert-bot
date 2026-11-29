@@ -7243,7 +7243,7 @@
     "via": "Ben Pope"
    },
    "nhlcom": {
-    "at": "2026-11-29T14:58:19+00:00",
+    "at": "2026-11-29T18:45:43+00:00",
     "defense": [
      [
       "Vlasic",
@@ -7261,31 +7261,75 @@
     "extra": [],
     "forwards": [
      [
+      "Teravainen",
+      "Kantserov",
+      "Frondell"
+     ],
+     [
       "Moore",
       "Nazar",
-      "Mangiapane"
+      "Donato"
      ],
      [
-      "Donato",
-      "Kantserov",
-      "Bertuzzi"
-     ],
-     [
+      "Boucher",
       "Greene",
-      "Frondell",
-      "Teravainen"
+      "Slaggert"
      ],
      [
       "Smith",
       "Glendening",
-      "Boucher"
+      "Mangiapane"
      ]
     ],
     "goalie": "Commesso",
-    "info_at": "2026-11-29T14:56:15+00:00"
+    "info_at": "2026-11-29T18:43:22+00:00"
    }
   },
   "MIN": {
+   "dfo": {
+    "at": "2026-11-29T18:45:42+00:00",
+    "defense": [
+     [
+      "Brodin",
+      "Faber"
+     ],
+     [
+      "Kiersted",
+      "Spurgeon"
+     ],
+     [
+      "Bogosian",
+      "Spacek"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Shabanov",
+      "Hartman",
+      "Foligno"
+     ],
+     [
+      "Foligno",
+      "Sturm",
+      "Trenin"
+     ]
+    ],
+    "goalie": "Gustavsson",
+    "info_at": "2026-11-29T18:41:43+00:00",
+    "ref": "2127110774468284704",
+    "via": "Joe Smith"
+   },
    "nhlcom": {
     "at": "2026-11-29T14:58:19+00:00",
     "defense": [
