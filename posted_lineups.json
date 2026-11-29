@@ -5780,6 +5780,50 @@
     "ref": "2126357313502273906",
     "via": "Bob Stauffer"
    },
+   "gameday": {
+    "at": "2026-11-29T02:42:25+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Mukhamadullin",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "?Howard",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Jones",
+      "Michaels",
+      "Frederic"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-11-29T02:38:24+00:00",
+    "ref": "2126868350261489894",
+    "via": "@Bob_Stauffer"
+   },
    "nhlcom": {
     "at": "2026-11-28T19:55:41+00:00",
     "defense": [
