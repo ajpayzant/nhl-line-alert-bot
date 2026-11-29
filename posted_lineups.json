@@ -4828,6 +4828,50 @@
  },
  "2026-11-28": {
   "ANA": {
+   "dfo": {
+    "at": "2026-11-29T01:45:43+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Caulfield",
+      "Poehling",
+      "Gauthier"
+     ],
+     [
+      "Nesterenko",
+      "McQueen",
+      "Terry"
+     ],
+     [
+      "Malott",
+      "Washe",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Dostal",
+    "info_at": "2026-11-29T01:38:07+00:00",
+    "ref": "2126853177043755402",
+    "via": "Zach Cavanagh"
+   },
    "gameday": {
     "at": "2026-11-29T01:41:32+00:00",
     "defense": [
@@ -5889,7 +5933,7 @@
   },
   "LAK": {
    "dfo": {
-    "at": "2026-11-28T13:00:58+00:00",
+    "at": "2026-11-29T01:45:43+00:00",
     "defense": [
      [
       "Anderson",
@@ -5928,9 +5972,9 @@
      ]
     ],
     "goalie": "Forsberg",
-    "info_at": "2026-11-27T20:37:00+00:00",
-    "ref": "2126415014244540495",
-    "via": "Jared Shafran"
+    "info_at": "2026-11-29T01:36:32+00:00",
+    "ref": "2126852778903711757",
+    "via": "Zach Dooley"
    },
    "gameday": {
     "at": "2026-11-29T01:41:31+00:00",
@@ -6991,7 +7035,7 @@
   },
   "SJS": {
    "dfo": {
-    "at": "2026-11-28T13:00:58+00:00",
+    "at": "2026-11-29T01:45:44+00:00",
     "defense": [
      [
       "Nurse",
@@ -7030,9 +7074,9 @@
      ]
     ],
     "goalie": "Nedeljkovic",
-    "info_at": "2026-11-27T20:35:52+00:00",
-    "ref": "2126414728536740320",
-    "via": "Max Miller"
+    "info_at": "2026-11-29T01:35:57+00:00",
+    "ref": "2126852634003013804",
+    "via": "Sheng Peng"
    },
    "gameday": {
     "at": "2026-11-29T01:41:30+00:00",
