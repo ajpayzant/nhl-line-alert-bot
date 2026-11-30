@@ -4476,6 +4476,50 @@
    }
   },
   "OTT": {
+   "dfo": {
+    "at": "2026-11-30T17:50:45+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zetterlund",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Tomasino",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Burakovsky",
+      "Halliday",
+      "Cousins"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2026-11-30T17:36:11+00:00",
+    "ref": "2127456672771690635",
+    "via": "@Senators"
+   },
    "nhlcom": {
     "at": "2026-11-30T14:37:25+00:00",
     "defense": [
