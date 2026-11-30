@@ -363,10 +363,10 @@
     "goalie": "Fowler",
     "players": [
       "Beck",
-      "Bolduc",
       "Carrier",
       "Caufield",
       "Danault",
+      "Demidov",
       "Dobson",
       "Engstrom",
       "Evans",
@@ -380,9 +380,9 @@
       "Texier",
       "Xhekaj"
     ],
-    "signature": "[[[\"Newhook\", \"Suzuki\", \"Evans\"], [\"Caufield\", \"Larkin\", \"Slafkovsky\"], [\"Bolduc\", \"Danault\", \"Texier\"], [\"Xhekaj\", \"Kapanen\", \"Beck\"]], [[\"Hutson\", \"Reinbacher\"], [\"Engstrom\", \"Dobson\"], [\"Xhekaj\", \"Carrier\"]], [\"Fowler\"], [\"Larkin\", \"Suzuki\", \"Slafkovsky\", \"Caufield\", \"Hutson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020415",
-    "updated_at": "2026-11-29T15:20:05.995Z"
+    "signature": "[[[\"Newhook\", \"Suzuki\", \"Demidov\"], [\"Caufield\", \"Larkin\", \"Slafkovsky\"], [\"Texier\", \"Danault\", \"Evans\"], [\"Xhekaj\", \"Kapanen\", \"Beck\"]], [[\"Hutson\", \"Reinbacher\"], [\"Engstrom\", \"Dobson\"], [\"Xhekaj\", \"Carrier\"]], [\"Fowler\"], [\"Larkin\", \"Suzuki\", \"Slafkovsky\", \"Caufield\", \"Hutson\"]]",
+    "source": "",
+    "updated_at": "2026-11-30T19:20:15.111Z"
   },
   "NJD": {
     "goalie": "Hellebuyck",
@@ -696,30 +696,30 @@
     "updated_at": "2026-11-30T15:39:59.809Z"
   },
   "UTA": {
-    "goalie": "Cossa",
+    "goalie": "Vejmelka",
     "players": [
       "Biber",
       "Borikov",
       "But",
-      "Cooley",
       "Crouse",
+      "DeSimone",
       "Guenther",
       "Hayton",
       "Jones",
       "Keller",
       "Lee",
       "McBain",
+      "O'Brien",
       "Peeke",
-      "Sergachev",
       "Simashev",
       "Stenlund",
       "Trocheck",
       "Weegar",
       "Yamamoto"
     ],
-    "signature": "[[[\"Keller\", \"Trocheck\", \"Crouse\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"McBain\", \"Hayton\", \"Yamamoto\"], [\"Borikov\", \"Stenlund\", \"But\"]], [[\"Sergachev\", \"Peeke\"], [\"Simashev\", \"Weegar\"], [\"Biber\", \"Jones\"]], [\"Cossa\"], [\"Cooley\", \"Trocheck\", \"Keller\", \"Sergachev\", \"Guenther\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020424",
-    "updated_at": "2026-11-29T15:38:15.503Z"
+    "signature": "[[[\"Keller\", \"Trocheck\", \"Crouse\"], [\"Lee\", \"Hayton\", \"Guenther\"], [\"Yamamoto\", \"McBain\", \"Borikov\"], [\"O'Brien\", \"Stenlund\", \"But\"]], [[\"Jones\", \"Weegar\"], [\"Simashev\", \"Peeke\"], [\"Biber\", \"DeSimone\"]], [\"Vejmelka\"], [\"Lee\", \"Trocheck\", \"Guenther\", \"Keller\", \"Jones\"]]",
+    "source": "https://x.com/BagleyKSLsports/status/2127457125064749267",
+    "updated_at": "2026-11-30T18:17:04.568Z"
   },
   "VAN": {
     "goalie": "Merilainen",
