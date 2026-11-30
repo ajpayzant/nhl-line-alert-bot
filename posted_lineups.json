@@ -4141,6 +4141,42 @@
    }
   },
   "CAR": {
+   "gameday": {
+    "at": "2026-11-30T23:41:25+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Jankowski",
+      "Blake"
+     ],
+     [
+      "Martinook",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Kotkaniemi",
+      "Deslauriers"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-11-30T23:40:21+00:00",
+    "ref": "2127548319400702244",
+    "via": "@WaltRuff"
+   },
    "nhlcom": {
     "at": "2026-11-30T17:14:29+00:00",
     "defense": [
@@ -4834,7 +4870,7 @@
     "via": "Mollie Walker"
    },
    "gameday": {
-    "at": "2026-11-30T16:02:33+00:00",
+    "at": "2026-11-30T23:41:24+00:00",
     "defense": [
      [
       "Gavrikov",
@@ -4845,8 +4881,8 @@
       "Durzi"
      ],
      [
-      "Schneider",
-      "Morrow"
+      "Morrow",
+      "Schneider"
      ]
     ],
     "extra": [],
@@ -4872,10 +4908,10 @@
       "Rempe"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-11-30T15:58:33+00:00",
-    "ref": "2127432102396465582",
-    "via": "@ColinSNewsday"
+    "goalie": "Korpisalo",
+    "info_at": "2026-11-30T23:36:12+00:00",
+    "ref": "2127547272640811095",
+    "via": "@MollieeWalkerr"
    },
    "nhlcom": {
     "at": "2026-11-30T16:59:21+00:00",
