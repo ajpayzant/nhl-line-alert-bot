@@ -3964,6 +3964,48 @@
     "via": "@bellefraser1"
    }
   },
+  "BUF": {
+   "gameday": {
+    "at": "2026-11-30T17:37:27+00:00",
+    "defense": [
+     [
+      "Dahlin",
+      "Samuelsson"
+     ],
+     [
+      "Power",
+      "Timmins"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Krebs",
+      "Kulich",
+      "Thompson"
+     ],
+     [
+      "Malenstyn",
+      "Danforth",
+      "Carrick"
+     ],
+     [
+      "Helenius",
+      "Norris",
+      "Quinn"
+     ],
+     [
+      "Zucker",
+      "McLeod",
+      "Doan"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-11-30T17:32:56+00:00",
+    "ref": "2127455853649498420",
+    "via": "@pham1717"
+   }
+  },
   "CAR": {
    "nhlcom": {
     "at": "2026-11-30T17:14:29+00:00",
@@ -4567,6 +4609,47 @@
     "info_at": "2026-11-30T15:56:00+00:00",
     "ref": "2127431459132821908",
     "via": "@king_jemison"
+   }
+  },
+  "SJS": {
+   "gameday": {
+    "at": "2026-11-30T17:37:28+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Allan",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Pohlkamp"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Graf"
+     ],
+     [
+      "Misa",
+      "Wennberg",
+      "Toffoli"
+     ],
+     [
+      "Goodrow",
+      "Ostapchuk",
+      "Lund"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-11-30T17:34:27+00:00",
+    "ref": "2127456236362944601",
+    "via": "@Real_Max_Miller"
    }
   },
   "TOR": {
