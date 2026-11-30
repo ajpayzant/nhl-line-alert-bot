@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-11-29T20:46:01.03Z",
+ "article_updated": "2026-11-30T14:36:31.959Z",
  "lineups": {
   "2026-11-27:ANA": {
    "article_updated": "2026-11-27T14:01:47.165Z",
@@ -2979,313 +2979,108 @@
     "Arshdeep Bains",
     "Chase Wouters"
    ]
+  },
+  "2026-11-30:NSH": {
+   "article_updated": "2026-11-30T14:36:31.959Z",
+   "defense": [
+    [
+     "Roman Josi",
+     "Adam Wilsby"
+    ],
+    [
+     "Brady Skjei",
+     "Nick Perbix"
+    ],
+    [
+     "Nicolas Hague",
+     "Jayden Struble"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Steven Stamkos",
+     "Ryan O'Reilly",
+     "Mavrik Bourque"
+    ],
+    [
+     "Filip Forsberg",
+     "Shane Wright",
+     "Nils Hoglander"
+    ],
+    [
+     "Vitali Pinchuk",
+     "Alexander Kerfoot",
+     "Jonathan Marchessault"
+    ],
+    [
+     "Ross Colton",
+     "Jack Drury",
+     "Adam Edstrom"
+    ]
+   ],
+   "goalies": [
+    "Juuse Saros",
+    "Justus Annunen"
+   ],
+   "scratched": [
+    "Daemon Hunt",
+    "Ilya Lyubushkin",
+    "Reid Schaefer"
+   ]
+  },
+  "2026-11-30:OTT": {
+   "article_updated": "2026-11-30T14:36:31.959Z",
+   "defense": [
+    [
+     "Jake Sanderson",
+     "Artem Zub"
+    ],
+    [
+     "Thomas Chabot",
+     "Jordan Spence"
+    ],
+    [
+     "Tyler Kleven",
+     "Nikolas Matinpalo"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Fabian Zetterlund",
+     "Tim Stützle",
+     "Dylan Cozens"
+    ],
+    [
+     "Andre Burakovsky",
+     "Shane Pinto",
+     "Drake Batherson"
+    ],
+    [
+     "Michael Amadio",
+     "Ridly Greig",
+     "Claude Giroux"
+    ],
+    [
+     "Nick Cousins",
+     "Stephen Halliday",
+     "Hayden Hodgson"
+    ]
+   ],
+   "goalies": [
+    "Linus Ullmark",
+    "Samuel Ersson"
+   ],
+   "scratched": [
+    "Philip Tomasino",
+    "Djibril Toure"
+   ]
   }
  },
  "rosters": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "teams": {
-   "BOS": [
-    [
-     "Michael Eyssimont",
-     "C"
-    ],
-    [
-     "Morgan Geekie",
-     "C"
-    ],
-    [
-     "James Hagens",
-     "C"
-    ],
-    [
-     "Tanner Jeannot",
-     "L"
-    ],
-    [
-     "Mark Kastelic",
-     "C"
-    ],
-    [
-     "Marat Khusnutdinov",
-     "C"
-    ],
-    [
-     "Sean Kuraly",
-     "C"
-    ],
-    [
-     "Elias Lindholm",
-     "C"
-    ],
-    [
-     "Fraser Minten",
-     "C"
-    ],
-    [
-     "Casey Mittelstadt",
-     "C"
-    ],
-    [
-     "David Pastrnak",
-     "R"
-    ],
-    [
-     "JJ Peterka",
-     "R"
-    ],
-    [
-     "Matthew Poitras",
-     "C"
-    ],
-    [
-     "Pavel Zacha",
-     "C"
-    ],
-    [
-     "Jonathan Aspirot",
-     "D"
-    ],
-    [
-     "Will Borgen",
-     "D"
-    ],
-    [
-     "Frederic Brunet",
-     "D"
-    ],
-    [
-     "Connor Clifton",
-     "D"
-    ],
-    [
-     "Hampus Lindholm",
-     "D"
-    ],
-    [
-     "Mason Lohrei",
-     "D"
-    ],
-    [
-     "Charlie McAvoy",
-     "D"
-    ],
-    [
-     "Nikita Zadorov",
-     "D"
-    ],
-    [
-     "Michael DiPietro",
-     "G"
-    ],
-    [
-     "Jeremy Swayman",
-     "G"
-    ]
-   ],
-   "CHI": [
-    [
-     "Connor Bedard",
-     "C"
-    ],
-    [
-     "Tyler Bertuzzi",
-     "L"
-    ],
-    [
-     "Dillon Boucher",
-     "L"
-    ],
-    [
-     "Ryan Donato",
-     "C"
-    ],
-    [
-     "Anton Frondell",
-     "C"
-    ],
-    [
-     "Luke Glendening",
-     "C"
-    ],
-    [
-     "Ryan Greene",
-     "C"
-    ],
-    [
-     "Jordan Greenway",
-     "L"
-    ],
-    [
-     "Patrick Kane",
-     "R"
-    ],
-    [
-     "Roman Kantserov",
-     "R"
-    ],
-    [
-     "Andrew Mangiapane",
-     "L"
-    ],
-    [
-     "Oliver Moore",
-     "C"
-    ],
-    [
-     "Frank Nazar",
-     "C"
-    ],
-    [
-     "Landon Slaggert",
-     "L"
-    ],
-    [
-     "Cole Smith",
-     "R"
-    ],
-    [
-     "Teuvo Teravainen",
-     "C"
-    ],
-    [
-     "Bowen Byram",
-     "D"
-    ],
-    [
-     "Ian Cole",
-     "D"
-    ],
-    [
-     "Ethan Del Mastro",
-     "D"
-    ],
-    [
-     "Wyatt Kaiser",
-     "D"
-    ],
-    [
-     "Kevin Korchinski",
-     "D"
-    ],
-    [
-     "Artyom Levshunov",
-     "D"
-    ],
-    [
-     "Sam Rinzel",
-     "D"
-    ],
-    [
-     "Alex Vlasic",
-     "D"
-    ],
-    [
-     "Drew Commesso",
-     "G"
-    ],
-    [
-     "Spencer Knight",
-     "G"
-    ]
-   ],
-   "MIN": [
-    [
-     "Matt Boldy",
-     "L"
-    ],
-    [
-     "Bobby Brink",
-     "R"
-    ],
-    [
-     "Blake Coleman",
-     "L"
-    ],
-    [
-     "Joel Eriksson Ek",
-     "C"
-    ],
-    [
-     "Marcus Foligno",
-     "L"
-    ],
-    [
-     "Nick Foligno",
-     "L"
-    ],
-    [
-     "Ryan Hartman",
-     "R"
-    ],
-    [
-     "Kirill Kaprizov",
-     "L"
-    ],
-    [
-     "Michael McCarron",
-     "C"
-    ],
-    [
-     "Maxim Shabanov",
-     "R"
-    ],
-    [
-     "Nico Sturm",
-     "C"
-    ],
-    [
-     "Yakov Trenin",
-     "C"
-    ],
-    [
-     "Danila Yurov",
-     "R"
-    ],
-    [
-     "Zach Bogosian",
-     "D"
-    ],
-    [
-     "Jonas Brodin",
-     "D"
-    ],
-    [
-     "Brock Faber",
-     "D"
-    ],
-    [
-     "Quinn Hughes",
-     "D"
-    ],
-    [
-     "Matt Kiersted",
-     "D"
-    ],
-    [
-     "Olli Maatta",
-     "D"
-    ],
-    [
-     "David Spacek",
-     "D"
-    ],
-    [
-     "Jared Spurgeon",
-     "D"
-    ],
-    [
-     "Filip Gustavsson",
-     "G"
-    ],
-    [
-     "Calvin Pickard",
-     "G"
-    ],
-    [
-     "Jesper Wallstedt",
-     "G"
-    ]
-   ],
    "NSH": [
     [
      "Mavrik Bourque",
@@ -3471,116 +3266,6 @@
     ],
     [
      "Linus Ullmark",
-     "G"
-    ]
-   ],
-   "VAN": [
-    [
-     "Arshdeep Bains",
-     "L"
-    ],
-    [
-     "Brock Boeser",
-     "R"
-    ],
-    [
-     "Filip Chytil",
-     "C"
-    ],
-    [
-     "Paul Cotter",
-     "L"
-    ],
-    [
-     "Jake DeBrusk",
-     "L"
-    ],
-    [
-     "Brendan Gallagher",
-     "R"
-    ],
-    [
-     "Linus Karlsson",
-     "C"
-    ],
-    [
-     "Jonathan Lekkerimäki",
-     "R"
-    ],
-    [
-     "Ty Mueller",
-     "C"
-    ],
-    [
-     "Drew O'Connor",
-     "L"
-    ],
-    [
-     "Liam Ohgren",
-     "L"
-    ],
-    [
-     "Elias Pettersson",
-     "C"
-    ],
-    [
-     "Jacob Quillan",
-     "C"
-    ],
-    [
-     "Cole Reinhardt",
-     "L"
-    ],
-    [
-     "Marco Rossi",
-     "C"
-    ],
-    [
-     "Chase Wouters",
-     "C"
-    ],
-    [
-     "Guillaume Brisebois",
-     "D"
-    ],
-    [
-     "Zeev Buium",
-     "D"
-    ],
-    [
-     "Cameron Crotty",
-     "D"
-    ],
-    [
-     "Filip Hronek",
-     "D"
-    ],
-    [
-     "Jamie Oleksiak",
-     "D"
-    ],
-    [
-     "Elias Pettersson",
-     "D"
-    ],
-    [
-     "Luke Schenn",
-     "D"
-    ],
-    [
-     "Tom Willander",
-     "D"
-    ],
-    [
-     "Thatcher Demko",
-     "G"
-    ],
-    [
-     "Kevin Lankinen",
-     "G"
-    ],
-    [
-     "Leevi Meriläinen",
      "G"
     ]
    ]
