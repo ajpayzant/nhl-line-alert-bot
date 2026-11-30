@@ -439,8 +439,8 @@
       "Barzal",
       "Cizikas",
       "DeAngelo",
-      "Duclair",
       "Eklund",
+      "Engvall",
       "Heineman",
       "Holmstrom",
       "Horvat",
@@ -455,9 +455,9 @@
       "Schenn",
       "Stanley"
     ],
-    "signature": "[[[\"Schenn\", \"Horvat\", \"Eklund\"], [\"Heineman\", \"Barzal\", \"Holmstrom\"], [\"Palat\", \"Pageau\", \"Maccelli\"], [\"Duclair\", \"Cizikas\", \"Ritchie\"]], [[\"Stanley\", \"Schaefer\"], [\"Pelech\", \"Kessel\"], [\"Hutton\", \"DeAngelo\"]], [\"Sorokin\"], [\"Eklund\", \"Barzal\", \"Schenn\", \"Schaefer\", \"Horvat\"]]",
+    "signature": "[[[\"Schenn\", \"Horvat\", \"Eklund\"], [\"Heineman\", \"Barzal\", \"Holmstrom\"], [\"Palat\", \"Pageau\", \"Maccelli\"], [\"Engvall\", \"Cizikas\", \"Ritchie\"]], [[\"Stanley\", \"Schaefer\"], [\"Pelech\", \"Kessel\"], [\"Hutton\", \"DeAngelo\"]], [\"Sorokin\"], [\"Eklund\", \"Barzal\", \"Schenn\", \"Schaefer\", \"Horvat\"]]",
     "source": "https://www.nhl.com/gamecenter/2026020423",
-    "updated_at": "2026-11-29T16:52:09.794Z"
+    "updated_at": "2026-11-30T00:08:06.701Z"
   },
   "NYR": {
     "goalie": "Korpisalo",
