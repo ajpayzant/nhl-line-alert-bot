@@ -516,7 +516,6 @@
     "players": [
       "Acciari",
       "Barkey",
-      "Benoit",
       "Bonk",
       "Bunting",
       "Cates",
@@ -524,18 +523,19 @@
       "Drysdale",
       "Dvorak",
       "Foerster",
-      "Knuble",
       "Konecny",
       "Martone",
+      "Michkov",
       "Ristolainen",
       "Sanheim",
       "Seeler",
+      "Tippett",
       "York",
       "Zegras"
     ],
-    "signature": "[[[\"Foerster\", \"Dvorak\", \"Konecny\"], [\"Zegras\", \"Barkey\", \"Knuble\"], [\"Martone\", \"Cates\", \"Bunting\"], [\"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Seeler\", \"Bonk\"]], [\"Woll\"], [\"Foerster\", \"Dvorak\", \"Konecny\", \"Zegras\", \"Drysdale\"], [\"Benoit\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020423",
-    "updated_at": "2026-11-29T15:37:35.631Z"
+    "signature": "[[[\"Foerster\", \"Dvorak\", \"Konecny\"], [\"Tippett\", \"Barkey\", \"Martone\"], [\"Bunting\", \"Cates\", \"Michkov\"], [\"Zegras\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Seeler\", \"Bonk\"]], [\"Woll\"], [\"Foerster\", \"Dvorak\", \"Konecny\", \"Zegras\", \"Drysdale\"]]",
+    "source": "https://x.com/jackiespiegel93/status/2127441438782980307",
+    "updated_at": "2026-11-30T17:20:35.671Z"
   },
   "PIT": {
     "goalie": "Murashov",

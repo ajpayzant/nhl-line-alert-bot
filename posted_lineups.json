@@ -4300,6 +4300,50 @@
    }
   },
   "PHI": {
+   "dfo": {
+    "at": "2026-11-30T17:20:55+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Seeler",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Foerster",
+      "Dvorak",
+      "Konecny"
+     ],
+     [
+      "Tippett",
+      "Barkey",
+      "Martone"
+     ],
+     [
+      "Bunting",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Zegras",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-11-30T16:35:39+00:00",
+    "ref": "2127441438782980307",
+    "via": "Jackie Spiegel"
+   },
    "gameday": {
     "at": "2026-11-30T16:47:23+00:00",
     "defense": [
