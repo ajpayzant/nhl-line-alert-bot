@@ -4231,6 +4231,49 @@
    }
   },
   "CHI": {
+   "dfo": {
+    "at": "2026-11-30T19:50:41+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Cole",
+      "Levshunov"
+     ],
+     [
+      "Kaiser",
+      "Del Mastro"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Teravainen",
+      "Kantserov",
+      "Frondell"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Boucher",
+      "Greene",
+      "Slaggert"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Commesso",
+    "info_at": "2026-11-30T19:46:42+00:00",
+    "via": "Vinnie Parise"
+   },
    "nhlcom": {
     "at": "2026-11-30T17:36:24+00:00",
     "defense": [
