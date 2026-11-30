@@ -4651,6 +4651,48 @@
     "info_at": "2026-11-30T16:41:36+00:00",
     "ref": "2127442936774459662",
     "via": "@jackiespiegel93"
+   },
+   "nhlcom": {
+    "at": "2026-11-30T18:01:25+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Seeler",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Foerster",
+      "Dvorak",
+      "Konecny"
+     ],
+     [
+      "Tippett",
+      "Barkey",
+      "Martone"
+     ],
+     [
+      "Bunting",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Zegras",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "Vladar",
+    "info_at": "2026-11-30T18:00:03+00:00"
    }
   },
   "PIT": {
@@ -4872,6 +4914,48 @@
     "info_at": "2026-11-30T15:51:27+00:00",
     "ref": "2127430315195216051",
     "via": "@leal_andre19"
+   },
+   "nhlcom": {
+    "at": "2026-11-30T18:01:25+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Ekman-Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Paul",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Cowan",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Joshua",
+      "Blueger",
+      "Duhaime"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2026-11-30T18:00:03+00:00"
    }
   },
   "UTA": {
