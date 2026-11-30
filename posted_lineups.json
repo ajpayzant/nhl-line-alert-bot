@@ -5393,6 +5393,52 @@
     "via": "@houston_brogan"
    }
   },
+  "VGK": {
+   "gameday": {
+    "at": "2026-11-30T19:16:31+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Coghlan"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Bowman"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Howden",
+      "Hertl",
+      "Olofsson"
+     ],
+     [
+      "Lavoie",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-11-30T19:12:11+00:00",
+    "ref": "2127480831803637894",
+    "via": "@SinBinVegas"
+   }
+  },
   "WPG": {
    "dfo": {
     "at": "2026-11-30T15:50:43+00:00",
