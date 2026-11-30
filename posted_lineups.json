@@ -4155,6 +4155,50 @@
     "info_at": "2026-11-30T15:32:03+00:00",
     "ref": "2127425434757582939",
     "via": "Andre Leal"
+   },
+   "gameday": {
+    "at": "2026-11-30T15:56:28+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Ekman-Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Paul",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Cowan",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Joshua",
+      "Blueger",
+      "Duhaime"
+     ]
+    ],
+    "goalie": "Bobrovsky",
+    "info_at": "2026-11-30T15:51:27+00:00",
+    "ref": "2127430315195216051",
+    "via": "@leal_andre19"
    }
   },
   "WPG": {
@@ -4201,6 +4245,50 @@
     "info_at": "2026-11-30T15:35:54+00:00",
     "ref": "2127426402710647010",
     "via": "Connor Hrabchak"
+   },
+   "gameday": {
+    "at": "2026-11-30T15:56:30+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Vilardi"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Björck"
+     ],
+     [
+      "Koepke",
+      "Yager",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-11-30T15:53:15+00:00",
+    "ref": "2127430769819910549",
+    "via": "@mikemcintyrewpg"
    }
   },
   "WSH": {
