@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-11-30T18:20:33.132Z",
+ "article_updated": "2026-11-30T19:52:50.227Z",
  "lineups": {
   "2026-11-27:ANA": {
    "article_updated": "2026-11-27T14:01:47.165Z",
@@ -3074,6 +3074,53 @@
     "Kevin Korchinski"
    ]
   },
+  "2026-11-30:MTL": {
+   "article_updated": "2026-11-30T19:52:50.227Z",
+   "defense": [
+    [
+     "Lane Hutson",
+     "Noah Dobson"
+    ],
+    [
+     "Adam Engstrom",
+     "Alexandre Carrier"
+    ],
+    [
+     "Arber Xhekaj",
+     "David Reinbacher"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Alex Newhook",
+     "Nick Suzuki",
+     "Ivan Demidov"
+    ],
+    [
+     "Cole Caufield",
+     "Dylan Larkin",
+     "Juraj Slafkovský"
+    ],
+    [
+     "Alexandre Texier",
+     "Phillip Danault",
+     "Jake Evans"
+    ],
+    [
+     "Florian Xhekaj",
+     "Oliver Kapanen",
+     "Owen Beck"
+    ]
+   ],
+   "goalies": [
+    "Jacob Fowler",
+    "Jakub Dobes"
+   ],
+   "scratched": [
+    "Brett Berard"
+   ]
+  },
   "2026-11-30:NSH": {
    "article_updated": "2026-11-30T14:36:31.959Z",
    "defense": [
@@ -3316,6 +3363,50 @@
     "Aatu Räty",
     "Nick Blankenburg"
    ]
+  },
+  "2026-11-30:UTA": {
+   "article_updated": "2026-11-30T19:52:50.227Z",
+   "defense": [
+    [
+     "Dmitri Simashev",
+     "MacKenzie Weegar"
+    ],
+    [
+     "Nick DeSimone",
+     "Andrew Peeke"
+    ],
+    [
+     "Zac Jones",
+     "Gregor Biber"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Clayton Keller",
+     "Vincent Trocheck",
+     "Lawson Crouse"
+    ],
+    [
+     "Anders Lee",
+     "Barrett Hayton",
+     "Dylan Guenther"
+    ],
+    [
+     "Kailer Yamamoto",
+     "Jack McBain",
+     "Yegor Borikov"
+    ],
+    [
+     "Liam O'Brien",
+     "Kevin Stenlund"
+    ]
+   ],
+   "goalies": [
+    "Karel Vejmelka",
+    "Sebastian Cossa"
+   ],
+   "scratched": []
   },
   "2026-11-30:WPG": {
    "article_updated": "2026-11-30T17:35:11.31Z",
@@ -3566,6 +3657,112 @@
     ],
     [
      "Spencer Knight",
+     "G"
+    ]
+   ],
+   "MTL": [
+    [
+     "Josh Anderson",
+     "R"
+    ],
+    [
+     "Owen Beck",
+     "C"
+    ],
+    [
+     "Brett Berard",
+     "L"
+    ],
+    [
+     "Zachary Bolduc",
+     "R"
+    ],
+    [
+     "Cole Caufield",
+     "R"
+    ],
+    [
+     "Phillip Danault",
+     "C"
+    ],
+    [
+     "Ivan Demidov",
+     "R"
+    ],
+    [
+     "Jake Evans",
+     "C"
+    ],
+    [
+     "Oliver Kapanen",
+     "C"
+    ],
+    [
+     "Chris Kreider",
+     "L"
+    ],
+    [
+     "Dylan Larkin",
+     "C"
+    ],
+    [
+     "Alex Newhook",
+     "C"
+    ],
+    [
+     "Juraj Slafkovský",
+     "L"
+    ],
+    [
+     "Nick Suzuki",
+     "C"
+    ],
+    [
+     "Alexandre Texier",
+     "L"
+    ],
+    [
+     "Florian Xhekaj",
+     "L"
+    ],
+    [
+     "Alexandre Carrier",
+     "D"
+    ],
+    [
+     "Noah Dobson",
+     "D"
+    ],
+    [
+     "Adam Engstrom",
+     "D"
+    ],
+    [
+     "Kaiden Guhle",
+     "D"
+    ],
+    [
+     "Lane Hutson",
+     "D"
+    ],
+    [
+     "Mike Matheson",
+     "D"
+    ],
+    [
+     "David Reinbacher",
+     "D"
+    ],
+    [
+     "Arber Xhekaj",
+     "D"
+    ],
+    [
+     "Jakub Dobes",
+     "G"
+    ],
+    [
+     "Jacob Fowler",
      "G"
     ]
    ],
@@ -4084,6 +4281,120 @@
     ],
     [
      "Anthony Stolarz",
+     "G"
+    ]
+   ],
+   "UTA": [
+    [
+     "Yegor Borikov",
+     "R"
+    ],
+    [
+     "Daniil But",
+     "L"
+    ],
+    [
+     "Michael Carcone",
+     "L"
+    ],
+    [
+     "Logan Cooley",
+     "C"
+    ],
+    [
+     "Lawson Crouse",
+     "L"
+    ],
+    [
+     "Dylan Guenther",
+     "R"
+    ],
+    [
+     "Barrett Hayton",
+     "C"
+    ],
+    [
+     "Clayton Keller",
+     "R"
+    ],
+    [
+     "Anders Lee",
+     "L"
+    ],
+    [
+     "Jack McBain",
+     "C"
+    ],
+    [
+     "Liam O'Brien",
+     "C"
+    ],
+    [
+     "Nick Schmaltz",
+     "C"
+    ],
+    [
+     "Kevin Stenlund",
+     "C"
+    ],
+    [
+     "Vincent Trocheck",
+     "C"
+    ],
+    [
+     "Kailer Yamamoto",
+     "R"
+    ],
+    [
+     "Gregor Biber",
+     "D"
+    ],
+    [
+     "Nick DeSimone",
+     "D"
+    ],
+    [
+     "Artem Duda",
+     "D"
+    ],
+    [
+     "Zac Jones",
+     "D"
+    ],
+    [
+     "Maveric Lamoureux",
+     "D"
+    ],
+    [
+     "John Marino",
+     "D"
+    ],
+    [
+     "Andrew Peeke",
+     "D"
+    ],
+    [
+     "Nate Schmidt",
+     "D"
+    ],
+    [
+     "Mikhail Sergachev",
+     "D"
+    ],
+    [
+     "Dmitri Simashev",
+     "D"
+    ],
+    [
+     "MacKenzie Weegar",
+     "D"
+    ],
+    [
+     "Sebastian Cossa",
+     "G"
+    ],
+    [
+     "Karel Vejmelka",
      "G"
     ]
    ],
