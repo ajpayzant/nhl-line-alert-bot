@@ -4009,6 +4009,50 @@
    }
   },
   "BUF": {
+   "dfo": {
+    "at": "2026-11-30T18:15:43+00:00",
+    "defense": [
+     [
+      "Samuelsson",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Timmins"
+     ],
+     [
+      "Zellweger",
+      "Metsa"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Krebs",
+      "Kulich",
+      "Thompson"
+     ],
+     [
+      "Helenius",
+      "Norris",
+      "Quinn"
+     ],
+     [
+      "Zucker",
+      "McLeod",
+      "Doan"
+     ],
+     [
+      "Malenstyn",
+      "Carrick",
+      "Danforth"
+     ]
+    ],
+    "goalie": "Luukkonen",
+    "info_at": "2026-11-30T17:30:41+00:00",
+    "ref": "2127455289179877858",
+    "via": "Paul Hamilton"
+   },
    "gameday": {
     "at": "2026-11-30T17:37:27+00:00",
     "defense": [
@@ -4208,6 +4252,50 @@
    }
   },
   "EDM": {
+   "dfo": {
+    "at": "2026-11-30T18:15:43+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Mukhamadullin",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Howard",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Jones",
+      "Michaels",
+      "Frederic"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-11-30T17:14:54+00:00",
+    "ref": "2127451316746346846",
+    "via": "Bob Stauffer"
+   },
    "gameday": {
     "at": "2026-11-30T17:31:27+00:00",
     "defense": [
@@ -4251,6 +4339,52 @@
     "info_at": "2026-11-30T17:30:05+00:00",
     "ref": "2127455136176111792",
     "via": "@JasonGregor"
+   }
+  },
+  "NJD": {
+   "dfo": {
+    "at": "2026-11-30T18:15:44+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Pesce"
+     ],
+     [
+      "Siegenthaler",
+      "Hamilton"
+     ],
+     [
+      "Silaev",
+      "Chisholm"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Bratt"
+     ],
+     [
+      "Noesen",
+      "Rodrigues",
+      "Evangelista"
+     ],
+     [
+      "Lombardi",
+      "Glass",
+      "Boqvist"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-11-30T16:34:13+00:00",
+    "ref": "2127441077074354659",
+    "via": "Amanda Stein"
    }
   },
   "NSH": {
