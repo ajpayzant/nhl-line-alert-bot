@@ -3964,6 +3964,50 @@
     "via": "@bellefraser1"
    }
   },
+  "CAR": {
+   "nhlcom": {
+    "at": "2026-11-30T16:59:21+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Martinook",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Deslauriers"
+     ]
+    ],
+    "goalie": "Bussi",
+    "info_at": "2026-11-30T16:55:42+00:00"
+   }
+  },
   "DET": {
    "gameday": {
     "at": "2026-11-30T16:32:23+00:00",
@@ -4167,6 +4211,48 @@
     "info_at": "2026-11-30T15:58:33+00:00",
     "ref": "2127432102396465582",
     "via": "@ColinSNewsday"
+   },
+   "nhlcom": {
+    "at": "2026-11-30T16:59:21+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Morrow",
+      "Schneider"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cuylle",
+      "Zibanejad",
+      "Dorofeyev"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Lafrenière"
+     ],
+     [
+      "Tolvanen",
+      "Laba",
+      "Chmelar"
+     ],
+     [
+      "Raddysh",
+      "Sasson",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2026-11-30T16:55:42+00:00"
    }
   },
   "OTT": {
