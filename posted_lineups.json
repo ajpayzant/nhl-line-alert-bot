@@ -3975,6 +3975,52 @@
     "info_at": "2026-11-30T14:36:31+00:00"
    }
   },
+  "NYR": {
+   "dfo": {
+    "at": "2026-11-30T15:45:41+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Schneider",
+      "Morrow"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cuylle",
+      "Zibanejad",
+      "Dorofeyev"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Lafrenière"
+     ],
+     [
+      "Tolvanen",
+      "Laba",
+      "Chmelar"
+     ],
+     [
+      "Raddysh",
+      "Sasson",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2026-11-30T15:33:01+00:00",
+    "ref": "2127425675615199419",
+    "via": "Vince Mercogliano"
+   }
+  },
   "OTT": {
    "nhlcom": {
     "at": "2026-11-30T14:37:25+00:00",
