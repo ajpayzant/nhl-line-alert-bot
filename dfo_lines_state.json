@@ -78,7 +78,7 @@
     "updated_at": "2026-11-30T18:12:00.497Z"
   },
   "CAR": {
-    "goalie": "Kochetkov",
+    "goalie": "Bussi",
     "players": [
       "Aho",
       "Blake",
@@ -89,19 +89,19 @@
       "Hall",
       "Jankowski",
       "Jarvis",
+      "Kotkaniemi",
       "Martinook",
       "Miller",
       "Nikishin",
       "Robinson",
       "Slavin",
       "Staal",
-      "Stankoven",
       "Svechnikov",
       "Walker"
     ],
-    "signature": "[[[\"Svechnikov\", \"Aho\", \"Carrier\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Martinook\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Deslauriers\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Kochetkov\"], [\"Svechnikov\", \"Jarvis\", \"Blake\", \"Aho\", \"Gostisbehere\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020421",
-    "updated_at": "2026-11-29T15:32:54.572Z"
+    "signature": "[[[\"Svechnikov\", \"Aho\", \"Carrier\"], [\"Hall\", \"Jankowski\", \"Blake\"], [\"Martinook\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Kotkaniemi\", \"Deslauriers\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Bussi\"], [\"Svechnikov\", \"Jarvis\", \"Blake\", \"Aho\", \"Gostisbehere\"]]",
+    "source": "",
+    "updated_at": "2026-11-30T23:39:43.984Z"
   },
   "CBJ": {
     "goalie": "Talbot",
@@ -483,9 +483,9 @@
       "Tolvanen",
       "Zibanejad"
     ],
-    "signature": "[[[\"Cuylle\", \"Zibanejad\", \"Dorofeyev\"], [\"Kartye\", \"Miller\", \"Lafreni\\u00e8re\"], [\"Tolvanen\", \"Laba\", \"Chmelar\"], [\"Raddysh\", \"Sasson\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Schneider\", \"Morrow\"]], [\"Korpisalo\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Dorofeyev\", \"Zibanejad\", \"Fox\"]]",
-    "source": "https://x.com/vzmercogliano/status/2127425675615199419",
-    "updated_at": "2026-11-30T15:45:16.312Z"
+    "signature": "[[[\"Cuylle\", \"Zibanejad\", \"Dorofeyev\"], [\"Kartye\", \"Miller\", \"Lafreni\\u00e8re\"], [\"Tolvanen\", \"Laba\", \"Chmelar\"], [\"Raddysh\", \"Sasson\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Morrow\", \"Schneider\"]], [\"Korpisalo\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Dorofeyev\", \"Zibanejad\", \"Fox\"]]",
+    "source": "https://x.com/MollieeWalkerr/status/2127547088556966134",
+    "updated_at": "2026-11-30T23:37:13.183Z"
   },
   "OTT": {
     "goalie": "Ullmark",
@@ -561,9 +561,9 @@
       "Rust",
       "van Riemsdyk"
     ],
-    "signature": "[[[\"Rakell\", \"Crosby\", \"Rust\"], [\"Malkin\", \"Kindel\", \"Novak\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Calvert\"]], [[\"Girard\", \"van Riemsdyk\"], [\"Korczak\", \"Karlsson\"], [\"Carlile\", \"Letang\"]], [\"Murashov\"], [\"Rust\", \"Malkin\", \"Rakell\", \"Karlsson\", \"Crosby\"]]",
-    "source": "https://x.com/JG_PxP/status/2127426364810887327",
-    "updated_at": "2026-11-30T15:46:58.315Z"
+    "signature": "[[[\"Rakell\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Calvert\"]], [[\"Karlsson\", \"Korczak\"], [\"Girard\", \"van Riemsdyk\"], [\"Carlile\", \"Letang\"]], [\"Murashov\"], [\"Rust\", \"Malkin\", \"Rakell\", \"Karlsson\", \"Crosby\"]]",
+    "source": "https://x.com/penguins/status/2127545970082906324",
+    "updated_at": "2026-11-30T23:36:10.758Z"
   },
   "SEA": {
     "goalie": "Daccord",
