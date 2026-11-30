@@ -102,7 +102,7 @@
     "updated_at": "2026-11-29T15:32:54.572Z"
   },
   "CBJ": {
-    "goalie": "Greaves",
+    "goalie": "Talbot",
     "players": [
       "Christiansen",
       "Coyle",
@@ -123,7 +123,7 @@
       "Werenski",
       "Williams"
     ],
-    "signature": "[[[\"Nichushkin\", \"Fantilli\", \"Voronkov\"], [\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Monahan\", \"Coyle\", \"Sillinger\"], [\"Williams\", \"Lundestrom\", \"Pyyhtia\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Fabbro\"], [\"Christiansen\", \"Gudbranson\"]], [\"Greaves\"], [\"Knies\", \"Fantilli\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
+    "signature": "[[[\"Nichushkin\", \"Fantilli\", \"Voronkov\"], [\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Monahan\", \"Coyle\", \"Sillinger\"], [\"Williams\", \"Lundestrom\", \"Pyyhtia\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Fabbro\"], [\"Christiansen\", \"Gudbranson\"]], [\"Talbot\"], [\"Knies\", \"Fantilli\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
     "source": "https://x.com/Aportzline/status/2127075826873327671",
     "updated_at": "2026-11-29T16:26:55.261Z"
   },
@@ -154,7 +154,7 @@
     "updated_at": "2026-11-29T15:27:31.640Z"
   },
   "CHI": {
-    "goalie": "Knight",
+    "goalie": "Commesso",
     "players": [
       "Boucher",
       "Cole",
@@ -175,7 +175,7 @@
       "Teravainen",
       "Vlasic"
     ],
-    "signature": "[[[\"Teravainen\", \"Frondell\", \"Kantserov\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Boucher\", \"Greene\", \"Slaggert\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Vlasic\", \"Rinzel\"], [\"Cole\", \"Levshunov\"], [\"Kaiser\", \"Del Mastro\"]], [\"Knight\"], [\"Kantserov\", \"Nazar\", \"Greene\", \"Rinzel\", \"Frondell\"]]",
+    "signature": "[[[\"Teravainen\", \"Frondell\", \"Kantserov\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Boucher\", \"Greene\", \"Slaggert\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Vlasic\", \"Rinzel\"], [\"Cole\", \"Levshunov\"], [\"Kaiser\", \"Del Mastro\"]], [\"Commesso\"], [\"Kantserov\", \"Nazar\", \"Greene\", \"Rinzel\", \"Frondell\"]]",
     "source": "https://x.com/BenPopeCST/status/2127109507964887486",
     "updated_at": "2026-11-29T18:38:05.074Z"
   },
