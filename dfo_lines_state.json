@@ -674,6 +674,7 @@
       "Cowan",
       "Duhaime",
       "Ekman-Larsson",
+      "Joshua",
       "Marchenko",
       "Matthews",
       "McCabe",
@@ -682,16 +683,15 @@
       "Nylander",
       "Paul",
       "Raddysh",
-      "Raty",
       "Rielly",
       "Roslovic",
       "Sissons",
       "Stecher",
       "Tavares"
     ],
-    "signature": "[[[\"Cowan\", \"Matthews\", \"Roslovic\"], [\"Marchenko\", \"Paul\", \"Nylander\"], [\"McKenna\", \"Sissons\", \"Tavares\"], [\"Duhaime\", \"Blueger\", \"Raty\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Ekman-Larsson\"], [\"Stecher\", \"Mermis\"]], [\"Stolarz\"], [\"Marchenko\", \"Tavares\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020420",
-    "updated_at": "2026-11-29T15:29:10.210Z"
+    "signature": "[[[\"Paul\", \"Matthews\", \"Roslovic\"], [\"Cowan\", \"Tavares\", \"Nylander\"], [\"McKenna\", \"Sissons\", \"Marchenko\"], [\"Joshua\", \"Blueger\", \"Duhaime\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Mermis\", \"Ekman-Larsson\"]], [\"Stolarz\"], [\"Marchenko\", \"Tavares\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
+    "source": "https://x.com/leal_andre19/status/2127425434757582939",
+    "updated_at": "2026-11-30T15:39:59.809Z"
   },
   "UTA": {
     "goalie": "Cossa",

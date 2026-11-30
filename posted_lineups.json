@@ -4018,6 +4018,52 @@
     "goalie": "Ullmark",
     "info_at": "2026-11-30T14:36:31+00:00"
    }
+  },
+  "TOR": {
+   "dfo": {
+    "at": "2026-11-30T15:40:42+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Ekman-Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Paul",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Cowan",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Joshua",
+      "Blueger",
+      "Duhaime"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2026-11-30T15:32:03+00:00",
+    "ref": "2127425434757582939",
+    "via": "Andre Leal"
+   }
   }
  }
 }
