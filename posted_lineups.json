@@ -4008,6 +4008,50 @@
     "info_at": "2026-11-30T17:14:15+00:00"
    }
   },
+  "CHI": {
+   "nhlcom": {
+    "at": "2026-11-30T17:36:24+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Cole",
+      "Levshunov"
+     ],
+     [
+      "Kaiser",
+      "Del Mastro"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Teravainen",
+      "Kantserov",
+      "Frondell"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Boucher",
+      "Greene",
+      "Slaggert"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Commesso",
+    "info_at": "2026-11-30T17:35:11+00:00"
+   }
+  },
   "DET": {
    "gameday": {
     "at": "2026-11-30T16:32:23+00:00",
@@ -4703,6 +4747,48 @@
     "info_at": "2026-11-30T15:53:15+00:00",
     "ref": "2127430769819910549",
     "via": "@mikemcintyrewpg"
+   },
+   "nhlcom": {
+    "at": "2026-11-30T17:36:24+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Vilardi"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Björck"
+     ],
+     [
+      "Koepke",
+      "Yager",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-11-30T17:35:11+00:00"
    }
   },
   "WSH": {
