@@ -26,7 +26,7 @@
     "updated_at": "2026-11-29T15:41:21.565Z"
   },
   "BOS": {
-    "goalie": "DiPietro",
+    "goalie": "Swayman",
     "players": [
       "Aspirot",
       "Borgen",
@@ -46,9 +46,9 @@
       "Zacha",
       "Zadorov"
     ],
-    "signature": "[[[\"Peterka\", \"Zacha\", \"Geekie\"], [\"Mittelstadt\", \"Lindholm\", \"Hagens\"], [\"Khusnutdinov\", \"Minten\", \"Poitras\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Aspirot\", \"McAvoy\"], [\"Zadorov\", \"Borgen\"], [\"Lindholm\", \"Lohrei\"]], [\"DiPietro\"], [\"Lindholm\", \"Zacha\", \"Peterka\", \"Geekie\", \"McAvoy\"]]",
-    "source": "https://x.com/smclaughlin9/status/2127154512045502808",
-    "updated_at": "2026-11-29T23:21:48.162Z"
+    "signature": "[[[\"Peterka\", \"Zacha\", \"Geekie\"], [\"Mittelstadt\", \"Lindholm\", \"Hagens\"], [\"Khusnutdinov\", \"Minten\", \"Poitras\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Aspirot\", \"McAvoy\"], [\"Zadorov\", \"Borgen\"], [\"Lindholm\", \"Lohrei\"]], [\"Swayman\"], [\"Lindholm\", \"Zacha\", \"Peterka\", \"Geekie\", \"McAvoy\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020429",
+    "updated_at": "2026-11-30T15:21:10.437Z"
   },
   "BUF": {
     "goalie": "Luukkonen",
