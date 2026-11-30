@@ -4202,6 +4202,52 @@
     "ref": "2127426402710647010",
     "via": "Connor Hrabchak"
    }
+  },
+  "WSH": {
+   "gameday": {
+    "at": "2026-11-30T15:51:25+00:00",
+    "defense": [
+     [
+      "Sandin",
+      "Roy"
+     ],
+     [
+      "Fehérváry",
+      "Liljegren"
+     ],
+     [
+      "Hutson",
+      "St. Ivany"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Protas",
+      "Dubois",
+      "Wilson"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Tuch"
+     ],
+     [
+      "Miroshnichenko",
+      "Jenner",
+      "Sourdif"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-11-30T15:49:17+00:00",
+    "ref": "2127429771261014087",
+    "via": "@sammisilber"
+   }
   }
  }
 }
