@@ -28,8 +28,9 @@
   "BOS": {
     "goalie": "Swayman",
     "players": [
-      "Aspirot",
       "Borgen",
+      "Brunet",
+      "Duran",
       "Geekie",
       "Hagens",
       "Jeannot",
@@ -46,9 +47,9 @@
       "Zacha",
       "Zadorov"
     ],
-    "signature": "[[[\"Peterka\", \"Zacha\", \"Geekie\"], [\"Mittelstadt\", \"Lindholm\", \"Hagens\"], [\"Khusnutdinov\", \"Minten\", \"Poitras\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Aspirot\", \"McAvoy\"], [\"Zadorov\", \"Borgen\"], [\"Lindholm\", \"Lohrei\"]], [\"Swayman\"], [\"Lindholm\", \"Zacha\", \"Peterka\", \"Geekie\", \"McAvoy\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020429",
-    "updated_at": "2026-11-30T15:21:10.437Z"
+    "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Hagens\"], [\"Peterka\", \"Poitras\", \"Geekie\"], [\"Khusnutdinov\", \"Minten\", \"Duran\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Brunet\", \"McAvoy\"], [\"Zadorov\", \"Borgen\"], [\"Lindholm\", \"Lohrei\"]], [\"Swayman\"], [\"Peterka\", \"Zacha\", \"Hagens\", \"Geekie\", \"McAvoy\"]]",
+    "source": "https://x.com/smclaughlin9/status/2127436244057460972",
+    "updated_at": "2026-11-30T18:07:29.045Z"
   },
   "BUF": {
     "goalie": "Luukkonen",
@@ -455,9 +456,9 @@
       "Schenn",
       "Stanley"
     ],
-    "signature": "[[[\"Schenn\", \"Horvat\", \"Eklund\"], [\"Heineman\", \"Barzal\", \"Holmstrom\"], [\"Palat\", \"Pageau\", \"Maccelli\"], [\"Engvall\", \"Cizikas\", \"Ritchie\"]], [[\"Stanley\", \"Schaefer\"], [\"Pelech\", \"Kessel\"], [\"Hutton\", \"DeAngelo\"]], [\"Sorokin\"], [\"Eklund\", \"Barzal\", \"Schenn\", \"Schaefer\", \"Horvat\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020423",
-    "updated_at": "2026-11-30T00:08:06.701Z"
+    "signature": "[[[\"Schenn\", \"Horvat\", \"Eklund\"], [\"Heineman\", \"Barzal\", \"Holmstrom\"], [\"Maccelli\", \"Pageau\", \"Ritchie\"], [\"Palat\", \"Cizikas\", \"Engvall\"]], [[\"Stanley\", \"Schaefer\"], [\"Pelech\", \"Kessel\"], [\"Hutton\", \"DeAngelo\"]], [\"Sorokin\"], [\"Schenn\", \"Horvat\", \"Maccelli\", \"Barzal\", \"Schaefer\"]]",
+    "source": "https://x.com/stefen_rosner/status/2127440013583340005",
+    "updated_at": "2026-11-30T18:09:54.875Z"
   },
   "NYR": {
     "goalie": "Korpisalo",

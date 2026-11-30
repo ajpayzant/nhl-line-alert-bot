@@ -3932,6 +3932,50 @@
  },
  "2026-11-30": {
   "BOS": {
+   "dfo": {
+    "at": "2026-11-30T18:10:48+00:00",
+    "defense": [
+     [
+      "Brunet",
+      "McAvoy"
+     ],
+     [
+      "Zadorov",
+      "Borgen"
+     ],
+     [
+      "Lindholm",
+      "Lohrei"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Hagens"
+     ],
+     [
+      "Peterka",
+      "Poitras",
+      "Geekie"
+     ],
+     [
+      "Khusnutdinov",
+      "Minten",
+      "?Duran"
+     ],
+     [
+      "Jeannot",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "Swayman",
+    "info_at": "2026-11-30T16:15:01+00:00",
+    "ref": "2127436244057460972",
+    "via": "Scott McLaughlin"
+   },
    "gameday": {
     "at": "2026-11-30T16:21:35+00:00",
     "defense": [],
@@ -4342,6 +4386,50 @@
    }
   },
   "NYI": {
+   "dfo": {
+    "at": "2026-11-30T18:10:48+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "DeAngelo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Schenn",
+      "Horvat",
+      "Eklund"
+     ],
+     [
+      "Heineman",
+      "Barzal",
+      "Holmstrom"
+     ],
+     [
+      "Maccelli",
+      "Pageau",
+      "Ritchie"
+     ],
+     [
+      "Palat",
+      "Cizikas",
+      "?Engvall"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-11-30T16:29:59+00:00",
+    "ref": "2127440013583340005",
+    "via": "Stefen Rosner"
+   },
    "gameday": {
     "at": "2026-11-30T16:32:24+00:00",
     "defense": [
