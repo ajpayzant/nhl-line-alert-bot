@@ -538,15 +538,13 @@
     "updated_at": "2026-11-29T15:37:35.631Z"
   },
   "PIT": {
-    "goalie": "Silovs",
+    "goalie": "Murashov",
     "players": [
-      "Brazeau",
       "Calvert",
       "Carlile",
       "Crosby",
       "Dewar",
       "Girard",
-      "Hayes",
       "Karlsson",
       "Kindel",
       "Koivunen",
@@ -557,11 +555,13 @@
       "Malkin",
       "McGroarty",
       "Novak",
+      "Rakell",
+      "Rust",
       "van Riemsdyk"
     ],
-    "signature": "[[[\"Novak\", \"Crosby\", \"Hayes\"], [\"Malkin\", \"Kindel\", \"Brazeau\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Calvert\"]], [[\"Korczak\", \"Karlsson\"], [\"Girard\", \"van Riemsdyk\"], [\"Carlile\", \"Letang\"]], [\"Silovs\"], [\"Kindel\", \"Malkin\", \"Novak\", \"Karlsson\", \"Crosby\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020420",
-    "updated_at": "2026-11-29T15:29:58.646Z"
+    "signature": "[[[\"Rakell\", \"Crosby\", \"Rust\"], [\"Malkin\", \"Kindel\", \"Novak\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Calvert\"]], [[\"Girard\", \"van Riemsdyk\"], [\"Korczak\", \"Karlsson\"], [\"Carlile\", \"Letang\"]], [\"Murashov\"], [\"Rust\", \"Malkin\", \"Rakell\", \"Karlsson\", \"Crosby\"]]",
+    "source": "https://x.com/JG_PxP/status/2127426364810887327",
+    "updated_at": "2026-11-30T15:46:58.315Z"
   },
   "SEA": {
     "goalie": "Daccord",
@@ -772,18 +772,18 @@
     "updated_at": "2026-11-29T15:20:51.444Z"
   },
   "WPG": {
-    "goalie": "Daws",
+    "goalie": "Skinner",
     "players": [
       "Barron",
+      "Bauer",
       "Bj\u00f6rck",
       "Connor",
       "Ferraro",
-      "Fleury",
       "Iafallo",
       "Koepke",
       "Lowry",
       "Mercer",
-      "Niederreiter",
+      "Morrissey",
       "Perfetti",
       "Pionk",
       "Salomonsson",
@@ -793,9 +793,9 @@
       "Vilardi",
       "Yager"
     ],
-    "signature": "[[[\"Connor\", \"Scheifele\", \"Vilardi\"], [\"Perfetti\", \"Yager\", \"Mercer\"], [\"Iafallo\", \"Lowry\", \"Bj\\u00f6rck\"], [\"Koepke\", \"Barron\", \"Niederreiter\"]], [[\"Samberg\", \"Pionk\"], [\"Ferraro\", \"Salomonsson\"], [\"Fleury\", \"Thrun\"]], [\"Daws\"], [\"Vilardi\", \"Scheifele\", \"Perfetti\", \"Pionk\", \"Connor\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020418",
-    "updated_at": "2026-11-29T15:26:11.733Z"
+    "signature": "[[[\"Connor\", \"Scheifele\", \"Vilardi\"], [\"Perfetti\", \"Barron\", \"Mercer\"], [\"Iafallo\", \"Lowry\", \"Bj\\u00f6rck\"], [\"Koepke\", \"Yager\", \"Bauer\"]], [[\"Morrissey\", \"Salomonsson\"], [\"Samberg\", \"Pionk\"], [\"Ferraro\", \"Thrun\"]], [\"Skinner\"], [\"Vilardi\", \"Scheifele\", \"Perfetti\", \"Morrissey\", \"Connor\"]]",
+    "source": "https://x.com/ConnorHrabchak1/status/2127426402710647010",
+    "updated_at": "2026-11-30T15:49:20.062Z"
   },
   "WSH": {
     "goalie": "Stevenson",

@@ -4065,6 +4065,52 @@
     "info_at": "2026-11-30T14:36:31+00:00"
    }
   },
+  "PIT": {
+   "dfo": {
+    "at": "2026-11-30T15:50:43+00:00",
+    "defense": [
+     [
+      "Girard",
+      "van Riemsdyk"
+     ],
+     [
+      "Korczak",
+      "Karlsson"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Malkin",
+      "Kindel",
+      "Novak"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Dewar",
+      "Lizotte",
+      "Calvert"
+     ]
+    ],
+    "goalie": "Murashov",
+    "info_at": "2026-11-30T15:35:45+00:00",
+    "ref": "2127426364810887327",
+    "via": "Josh Getzoff"
+   }
+  },
   "TOR": {
    "dfo": {
     "at": "2026-11-30T15:40:42+00:00",
@@ -4109,6 +4155,52 @@
     "info_at": "2026-11-30T15:32:03+00:00",
     "ref": "2127425434757582939",
     "via": "Andre Leal"
+   }
+  },
+  "WPG": {
+   "dfo": {
+    "at": "2026-11-30T15:50:43+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Vilardi"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Björck"
+     ],
+     [
+      "Koepke",
+      "Yager",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-11-30T15:35:54+00:00",
+    "ref": "2127426402710647010",
+    "via": "Connor Hrabchak"
    }
   }
  }
