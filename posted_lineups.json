@@ -3966,34 +3966,26 @@
   },
   "DET": {
    "gameday": {
-    "at": "2026-11-30T16:12:24+00:00",
-    "defense": [],
-    "extra": [],
-    "forwards": [
+    "at": "2026-11-30T16:32:23+00:00",
+    "defense": [
      [
-      "DeBrincat",
-      "Copp",
-      "Raymond"
+      "Chiarot",
+      "Seider"
      ],
      [
-      "Kasper",
-      "Finnie",
-      "Arvidsson"
+      "Johansson",
+      "Faulk"
      ],
      [
-      "Brandsegg-Nygård",
-      "Dach",
-      "Compher"
-     ],
-     [
-      "Kolesar",
-      "Rasmussen",
-      "Appleton"
+      "Englund",
+      "Johansson"
      ]
     ],
+    "extra": [],
+    "forwards": [],
     "goalie": "",
-    "info_at": "2026-11-30T16:08:52+00:00",
-    "ref": "2127434699123683724",
+    "info_at": "2026-11-30T16:25:39+00:00",
+    "ref": "2127438923802751040",
     "via": "@AnsarKhanMLive"
    }
   },
@@ -4039,6 +4031,52 @@
     ],
     "goalie": "Saros",
     "info_at": "2026-11-30T14:36:31+00:00"
+   }
+  },
+  "NYI": {
+   "gameday": {
+    "at": "2026-11-30T16:32:24+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "DeAngelo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Schenn",
+      "Horvat",
+      "Eklund"
+     ],
+     [
+      "Heineman",
+      "Barzal",
+      "Holmstrom"
+     ],
+     [
+      "Maccelli",
+      "Pageau",
+      "Ritchie"
+     ],
+     [
+      "Palat",
+      "Cizikas",
+      "?Engvall"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-11-30T16:30:51+00:00",
+    "ref": "2127440229862953209",
+    "via": "@stefen_rosner"
    }
   },
   "NYR": {
