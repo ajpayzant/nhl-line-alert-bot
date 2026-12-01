@@ -4108,6 +4108,50 @@
    }
   },
   "SJS": {
+   "dfo": {
+    "at": "2026-12-01T23:20:37+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Allan",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Graf"
+     ],
+     [
+      "Misa",
+      "Wennberg",
+      "Toffoli"
+     ],
+     [
+      "Marchment",
+      "Gaudette",
+      "Smith"
+     ],
+     [
+      "Dellandrea",
+      "Ostapchuk",
+      "Lund"
+     ]
+    ],
+    "goalie": "Askarov",
+    "info_at": "2026-11-30T17:27:57+00:00",
+    "ref": "2127454601171411353",
+    "via": "Sheng Peng"
+   },
    "nhlcom": {
     "at": "2026-12-01T22:31:28+00:00",
     "defense": [

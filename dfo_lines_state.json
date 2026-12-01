@@ -595,9 +595,10 @@
     "goalie": "Askarov",
     "players": [
       "Allan",
+      "Cagnoni",
       "Celebrini",
+      "Dellandrea",
       "Gaudette",
-      "Goodrow",
       "Graf",
       "Kesselring",
       "Lund",
@@ -606,14 +607,13 @@
       "Nurse",
       "Orlov",
       "Ostapchuk",
-      "Pohlkamp",
       "Smith",
       "Stenberg",
       "Toffoli",
       "Trouba",
       "Wennberg"
     ],
-    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Graf\"], [\"Misa\", \"Wennberg\", \"Toffoli\"], [\"Marchment\", \"Gaudette\", \"Smith\"], [\"Goodrow\", \"Ostapchuk\", \"Lund\"]], [[\"Nurse\", \"Kesselring\"], [\"Allan\", \"Trouba\"], [\"Orlov\", \"Pohlkamp\"]], [\"Askarov\"], [\"Stenberg\", \"Wennberg\", \"Toffoli\", \"Celebrini\", \"Orlov\"]]",
+    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Graf\"], [\"Misa\", \"Wennberg\", \"Toffoli\"], [\"Marchment\", \"Gaudette\", \"Smith\"], [\"Dellandrea\", \"Ostapchuk\", \"Lund\"]], [[\"Nurse\", \"Kesselring\"], [\"Allan\", \"Trouba\"], [\"Orlov\", \"Cagnoni\"]], [\"Askarov\"], [\"Stenberg\", \"Wennberg\", \"Toffoli\", \"Celebrini\", \"Orlov\"]]",
     "source": "https://x.com/Sheng_Peng/status/2127454601171411353",
     "updated_at": "2026-11-30T18:19:14.501Z"
   },
