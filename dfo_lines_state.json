@@ -381,8 +381,8 @@
       "Xhekaj"
     ],
     "signature": "[[[\"Newhook\", \"Suzuki\", \"Demidov\"], [\"Caufield\", \"Larkin\", \"Slafkovsky\"], [\"Texier\", \"Danault\", \"Evans\"], [\"Xhekaj\", \"Kapanen\", \"Beck\"]], [[\"Hutson\", \"Reinbacher\"], [\"Engstrom\", \"Dobson\"], [\"Xhekaj\", \"Carrier\"]], [\"Fowler\"], [\"Larkin\", \"Suzuki\", \"Slafkovsky\", \"Caufield\", \"Hutson\"]]",
-    "source": "",
-    "updated_at": "2026-11-30T19:20:15.111Z"
+    "source": "https://x.com/EricEngels/status/2127584940904902990",
+    "updated_at": "2026-12-01T02:08:15.179Z"
   },
   "NJD": {
     "goalie": "Hellebuyck",
@@ -700,9 +700,9 @@
     "players": [
       "Biber",
       "Borikov",
-      "But",
       "Crouse",
       "DeSimone",
+      "Duda",
       "Guenther",
       "Hayton",
       "Jones",
@@ -717,9 +717,9 @@
       "Weegar",
       "Yamamoto"
     ],
-    "signature": "[[[\"Keller\", \"Trocheck\", \"Crouse\"], [\"Lee\", \"Hayton\", \"Guenther\"], [\"Yamamoto\", \"McBain\", \"Borikov\"], [\"O'Brien\", \"Stenlund\", \"But\"]], [[\"Jones\", \"Weegar\"], [\"Simashev\", \"Peeke\"], [\"Biber\", \"DeSimone\"]], [\"Vejmelka\"], [\"Lee\", \"Trocheck\", \"Guenther\", \"Keller\", \"Jones\"]]",
-    "source": "https://x.com/BagleyKSLsports/status/2127457125064749267",
-    "updated_at": "2026-11-30T18:17:04.568Z"
+    "signature": "[[[\"Keller\", \"Trocheck\", \"Crouse\"], [\"Lee\", \"Hayton\", \"Guenther\"], [\"Borikov\", \"McBain\", \"Yamamoto\"], [\"Stenlund\", \"O'Brien\"]], [[\"Simashev\", \"Weegar\"], [\"Jones\", \"Peeke\"], [\"Biber\", \"DeSimone\"]], [\"Vejmelka\"], [\"Lee\", \"Trocheck\", \"Guenther\", \"Keller\", \"Jones\"], [\"Duda\"]]",
+    "source": "https://x.com/utahmammoth/status/2127584035161669926/photo/1",
+    "updated_at": "2026-12-01T02:09:12.319Z"
   },
   "VAN": {
     "goalie": "Merilainen",
@@ -800,7 +800,7 @@
     "updated_at": "2026-11-30T15:49:20.062Z"
   },
   "WSH": {
-    "goalie": "Stevenson",
+    "goalie": "Thompson",
     "players": [
       "Beauvillier",
       "Dubois",
@@ -820,7 +820,7 @@
       "Tuch",
       "Wilson"
     ],
-    "signature": "[[[\"Protas\", \"Dubois\", \"Wilson\"], [\"Leonard\", \"Protas\", \"Tuch\"], [\"Ovechkin\", \"Strome\", \"Beauvillier\"], [\"Miroshnichenko\", \"Jenner\", \"Sourdif\"]], [[\"Sandin\", \"Roy\"], [\"Fehervary\", \"Liljegren\"], [\"Hutson\", \"St. Ivany\"]], [\"Stevenson\"], [\"Protas\", \"Dubois\", \"Tuch\", \"Leonard\", \"Hutson\"]]",
+    "signature": "[[[\"Protas\", \"Dubois\", \"Wilson\"], [\"Leonard\", \"Protas\", \"Tuch\"], [\"Ovechkin\", \"Strome\", \"Beauvillier\"], [\"Miroshnichenko\", \"Jenner\", \"Sourdif\"]], [[\"Sandin\", \"Roy\"], [\"Fehervary\", \"Liljegren\"], [\"Hutson\", \"St. Ivany\"]], [\"Thompson\"], [\"Protas\", \"Dubois\", \"Tuch\", \"Leonard\", \"Hutson\"]]",
     "source": "https://x.com/sammisilber/status/2127429333455417844",
     "updated_at": "2026-11-30T18:03:14.836Z"
   }
