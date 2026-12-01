@@ -2876,6 +2876,48 @@
     "info_at": "2026-12-01T15:44:51+00:00",
     "ref": "2127791041462067659",
     "via": "@smclaughlin9"
+   },
+   "nhlcom": {
+    "at": "2026-12-01T18:07:29+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Zadorov",
+      "Borgen"
+     ],
+     [
+      "Lindholm",
+      "Lohrei"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Peterka",
+      "Poitras",
+      "Geekie"
+     ],
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Hagens"
+     ],
+     [
+      "Khusnutdinov",
+      "Minten",
+      "Duran"
+     ],
+     [
+      "Jeannot",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "Swayman",
+    "info_at": "2026-12-01T18:06:23+00:00"
    }
   },
   "BUF": {
@@ -2966,6 +3008,50 @@
     ],
     "goalie": "Wolf",
     "info_at": "2026-12-01T17:53:03+00:00"
+   }
+  },
+  "COL": {
+   "nhlcom": {
+    "at": "2026-12-01T18:07:29+00:00",
+    "defense": [
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Reilly",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Roy"
+     ],
+     [
+      "Schwartz",
+      "Svechkov",
+      "Beckman"
+     ],
+     [
+      "Makar",
+      "Kelly",
+      "O'Connor"
+     ]
+    ],
+    "goalie": "Blackwood",
+    "info_at": "2026-12-01T18:06:23+00:00"
    }
   },
   "DET": {
