@@ -28,8 +28,8 @@
   "BOS": {
     "goalie": "Swayman",
     "players": [
+      "Aspirot",
       "Borgen",
-      "Brunet",
       "Duran",
       "Geekie",
       "Hagens",
@@ -47,7 +47,7 @@
       "Zacha",
       "Zadorov"
     ],
-    "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Hagens\"], [\"Peterka\", \"Poitras\", \"Geekie\"], [\"Khusnutdinov\", \"Minten\", \"Duran\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Brunet\", \"McAvoy\"], [\"Zadorov\", \"Borgen\"], [\"Lindholm\", \"Lohrei\"]], [\"Swayman\"], [\"Peterka\", \"Zacha\", \"Hagens\", \"Geekie\", \"McAvoy\"]]",
+    "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Hagens\"], [\"Peterka\", \"Poitras\", \"Geekie\"], [\"Khusnutdinov\", \"Minten\", \"Duran\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Aspirot\", \"McAvoy\"], [\"Zadorov\", \"Borgen\"], [\"Lindholm\", \"Lohrei\"]], [\"Swayman\"], [\"Peterka\", \"Zacha\", \"Hagens\", \"Geekie\", \"McAvoy\"]]",
     "source": "https://x.com/smclaughlin9/status/2127436244057460972",
     "updated_at": "2026-11-30T18:07:29.045Z"
   },
