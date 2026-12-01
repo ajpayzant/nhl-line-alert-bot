@@ -3273,6 +3273,48 @@
     "info_at": "2026-12-01T18:46:30+00:00",
     "ref": "2127836756544487695",
     "via": "@RobertTiffin"
+   },
+   "nhlcom": {
+    "at": "2026-12-01T19:08:28+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Burroughs",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Hryckowian",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Seguin",
+      "Steel",
+      "Benn"
+     ],
+     [
+      "Bäck",
+      "Faksa",
+      "Blackwell"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-01T19:08:18+00:00"
    }
   },
   "DET": {
@@ -3715,6 +3757,50 @@
     "info_at": "2026-12-01T17:28:51+00:00",
     "ref": "2127817214535532898",
     "via": "@PensInsideScoop"
+   }
+  },
+  "SEA": {
+   "nhlcom": {
+    "at": "2026-12-01T19:08:28+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Larsson"
+     ],
+     [
+      "Evans",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Mahura"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Samoskevich"
+     ],
+     [
+      "Winterton",
+      "Stephenson",
+      "Eberle"
+     ],
+     [
+      "?Nyman",
+      "Gaudreau",
+      "Wood"
+     ],
+     [
+      "Melanson",
+      "Meyers",
+      "Douglas"
+     ]
+    ],
+    "goalie": "Daccord",
+    "info_at": "2026-12-01T19:08:18+00:00"
    }
   },
   "SJS": {
