@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-01T17:35:18.939Z",
+ "article_updated": "2026-12-01T17:38:10.821Z",
  "lineups": {
   "2026-11-28:ANA": {
    "article_updated": "2026-11-28T18:53:54.724Z",
@@ -2157,7 +2157,7 @@
    ]
   },
   "2026-12-01:SJS": {
-   "article_updated": "2026-12-01T17:35:18.939Z",
+   "article_updated": "2026-12-01T17:38:10.821Z",
    "defense": [
     [
      "Darnell Nurse",
@@ -2169,7 +2169,7 @@
     ],
     [
      "Dmitry Orlov",
-     "Eric Pohlkamp"
+     "Luca Cagnoni"
     ]
    ],
    "extra": [],
@@ -2200,7 +2200,7 @@
     "Alex Nedeljkovic"
    ],
    "scratched": [
-    "Luca Cagnoni",
+    "Eric Pohlkamp",
     "Sam Dickinson",
     "Ty Dellandrea"
    ]
