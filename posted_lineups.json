@@ -3494,6 +3494,49 @@
    }
   },
   "FLA": {
+   "dfo": {
+    "at": "2026-12-01T19:55:39+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Kulikov",
+      "Gudas"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Verhaeghe",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Tkachuk",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Imama",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2026-12-01T19:50:50+00:00",
+    "via": "Jameson Olive"
+   },
    "nhlcom": {
     "at": "2026-12-01T17:06:27+00:00",
     "defense": [
