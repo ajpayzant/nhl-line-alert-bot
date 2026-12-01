@@ -805,6 +805,7 @@
       "Beauvillier",
       "Dubois",
       "Fehervary",
+      "Holl",
       "Hutson",
       "Jenner",
       "Leonard",
@@ -813,15 +814,14 @@
       "Ovechkin",
       "Protas",
       "Roy",
-      "Sandin",
       "Sourdif",
       "St. Ivany",
       "Strome",
       "Tuch",
       "Wilson"
     ],
-    "signature": "[[[\"Protas\", \"Dubois\", \"Wilson\"], [\"Leonard\", \"Protas\", \"Tuch\"], [\"Ovechkin\", \"Strome\", \"Beauvillier\"], [\"Miroshnichenko\", \"Jenner\", \"Sourdif\"]], [[\"Sandin\", \"Roy\"], [\"Fehervary\", \"Liljegren\"], [\"Hutson\", \"St. Ivany\"]], [\"Thompson\"], [\"Protas\", \"Dubois\", \"Tuch\", \"Leonard\", \"Hutson\"]]",
+    "signature": "[[[\"Protas\", \"Dubois\", \"Wilson\"], [\"Leonard\", \"Protas\", \"Tuch\"], [\"Ovechkin\", \"Strome\", \"Beauvillier\"], [\"Miroshnichenko\", \"Jenner\", \"Sourdif\"]], [[\"Fehervary\", \"Roy\"], [\"Hutson\", \"St. Ivany\"], [\"Liljegren\", \"Holl\"]], [\"Thompson\"], [\"Protas\", \"Dubois\", \"Tuch\", \"Leonard\", \"Hutson\"]]",
     "source": "https://x.com/sammisilber/status/2127429333455417844",
-    "updated_at": "2026-11-30T18:03:14.836Z"
+    "updated_at": "2026-12-01T16:53:36.924Z"
   }
 }

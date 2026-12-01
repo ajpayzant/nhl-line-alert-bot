@@ -3056,6 +3056,52 @@
     "ref": "2127782133313753272",
     "via": "@EddieInTheYard"
    }
+  },
+  "WSH": {
+   "dfo": {
+    "at": "2026-12-01T16:55:40+00:00",
+    "defense": [
+     [
+      "Fehérváry",
+      "Roy"
+     ],
+     [
+      "Hutson",
+      "St. Ivany"
+     ],
+     [
+      "Liljegren",
+      "Holl"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Wilson"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Tuch"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Miroshnichenko",
+      "Jenner",
+      "Sourdif"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-11-30T15:47:33+00:00",
+    "ref": "2127429333455417844",
+    "via": "Sammi Silber"
+   }
   }
  }
 }
