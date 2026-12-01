@@ -569,7 +569,7 @@
     "goalie": "Daccord",
     "players": [
       "Beniers",
-      "Catton",
+      "Douglas",
       "Dunn",
       "Eberle",
       "Evans",
@@ -578,18 +578,18 @@
       "Larsson",
       "Lindgren",
       "Mahura",
-      "McMann",
       "Melanson",
       "Meyers",
       "Montour",
+      "Nyman",
       "Samoskevich",
       "Stephenson",
       "Winterton",
       "Wood"
     ],
-    "signature": "[[[\"Stephenson\", \"Catton\", \"Eberle\"], [\"Kakko\", \"Beniers\", \"Samoskevich\"], [\"McMann\", \"Gaudreau\", \"Wood\"], [\"Winterton\", \"Meyers\", \"Melanson\"]], [[\"Dunn\", \"Larsson\"], [\"Evans\", \"Montour\"], [\"Lindgren\", \"Mahura\"]], [\"Daccord\"], [\"Eberle\", \"Beniers\", \"McMann\", \"Stephenson\", \"Dunn\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020427",
-    "updated_at": "2026-11-29T15:44:18.848Z"
+    "signature": "[[[\"Kakko\", \"Beniers\", \"Samoskevich\"], [\"Winterton\", \"Stephenson\", \"Eberle\"], [\"Wood\", \"Gaudreau\", \"Nyman\"], [\"Melanson\", \"Meyers\", \"Douglas\"]], [[\"Dunn\", \"Larsson\"], [\"Evans\", \"Montour\"], [\"Lindgren\", \"Mahura\"]], [\"Daccord\"], [\"Kakko\", \"Beniers\", \"Eberle\", \"Stephenson\", \"Dunn\"]]",
+    "source": "https://x.com/sound_hockey/status/2127488400056009142?s=20",
+    "updated_at": "2026-12-01T02:28:33.226Z"
   },
   "SJS": {
     "goalie": "Askarov",
