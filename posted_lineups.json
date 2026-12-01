@@ -4542,19 +4542,19 @@
     "via": "@ThomasDrance"
    },
    "nhlcom": {
-    "at": "2026-12-01T17:28:34+00:00",
+    "at": "2026-12-01T23:52:34+00:00",
     "defense": [
      [
-      "Buium",
+      "Oleksiak",
       "Hronek"
      ],
      [
-      "Pettersson",
-      "Schenn"
+      "Schenn",
+      "Willander"
      ],
      [
-      "Oleksiak",
-      "Willander"
+      "Pettersson",
+      "Crotty"
      ]
     ],
     "extra": [],
@@ -4581,7 +4581,7 @@
      ]
     ],
     "goalie": "Lankinen",
-    "info_at": "2026-12-01T17:25:52+00:00"
+    "info_at": "2026-12-01T23:50:46+00:00"
    }
   },
   "VGK": {
