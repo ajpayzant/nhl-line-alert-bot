@@ -3,6 +3,7 @@
     "goalie": "Dostal",
     "players": [
       "Caulfield",
+      "Colangelo",
       "Gauthier",
       "Granlund",
       "Helleson",
@@ -10,7 +11,6 @@
       "Lacombe",
       "Luneau",
       "Malott",
-      "McQueen",
       "Mintyukov",
       "Moore",
       "Nesterenko",
@@ -21,9 +21,9 @@
       "Vatrano",
       "Washe"
     ],
-    "signature": "[[[\"Killorn\", \"Granlund\", \"Sennecke\"], [\"Gauthier\", \"Poehling\", \"Terry\"], [\"Malott\", \"Washe\", \"Caulfield\"], [\"Nesterenko\", \"McQueen\", \"Vatrano\"]], [[\"Lacombe\", \"Moore\"], [\"Solberg\", \"Luneau\"], [\"Mintyukov\", \"Helleson\"]], [\"Dostal\"], [\"Killorn\", \"Granlund\", \"Sennecke\", \"Lacombe\", \"Gauthier\"]]",
-    "source": "https://x.com/Derek_Lee27/status/2127476972293103785",
-    "updated_at": "2026-12-01T02:22:02.497Z"
+    "signature": "[[[\"Killorn\", \"Granlund\", \"Sennecke\"], [\"Gauthier\", \"Poehling\", \"Terry\"], [\"Malott\", \"Washe\", \"Caulfield\"], [\"Vatrano\", \"Nesterenko\", \"Colangelo\"]], [[\"Lacombe\", \"Moore\"], [\"Solberg\", \"Luneau\"], [\"Mintyukov\", \"Helleson\"]], [\"Dostal\"], [\"Killorn\", \"Granlund\", \"Sennecke\", \"Lacombe\", \"Gauthier\"]]",
+    "source": "https://x.com/ZachCav/status/2127829703834968411",
+    "updated_at": "2026-12-01T18:29:33.543Z"
   },
   "BOS": {
     "goalie": "Swayman",
