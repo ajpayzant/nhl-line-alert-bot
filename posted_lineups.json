@@ -5090,7 +5090,7 @@
     "via": "Jackie Spiegel"
    },
    "gameday": {
-    "at": "2026-11-30T16:47:23+00:00",
+    "at": "2026-12-01T00:16:23+00:00",
     "defense": [
      [
       "Sanheim",
@@ -5128,9 +5128,9 @@
       "Acciari"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-11-30T16:41:36+00:00",
-    "ref": "2127442936774459662",
+    "goalie": "Vladar",
+    "info_at": "2026-12-01T00:12:39+00:00",
+    "ref": "2127556446284063046",
     "via": "@jackiespiegel93"
    },
    "nhlcom": {
@@ -5397,7 +5397,7 @@
     "via": "Andre Leal"
    },
    "gameday": {
-    "at": "2026-11-30T15:56:28+00:00",
+    "at": "2026-12-01T00:16:24+00:00",
     "defense": [
      [
       "McCabe",
@@ -5405,11 +5405,11 @@
      ],
      [
       "Rielly",
-      "Stecher"
+      "Ekman-Larsson"
      ],
      [
       "Mermis",
-      "Ekman-Larsson"
+      "Stecher"
      ]
     ],
     "extra": [],
@@ -5430,15 +5430,15 @@
       "Marchenko"
      ],
      [
-      "Joshua",
+      "Duhaime",
       "Blueger",
-      "Duhaime"
+      "Joshua"
      ]
     ],
     "goalie": "Bobrovsky",
-    "info_at": "2026-11-30T15:51:27+00:00",
-    "ref": "2127430315195216051",
-    "via": "@leal_andre19"
+    "info_at": "2026-12-01T00:12:59+00:00",
+    "ref": "2127556530732187944",
+    "via": "@markhmasters"
    },
    "nhlcom": {
     "at": "2026-11-30T18:01:25+00:00",
