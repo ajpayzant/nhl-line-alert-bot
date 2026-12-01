@@ -3057,6 +3057,49 @@
    }
   },
   "COL": {
+   "dfo": {
+    "at": "2026-12-01T18:25:41+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Reilly",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Roy"
+     ],
+     [
+      "Schwartz",
+      "Svechkov",
+      "Makar"
+     ],
+     [
+      "Beckman",
+      "Kelly",
+      "O'Connor"
+     ]
+    ],
+    "goalie": "Blackwood",
+    "info_at": "2026-12-01T18:18:22+00:00",
+    "via": "Aarif Deen"
+   },
    "nhlcom": {
     "at": "2026-12-01T18:07:29+00:00",
     "defense": [
