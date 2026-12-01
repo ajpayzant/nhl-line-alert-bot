@@ -2876,6 +2876,48 @@
     "info_at": "2026-12-01T18:17:27+00:00",
     "ref": "2127829446711448027",
     "via": "@PatrickCPresent"
+   },
+   "nhlcom": {
+    "at": "2026-12-01T20:19:27+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Gauthier",
+      "Poehling",
+      "Terry"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Malott",
+      "Washe",
+      "Caulfield"
+     ],
+     [
+      "Vatrano",
+      "Nesterenko",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Brossoit",
+    "info_at": "2026-12-01T20:18:06+00:00"
    }
   },
   "BOS": {
@@ -3709,6 +3751,50 @@
     ],
     "goalie": "Kuemper",
     "info_at": "2026-12-01T19:49:24+00:00"
+   }
+  },
+  "MIN": {
+   "nhlcom": {
+    "at": "2026-12-01T20:19:27+00:00",
+    "defense": [
+     [
+      "Brodin",
+      "Faber"
+     ],
+     [
+      "Kiersted",
+      "Spurgeon"
+     ],
+     [
+      "Bogosian",
+      "Spacek"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Shabanov",
+      "Hartman",
+      "Foligno"
+     ],
+     [
+      "Foligno",
+      "Sturm",
+      "Trenin"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2026-12-01T20:18:06+00:00"
    }
   },
   "NJD": {
