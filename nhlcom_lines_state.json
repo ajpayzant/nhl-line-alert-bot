@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-01T23:50:46.158Z",
+ "article_updated": "2026-12-01T23:58:14.25Z",
  "lineups": {
   "2026-11-28:ANA": {
    "article_updated": "2026-11-28T18:53:54.724Z",
@@ -2736,7 +2736,7 @@
    ]
   },
   "2026-12-01:VAN": {
-   "article_updated": "2026-12-01T23:50:46.158Z",
+   "article_updated": "2026-12-01T23:58:14.25Z",
    "defense": [
     [
      "Jamie Oleksiak",
@@ -2747,7 +2747,7 @@
      "Tom Willander"
     ],
     [
-     "Elias Pettersson",
+     "Kirill Kudryavtsev",
      "Cameron Crotty"
     ]
    ],
@@ -2779,8 +2779,7 @@
     "Leevi Meriläinen"
    ],
    "scratched": [
-    "Arshdeep Bains",
-    "Kirill Kudryavtsev"
+    "Arshdeep Bains"
    ]
   },
   "2026-12-01:VGK": {
