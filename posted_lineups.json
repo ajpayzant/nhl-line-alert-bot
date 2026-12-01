@@ -2790,7 +2790,7 @@
  "2026-12-01": {
   "BOS": {
    "dfo": {
-    "at": "2026-12-01T15:20:51+00:00",
+    "at": "2026-12-01T16:45:47+00:00",
     "defense": [
      [
       "Aspirot",
@@ -2829,8 +2829,8 @@
      ]
     ],
     "goalie": "Swayman",
-    "info_at": "2026-11-30T16:15:01+00:00",
-    "ref": "2127436244057460972",
+    "info_at": "2026-12-01T15:33:56+00:00",
+    "ref": "2127788294281085174",
     "via": "Scott McLaughlin"
    },
    "gameday": {
@@ -2922,6 +2922,98 @@
     "info_at": "2026-11-30T17:30:41+00:00",
     "ref": "2127455289179877858",
     "via": "Paul Hamilton"
+   }
+  },
+  "NJD": {
+   "dfo": {
+    "at": "2026-12-01T16:45:46+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Pesce"
+     ],
+     [
+      "Siegenthaler",
+      "Hamilton"
+     ],
+     [
+      "Silaev",
+      "Chisholm"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Bratt"
+     ],
+     [
+      "Noesen",
+      "Rodrigues",
+      "Evangelista"
+     ],
+     [
+      "Lombardi",
+      "Glass",
+      "Boqvist"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-01T15:43:25+00:00",
+    "ref": "2127790680722534471",
+    "via": "Kristy Flannery"
+   }
+  },
+  "NYI": {
+   "dfo": {
+    "at": "2026-12-01T16:45:47+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "DeAngelo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Schenn",
+      "Horvat",
+      "Eklund"
+     ],
+     [
+      "Heineman",
+      "Barzal",
+      "Holmstrom"
+     ],
+     [
+      "Maccelli",
+      "Pageau",
+      "Ritchie"
+     ],
+     [
+      "Palat",
+      "Cizikas",
+      "Chaffee"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-12-01T16:38:51+00:00",
+    "ref": "2127804631849808138",
+    "via": "Stefen Rosner"
    }
   },
   "TBL": {
