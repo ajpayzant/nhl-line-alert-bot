@@ -3231,7 +3231,7 @@
   },
   "DAL": {
    "dfo": {
-    "at": "2026-12-01T19:30:47+00:00",
+    "at": "2026-12-01T19:35:51+00:00",
     "defense": [
      [
       "Lindell",
@@ -3266,7 +3266,7 @@
      [
       "Bäck",
       "Faksa",
-      "Blackwell"
+      "Perron"
      ]
     ],
     "goalie": "Oettinger",
@@ -3535,6 +3535,51 @@
     ],
     "goalie": "Markstrom",
     "info_at": "2026-12-01T17:05:37+00:00"
+   }
+  },
+  "LAK": {
+   "dfo": {
+    "at": "2026-12-01T19:35:51+00:00",
+    "defense": [
+     [
+      "Anderson",
+      "Doughty"
+     ],
+     [
+      "Dumoulin",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Ceci"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Perry"
+     ]
+    ],
+    "goalie": "Kuemper",
+    "info_at": "2026-12-01T19:33:25+00:00",
+    "via": "Zach Dooley"
    }
   },
   "NJD": {
