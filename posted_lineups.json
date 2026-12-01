@@ -3624,6 +3624,48 @@
     "info_at": "2026-12-01T19:35:16+00:00",
     "ref": "2127849027161166087",
     "via": "@h_kirk6"
+   },
+   "nhlcom": {
+    "at": "2026-12-01T19:50:45+00:00",
+    "defense": [
+     [
+      "Anderson",
+      "Doughty"
+     ],
+     [
+      "Dumoulin",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Ceci"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Perry"
+     ]
+    ],
+    "goalie": "Kuemper",
+    "info_at": "2026-12-01T19:49:24+00:00"
    }
   },
   "NJD": {
@@ -4109,6 +4151,48 @@
     "info_at": "2026-11-30T19:04:25+00:00",
     "ref": "2127478876079296753",
     "via": "@SinBinVegas"
+   },
+   "nhlcom": {
+    "at": "2026-12-01T19:50:45+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Coghlan"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Bowman"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Howden",
+      "Hertl",
+      "Olofsson"
+     ],
+     [
+      "Lavoie",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hart",
+    "info_at": "2026-12-01T19:49:24+00:00"
    }
   },
   "WSH": {
