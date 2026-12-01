@@ -3580,6 +3580,50 @@
     "goalie": "Kuemper",
     "info_at": "2026-12-01T19:33:25+00:00",
     "via": "Zach Dooley"
+   },
+   "gameday": {
+    "at": "2026-12-01T19:36:28+00:00",
+    "defense": [
+     [
+      "Anderson",
+      "Doughty"
+     ],
+     [
+      "Dumoulin",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Ceci"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Turcotte",
+      "Perry"
+     ]
+    ],
+    "goalie": "Kuemper",
+    "info_at": "2026-12-01T19:35:16+00:00",
+    "ref": "2127849027161166087",
+    "via": "@h_kirk6"
    }
   },
   "NJD": {
