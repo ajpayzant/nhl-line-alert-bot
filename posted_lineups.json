@@ -2833,6 +2833,47 @@
     "ref": "2127455289179877858",
     "via": "Paul Hamilton"
    }
+  },
+  "TBL": {
+   "gameday": {
+    "at": "2026-12-01T15:16:28+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Crozier"
+     ],
+     [
+      "Moser",
+      "Lilleberg"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cirelli",
+      "Point",
+      "Guentzel"
+     ],
+     [
+      "Mikheyev",
+      "Gourde",
+      "Girgensons"
+     ],
+     [
+      "Viel",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-01T15:09:27+00:00",
+    "ref": "2127782133313753272",
+    "via": "@EddieInTheYard"
+   }
   }
  }
 }
