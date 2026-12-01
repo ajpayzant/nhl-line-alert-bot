@@ -3932,6 +3932,50 @@
  },
  "2026-11-30": {
   "ANA": {
+   "dfo": {
+    "at": "2026-12-01T02:25:48+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Gauthier",
+      "Poehling",
+      "Terry"
+     ],
+     [
+      "Malott",
+      "Washe",
+      "Caulfield"
+     ],
+     [
+      "Nesterenko",
+      "McQueen",
+      "Vatrano"
+     ]
+    ],
+    "goalie": "Dostal",
+    "info_at": "2026-11-30T18:56:51+00:00",
+    "ref": "2127476972293103785",
+    "via": "Derek Lee"
+   },
    "gameday": {
     "at": "2026-11-30T18:52:26+00:00",
     "defense": [
@@ -5691,6 +5735,50 @@
    }
   },
   "VGK": {
+   "dfo": {
+    "at": "2026-12-01T02:25:48+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Coghlan"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Bowman"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Howden",
+      "Hertl",
+      "Olofsson"
+     ],
+     [
+      "Lavoie",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hill",
+    "info_at": "2026-11-30T19:04:25+00:00",
+    "ref": "2127478876079296753",
+    "via": "@SinBinVegas"
+   },
    "gameday": {
     "at": "2026-11-30T19:16:31+00:00",
     "defense": [
