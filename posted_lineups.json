@@ -3141,6 +3141,50 @@
    }
   },
   "CGY": {
+   "dfo": {
+    "at": "2026-12-01T23:45:44+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Farabee",
+      "Pospisil",
+      "Strome"
+     ],
+     [
+      "Gridin",
+      "Frost",
+      "Klapka"
+     ],
+     [
+      "Tsyplakov",
+      "Castagna",
+      "Suniev"
+     ]
+    ],
+    "goalie": "Cooley",
+    "info_at": "2026-12-01T23:36:30+00:00",
+    "ref": "2127909737438306574",
+    "via": "Derek Wills"
+   },
    "gameday": {
     "at": "2026-12-01T23:41:27+00:00",
     "defense": [
@@ -4414,6 +4458,50 @@
    }
   },
   "VAN": {
+   "dfo": {
+    "at": "2026-12-01T23:45:44+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Hronek"
+     ],
+     [
+      "Schenn",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Crotty"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrusk",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "Ohgren",
+      "Quillan",
+      "Lekkerimäki"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Reinhardt"
+     ]
+    ],
+    "goalie": "Lankinen",
+    "info_at": "2026-12-01T23:38:35+00:00",
+    "ref": "2127910258962235685",
+    "via": "Thomas Drance"
+   },
    "gameday": {
     "at": "2026-12-01T23:41:28+00:00",
     "defense": [
