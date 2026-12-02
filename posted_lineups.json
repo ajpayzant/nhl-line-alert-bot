@@ -4912,6 +4912,50 @@
     "via": "@jackiespiegel93"
    }
   },
+  "PIT": {
+   "nhlcom": {
+    "at": "2026-12-02T18:42:23+00:00",
+    "defense": [
+     [
+      "van Riemsdyk",
+      "Karlsson"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ],
+     [
+      "Stastney",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Dewar",
+      "Lizotte",
+      "Calvert"
+     ]
+    ],
+    "goalie": "Silovs",
+    "info_at": "2026-12-02T18:41:51+00:00"
+   }
+  },
   "STL": {
    "dfo": {
     "at": "2026-12-02T17:30:46+00:00",
@@ -5000,6 +5044,48 @@
     "info_at": "2026-12-02T16:42:05+00:00",
     "ref": "2128167833578225780",
     "via": "@lkorac10"
+   },
+   "nhlcom": {
+    "at": "2026-12-02T18:42:23+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Mailloux"
+     ],
+     [
+      "Barron",
+      "Parayko"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "Holloway",
+      "McTavish",
+      "McMichael"
+     ],
+     [
+      "Kaskimaki",
+      "Buchnevich",
+      "Berggren"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Dvorsky"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-02T18:41:51+00:00"
    }
   },
   "TBL": {
