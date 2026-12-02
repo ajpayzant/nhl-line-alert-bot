@@ -5256,6 +5256,52 @@
     "ref": "2128181614060707986",
     "via": "@BagleyKSLsports"
    }
+  },
+  "WPG": {
+   "gameday": {
+    "at": "2026-12-02T18:36:30+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Vilardi"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Björck"
+     ],
+     [
+      "Koepke",
+      "Yager",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-12-02T18:32:17+00:00",
+    "ref": "2128195564076748905",
+    "via": "@MitchellClinton"
+   }
   }
  }
 }
