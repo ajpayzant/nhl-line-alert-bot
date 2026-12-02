@@ -4776,6 +4776,47 @@
     "via": "@BrianHedger"
    }
   },
+  "CHI": {
+   "gameday": {
+    "at": "2026-12-02T19:16:55+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Greene",
+      "Boucher"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-02T19:12:53+00:00",
+    "ref": "2128205782156234791",
+    "via": "@BenPopeCST"
+   }
+  },
   "MTL": {
    "nhlcom": {
     "at": "2026-12-02T18:03:27+00:00",
