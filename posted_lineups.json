@@ -4645,6 +4645,45 @@
     "info_at": "2026-12-02T16:03:30+00:00",
     "ref": "2128158122736828836",
     "via": "Walt Ruff"
+   },
+   "gameday": {
+    "at": "2026-12-02T16:16:26+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-02T16:14:32+00:00",
+    "ref": "2128160899886186502",
+    "via": "@RyanHenkel_"
    }
   }
  }
