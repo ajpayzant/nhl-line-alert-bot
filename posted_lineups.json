@@ -4685,6 +4685,190 @@
     "ref": "2128160899886186502",
     "via": "@RyanHenkel_"
    }
+  },
+  "CBJ": {
+   "gameday": {
+    "at": "2026-12-02T16:46:32+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Fabbro"
+     ],
+     [
+      "Christiansen",
+      "Gudbranson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Nichushkin",
+      "Fantilli",
+      "Voronkov"
+     ],
+     [
+      "Monahan",
+      "Coyle",
+      "Sillinger"
+     ],
+     [
+      "Pyyhtia",
+      "Lundeström",
+      "Williams"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-02T16:43:23+00:00",
+    "ref": "2128168161992126554",
+    "via": "@BrianHedger"
+   }
+  },
+  "OTT": {
+   "gameday": {
+    "at": "2026-12-02T16:46:29+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zetterlund",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Tomasino",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Burakovsky",
+      "Halliday",
+      "Cousins"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2026-12-02T16:41:37+00:00",
+    "ref": "2128167713725882483",
+    "via": "@SunGarrioch"
+   }
+  },
+  "STL": {
+   "gameday": {
+    "at": "2026-12-02T16:46:30+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Mailloux"
+     ],
+     [
+      "Barron",
+      "Parayko"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "Holloway",
+      "McTavish",
+      "McMichael"
+     ],
+     [
+      "Kaskimaki",
+      "Stenberg",
+      "Berggren"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Dvorsky"
+     ]
+    ],
+    "goalie": "Binnington",
+    "info_at": "2026-12-02T16:42:05+00:00",
+    "ref": "2128167833578225780",
+    "via": "@lkorac10"
+   }
+  },
+  "TOR": {
+   "gameday": {
+    "at": "2026-12-02T16:46:33+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Ekman-Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Paul",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Cowan",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Bobrovsky",
+    "info_at": "2026-12-02T16:43:34+00:00",
+    "ref": "2128168206019772810",
+    "via": "@davidalter"
+   }
   }
  }
 }
