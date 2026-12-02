@@ -2834,7 +2834,7 @@
     "via": "Zach Cavanagh"
    },
    "gameday": {
-    "at": "2026-12-01T18:21:25+00:00",
+    "at": "2026-12-02T02:41:33+00:00",
     "defense": [
      [
       "LaCombe",
@@ -2849,17 +2849,19 @@
       "Helleson"
      ]
     ],
-    "extra": [],
+    "extra": [
+     "Hinds"
+    ],
     "forwards": [
-     [
-      "Gauthier",
-      "Poehling",
-      "Terry"
-     ],
      [
       "Killorn",
       "Granlund",
       "Sennecke"
+     ],
+     [
+      "Gauthier",
+      "Poehling",
+      "Terry"
      ],
      [
       "Malott",
@@ -2867,15 +2869,14 @@
       "Caulfield"
      ],
      [
-      "Vatrano",
       "Nesterenko",
       "Colangelo"
      ]
     ],
-    "goalie": "Brossoit",
-    "info_at": "2026-12-01T18:17:27+00:00",
-    "ref": "2127829446711448027",
-    "via": "@PatrickCPresent"
+    "goalie": "",
+    "info_at": "2026-12-02T02:39:12+00:00",
+    "ref": "2127955715050652087",
+    "via": "@ZachCav"
    },
    "nhlcom": {
     "at": "2026-12-01T20:19:27+00:00",
@@ -4018,7 +4019,7 @@
     "via": "Zach Dooley"
    },
    "gameday": {
-    "at": "2026-12-01T19:36:28+00:00",
+    "at": "2026-12-02T02:41:35+00:00",
     "defense": [
      [
       "Anderson",
@@ -4052,14 +4053,14 @@
      ],
      [
       "Lee",
-      "Turcotte",
+      "Laughton",
       "Perry"
      ]
     ],
     "goalie": "Kuemper",
-    "info_at": "2026-12-01T19:35:16+00:00",
-    "ref": "2127849027161166087",
-    "via": "@h_kirk6"
+    "info_at": "2026-12-02T02:40:01+00:00",
+    "ref": "2127955921448137104",
+    "via": "@DooleyLAK"
    },
    "nhlcom": {
     "at": "2026-12-01T19:50:45+00:00",
@@ -4148,6 +4149,50 @@
     "info_at": "2026-12-02T02:34:40+00:00",
     "ref": "2127954574887563570",
     "via": "Joe Smith"
+   },
+   "gameday": {
+    "at": "2026-12-02T02:41:36+00:00",
+    "defense": [
+     [
+      "Brodin",
+      "Faber"
+     ],
+     [
+      "Kiersted",
+      "Spurgeon"
+     ],
+     [
+      "Bogosian",
+      "Spacek"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Hartman",
+      "Shabanov"
+     ],
+     [
+      "Trenin",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Foligno",
+      "Sturm",
+      "Foligno"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2026-12-02T02:40:31+00:00",
+    "ref": "2127956047142998271",
+    "via": "@JoeSmithNHL"
    },
    "nhlcom": {
     "at": "2026-12-01T20:19:27+00:00",
@@ -4934,6 +4979,50 @@
     "info_at": "2026-12-02T02:36:43+00:00",
     "ref": "2127955089788989853",
     "via": "Hannah Kirkell"
+   },
+   "gameday": {
+    "at": "2026-12-02T02:41:34+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Coghlan"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Bowman"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Howden",
+      "Hertl",
+      "Olofsson"
+     ],
+     [
+      "Lavoie",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hart",
+    "info_at": "2026-12-02T02:39:42+00:00",
+    "ref": "2127955842309984355",
+    "via": "@h_kirk6"
    },
    "nhlcom": {
     "at": "2026-12-01T19:50:45+00:00",
