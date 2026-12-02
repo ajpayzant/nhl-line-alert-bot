@@ -3974,7 +3974,7 @@
   },
   "LAK": {
    "dfo": {
-    "at": "2026-12-01T19:35:51+00:00",
+    "at": "2026-12-02T02:40:52+00:00",
     "defense": [
      [
       "Anderson",
@@ -4013,7 +4013,8 @@
      ]
     ],
     "goalie": "Kuemper",
-    "info_at": "2026-12-01T19:33:25+00:00",
+    "info_at": "2026-12-02T02:36:03+00:00",
+    "ref": "2127954922054541771",
     "via": "Zach Dooley"
    },
    "gameday": {
@@ -4104,6 +4105,50 @@
    }
   },
   "MIN": {
+   "dfo": {
+    "at": "2026-12-02T02:40:52+00:00",
+    "defense": [
+     [
+      "Brodin",
+      "Faber"
+     ],
+     [
+      "Kiersted",
+      "Spurgeon"
+     ],
+     [
+      "Bogosian",
+      "Spacek"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Hartman",
+      "Shabanov"
+     ],
+     [
+      "Trenin",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Foligno",
+      "Sturm",
+      "Foligno"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2026-12-02T02:34:40+00:00",
+    "ref": "2127954574887563570",
+    "via": "Joe Smith"
+   },
    "nhlcom": {
     "at": "2026-12-01T20:19:27+00:00",
     "defense": [
@@ -4847,7 +4892,7 @@
   },
   "VGK": {
    "dfo": {
-    "at": "2026-12-01T19:30:47+00:00",
+    "at": "2026-12-02T02:40:52+00:00",
     "defense": [
      [
       "McNabb",
@@ -4886,9 +4931,9 @@
      ]
     ],
     "goalie": "Hart",
-    "info_at": "2026-11-30T19:04:25+00:00",
-    "ref": "2127478876079296753",
-    "via": "@SinBinVegas"
+    "info_at": "2026-12-02T02:36:43+00:00",
+    "ref": "2127955089788989853",
+    "via": "Hannah Kirkell"
    },
    "nhlcom": {
     "at": "2026-12-01T19:50:45+00:00",
