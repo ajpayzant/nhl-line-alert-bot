@@ -4373,6 +4373,50 @@
     "ref": "2127917232101396845",
     "via": "Max Miller"
    },
+   "gameday": {
+    "at": "2026-12-02T00:11:33+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Allan",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Graf"
+     ],
+     [
+      "Misa",
+      "Wennberg",
+      "Toffoli"
+     ],
+     [
+      "Marchment",
+      "Dellandrea",
+      "Smith"
+     ],
+     [
+      "Gaudette",
+      "Ostapchuk",
+      "Lund"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-02T00:09:08+00:00",
+    "ref": "2127917948744634590",
+    "via": "@Real_Max_Miller"
+   },
    "nhlcom": {
     "at": "2026-12-01T22:31:28+00:00",
     "defense": [
