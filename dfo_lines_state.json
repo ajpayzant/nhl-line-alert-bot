@@ -654,7 +654,6 @@
       "Goncalves",
       "Gourde",
       "Guentzel",
-      "Kucherov",
       "Lilleberg",
       "McDonagh",
       "Mercuri",
@@ -665,9 +664,9 @@
       "Sabourin",
       "Viel"
     ],
-    "signature": "[[[\"Point\", \"O'Reilly\", \"Kucherov\"], [\"Guentzel\", \"Cirelli\", \"Goncalves\"], [\"Mikheyev\", \"Girgensons\", \"Gourde\"], [\"Viel\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Lilleberg\"], [\"Moser\", \"Crozier\"]], [\"Vasilevskiy\"], [\"Guentzel\", \"O'Reilly\", \"Kucherov\", \"Point\", \"Carlson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020416",
-    "updated_at": "2026-11-29T15:21:30.905Z"
+    "signature": "[[[\"Cirelli\", \"Point\", \"Guentzel\"], [\"Mikheyev\", \"Gourde\", \"Girgensons\"], [\"Goncalves\", \"O'Reilly\"], [\"Viel\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Crozier\"], [\"Moser\", \"Lilleberg\"]], [\"Vasilevskiy\"], [\"Guentzel\", \"Point\", \"Goncalves\", \"Carlson\", \"D'Astous\"]]",
+    "source": "https://x.com/EddieInTheYard/status/2127781858423255421",
+    "updated_at": "2026-12-02T03:10:41.271Z"
   },
   "TOR": {
     "goalie": "Stolarz",
