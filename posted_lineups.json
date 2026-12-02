@@ -5005,6 +5005,39 @@
     "ref": "2128168206019772810",
     "via": "@davidalter"
    }
+  },
+  "UTA": {
+   "gameday": {
+    "at": "2026-12-02T17:41:26+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Trocheck",
+      "Crouse"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "But"
+     ],
+     [
+      "O'Brien",
+      "Stenlund",
+      "Borikov"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-02T17:36:51+00:00",
+    "ref": "2128181614060707986",
+    "via": "@BagleyKSLsports"
+   }
   }
  }
 }
