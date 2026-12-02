@@ -48,13 +48,14 @@
       "Zadorov"
     ],
     "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Hagens\"], [\"Peterka\", \"Poitras\", \"Geekie\"], [\"Khusnutdinov\", \"Minten\", \"Duran\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Aspirot\", \"McAvoy\"], [\"Zadorov\", \"Borgen\"], [\"Lindholm\", \"Lohrei\"]], [\"Swayman\"], [\"Peterka\", \"Zacha\", \"Hagens\", \"Geekie\", \"McAvoy\"]]",
-    "source": "https://x.com/smclaughlin9/status/2127788294281085174",
-    "updated_at": "2026-12-01T16:41:55.834Z"
+    "source": "https://x.com/rustymac26/status/2127924285650108611",
+    "updated_at": "2026-12-02T00:36:13.736Z"
   },
   "BUF": {
     "goalie": "Ellis",
     "players": [
       "Carrick",
+      "Crevier",
       "Dahlin",
       "Danforth",
       "Doan",
@@ -63,7 +64,6 @@
       "Kulich",
       "Malenstyn",
       "McLeod",
-      "Metsa",
       "Norris",
       "Power",
       "Quinn",
@@ -73,9 +73,9 @@
       "Zellweger",
       "Zucker"
     ],
-    "signature": "[[[\"Krebs\", \"Kulich\", \"Thompson\"], [\"Helenius\", \"Norris\", \"Quinn\"], [\"Zucker\", \"McLeod\", \"Doan\"], [\"Malenstyn\", \"Carrick\", \"Danforth\"]], [[\"Samuelsson\", \"Dahlin\"], [\"Power\", \"Timmins\"], [\"Zellweger\", \"Metsa\"]], [\"Ellis\"], [\"Doan\", \"Kulich\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
-    "source": "https://x.com/pham1717/status/2127455289179877858",
-    "updated_at": "2026-11-30T18:12:00.497Z"
+    "signature": "[[[\"Krebs\", \"Kulich\", \"Thompson\"], [\"Norris\", \"Helenius\", \"Quinn\"], [\"Zucker\", \"McLeod\", \"Doan\"], [\"Malenstyn\", \"Danforth\", \"Carrick\"]], [[\"Samuelsson\", \"Dahlin\"], [\"Power\", \"Timmins\"], [\"Zellweger\", \"Crevier\"]], [\"Ellis\"], [\"Doan\", \"Kulich\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "source": "https://x.com/pham1717/status/2127924718770790654",
+    "updated_at": "2026-12-02T00:39:59.529Z"
   },
   "CAR": {
     "goalie": "Bussi",
@@ -261,14 +261,13 @@
     "goalie": "Levi",
     "players": [
       "Bouchard",
-      "Dickinson",
+      "Dach",
       "Draisaitl",
       "Ekholm",
       "Emberson",
       "Formenton",
       "Frederic",
       "Howard",
-      "Jones",
       "Joseph",
       "Kapanen",
       "McDavid",
@@ -277,11 +276,12 @@
       "Murphy",
       "Nugent-Hopkins",
       "Podkolzin",
-      "Shea"
+      "Shea",
+      "Walman"
     ],
-    "signature": "[[[\"Podkolzin\", \"McDavid\", \"Draisaitl\"], [\"Howard\", \"Nugent-Hopkins\", \"Kapanen\"], [\"Formenton\", \"Dickinson\", \"Joseph\"], [\"Jones\", \"Michaels\", \"Frederic\"]], [[\"Ekholm\", \"Bouchard\"], [\"Shea\", \"Murphy\"], [\"Mukhamadullin\", \"Emberson\"]], [\"Levi\"], [\"Kapanen\", \"Nugent-Hopkins\", \"Draisaitl\", \"McDavid\", \"Bouchard\"]]",
-    "source": "https://x.com/Bob_Stauffer/status/2127451316746346846",
-    "updated_at": "2026-11-30T18:13:02.328Z"
+    "signature": "[[[\"Podkolzin\", \"McDavid\", \"Draisaitl\"], [\"Dach\", \"Nugent-Hopkins\", \"Kapanen\"], [\"Formenton\", \"Michaels\", \"Joseph\"], [\"Howard\", \"Frederic\"]], [[\"Ekholm\", \"Bouchard\"], [\"Shea\", \"Murphy\"], [\"Mukhamadullin\", \"Emberson\"]], [\"Levi\"], [\"Kapanen\", \"Nugent-Hopkins\", \"Draisaitl\", \"McDavid\", \"Bouchard\"], [\"Walman\"]]",
+    "source": "https://x.com/Bob_Stauffer/status/2127924616614322395",
+    "updated_at": "2026-12-02T00:37:07.991Z"
   },
   "FLA": {
     "goalie": "Markstrom",
