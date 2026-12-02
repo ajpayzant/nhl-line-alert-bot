@@ -4778,6 +4778,52 @@
     "via": "@SunGarrioch"
    }
   },
+  "PHI": {
+   "gameday": {
+    "at": "2026-12-02T17:11:32+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Bonk"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Seeler",
+      "Benoit"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Bunting",
+      "Dvorak",
+      "Foerster"
+     ],
+     [
+      "Zegras",
+      "Barkey",
+      "Tippett"
+     ],
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Martone",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-02T17:05:15+00:00",
+    "ref": "2128173663258095756",
+    "via": "@jackiespiegel93"
+   }
+  },
   "STL": {
    "gameday": {
     "at": "2026-12-02T16:46:30+00:00",
