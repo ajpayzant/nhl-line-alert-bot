@@ -2966,7 +2966,7 @@
     "via": "Russ Macias"
    },
    "gameday": {
-    "at": "2026-12-01T15:46:27+00:00",
+    "at": "2026-12-02T00:41:29+00:00",
     "defense": [
      [
       "Aspirot",
@@ -3005,9 +3005,9 @@
      ]
     ],
     "goalie": "Swayman",
-    "info_at": "2026-12-01T15:44:51+00:00",
-    "ref": "2127791041462067659",
-    "via": "@smclaughlin9"
+    "info_at": "2026-12-02T00:35:12+00:00",
+    "ref": "2127924507331711263",
+    "via": "@rustymac26"
    },
    "nhlcom": {
     "at": "2026-12-01T18:07:29+00:00",
@@ -3096,6 +3096,50 @@
     "info_at": "2026-12-02T00:36:02+00:00",
     "ref": "2127924718770790654",
     "via": "Paul Hamilton"
+   },
+   "gameday": {
+    "at": "2026-12-02T00:41:31+00:00",
+    "defense": [
+     [
+      "Dahlin",
+      "Samuelsson"
+     ],
+     [
+      "Power",
+      "Timmins"
+     ],
+     [
+      "Zellweger",
+      "Crevier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Krebs",
+      "Kulich",
+      "Thompson"
+     ],
+     [
+      "Norris",
+      "Helenius",
+      "Quinn"
+     ],
+     [
+      "Zucker",
+      "McLeod",
+      "Doan"
+     ],
+     [
+      "Carrick",
+      "Danforth",
+      "Malenstyn"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-02T00:38:43+00:00",
+    "ref": "2127925392380219640",
+    "via": "@ByMHarrington"
    },
    "nhlcom": {
     "at": "2026-12-01T18:28:33+00:00",
@@ -3668,6 +3712,51 @@
     "info_at": "2026-12-02T00:35:38+00:00",
     "ref": "2127924616614322395",
     "via": "Bob Stauffer"
+   },
+   "gameday": {
+    "at": "2026-12-02T00:41:30+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Mukhamadullin",
+      "Emberson"
+     ]
+    ],
+    "extra": [
+     "Walman"
+    ],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Michaels",
+      "Joseph"
+     ],
+     [
+      "Howard",
+      "Frederic"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-12-02T00:36:27+00:00",
+    "ref": "2127924824869879920",
+    "via": "@Bob_Stauffer"
    },
    "nhlcom": {
     "at": "2026-12-01T18:28:33+00:00",
