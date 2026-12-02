@@ -3360,6 +3360,45 @@
     "info_at": "2026-12-01T18:18:22+00:00",
     "via": "Aarif Deen"
    },
+   "gameday": {
+    "at": "2026-12-02T00:51:24+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Reilly",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Roy"
+     ],
+     [
+      "Schwartz",
+      "Svechkov",
+      "Beckman"
+     ]
+    ],
+    "goalie": "Blackwood",
+    "info_at": "2026-12-02T00:47:59+00:00",
+    "ref": "2127927725537288611",
+    "via": "@cmasisak22"
+   },
    "nhlcom": {
     "at": "2026-12-01T18:07:29+00:00",
     "defense": [
