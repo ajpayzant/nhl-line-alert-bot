@@ -4732,6 +4732,50 @@
     "via": "@BrianHedger"
    }
   },
+  "MTL": {
+   "nhlcom": {
+    "at": "2026-12-02T18:03:27+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Reinbacher"
+     ],
+     [
+      "Engstrom",
+      "Dobson"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Newhook",
+      "Suzuki",
+      "Demidov"
+     ],
+     [
+      "Caufield",
+      "Larkin",
+      "Slafkovský"
+     ],
+     [
+      "Texier",
+      "Danault",
+      "Evans"
+     ],
+     [
+      "Xhekaj",
+      "Kapanen",
+      "Anderson"
+     ]
+    ],
+    "goalie": "Fowler",
+    "info_at": "2026-12-02T18:03:02+00:00"
+   }
+  },
   "OTT": {
    "gameday": {
     "at": "2026-12-02T16:46:29+00:00",
@@ -4958,6 +5002,48 @@
     "info_at": "2026-12-01T15:08:21+00:00",
     "ref": "2127781858423255421",
     "via": "Projected"
+   },
+   "nhlcom": {
+    "at": "2026-12-02T18:03:27+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Crozier"
+     ],
+     [
+      "Lilleberg",
+      "Moser"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cirelli",
+      "Point",
+      "Guentzel"
+     ],
+     [
+      "Mikheyev",
+      "Gourde",
+      "Girgensons"
+     ],
+     [
+      "?James",
+      "O'Reilly",
+      "Goncalves"
+     ],
+     [
+      "Viel",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Vasilevskiy",
+    "info_at": "2026-12-02T18:03:02+00:00"
    }
   },
   "TOR": {
