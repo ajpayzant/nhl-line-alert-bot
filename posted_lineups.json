@@ -4870,6 +4870,52 @@
     "via": "@lkorac10"
    }
   },
+  "TBL": {
+   "dfo": {
+    "at": "2026-12-02T17:20:42+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Crozier"
+     ],
+     [
+      "Moser",
+      "Lilleberg"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cirelli",
+      "Point",
+      "Guentzel"
+     ],
+     [
+      "Mikheyev",
+      "Gourde",
+      "Girgensons"
+     ],
+     [
+      "?James",
+      "O'Reilly",
+      "Goncalves"
+     ],
+     [
+      "Viel",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Vasilevskiy",
+    "info_at": "2026-12-01T15:08:21+00:00",
+    "ref": "2127781858423255421",
+    "via": "Projected"
+   }
+  },
   "TOR": {
    "gameday": {
     "at": "2026-12-02T16:46:33+00:00",
