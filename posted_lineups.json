@@ -4687,6 +4687,50 @@
    }
   },
   "CBJ": {
+   "dfo": {
+    "at": "2026-12-02T18:05:42+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Fabbro"
+     ],
+     [
+      "Christiansen",
+      "Gudbranson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Nichushkin",
+      "Fantilli",
+      "Voronkov"
+     ],
+     [
+      "Monahan",
+      "Coyle",
+      "Sillinger"
+     ],
+     [
+      "Pyyhtia",
+      "Lundeström",
+      "Williams"
+     ]
+    ],
+    "goalie": "Talbot",
+    "info_at": "2026-12-02T16:25:28+00:00",
+    "ref": "2128163652805312626",
+    "via": "Brian Hedger"
+   },
    "gameday": {
     "at": "2026-12-02T16:46:32+00:00",
     "defense": [
@@ -5047,6 +5091,50 @@
    }
   },
   "TOR": {
+   "dfo": {
+    "at": "2026-12-02T18:05:42+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Ekman-Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Paul",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Cowan",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "MacEwen"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2026-12-02T16:20:25+00:00",
+    "ref": "2128162379758203173",
+    "via": "Arun Srinivasan"
+   },
    "gameday": {
     "at": "2026-12-02T16:46:33+00:00",
     "defense": [

@@ -125,9 +125,9 @@
       "Werenski",
       "Williams"
     ],
-    "signature": "[[[\"Nichushkin\", \"Fantilli\", \"Voronkov\"], [\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Monahan\", \"Coyle\", \"Sillinger\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Fabbro\"], [\"Christiansen\", \"Gudbranson\"]], [\"Talbot\"], [\"Knies\", \"Fantilli\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020432",
-    "updated_at": "2026-12-01T14:39:00.884Z"
+    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Nichushkin\", \"Fantilli\", \"Voronkov\"], [\"Monahan\", \"Coyle\", \"Sillinger\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Fabbro\"], [\"Christiansen\", \"Gudbranson\"]], [\"Talbot\"], [\"Knies\", \"Fantilli\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
+    "source": "https://x.com/BrianHedger/status/2128163652805312626",
+    "updated_at": "2026-12-02T18:01:42.473Z"
   },
   "CGY": {
     "goalie": "Cooley",
@@ -676,7 +676,7 @@
       "Cowan",
       "Duhaime",
       "Ekman-Larsson",
-      "Joshua",
+      "MacEwen",
       "Marchenko",
       "Matthews",
       "McCabe",
@@ -691,9 +691,9 @@
       "Stecher",
       "Tavares"
     ],
-    "signature": "[[[\"Paul\", \"Matthews\", \"Roslovic\"], [\"Cowan\", \"Tavares\", \"Nylander\"], [\"McKenna\", \"Sissons\", \"Marchenko\"], [\"Joshua\", \"Blueger\", \"Duhaime\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Ekman-Larsson\"], [\"Mermis\", \"Stecher\"]], [\"Stolarz\"], [\"Marchenko\", \"Tavares\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020433",
-    "updated_at": "2026-12-01T14:42:47.238Z"
+    "signature": "[[[\"Paul\", \"Matthews\", \"Roslovic\"], [\"Cowan\", \"Tavares\", \"Nylander\"], [\"McKenna\", \"Sissons\", \"Marchenko\"], [\"Duhaime\", \"Blueger\", \"MacEwen\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Mermis\", \"Ekman-Larsson\"]], [\"Stolarz\"], [\"Marchenko\", \"Tavares\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
+    "source": "https://x.com/Arunthings/status/2128162379758203173",
+    "updated_at": "2026-12-02T18:02:44.688Z"
   },
   "UTA": {
     "goalie": "Vejmelka",
