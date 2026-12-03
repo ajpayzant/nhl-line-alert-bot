@@ -5254,6 +5254,52 @@
     "via": "@patersonjeff"
    }
   },
+  "VGK": {
+   "dfo": {
+    "at": "2026-12-03T19:05:39+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Coghlan"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Bowman"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Howden",
+      "Hertl",
+      "Olofsson"
+     ],
+     [
+      "Lavoie",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hill",
+    "info_at": "2026-12-03T19:02:16+00:00",
+    "ref": "2128565497243550195",
+    "via": "Danny Webster"
+   }
+  },
   "WSH": {
    "nhlcom": {
     "at": "2026-12-03T18:52:25+00:00",
