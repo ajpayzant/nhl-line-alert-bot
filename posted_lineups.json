@@ -3769,6 +3769,92 @@
     "info_at": "2026-12-03T15:36:37+00:00",
     "ref": "2128513745806668263",
     "via": "Walt Ruff"
+   },
+   "nhlcom": {
+    "at": "2026-12-03T17:16:42+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Martinook",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Kotkaniemi"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-03T17:13:29+00:00"
+   }
+  },
+  "CBJ": {
+   "nhlcom": {
+    "at": "2026-12-03T17:16:42+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Fabbro"
+     ],
+     [
+      "Christiansen",
+      "Gudbranson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Nichushkin",
+      "Fantilli",
+      "Voronkov"
+     ],
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Monahan",
+      "Coyle",
+      "Sillinger"
+     ],
+     [
+      "Pyyhtia",
+      "Lundeström",
+      "Williams"
+     ]
+    ],
+    "goalie": "Greaves",
+    "info_at": "2026-12-03T17:13:29+00:00"
    }
   },
   "CGY": {
