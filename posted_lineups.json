@@ -3852,7 +3852,7 @@
   },
   "CAR": {
    "dfo": {
-    "at": "2026-12-03T16:25:44+00:00",
+    "at": "2026-12-03T23:45:46+00:00",
     "defense": [
      [
       "Slavin",
@@ -3872,7 +3872,7 @@
      [
       "Carrier",
       "Aho",
-      "Svechnikov"
+      "Jarvis"
      ],
      [
       "Hall",
@@ -3880,20 +3880,20 @@
       "Blake"
      ],
      [
-      "Martinook",
+      "Jankowski",
       "Staal",
-      "Jarvis"
+      "Martinook"
      ],
      [
-      "Jankowski",
+      "Robinson",
       "Kotkaniemi",
-      "Robinson"
+      "Deslauriers"
      ]
     ],
     "goalie": "Kochetkov",
-    "info_at": "2026-12-03T15:36:37+00:00",
-    "ref": "2128513745806668263",
-    "via": "Walt Ruff"
+    "info_at": "2026-12-03T23:35:14+00:00",
+    "ref": "2128634191797531056",
+    "via": "Ryan Henkel"
    },
    "gameday": {
     "at": "2026-12-03T23:37:29+00:00",
@@ -4514,6 +4514,50 @@
    }
   },
   "DET": {
+   "dfo": {
+    "at": "2026-12-03T23:45:47+00:00",
+    "defense": [
+     [
+      "Chiarot",
+      "Seider"
+     ],
+     [
+      "Johansson",
+      "Faulk"
+     ],
+     [
+      "Englund",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrincat",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "Dach",
+      "Finnie",
+      "Arvidsson"
+     ],
+     [
+      "Kasper",
+      "Compher",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Mazur",
+      "Rasmussen",
+      "Kolesar"
+     ]
+    ],
+    "goalie": "Tarasov",
+    "info_at": "2026-12-03T23:39:36+00:00",
+    "ref": "2128635292110491857",
+    "via": "Ansar Khan"
+   },
    "gameday": {
     "at": "2026-12-03T23:41:21+00:00",
     "defense": [
@@ -4721,6 +4765,50 @@
    }
   },
   "FLA": {
+   "dfo": {
+    "at": "2026-12-03T23:45:47+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Kulikov",
+      "Gudas"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Imama",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2026-12-03T23:35:13+00:00",
+    "ref": "2128634189356687461",
+    "via": "Jameson Olive"
+   },
    "gameday": {
     "at": "2026-12-03T23:37:28+00:00",
     "defense": [
@@ -5774,6 +5862,50 @@
    }
   },
   "TOR": {
+   "dfo": {
+    "at": "2026-12-03T23:45:47+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Ekman-Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Paul",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Cowan",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Bobrovsky",
+    "info_at": "2026-12-03T23:38:37+00:00",
+    "ref": "2128635044935991488",
+    "via": "Terry Koshan"
+   },
    "gameday": {
     "at": "2026-12-03T23:40:30+00:00",
     "defense": [
