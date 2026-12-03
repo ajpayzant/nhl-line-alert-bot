@@ -573,6 +573,7 @@
       "Dunn",
       "Eberle",
       "Evans",
+      "Firkus",
       "Gaudreau",
       "Kakko",
       "Larsson",
@@ -581,15 +582,14 @@
       "Melanson",
       "Meyers",
       "Montour",
-      "Nyman",
       "Samoskevich",
       "Stephenson",
       "Winterton",
       "Wood"
     ],
-    "signature": "[[[\"Kakko\", \"Beniers\", \"Samoskevich\"], [\"Winterton\", \"Stephenson\", \"Eberle\"], [\"Wood\", \"Gaudreau\", \"Nyman\"], [\"Melanson\", \"Meyers\", \"Douglas\"]], [[\"Dunn\", \"Larsson\"], [\"Evans\", \"Montour\"], [\"Lindgren\", \"Mahura\"]], [\"Daccord\"], [\"Kakko\", \"Beniers\", \"Eberle\", \"Stephenson\", \"Dunn\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020442",
-    "updated_at": "2026-12-02T15:06:05.828Z"
+    "signature": "[[[\"Kakko\", \"Beniers\", \"Samoskevich\"], [\"Stephenson\", \"Gaudreau\", \"Eberle\"], [\"Winterton\", \"Wood\", \"Firkus\"], [\"Douglas\", \"Meyers\", \"Melanson\"]], [[\"Dunn\", \"Larsson\"], [\"Evans\", \"Montour\"], [\"Lindgren\", \"Mahura\"]], [\"Daccord\"], [\"Kakko\", \"Beniers\", \"Eberle\", \"Stephenson\", \"Dunn\"]]",
+    "source": "https://x.com/sound_hockey/status/2128554814569427186",
+    "updated_at": "2026-12-03T18:31:38.479Z"
   },
   "SJS": {
     "goalie": "Nedeljkovic",
@@ -803,9 +803,9 @@
     "goalie": "Thompson",
     "players": [
       "Beauvillier",
+      "Desharnais",
       "Dubois",
       "Fehervary",
-      "Holl",
       "Hutson",
       "Jenner",
       "Leonard",
@@ -820,8 +820,8 @@
       "Tuch",
       "Wilson"
     ],
-    "signature": "[[[\"Protas\", \"Dubois\", \"Wilson\"], [\"Leonard\", \"Protas\", \"Tuch\"], [\"Ovechkin\", \"Strome\", \"Beauvillier\"], [\"Miroshnichenko\", \"Jenner\", \"Sourdif\"]], [[\"Fehervary\", \"Roy\"], [\"Hutson\", \"St. Ivany\"], [\"Holl\", \"Liljegren\"]], [\"Thompson\"], [\"Protas\", \"Dubois\", \"Tuch\", \"Leonard\", \"Hutson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020439",
-    "updated_at": "2026-12-02T15:00:19.121Z"
+    "signature": "[[[\"Protas\", \"Dubois\", \"Wilson\"], [\"Leonard\", \"Protas\", \"Tuch\"], [\"Ovechkin\", \"Strome\", \"Beauvillier\"], [\"Miroshnichenko\", \"Jenner\", \"Sourdif\"]], [[\"Fehervary\", \"Roy\"], [\"Hutson\", \"St. Ivany\"], [\"Liljegren\", \"Desharnais\"]], [\"Thompson\"], [\"Protas\", \"Dubois\", \"Tuch\", \"Leonard\", \"Hutson\"]]",
+    "source": "",
+    "updated_at": "2026-12-03T18:40:19.863Z"
   }
 }

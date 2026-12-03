@@ -4863,6 +4863,52 @@
     "info_at": "2026-12-03T18:05:29+00:00"
    }
   },
+  "SEA": {
+   "dfo": {
+    "at": "2026-12-03T18:40:44+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Larsson"
+     ],
+     [
+      "Evans",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Mahura"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Samoskevich"
+     ],
+     [
+      "Stephenson",
+      "Gaudreau",
+      "Eberle"
+     ],
+     [
+      "Winterton",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "Douglas",
+      "Meyers",
+      "Melanson"
+     ]
+    ],
+    "goalie": "Daccord",
+    "info_at": "2026-12-03T18:19:49+00:00",
+    "ref": "2128554814569427186",
+    "via": "@sound_hockey"
+   }
+  },
   "SJS": {
    "dfo": {
     "at": "2026-12-03T17:55:42+00:00",
