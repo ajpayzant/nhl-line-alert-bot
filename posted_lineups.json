@@ -4908,6 +4908,47 @@
     "goalie": "Bobrovsky",
     "info_at": "2026-12-03T17:40:00+00:00"
    }
+  },
+  "VAN": {
+   "gameday": {
+    "at": "2026-12-03T18:26:32+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Hronek"
+     ],
+     [
+      "?DPetey",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "O'Connor",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "DeBrusk",
+      "Quillan",
+      "Cotter"
+     ],
+     [
+      "Reinhardt",
+      "Wouters",
+      "Karlsson"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-03T18:20:14+00:00",
+    "ref": "2128554923235152377",
+    "via": "@patersonjeff"
+   }
   }
  }
 }
