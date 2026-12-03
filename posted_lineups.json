@@ -3771,6 +3771,98 @@
     "via": "Walt Ruff"
    }
   },
+  "CGY": {
+   "gameday": {
+    "at": "2026-12-03T16:47:46+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Farabee",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Sharangovich",
+      "Frost",
+      "Klapka"
+     ],
+     [
+      "Gridin",
+      "Pospisil",
+      "Strome"
+     ],
+     [
+      "Tsyplakov",
+      "Castagna",
+      "Suniev"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-03T16:42:44+00:00",
+    "ref": "2128530386502271414",
+    "via": "@SteinbergYYC"
+   }
+  },
+  "NYI": {
+   "gameday": {
+    "at": "2026-12-03T16:47:45+00:00",
+    "defense": [
+     [
+      "Schaefer",
+      "Hutton"
+     ],
+     [
+      "Pelech",
+      "DeAngelo"
+     ],
+     [
+      "Stanley",
+      "Kessel"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Schenn",
+      "Horvat",
+      "Eklund"
+     ],
+     [
+      "Heineman",
+      "Barzal",
+      "Holmstrom"
+     ],
+     [
+      "Maccelli",
+      "Pageau",
+      "Ritchie"
+     ],
+     [
+      "Palat",
+      "Cizikas",
+      "Chaffee"
+     ]
+    ],
+    "goalie": "Varlamov",
+    "info_at": "2026-12-03T16:41:32+00:00",
+    "ref": "2128530083648278678",
+    "via": "@AGrossNewsday"
+   }
+  },
   "OTT": {
    "dfo": {
     "at": "2026-12-03T16:40:41+00:00",
