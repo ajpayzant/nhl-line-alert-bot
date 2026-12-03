@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-03T18:05:29.706Z",
+ "article_updated": "2026-12-03T18:17:05.142Z",
  "lineups": {
   "2026-11-30:CAR": {
    "article_updated": "2026-11-30T17:14:15.433Z",
@@ -1721,6 +1721,101 @@
     "Ryan Lomberg"
    ]
   },
+  "2026-12-03:COL": {
+   "article_updated": "2026-12-03T18:17:05.142Z",
+   "defense": [
+    [
+     "Devon Toews",
+     "Sam Malinski"
+    ],
+    [
+     "Brett Kulak",
+     "Cale Makar"
+    ],
+    [
+     "Mike Reilly",
+     "Brent Burns"
+    ]
+   ],
+   "extra": [
+    "Noah Juulsen"
+   ],
+   "forwards": [
+    [
+     "Artturi Lehkonen",
+     "Brock Nelson",
+     "T.J. Hughes"
+    ],
+    [
+     "Gabriel Landeskog",
+     "Nazem Kadri",
+     "Nicolas Roy"
+    ],
+    [
+     "Jaden Schwartz",
+     "Parker Kelly",
+     "Adam Beckman"
+    ],
+    [
+     "Taylor Makar",
+     "Logan O'Connor"
+    ]
+   ],
+   "goalies": [
+    "Scott Wedgewood",
+    "Mackenzie Blackwood"
+   ],
+   "scratched": [
+    "Noah Juulsen"
+   ]
+  },
+  "2026-12-03:DET": {
+   "article_updated": "2026-12-03T18:17:05.142Z",
+   "defense": [
+    [
+     "Ben Chiarot",
+     "Moritz Seider"
+    ],
+    [
+     "Albert Johansson",
+     "Justin Faulk"
+    ],
+    [
+     "Andreas Englund",
+     "Anton Johansson"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Alex DeBrincat",
+     "Andrew Copp",
+     "Lucas Raymond"
+    ],
+    [
+     "Marco Kasper",
+     "Emmitt Finnie",
+     "Viktor Arvidsson"
+    ],
+    [
+     "Michael Brandsegg-Nygård",
+     "Kirby Dach",
+     "J.T. Compher"
+    ],
+    [
+     "Carter Mazur",
+     "Michael Rasmussen",
+     "Keegan Kolesar"
+    ]
+   ],
+   "goalies": [
+    "Daniil Tarasov",
+    "John Gibson"
+   ],
+   "scratched": [
+    "Jacob Bryson"
+   ]
+  },
   "2026-12-03:FLA": {
    "article_updated": "2026-12-03T17:40:00.69Z",
    "defense": [
@@ -2300,6 +2395,206 @@
     ],
     [
      "Cam Talbot",
+     "G"
+    ]
+   ],
+   "COL": [
+    [
+     "Adam Beckman",
+     "L"
+    ],
+    [
+     "T.J. Hughes",
+     "R"
+    ],
+    [
+     "Nazem Kadri",
+     "C"
+    ],
+    [
+     "Parker Kelly",
+     "C"
+    ],
+    [
+     "Zachary L'Heureux",
+     "L"
+    ],
+    [
+     "Gabriel Landeskog",
+     "L"
+    ],
+    [
+     "Artturi Lehkonen",
+     "L"
+    ],
+    [
+     "Nathan MacKinnon",
+     "C"
+    ],
+    [
+     "Taylor Makar",
+     "L"
+    ],
+    [
+     "Martin Necas",
+     "C"
+    ],
+    [
+     "Brock Nelson",
+     "C"
+    ],
+    [
+     "Logan O'Connor",
+     "R"
+    ],
+    [
+     "Nicolas Roy",
+     "C"
+    ],
+    [
+     "Jaden Schwartz",
+     "L"
+    ],
+    [
+     "Fedor Svechkov",
+     "C"
+    ],
+    [
+     "Brent Burns",
+     "D"
+    ],
+    [
+     "Noah Juulsen",
+     "D"
+    ],
+    [
+     "Brett Kulak",
+     "D"
+    ],
+    [
+     "Cale Makar",
+     "D"
+    ],
+    [
+     "Sam Malinski",
+     "D"
+    ],
+    [
+     "Josh Manson",
+     "D"
+    ],
+    [
+     "Mike Reilly",
+     "D"
+    ],
+    [
+     "Devon Toews",
+     "D"
+    ],
+    [
+     "Mackenzie Blackwood",
+     "G"
+    ],
+    [
+     "Scott Wedgewood",
+     "G"
+    ]
+   ],
+   "DET": [
+    [
+     "Mason Appleton",
+     "C"
+    ],
+    [
+     "Viktor Arvidsson",
+     "L"
+    ],
+    [
+     "Michael Brandsegg-Nygård",
+     "R"
+    ],
+    [
+     "J.T. Compher",
+     "L"
+    ],
+    [
+     "Andrew Copp",
+     "C"
+    ],
+    [
+     "Kirby Dach",
+     "C"
+    ],
+    [
+     "Alex DeBrincat",
+     "R"
+    ],
+    [
+     "Emmitt Finnie",
+     "C"
+    ],
+    [
+     "Marco Kasper",
+     "C"
+    ],
+    [
+     "Keegan Kolesar",
+     "R"
+    ],
+    [
+     "Carter Mazur",
+     "L"
+    ],
+    [
+     "Michael Rasmussen",
+     "C"
+    ],
+    [
+     "Lucas Raymond",
+     "L"
+    ],
+    [
+     "Jacob Bryson",
+     "D"
+    ],
+    [
+     "Ben Chiarot",
+     "D"
+    ],
+    [
+     "Andreas Englund",
+     "D"
+    ],
+    [
+     "Justin Faulk",
+     "D"
+    ],
+    [
+     "Albert Johansson",
+     "D"
+    ],
+    [
+     "Anton Johansson",
+     "D"
+    ],
+    [
+     "Moritz Seider",
+     "D"
+    ],
+    [
+     "William Wallinder",
+     "D"
+    ],
+    [
+     "John Gibson",
+     "G"
+    ],
+    [
+     "Samuel Montembeault",
+     "G"
+    ],
+    [
+     "Daniil Tarasov",
      "G"
     ]
    ],
