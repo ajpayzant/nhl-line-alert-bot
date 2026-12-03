@@ -3817,6 +3817,52 @@
     "via": "@SteinbergYYC"
    }
   },
+  "NJD": {
+   "dfo": {
+    "at": "2026-12-03T16:55:40+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Pesce"
+     ],
+     [
+      "Siegenthaler",
+      "Hamilton"
+     ],
+     [
+      "Silaev",
+      "Chisholm"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Boqvist",
+      "Glass",
+      "Rodrigues"
+     ],
+     [
+      "Noesen",
+      "Lombardi",
+      "Hameenaho"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-03T16:41:20+00:00",
+    "ref": "2128530033035624747",
+    "via": "Amanda Stein"
+   }
+  },
   "NYI": {
    "gameday": {
     "at": "2026-12-03T16:47:45+00:00",
