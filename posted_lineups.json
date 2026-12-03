@@ -5307,7 +5307,7 @@
   },
   "TBL": {
    "dfo": {
-    "at": "2026-12-03T00:25:44+00:00",
+    "at": "2026-12-03T00:30:49+00:00",
     "defense": [
      [
       "D'Astous",
@@ -5315,29 +5315,29 @@
      ],
      [
       "McDonagh",
-      "Crozier"
+      "Lilleberg"
      ],
      [
       "Moser",
-      "Lilleberg"
+      "Crozier"
      ]
     ],
     "extra": [],
     "forwards": [
      [
       "Guentzel",
-      "Point",
-      "Goncalves"
+      "O'Reilly",
+      "Point"
      ],
      [
       "Mikheyev",
-      "Gourde",
-      "Girgensons"
+      "Girgensons",
+      "Gourde"
      ],
      [
       "Abruzzese",
       "?James",
-      "O'Reilly"
+      "Goncalves"
      ],
      [
       "Viel",
@@ -5346,9 +5346,9 @@
      ]
     ],
     "goalie": "Vasilevskiy",
-    "info_at": "2026-12-01T15:08:21+00:00",
-    "ref": "2127781858423255421",
-    "via": "Projected"
+    "info_at": "2026-12-03T00:22:23+00:00",
+    "ref": "2128283671367233601",
+    "via": "Tampa Bay Lightning"
    },
    "nhlcom": {
     "at": "2026-12-02T18:03:27+00:00",
