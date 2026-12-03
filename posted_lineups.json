@@ -3806,6 +3806,48 @@
     "info_at": "2026-12-03T17:49:05+00:00",
     "ref": "2128547081388544349",
     "via": "Matthew Fairburn"
+   },
+   "nhlcom": {
+    "at": "2026-12-03T19:38:39+00:00",
+    "defense": [
+     [
+      "Samuelsson",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Timmins"
+     ],
+     [
+      "Zellweger",
+      "Crevier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Kulich",
+      "Thompson"
+     ],
+     [
+      "Norris",
+      "Helenius",
+      "Quinn"
+     ],
+     [
+      "Zucker",
+      "McLeod",
+      "Doan"
+     ],
+     [
+      "Malenstyn",
+      "Carrick",
+      "Krebs"
+     ]
+    ],
+    "goalie": "Luukkonen",
+    "info_at": "2026-12-03T19:37:14+00:00"
    }
   },
   "CAR": {
@@ -4029,6 +4071,49 @@
     "info_at": "2026-12-03T16:42:44+00:00",
     "ref": "2128530386502271414",
     "via": "@SteinbergYYC"
+   },
+   "nhlcom": {
+    "at": "2026-12-03T19:38:39+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [
+     "Pachal"
+    ],
+    "forwards": [
+     [
+      "Farabee",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Sharangovich",
+      "Frost",
+      "Klapka"
+     ],
+     [
+      "Gridin",
+      "Pospisil",
+      "Strome"
+     ],
+     [
+      "Tsyplakov",
+      "Castagna"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-03T19:37:14+00:00"
    }
   },
   "CHI": {
@@ -4457,6 +4542,94 @@
     ],
     "goalie": "Markstrom",
     "info_at": "2026-12-03T17:40:00+00:00"
+   }
+  },
+  "LAK": {
+   "nhlcom": {
+    "at": "2026-12-03T19:38:39+00:00",
+    "defense": [
+     [
+      "Anderson",
+      "Doughty"
+     ],
+     [
+      "Dumoulin",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Ceci"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Perry"
+     ]
+    ],
+    "goalie": "Kuemper",
+    "info_at": "2026-12-03T19:37:14+00:00"
+   }
+  },
+  "MIN": {
+   "nhlcom": {
+    "at": "2026-12-03T19:38:39+00:00",
+    "defense": [
+     [
+      "Brodin",
+      "Faber"
+     ],
+     [
+      "Hughes",
+      "Spurgeon"
+     ],
+     [
+      "Kiersted",
+      "Bogosian"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Shabanov",
+      "Hartman",
+      "Foligno"
+     ],
+     [
+      "Foligno",
+      "Sturm",
+      "Trenin"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2026-12-03T19:37:14+00:00"
    }
   },
   "NJD": {
