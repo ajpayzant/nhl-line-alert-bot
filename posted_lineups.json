@@ -4818,6 +4818,50 @@
    }
   },
   "MTL": {
+   "gameday": {
+    "at": "2026-12-03T00:17:25+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Reinbacher"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ],
+     [
+      "Engstrom",
+      "Dobson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Newhook",
+      "Suzuki",
+      "Demidov"
+     ],
+     [
+      "Caufield",
+      "Larkin",
+      "Slafkovský"
+     ],
+     [
+      "Evans",
+      "Danault",
+      "Anderson"
+     ],
+     [
+      "Xhekaj",
+      "Kapanen",
+      "Texier"
+     ]
+    ],
+    "goalie": "Fowler",
+    "info_at": "2026-12-03T00:16:08+00:00",
+    "ref": "2128282098801013183",
+    "via": "@ArponBasu"
+   },
    "nhlcom": {
     "at": "2026-12-02T18:03:27+00:00",
     "defense": [
