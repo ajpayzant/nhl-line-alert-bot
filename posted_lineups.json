@@ -3995,6 +3995,50 @@
    }
   },
   "EDM": {
+   "dfo": {
+    "at": "2026-12-03T17:45:44+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Mukhamadullin",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Howard",
+      "Michaels",
+      "Frederic"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-12-03T17:12:56+00:00",
+    "ref": "2128537983389458665",
+    "via": "Jason Gregor"
+   },
    "gameday": {
     "at": "2026-12-03T17:32:26+00:00",
     "defense": [],

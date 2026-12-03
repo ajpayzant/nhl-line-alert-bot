@@ -262,6 +262,7 @@
     "players": [
       "Bouchard",
       "Dach",
+      "Dickinson",
       "Draisaitl",
       "Ekholm",
       "Emberson",
@@ -276,12 +277,11 @@
       "Murphy",
       "Nugent-Hopkins",
       "Podkolzin",
-      "Shea",
-      "Walman"
+      "Shea"
     ],
-    "signature": "[[[\"Podkolzin\", \"McDavid\", \"Draisaitl\"], [\"Dach\", \"Nugent-Hopkins\", \"Kapanen\"], [\"Formenton\", \"Michaels\", \"Joseph\"], [\"Howard\", \"Frederic\"]], [[\"Ekholm\", \"Bouchard\"], [\"Shea\", \"Murphy\"], [\"Mukhamadullin\", \"Emberson\"]], [\"Levi\"], [\"Kapanen\", \"Nugent-Hopkins\", \"Draisaitl\", \"McDavid\", \"Bouchard\"], [\"Walman\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020441",
-    "updated_at": "2026-12-02T15:04:02.261Z"
+    "signature": "[[[\"Podkolzin\", \"McDavid\", \"Draisaitl\"], [\"Dach\", \"Nugent-Hopkins\", \"Kapanen\"], [\"Formenton\", \"Dickinson\", \"Joseph\"], [\"Howard\", \"Michaels\", \"Frederic\"]], [[\"Ekholm\", \"Bouchard\"], [\"Shea\", \"Murphy\"], [\"Mukhamadullin\", \"Emberson\"]], [\"Levi\"], [\"Kapanen\", \"Nugent-Hopkins\", \"Draisaitl\", \"McDavid\", \"Bouchard\"]]",
+    "source": "https://x.com/JasonGregor/status/2128537983389458665",
+    "updated_at": "2026-12-03T17:44:37.832Z"
   },
   "FLA": {
     "goalie": "Markstrom",
