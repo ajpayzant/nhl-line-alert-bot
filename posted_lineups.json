@@ -4082,9 +4082,95 @@
     "info_at": "2026-12-03T17:35:30+00:00",
     "ref": "2128543665488281858",
     "via": "@kalenalumpkins"
+   },
+   "nhlcom": {
+    "at": "2026-12-03T18:30:48+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Bertuzzi",
+      "Kantserov",
+      "Frondell"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Greene",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2026-12-03T18:29:24+00:00"
    }
   },
   "COL": {
+   "dfo": {
+    "at": "2026-12-03T18:30:48+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Reilly",
+      "Burns"
+     ]
+    ],
+    "extra": [
+     "Juulsen"
+    ],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Roy"
+     ],
+     [
+      "Schwartz",
+      "Kelly",
+      "O'Connor"
+     ],
+     [
+      "Makar",
+      "Beckman"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-12-03T18:29:55+00:00",
+    "via": "Aaron Portzline"
+   },
    "nhlcom": {
     "at": "2026-12-03T18:17:40+00:00",
     "defense": [
@@ -4380,6 +4466,50 @@
     ],
     "goalie": "Hellebuyck",
     "info_at": "2026-12-03T17:55:48+00:00"
+   }
+  },
+  "NSH": {
+   "nhlcom": {
+    "at": "2026-12-03T18:30:48+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Perbix"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Bourque"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Schaefer",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-03T18:29:24+00:00"
    }
   },
   "NYI": {
@@ -4910,6 +5040,50 @@
    }
   },
   "VAN": {
+   "dfo": {
+    "at": "2026-12-03T18:30:48+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Hronek"
+     ],
+     [
+      "?Pettersson",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "O'Connor",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "Ohgren",
+      "Mueller",
+      "Lekkerimäki"
+     ],
+     [
+      "DeBrusk",
+      "Quillan",
+      "Cotter"
+     ],
+     [
+      "Reinhardt",
+      "Wouters",
+      "Karlsson"
+     ]
+    ],
+    "goalie": "Lankinen",
+    "info_at": "2026-12-03T18:13:17+00:00",
+    "ref": "2128553173623398906",
+    "via": "Jeff Paterson"
+   },
    "gameday": {
     "at": "2026-12-03T18:26:32+00:00",
     "defense": [
