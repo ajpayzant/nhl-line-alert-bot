@@ -3953,6 +3953,50 @@
     "via": "@AGrossNewsday"
    }
   },
+  "NYR": {
+   "nhlcom": {
+    "at": "2026-12-03T17:11:26+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Morrow",
+      "Schneider"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cuylle",
+      "Zibanejad",
+      "Dorofeyev"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Lafrenière"
+     ],
+     [
+      "Tolvanen",
+      "Laba",
+      "Chmelar"
+     ],
+     [
+      "Raddysh",
+      "Sasson",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Garand",
+    "info_at": "2026-12-03T17:10:19+00:00"
+   }
+  },
   "OTT": {
    "dfo": {
     "at": "2026-12-03T16:40:41+00:00",
@@ -4087,6 +4131,48 @@
     "info_at": "2026-12-03T16:18:19+00:00",
     "ref": "2128524240538185975",
     "via": "@Sheng_Peng"
+   },
+   "nhlcom": {
+    "at": "2026-12-03T17:11:26+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Allan",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Graf"
+     ],
+     [
+      "Marchment",
+      "Misa",
+      "Dellandrea"
+     ],
+     [
+      "Goodrow",
+      "Ostapchuk",
+      "Gaudette"
+     ]
+    ],
+    "goalie": "Nedeljkovic",
+    "info_at": "2026-12-03T17:10:19+00:00"
    }
   }
  }
