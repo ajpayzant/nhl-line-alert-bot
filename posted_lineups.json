@@ -4334,6 +4334,48 @@
     "info_at": "2026-12-03T17:25:34+00:00",
     "ref": "2128541164710093288",
     "via": "@JasonGregor"
+   },
+   "nhlcom": {
+    "at": "2026-12-03T18:52:25+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Mukhamadullin",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Howard",
+      "Michaels",
+      "Frederic"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-12-03T18:51:08+00:00"
    }
   },
   "FLA": {
@@ -5041,6 +5083,48 @@
     "info_at": "2026-12-03T17:10:19+00:00"
    }
   },
+  "STL": {
+   "gameday": {
+    "at": "2026-12-03T18:52:23+00:00",
+    "defense": [
+     [
+      "Barron",
+      "Parayko"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "Holloway",
+      "McTavish",
+      "Stenberg"
+     ],
+     [
+      "Kaskimaki",
+      "Dvorsky",
+      "Berggren"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-03T18:47:29+00:00",
+    "ref": "2128561779836059672",
+    "via": "@lkorac10"
+   }
+  },
   "TOR": {
    "nhlcom": {
     "at": "2026-12-03T17:40:51+00:00",
@@ -5168,6 +5252,50 @@
     "info_at": "2026-12-03T18:20:14+00:00",
     "ref": "2128554923235152377",
     "via": "@patersonjeff"
+   }
+  },
+  "WSH": {
+   "nhlcom": {
+    "at": "2026-12-03T18:52:25+00:00",
+    "defense": [
+     [
+      "Fehérváry",
+      "Roy"
+     ],
+     [
+      "Hutson",
+      "St. Ivany"
+     ],
+     [
+      "Liljegren",
+      "Desharnais"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Wilson"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Tuch"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Miroshnichenko",
+      "Jenner",
+      "Sourdif"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-03T18:51:08+00:00"
    }
   }
  }
