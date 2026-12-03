@@ -5425,6 +5425,50 @@
     "info_at": "2026-12-03T17:40:00+00:00"
    }
   },
+  "UTA": {
+   "nhlcom": {
+    "at": "2026-12-03T19:59:30+00:00",
+    "defense": [
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Jones",
+      "Peeke"
+     ],
+     [
+      "DeSimone",
+      "Biber"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Trocheck",
+      "Crouse"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "Yamamoto"
+     ],
+     [
+      "But",
+      "Stenlund",
+      "Borikov"
+     ]
+    ],
+    "goalie": "Cossa",
+    "info_at": "2026-12-03T19:59:27+00:00"
+   }
+  },
   "VAN": {
    "dfo": {
     "at": "2026-12-03T18:30:48+00:00",
@@ -5598,6 +5642,48 @@
     "info_at": "2026-12-03T19:04:00+00:00",
     "ref": "2128565937007895035",
     "via": "@SinBinVegas"
+   },
+   "nhlcom": {
+    "at": "2026-12-03T19:59:30+00:00",
+    "defense": [
+     [
+      "Theodore",
+      "McNabb"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Coghlan"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Howden",
+      "Eichel",
+      "Bowman"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Barbashev",
+      "Hertl",
+      "Olofsson"
+     ],
+     [
+      "Lavoie",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hill",
+    "info_at": "2026-12-03T19:59:27+00:00"
    }
   },
   "WSH": {
