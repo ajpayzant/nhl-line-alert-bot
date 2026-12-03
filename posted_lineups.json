@@ -4764,6 +4764,50 @@
    }
   },
   "MIN": {
+   "dfo": {
+    "at": "2026-12-03T20:25:53+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Spurgeon"
+     ],
+     [
+      "Brodin",
+      "Faber"
+     ],
+     [
+      "Kiersted",
+      "Bogosian"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Hartman",
+      "Shabanov"
+     ],
+     [
+      "Foligno",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Trenin",
+      "Sturm",
+      "Foligno"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2026-12-03T19:20:48+00:00",
+    "ref": "2128570162240786842",
+    "via": "Joe Smith"
+   },
    "nhlcom": {
     "at": "2026-12-03T19:38:39+00:00",
     "defense": [
