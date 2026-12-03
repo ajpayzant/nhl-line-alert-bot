@@ -646,8 +646,8 @@
   "TBL": {
     "goalie": "Vasilevskiy",
     "players": [
+      "Abruzzese",
       "Carlson",
-      "Cirelli",
       "Crozier",
       "D'Astous",
       "Girgensons",
@@ -665,9 +665,9 @@
       "Sabourin",
       "Viel"
     ],
-    "signature": "[[[\"Cirelli\", \"Point\", \"Guentzel\"], [\"Mikheyev\", \"Gourde\", \"Girgensons\"], [\"James\", \"O'Reilly\", \"Goncalves\"], [\"Viel\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Crozier\"], [\"Moser\", \"Lilleberg\"]], [\"Vasilevskiy\"], [\"Guentzel\", \"Point\", \"Goncalves\", \"Carlson\", \"D'Astous\"]]",
+    "signature": "[[[\"Guentzel\", \"Point\", \"Goncalves\"], [\"Mikheyev\", \"Gourde\", \"Girgensons\"], [\"Abruzzese\", \"James\", \"O'Reilly\"], [\"Viel\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Crozier\"], [\"Moser\", \"Lilleberg\"]], [\"Vasilevskiy\"], [\"Guentzel\", \"Point\", \"Goncalves\", \"Carlson\", \"D'Astous\"]]",
     "source": "https://x.com/EddieInTheYard/status/2127781858423255421",
-    "updated_at": "2026-12-02T17:16:42.370Z"
+    "updated_at": "2026-12-03T00:21:54.060Z"
   },
   "TOR": {
     "goalie": "Stolarz",
