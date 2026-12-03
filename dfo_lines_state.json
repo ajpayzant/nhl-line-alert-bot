@@ -78,7 +78,7 @@
     "updated_at": "2026-12-02T15:03:30.739Z"
   },
   "CAR": {
-    "goalie": "Bussi",
+    "goalie": "Kochetkov",
     "players": [
       "Aho",
       "Blake",
@@ -99,7 +99,7 @@
       "Svechnikov",
       "Walker"
     ],
-    "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Martinook\", \"Jankowski\", \"Robinson\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Bussi\"], [\"Svechnikov\", \"Aho\", \"Blake\", \"Ehlers\", \"Gostisbehere\"]]",
+    "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Martinook\", \"Jankowski\", \"Robinson\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Kochetkov\"], [\"Svechnikov\", \"Aho\", \"Blake\", \"Ehlers\", \"Gostisbehere\"]]",
     "source": "https://x.com/WaltRuff/status/2128158122736828836?s=20",
     "updated_at": "2026-12-02T16:11:13.047Z"
   },
@@ -696,7 +696,7 @@
     "updated_at": "2026-12-02T18:02:44.688Z"
   },
   "UTA": {
-    "goalie": "Vejmelka",
+    "goalie": "Cossa",
     "players": [
       "Biber",
       "Borikov",
@@ -717,7 +717,7 @@
       "Trocheck",
       "Weegar"
     ],
-    "signature": "[[[\"Keller\", \"Trocheck\", \"Crouse\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"McBain\", \"Hayton\", \"But\"], [\"O'Brien\", \"Stenlund\", \"Borikov\"]], [[\"Simashev\", \"Weegar\"], [\"Jones\", \"Peeke\"], [\"Biber\", \"DeSimone\"]], [\"Vejmelka\"], [\"Guenther\", \"Cooley\", \"Trocheck\", \"Keller\", \"Jones\"]]",
+    "signature": "[[[\"Keller\", \"Trocheck\", \"Crouse\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"McBain\", \"Hayton\", \"But\"], [\"O'Brien\", \"Stenlund\", \"Borikov\"]], [[\"Simashev\", \"Weegar\"], [\"Jones\", \"Peeke\"], [\"Biber\", \"DeSimone\"]], [\"Cossa\"], [\"Guenther\", \"Cooley\", \"Trocheck\", \"Keller\", \"Jones\"]]",
     "source": "https://x.com/houston_brogan/status/2128180994608132136",
     "updated_at": "2026-12-02T17:47:34.178Z"
   },
