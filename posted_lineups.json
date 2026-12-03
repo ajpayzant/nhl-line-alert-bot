@@ -3947,6 +3947,39 @@
     "via": "@SteinbergYYC"
    }
   },
+  "EDM": {
+   "gameday": {
+    "at": "2026-12-03T17:32:26+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Howard",
+      "Michaels",
+      "Frederic"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-03T17:25:34+00:00",
+    "ref": "2128541164710093288",
+    "via": "@JasonGregor"
+   }
+  },
   "NJD": {
    "dfo": {
     "at": "2026-12-03T16:55:40+00:00",
