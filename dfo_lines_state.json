@@ -158,7 +158,7 @@
   "CHI": {
     "goalie": "Knight",
     "players": [
-      "Boucher",
+      "Bertuzzi",
       "Cole",
       "Del Mastro",
       "Donato",
@@ -177,9 +177,9 @@
       "Teravainen",
       "Vlasic"
     ],
-    "signature": "[[[\"Teravainen\", \"Kantserov\", \"Frondell\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Boucher\", \"Greene\", \"Greenway\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Kaiser\", \"Rinzel\"], [\"Cole\", \"Vlasic\"], [\"Levshunov\", \"Del Mastro\"]], [\"Knight\"], [\"Kantserov\", \"Nazar\", \"Greene\", \"Rinzel\", \"Frondell\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020434",
-    "updated_at": "2026-12-01T14:44:31.088Z"
+    "signature": "[[[\"Bertuzzi\", \"Kantserov\", \"Frondell\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Greene\", \"Teravainen\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Vlasic\", \"Rinzel\"], [\"Kaiser\", \"Cole\"], [\"Del Mastro\", \"Levshunov\"]], [\"Knight\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Rinzel\", \"Frondell\"]]",
+    "source": "https://x.com/BenPopeCST/status/2128543313041199140",
+    "updated_at": "2026-12-03T17:52:35.608Z"
   },
   "COL": {
     "goalie": "Blackwood",
@@ -613,7 +613,7 @@
       "Trouba",
       "Wennberg"
     ],
-    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Graf\"], [\"Marchment\", \"Misa\", \"Dellandrea\"], [\"Goodrow\", \"Ostapchuk\", \"Gaudette\"]], [[\"Nurse\", \"Kesselring\"], [\"Allan\", \"Trouba\"], [\"Orlov\", \"Cagnoni\"]], [\"Nedeljkovic\"], [\"Stenberg\", \"Wennberg\", \"Toffoli\", \"Celebrini\", \"Orlov\"]]",
+    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Graf\"], [\"Marchment\", \"Misa\", \"Dellandrea\"], [\"Goodrow\", \"Ostapchuk\", \"Gaudette\"]], [[\"Nurse\", \"Kesselring\"], [\"Allan\", \"Trouba\"], [\"Orlov\", \"Cagnoni\"]], [\"Nedeljkovic\"], [\"Stenberg\", \"Wennberg\", \"Toffoli\", \"Celebrini\", \"Cagnoni\"]]",
     "source": "https://x.com/Real_Max_Miller/status/2128520807433326860",
     "updated_at": "2026-12-03T16:08:20.359Z"
   },
