@@ -3895,6 +3895,44 @@
     "ref": "2128513745806668263",
     "via": "Walt Ruff"
    },
+   "gameday": {
+    "at": "2026-12-03T21:14:39+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Jarvis"
+     ],
+     [
+      "Jankowski",
+      "Staal",
+      "Martinook"
+     ],
+     [
+      "Robinson",
+      "Kotkaniemi",
+      "Deslauriers"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-03T21:14:23+00:00",
+    "ref": "2128598749526348251"
+   },
    "nhlcom": {
     "at": "2026-12-03T17:16:42+00:00",
     "defense": [
