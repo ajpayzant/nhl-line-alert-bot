@@ -3725,6 +3725,52 @@
     "via": "@jackstudley13"
    }
   },
+  "CAR": {
+   "dfo": {
+    "at": "2026-12-03T16:25:44+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Martinook",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Jankowski",
+      "Kotkaniemi",
+      "Robinson"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-03T15:36:37+00:00",
+    "ref": "2128513745806668263",
+    "via": "Walt Ruff"
+   }
+  },
   "SJS": {
    "dfo": {
     "at": "2026-12-03T16:10:43+00:00",
