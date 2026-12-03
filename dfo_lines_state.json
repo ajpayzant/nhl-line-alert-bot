@@ -212,13 +212,13 @@
       "Back",
       "Benn",
       "Burroughs",
-      "Faksa",
       "Harley",
       "Heiskanen",
       "Hintz",
       "Hryckowian",
       "Hyry",
       "Johnston",
+      "Kiviranta",
       "Lindell",
       "Lundkvist",
       "Myers",
@@ -228,9 +228,9 @@
       "Seguin",
       "Steel"
     ],
-    "signature": "[[[\"Robertson\", \"Hintz\", \"Hyry\"], [\"Hryckowian\", \"Johnston\", \"Rantanen\"], [\"Benn\", \"Steel\", \"Seguin\"], [\"Back\", \"Faksa\", \"Perron\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Burroughs\", \"Myers\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Rantanen\", \"Heiskanen\", \"Robertson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020442",
-    "updated_at": "2026-12-02T15:05:06.412Z"
+    "signature": "[[[\"Robertson\", \"Hintz\", \"Hyry\"], [\"Hryckowian\", \"Johnston\", \"Rantanen\"], [\"Seguin\", \"Steel\", \"Benn\"], [\"Kiviranta\", \"Back\", \"Perron\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Burroughs\", \"Myers\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Rantanen\", \"Heiskanen\", \"Robertson\"]]",
+    "source": "https://x.com/RobertTiffin/status/2128574496399630418?s=20",
+    "updated_at": "2026-12-03T20:12:51.366Z"
   },
   "DET": {
     "goalie": "Tarasov",
@@ -331,8 +331,8 @@
       "Zuccarello"
     ],
     "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Fiala\", \"Byfield\", \"Zuccarello\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Laughton\", \"Perry\"]], [[\"Anderson\", \"Doughty\"], [\"Dumoulin\", \"Clarke\"], [\"Edmundson\", \"Ceci\"]], [\"Kuemper\"], [\"Kempe\", \"Byfield\", \"Laferriere\", \"Panarin\", \"Clarke\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020444",
-    "updated_at": "2026-12-02T15:09:57.627Z"
+    "source": "https://lakingsinsider.com/2026/12/03/12-3-preview-laughts-to-like-about-21s-return-ot-so-improvements-zuccarello-on-minnesota-gustafsson-skating/",
+    "updated_at": "2026-12-03T20:14:50.474Z"
   },
   "MIN": {
     "goalie": "Wallstedt",

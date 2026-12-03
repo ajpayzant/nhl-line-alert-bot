@@ -4338,6 +4338,50 @@
    }
   },
   "DAL": {
+   "dfo": {
+    "at": "2026-12-03T20:15:47+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Burroughs",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Seguin",
+      "Steel",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Bäck",
+      "Perron"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-03T19:38:01+00:00",
+    "ref": "2128574496399630418",
+    "via": "Robert Tiffin"
+   },
    "gameday": {
     "at": "2026-12-03T19:45:28+00:00",
     "defense": [
@@ -4591,6 +4635,49 @@
    }
   },
   "LAK": {
+   "dfo": {
+    "at": "2026-12-03T20:15:47+00:00",
+    "defense": [
+     [
+      "Anderson",
+      "Doughty"
+     ],
+     [
+      "Dumoulin",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Ceci"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Perry"
+     ]
+    ],
+    "goalie": "Kuemper",
+    "info_at": "2026-12-03T20:14:50+00:00",
+    "via": "Zach Dooley"
+   },
    "nhlcom": {
     "at": "2026-12-03T19:38:39+00:00",
     "defense": [
