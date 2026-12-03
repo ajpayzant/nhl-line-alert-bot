@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-03T17:40:00.69Z",
+ "article_updated": "2026-12-03T17:55:48.42Z",
  "lineups": {
   "2026-11-30:CAR": {
    "article_updated": "2026-11-30T17:14:15.433Z",
@@ -1768,6 +1768,53 @@
     "Uvis Balinskis"
    ]
   },
+  "2026-12-03:NJD": {
+   "article_updated": "2026-12-03T17:55:48.42Z",
+   "defense": [
+    [
+     "Luke Hughes",
+     "Brett Pesce"
+    ],
+    [
+     "Jonas Siegenthaler",
+     "Dougie Hamilton"
+    ],
+    [
+     "Anton Silaev",
+     "Declan Chisholm"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Timo Meier",
+     "Jack Hughes",
+     "Connor Brown"
+    ],
+    [
+     "Arseny Gritsyuk",
+     "Nico Hischier",
+     "Luke Evangelista"
+    ],
+    [
+     "Jesper Boqvist",
+     "Cody Glass",
+     "Evan Rodrigues"
+    ],
+    [
+     "Stefan Noesen",
+     "Amadeus Lombardi",
+     "Lenni Hameenaho"
+    ]
+   ],
+   "goalies": [
+    "Connor Hellebuyck",
+    "Jake Allen"
+   ],
+   "scratched": [
+    "Vladislav Kolyachonok"
+   ]
+  },
   "2026-12-03:NYR": {
    "article_updated": "2026-12-03T17:10:19.278Z",
    "defense": [
@@ -1813,7 +1860,56 @@
    ],
    "scratched": [
     "Matthew Robertson",
-    "Glenn Gawdin"
+    "Glenn Gawdin",
+    "Anton Blidh"
+   ]
+  },
+  "2026-12-03:OTT": {
+   "article_updated": "2026-12-03T17:55:48.42Z",
+   "defense": [
+    [
+     "Jake Sanderson",
+     "Artem Zub"
+    ],
+    [
+     "Thomas Chabot",
+     "Jordan Spence"
+    ],
+    [
+     "Tyler Kleven",
+     "Nikolas Matinpalo"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Fabian Zetterlund",
+     "Tim Stützle",
+     "Dylan Cozens"
+    ],
+    [
+     "Warren Foegele",
+     "Shane Pinto",
+     "Drake Batherson"
+    ],
+    [
+     "Michael Amadio",
+     "Ridly Greig",
+     "Claude Giroux"
+    ],
+    [
+     "Andre Burakovsky",
+     "Stephen Halliday",
+     "Nick Cousins"
+    ]
+   ],
+   "goalies": [
+    "Linus Ullmark",
+    "Samuel Ersson"
+   ],
+   "scratched": [
+    "Hayden Hodgson",
+    "Philip Tomasino"
    ]
   },
   "2026-12-03:SJS": {
@@ -2208,6 +2304,104 @@
      "G"
     ]
    ],
+   "NJD": [
+    [
+     "Jesper Boqvist",
+     "C"
+    ],
+    [
+     "Jesper Bratt",
+     "L"
+    ],
+    [
+     "Connor Brown",
+     "R"
+    ],
+    [
+     "Luke Evangelista",
+     "R"
+    ],
+    [
+     "Cody Glass",
+     "C"
+    ],
+    [
+     "Arseny Gritsyuk",
+     "R"
+    ],
+    [
+     "Lenni Hameenaho",
+     "R"
+    ],
+    [
+     "Nico Hischier",
+     "C"
+    ],
+    [
+     "Jack Hughes",
+     "C"
+    ],
+    [
+     "Amadeus Lombardi",
+     "C"
+    ],
+    [
+     "Anthony Mantha",
+     "R"
+    ],
+    [
+     "Timo Meier",
+     "R"
+    ],
+    [
+     "Stefan Noesen",
+     "R"
+    ],
+    [
+     "Evan Rodrigues",
+     "C"
+    ],
+    [
+     "Declan Chisholm",
+     "D"
+    ],
+    [
+     "Brenden Dillon",
+     "D"
+    ],
+    [
+     "Dougie Hamilton",
+     "D"
+    ],
+    [
+     "Luke Hughes",
+     "D"
+    ],
+    [
+     "Johnathan Kovacevic",
+     "D"
+    ],
+    [
+     "Brett Pesce",
+     "D"
+    ],
+    [
+     "Jonas Siegenthaler",
+     "D"
+    ],
+    [
+     "Anton Silaev",
+     "D"
+    ],
+    [
+     "Jake Allen",
+     "G"
+    ],
+    [
+     "Connor Hellebuyck",
+     "G"
+    ]
+   ],
    "NYR": [
     [
      "Oliver Bjorkstrand",
@@ -2323,6 +2517,100 @@
     ],
     [
      "Igor Shesterkin",
+     "G"
+    ]
+   ],
+   "OTT": [
+    [
+     "Michael Amadio",
+     "R"
+    ],
+    [
+     "Drake Batherson",
+     "R"
+    ],
+    [
+     "Andre Burakovsky",
+     "L"
+    ],
+    [
+     "Nick Cousins",
+     "C"
+    ],
+    [
+     "Dylan Cozens",
+     "C"
+    ],
+    [
+     "William Eklund",
+     "L"
+    ],
+    [
+     "Warren Foegele",
+     "L"
+    ],
+    [
+     "Claude Giroux",
+     "R"
+    ],
+    [
+     "Ridly Greig",
+     "C"
+    ],
+    [
+     "Stephen Halliday",
+     "C"
+    ],
+    [
+     "Hayden Hodgson",
+     "R"
+    ],
+    [
+     "Shane Pinto",
+     "C"
+    ],
+    [
+     "Tim Stützle",
+     "C"
+    ],
+    [
+     "Philip Tomasino",
+     "R"
+    ],
+    [
+     "Fabian Zetterlund",
+     "L"
+    ],
+    [
+     "Thomas Chabot",
+     "D"
+    ],
+    [
+     "Tyler Kleven",
+     "D"
+    ],
+    [
+     "Nikolas Matinpalo",
+     "D"
+    ],
+    [
+     "Jake Sanderson",
+     "D"
+    ],
+    [
+     "Jordan Spence",
+     "D"
+    ],
+    [
+     "Artem Zub",
+     "D"
+    ],
+    [
+     "Samuel Ersson",
+     "G"
+    ],
+    [
+     "Linus Ullmark",
      "G"
     ]
    ],
