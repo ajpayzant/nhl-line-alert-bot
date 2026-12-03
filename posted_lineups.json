@@ -3725,6 +3725,52 @@
     "via": "@jackstudley13"
    }
   },
+  "BUF": {
+   "dfo": {
+    "at": "2026-12-03T18:10:41+00:00",
+    "defense": [
+     [
+      "Samuelsson",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Timmins"
+     ],
+     [
+      "Zellweger",
+      "Crevier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Krebs",
+      "Kulich",
+      "Thompson"
+     ],
+     [
+      "Norris",
+      "Helenius",
+      "Quinn"
+     ],
+     [
+      "Zucker",
+      "McLeod",
+      "Doan"
+     ],
+     [
+      "Malenstyn",
+      "Danforth",
+      "Carrick"
+     ]
+    ],
+    "goalie": "Luukkonen",
+    "info_at": "2026-12-03T17:49:05+00:00",
+    "ref": "2128547081388544349",
+    "via": "Matthew Fairburn"
+   }
+  },
   "CAR": {
    "dfo": {
     "at": "2026-12-03T16:25:44+00:00",
