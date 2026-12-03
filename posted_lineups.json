@@ -3948,6 +3948,52 @@
     "via": "@SteinbergYYC"
    }
   },
+  "CHI": {
+   "gameday": {
+    "at": "2026-12-03T17:41:29+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Bertuzzi",
+      "Kantserov",
+      "Frondell"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Teravainen",
+      "Greene",
+      "Greenway"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-03T17:35:30+00:00",
+    "ref": "2128543665488281858",
+    "via": "@kalenalumpkins"
+   }
+  },
   "EDM": {
    "gameday": {
     "at": "2026-12-03T17:32:26+00:00",
