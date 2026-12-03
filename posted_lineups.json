@@ -4337,6 +4337,52 @@
     "info_at": "2026-12-03T18:17:05+00:00"
    }
   },
+  "DAL": {
+   "gameday": {
+    "at": "2026-12-03T19:45:28+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Burroughs",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Seguin",
+      "Steel",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Bäck",
+      "Perron"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-03T19:44:48+00:00",
+    "ref": "2128576201170309550",
+    "via": "@RobertTiffin"
+   }
+  },
   "DET": {
    "nhlcom": {
     "at": "2026-12-03T18:17:40+00:00",
