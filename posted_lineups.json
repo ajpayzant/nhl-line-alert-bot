@@ -5205,7 +5205,7 @@
   },
   "NYR": {
    "dfo": {
-    "at": "2026-12-03T17:40:50+00:00",
+    "at": "2026-12-03T23:40:44+00:00",
     "defense": [
      [
       "Gavrikov",
@@ -5225,7 +5225,7 @@
      [
       "Cuylle",
       "Zibanejad",
-      "Dorofeyev"
+      "Tolvanen"
      ],
      [
       "Kartye",
@@ -5233,19 +5233,20 @@
       "Lafrenière"
      ],
      [
-      "Tolvanen",
+      "Sasson",
       "Laba",
       "Chmelar"
      ],
      [
       "Raddysh",
-      "Sasson",
+      "Gawdin",
       "Rempe"
      ]
     ],
     "goalie": "Garand",
-    "info_at": "2026-12-03T17:39:58+00:00",
-    "via": "Jim Cerny"
+    "info_at": "2026-12-03T23:34:54+00:00",
+    "ref": "2128634111002591471",
+    "via": "Jonny Lazarus"
    },
    "gameday": {
     "at": "2026-12-03T23:36:28+00:00",
@@ -5729,6 +5730,50 @@
    }
   },
   "TOR": {
+   "gameday": {
+    "at": "2026-12-03T23:40:30+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Ekman-Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Paul",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Cowan",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Bobrovsky",
+    "info_at": "2026-12-03T23:39:17+00:00",
+    "ref": "2128635211252679024",
+    "via": "@koshtorontosun"
+   },
    "nhlcom": {
     "at": "2026-12-03T17:40:51+00:00",
     "defense": [
