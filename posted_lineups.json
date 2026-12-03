@@ -3679,6 +3679,50 @@
     "info_at": "2026-12-03T16:03:05+00:00",
     "ref": "2128520407921947101",
     "via": "Belle Fraser"
+   },
+   "gameday": {
+    "at": "2026-12-03T16:21:30+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Zadorov",
+      "Borgen"
+     ],
+     [
+      "Lindholm",
+      "Lohrei"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Geekie",
+      "Poitras",
+      "Peterka"
+     ],
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Hagens"
+     ],
+     [
+      "Khusnutdinov",
+      "Minten",
+      "Duran"
+     ],
+     [
+      "Jeannot",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-03T16:18:43+00:00",
+    "ref": "2128524342430474445",
+    "via": "@jackstudley13"
    }
   },
   "SJS": {
@@ -3725,6 +3769,50 @@
     "info_at": "2026-12-03T16:04:41+00:00",
     "ref": "2128520807433326860",
     "via": "Max Miller"
+   },
+   "gameday": {
+    "at": "2026-12-03T16:21:29+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Allan",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Graf"
+     ],
+     [
+      "Dellandrea",
+      "Misa",
+      "Marchment"
+     ],
+     [
+      "Goodrow",
+      "Ostapchuk",
+      "Gaudette"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-03T16:18:19+00:00",
+    "ref": "2128524240538185975",
+    "via": "@Sheng_Peng"
    }
   }
  }
