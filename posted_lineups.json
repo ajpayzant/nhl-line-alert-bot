@@ -3859,7 +3859,7 @@
   },
   "CGY": {
    "dfo": {
-    "at": "2026-12-03T17:00:53+00:00",
+    "at": "2026-12-03T17:40:50+00:00",
     "defense": [
      [
       "Middleton",
@@ -3874,7 +3874,9 @@
       "Parekh"
      ]
     ],
-    "extra": [],
+    "extra": [
+     "Pachal"
+    ],
     "forwards": [
      [
       "Farabee",
@@ -3893,13 +3895,12 @@
      ],
      [
       "Tsyplakov",
-      "Castagna",
-      "Suniev"
+      "Castagna"
      ]
     ],
     "goalie": "Wolf",
-    "info_at": "2026-12-03T16:29:22+00:00",
-    "ref": "2128527018950275566",
+    "info_at": "2026-12-03T17:06:01+00:00",
+    "ref": "2128536245890617533",
     "via": "Pat Steinberg"
    },
    "gameday": {
@@ -3980,6 +3981,50 @@
     "via": "@JasonGregor"
    }
   },
+  "FLA": {
+   "nhlcom": {
+    "at": "2026-12-03T17:40:51+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Kulikov",
+      "Gudas"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Verhaeghe",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Tkachuk",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Imama",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2026-12-03T17:40:00+00:00"
+   }
+  },
   "NJD": {
    "dfo": {
     "at": "2026-12-03T16:55:40+00:00",
@@ -4027,6 +4072,50 @@
    }
   },
   "NYI": {
+   "dfo": {
+    "at": "2026-12-03T17:40:50+00:00",
+    "defense": [
+     [
+      "Schaefer",
+      "Hutton"
+     ],
+     [
+      "Pelech",
+      "DeAngelo"
+     ],
+     [
+      "Stanley",
+      "Kessel"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Schenn",
+      "Horvat",
+      "Eklund"
+     ],
+     [
+      "Heineman",
+      "Barzal",
+      "Holmstrom"
+     ],
+     [
+      "Maccelli",
+      "Pageau",
+      "Ritchie"
+     ],
+     [
+      "Palat",
+      "Cizikas",
+      "Chaffee"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-12-03T16:36:02+00:00",
+    "ref": "2128528698848539040",
+    "via": "Andrew Gross"
+   },
    "gameday": {
     "at": "2026-12-03T16:47:45+00:00",
     "defense": [
@@ -4073,6 +4162,49 @@
    }
   },
   "NYR": {
+   "dfo": {
+    "at": "2026-12-03T17:40:50+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Morrow",
+      "Schneider"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cuylle",
+      "Zibanejad",
+      "Dorofeyev"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Lafrenière"
+     ],
+     [
+      "Tolvanen",
+      "Laba",
+      "Chmelar"
+     ],
+     [
+      "Raddysh",
+      "Sasson",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Garand",
+    "info_at": "2026-12-03T17:39:58+00:00",
+    "via": "Jim Cerny"
+   },
    "nhlcom": {
     "at": "2026-12-03T17:11:26+00:00",
     "defense": [
@@ -4292,6 +4424,50 @@
     ],
     "goalie": "Nedeljkovic",
     "info_at": "2026-12-03T17:10:19+00:00"
+   }
+  },
+  "TOR": {
+   "nhlcom": {
+    "at": "2026-12-03T17:40:51+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Ekman-Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Paul",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Cowan",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Joshua",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Bobrovsky",
+    "info_at": "2026-12-03T17:40:00+00:00"
    }
   }
  }

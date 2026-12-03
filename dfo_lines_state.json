@@ -143,17 +143,17 @@
       "Kuznetsov",
       "Middleton",
       "Nemec",
+      "Pachal",
       "Parekh",
       "Pospisil",
       "Sharangovich",
       "Strome",
-      "Suniev",
       "Tsyplakov",
       "Whitecloud"
     ],
-    "signature": "[[[\"Farabee\", \"Backlund\", \"Coronato\"], [\"Sharangovich\", \"Frost\", \"Klapka\"], [\"Gridin\", \"Pospisil\", \"Strome\"], [\"Tsyplakov\", \"Castagna\", \"Suniev\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Wolf\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"]]",
-    "source": "https://x.com/SteinbergYYC/status/2128527018950275566",
-    "updated_at": "2026-12-03T16:55:55.388Z"
+    "signature": "[[[\"Farabee\", \"Backlund\", \"Coronato\"], [\"Sharangovich\", \"Frost\", \"Klapka\"], [\"Gridin\", \"Pospisil\", \"Strome\"], [\"Tsyplakov\", \"Castagna\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Wolf\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"], [\"Pachal\"]]",
+    "source": "https://x.com/SteinbergYYC/status/2128536245890617533",
+    "updated_at": "2026-12-03T17:38:00.123Z"
   },
   "CHI": {
     "goalie": "Knight",
@@ -457,12 +457,12 @@
       "Schenn",
       "Stanley"
     ],
-    "signature": "[[[\"Schenn\", \"Horvat\", \"Eklund\"], [\"Heineman\", \"Barzal\", \"Holmstrom\"], [\"Maccelli\", \"Pageau\", \"Ritchie\"], [\"Palat\", \"Cizikas\", \"Chaffee\"]], [[\"Stanley\", \"Schaefer\"], [\"Pelech\", \"Kessel\"], [\"Hutton\", \"DeAngelo\"]], [\"Sorokin\"], [\"Schenn\", \"Horvat\", \"Maccelli\", \"Barzal\", \"Schaefer\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020438",
-    "updated_at": "2026-12-02T14:58:18.811Z"
+    "signature": "[[[\"Schenn\", \"Horvat\", \"Eklund\"], [\"Heineman\", \"Barzal\", \"Holmstrom\"], [\"Maccelli\", \"Pageau\", \"Ritchie\"], [\"Palat\", \"Cizikas\", \"Chaffee\"]], [[\"Schaefer\", \"Hutton\"], [\"Pelech\", \"DeAngelo\"], [\"Stanley\", \"Kessel\"]], [\"Sorokin\"], [\"Schenn\", \"Horvat\", \"Maccelli\", \"Barzal\", \"Schaefer\"]]",
+    "source": "https://x.com/AGrossNewsday/status/2128528698848539040",
+    "updated_at": "2026-12-03T17:38:37.919Z"
   },
   "NYR": {
-    "goalie": "Korpisalo",
+    "goalie": "Garand",
     "players": [
       "Chmelar",
       "Cuylle",
@@ -483,9 +483,9 @@
       "Tolvanen",
       "Zibanejad"
     ],
-    "signature": "[[[\"Cuylle\", \"Zibanejad\", \"Dorofeyev\"], [\"Kartye\", \"Miller\", \"Lafreni\\u00e8re\"], [\"Tolvanen\", \"Laba\", \"Chmelar\"], [\"Raddysh\", \"Sasson\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Morrow\", \"Schneider\"]], [\"Korpisalo\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Dorofeyev\", \"Zibanejad\", \"Fox\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020431",
-    "updated_at": "2026-12-01T14:38:15.096Z"
+    "signature": "[[[\"Cuylle\", \"Zibanejad\", \"Dorofeyev\"], [\"Kartye\", \"Miller\", \"Lafreni\\u00e8re\"], [\"Tolvanen\", \"Laba\", \"Chmelar\"], [\"Raddysh\", \"Sasson\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Morrow\", \"Schneider\"]], [\"Garand\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Dorofeyev\", \"Zibanejad\", \"Fox\"]]",
+    "source": "https://www.foreverblueshirts.com/new-york-rangers-news/preview-lines-notes-how-to-watch-visit-macklin-celebrini-sharks",
+    "updated_at": "2026-12-03T17:39:58.580Z"
   },
   "OTT": {
     "goalie": "Ullmark",
