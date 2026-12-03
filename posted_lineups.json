@@ -3896,7 +3896,7 @@
     "via": "Walt Ruff"
    },
    "gameday": {
-    "at": "2026-12-03T21:14:39+00:00",
+    "at": "2026-12-03T23:37:29+00:00",
     "defense": [
      [
       "Slavin",
@@ -3919,6 +3919,11 @@
       "Jarvis"
      ],
      [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
       "Jankowski",
       "Staal",
       "Martinook"
@@ -3929,9 +3934,10 @@
       "Deslauriers"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-03T21:14:23+00:00",
-    "ref": "2128598749526348251"
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-03T23:36:27+00:00",
+    "ref": "2128634498334253105",
+    "via": "@RyanHenkel_"
    },
    "nhlcom": {
     "at": "2026-12-03T17:16:42+00:00",
@@ -4671,6 +4677,50 @@
    }
   },
   "FLA": {
+   "gameday": {
+    "at": "2026-12-03T23:37:28+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Kulikov",
+      "Gudas"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Imama",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2026-12-03T23:36:20+00:00",
+    "ref": "2128634472031740361",
+    "via": "@JamesonCoop"
+   },
    "nhlcom": {
     "at": "2026-12-03T17:40:51+00:00",
     "defense": [
@@ -5550,7 +5600,7 @@
     "via": "Max Miller"
    },
    "gameday": {
-    "at": "2026-12-03T16:21:29+00:00",
+    "at": "2026-12-03T23:37:30+00:00",
     "defense": [
      [
       "Nurse",
@@ -5578,9 +5628,9 @@
       "Graf"
      ],
      [
-      "Dellandrea",
+      "Marchment",
       "Misa",
-      "Marchment"
+      "Dellandrea"
      ],
      [
       "Goodrow",
@@ -5588,9 +5638,9 @@
       "Gaudette"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-03T16:18:19+00:00",
-    "ref": "2128524240538185975",
+    "goalie": "Nedeljkovic",
+    "info_at": "2026-12-03T23:36:56+00:00",
+    "ref": "2128634622376567273",
     "via": "@Sheng_Peng"
    },
    "nhlcom": {
