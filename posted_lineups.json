@@ -3771,6 +3771,52 @@
     "via": "Walt Ruff"
    }
   },
+  "OTT": {
+   "dfo": {
+    "at": "2026-12-03T16:40:41+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zetterlund",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Foegele",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Burakovsky",
+      "Halliday",
+      "Cousins"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2026-12-02T16:34:34+00:00",
+    "ref": "2128165941364379990",
+    "via": "Alex Adams"
+   }
+  },
   "SJS": {
    "dfo": {
     "at": "2026-12-03T16:10:43+00:00",

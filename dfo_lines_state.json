@@ -496,6 +496,7 @@
       "Chabot",
       "Cousins",
       "Cozens",
+      "Foegele",
       "Giroux",
       "Greig",
       "Halliday",
@@ -505,11 +506,10 @@
       "Sanderson",
       "Spence",
       "St\u00fctzle",
-      "Tomasino",
       "Zetterlund",
       "Zub"
     ],
-    "signature": "[[[\"Zetterlund\", \"St\\u00fctzle\", \"Cozens\"], [\"Tomasino\", \"Pinto\", \"Batherson\"], [\"Amadio\", \"Greig\", \"Giroux\"], [\"Burakovsky\", \"Halliday\", \"Cousins\"]], [[\"Sanderson\", \"Zub\"], [\"Chabot\", \"Spence\"], [\"Kleven\", \"Matinpalo\"]], [\"Ullmark\"], [\"Cozens\", \"Pinto\", \"St\\u00fctzle\", \"Batherson\", \"Sanderson\"]]",
+    "signature": "[[[\"Zetterlund\", \"St\\u00fctzle\", \"Cozens\"], [\"Foegele\", \"Pinto\", \"Batherson\"], [\"Amadio\", \"Greig\", \"Giroux\"], [\"Burakovsky\", \"Halliday\", \"Cousins\"]], [[\"Sanderson\", \"Zub\"], [\"Chabot\", \"Spence\"], [\"Kleven\", \"Matinpalo\"]], [\"Ullmark\"], [\"Cozens\", \"Pinto\", \"St\\u00fctzle\", \"Batherson\", \"Sanderson\"]]",
     "source": "https://x.com/AlexAdamsCIH/status/2128165941364379990",
     "updated_at": "2026-12-02T19:12:34.532Z"
   },
