@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-04T14:07:54.707Z",
+ "article_updated": "2026-12-04T17:34:33.518Z",
  "lineups": {
   "2026-12-01:ANA": {
    "article_updated": "2026-12-01T20:18:06.169Z",
@@ -2308,6 +2308,55 @@
     "Clay Stevenson"
    ]
   },
+  "2026-12-04:CHI": {
+   "article_updated": "2026-12-04T17:34:33.518Z",
+   "defense": [
+    [
+     "Alex Vlasic",
+     "Sam Rinzel"
+    ],
+    [
+     "Wyatt Kaiser",
+     "Ian Cole"
+    ],
+    [
+     "Ethan Del Mastro",
+     "Artyom Levshunov"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Tyler Bertuzzi",
+     "Roman Kantserov",
+     "Anton Frondell"
+    ],
+    [
+     "Oliver Moore",
+     "Frank Nazar",
+     "Ryan Donato"
+    ],
+    [
+     "Jordan Greenway",
+     "Ryan Greene",
+     "Teuvo Teravainen"
+    ],
+    [
+     "Cole Smith",
+     "Luke Glendening",
+     "Andrew Mangiapane"
+    ]
+   ],
+   "goalies": [
+    "Drew Commesso",
+    "Spencer Knight"
+   ],
+   "scratched": [
+    "Dillon Boucher",
+    "Kevin Korchinski",
+    "Landon Slaggert"
+   ]
+  },
   "2026-12-04:NYI": {
    "article_updated": "2026-12-04T14:07:54.707Z",
    "defense": [
@@ -2404,11 +2453,166 @@
     "Sam Dickinson",
     "Cam Lund"
    ]
+  },
+  "2026-12-04:STL": {
+   "article_updated": "2026-12-04T17:34:33.518Z",
+   "defense": [
+    [
+     "Philip Broberg",
+     "Logan Mailloux"
+    ],
+    [
+     "Justin Barron",
+     "Colton Parayko"
+    ],
+    [
+     "Cam Fowler",
+     "Brandon Carlo"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Jake Neighbours",
+     "Robert Thomas",
+     "Jimmy Snuggerud"
+    ],
+    [
+     "Dylan Holloway",
+     "Mason McTavish",
+     "Otto Stenberg"
+    ],
+    [
+     "Aleksanteri Kaskimaki",
+     "Pavel Buchnevich",
+     "Jonatan Berggren"
+    ],
+    [
+     "Alexey Toropchenko",
+     "Pius Suter",
+     "Ross Johnston"
+    ]
+   ],
+   "goalies": [
+    "Joel Hofer",
+    "Jordan Binnington"
+   ],
+   "scratched": [
+    "Connor McMichael",
+    "Dalibor Dvorsky",
+    "Adam Jiricek"
+   ]
   }
  },
  "rosters": {
   "date": "2026-12-04",
   "teams": {
+   "CHI": [
+    [
+     "Connor Bedard",
+     "C"
+    ],
+    [
+     "Tyler Bertuzzi",
+     "L"
+    ],
+    [
+     "Dillon Boucher",
+     "L"
+    ],
+    [
+     "Ryan Donato",
+     "C"
+    ],
+    [
+     "Anton Frondell",
+     "C"
+    ],
+    [
+     "Luke Glendening",
+     "C"
+    ],
+    [
+     "Ryan Greene",
+     "C"
+    ],
+    [
+     "Jordan Greenway",
+     "L"
+    ],
+    [
+     "Patrick Kane",
+     "R"
+    ],
+    [
+     "Roman Kantserov",
+     "R"
+    ],
+    [
+     "Andrew Mangiapane",
+     "L"
+    ],
+    [
+     "Oliver Moore",
+     "C"
+    ],
+    [
+     "Frank Nazar",
+     "C"
+    ],
+    [
+     "Landon Slaggert",
+     "L"
+    ],
+    [
+     "Cole Smith",
+     "R"
+    ],
+    [
+     "Teuvo Teravainen",
+     "C"
+    ],
+    [
+     "Bowen Byram",
+     "D"
+    ],
+    [
+     "Ian Cole",
+     "D"
+    ],
+    [
+     "Ethan Del Mastro",
+     "D"
+    ],
+    [
+     "Wyatt Kaiser",
+     "D"
+    ],
+    [
+     "Kevin Korchinski",
+     "D"
+    ],
+    [
+     "Artyom Levshunov",
+     "D"
+    ],
+    [
+     "Sam Rinzel",
+     "D"
+    ],
+    [
+     "Alex Vlasic",
+     "D"
+    ],
+    [
+     "Drew Commesso",
+     "G"
+    ],
+    [
+     "Spencer Knight",
+     "G"
+    ]
+   ],
    "NYI": [
     [
      "Mathew Barzal",
@@ -2614,6 +2818,108 @@
     ],
     [
      "Alex Nedeljkovic",
+     "G"
+    ]
+   ],
+   "STL": [
+    [
+     "Jonatan Berggren",
+     "R"
+    ],
+    [
+     "Pavel Buchnevich",
+     "L"
+    ],
+    [
+     "Dillon Dube",
+     "C"
+    ],
+    [
+     "Dalibor Dvorsky",
+     "R"
+    ],
+    [
+     "Dylan Holloway",
+     "L"
+    ],
+    [
+     "Ross Johnston",
+     "L"
+    ],
+    [
+     "Aleksanteri Kaskimaki",
+     "C"
+    ],
+    [
+     "Connor McMichael",
+     "L"
+    ],
+    [
+     "Mason McTavish",
+     "C"
+    ],
+    [
+     "Jake Neighbours",
+     "L"
+    ],
+    [
+     "Jimmy Snuggerud",
+     "R"
+    ],
+    [
+     "Otto Stenberg",
+     "C"
+    ],
+    [
+     "Pius Suter",
+     "C"
+    ],
+    [
+     "Robert Thomas",
+     "C"
+    ],
+    [
+     "Alexey Toropchenko",
+     "R"
+    ],
+    [
+     "Justin Barron",
+     "D"
+    ],
+    [
+     "Philip Broberg",
+     "D"
+    ],
+    [
+     "Brandon Carlo",
+     "D"
+    ],
+    [
+     "Cam Fowler",
+     "D"
+    ],
+    [
+     "Adam Jiricek",
+     "D"
+    ],
+    [
+     "Logan Mailloux",
+     "D"
+    ],
+    [
+     "Colton Parayko",
+     "D"
+    ],
+    [
+     "Tyler Tucker",
+     "D"
+    ],
+    [
+     "Jordan Binnington",
+     "G"
+    ],
+    [
+     "Joel Hofer",
      "G"
     ]
    ]
