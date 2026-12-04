@@ -4275,6 +4275,50 @@
    }
   },
   "BOS": {
+   "dfo": {
+    "at": "2026-12-04T18:24:35+00:00",
+    "defense": [
+     [
+      "Lindholm",
+      "McAvoy"
+     ],
+     [
+      "Zadorov",
+      "Clifton"
+     ],
+     [
+      "Lohrei",
+      "Borgen"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Peterka",
+      "Minten",
+      "Geekie"
+     ],
+     [
+      "Khusnutdinov",
+      "Poitras",
+      "Hagens"
+     ],
+     [
+      "Jeannot",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "Swayman",
+    "info_at": "2026-12-04T15:29:08+00:00",
+    "ref": "2128874248492224549",
+    "via": "Andrew Fantucchio"
+   },
    "gameday": {
     "at": "2026-12-04T15:32:37+00:00",
     "defense": [

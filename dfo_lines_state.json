@@ -28,9 +28,8 @@
   "BOS": {
     "goalie": "Swayman",
     "players": [
-      "Aspirot",
       "Borgen",
-      "Duran",
+      "Clifton",
       "Geekie",
       "Hagens",
       "Jeannot",
@@ -42,14 +41,15 @@
       "McAvoy",
       "Minten",
       "Mittelstadt",
+      "Pastrnak",
       "Peterka",
       "Poitras",
       "Zacha",
       "Zadorov"
     ],
-    "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Hagens\"], [\"Peterka\", \"Poitras\", \"Geekie\"], [\"Khusnutdinov\", \"Minten\", \"Duran\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Aspirot\", \"McAvoy\"], [\"Zadorov\", \"Borgen\"], [\"Lindholm\", \"Lohrei\"]], [\"Swayman\"], [\"Peterka\", \"Zacha\", \"Mittelstadt\", \"Geekie\", \"McAvoy\"]]",
-    "source": "https://x.com/bellefraser1/status/2128520407921947101",
-    "updated_at": "2026-12-03T16:09:05.263Z"
+    "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Pastrnak\"], [\"Peterka\", \"Minten\", \"Geekie\"], [\"Khusnutdinov\", \"Poitras\", \"Hagens\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Lindholm\", \"McAvoy\"], [\"Zadorov\", \"Clifton\"], [\"Lohrei\", \"Borgen\"]], [\"Swayman\"], [\"Geekie\", \"Zacha\", \"Peterka\", \"Pastrnak\", \"McAvoy\"]]",
+    "source": "https://x.com/a_fantucchio/status/2128874248492224549?s=46",
+    "updated_at": "2026-12-04T18:21:22.730Z"
   },
   "BUF": {
     "goalie": "Lyon",
