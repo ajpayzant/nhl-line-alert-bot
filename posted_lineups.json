@@ -3807,6 +3807,50 @@
     "ref": "2128649816938778644",
     "via": "Matthew Fairburn"
    },
+   "gameday": {
+    "at": "2026-12-04T00:47:07+00:00",
+    "defense": [
+     [
+      "Dahlin",
+      "Samuelsson"
+     ],
+     [
+      "Power",
+      "Timmins"
+     ],
+     [
+      "Zellweger",
+      "Crevier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Kulich",
+      "Thompson"
+     ],
+     [
+      "Zucker",
+      "Helenius",
+      "Doan"
+     ],
+     [
+      "Krebs",
+      "Norris",
+      "Quinn"
+     ],
+     [
+      "Malenstyn",
+      "McLeod",
+      "Carrick"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-04T00:43:09+00:00",
+    "ref": "2128651286723899630",
+    "via": "@ByMHarrington"
+   },
    "nhlcom": {
     "at": "2026-12-03T19:38:39+00:00",
     "defense": [
@@ -4073,7 +4117,7 @@
     "via": "Pat Steinberg"
    },
    "gameday": {
-    "at": "2026-12-03T16:47:46+00:00",
+    "at": "2026-12-04T00:47:09+00:00",
     "defense": [
      [
       "Middleton",
@@ -4088,7 +4132,9 @@
       "Parekh"
      ]
     ],
-    "extra": [],
+    "extra": [
+     "Pachal"
+    ],
     "forwards": [
      [
       "Farabee",
@@ -4096,25 +4142,24 @@
       "Coronato"
      ],
      [
-      "Sharangovich",
-      "Frost",
-      "Klapka"
-     ],
-     [
       "Gridin",
       "Pospisil",
       "Strome"
      ],
      [
+      "Sharangovich",
+      "Frost",
+      "Klapka"
+     ],
+     [
       "Tsyplakov",
-      "Castagna",
-      "Suniev"
+      "Castagna"
      ]
     ],
-    "goalie": "Wolf",
-    "info_at": "2026-12-03T16:42:44+00:00",
-    "ref": "2128530386502271414",
-    "via": "@SteinbergYYC"
+    "goalie": "Cooley",
+    "info_at": "2026-12-04T00:44:07+00:00",
+    "ref": "2128651527401484388",
+    "via": "@dwillsnhl"
    },
    "nhlcom": {
     "at": "2026-12-03T19:38:39+00:00",
@@ -4206,7 +4251,7 @@
     "via": "Ben Pope"
    },
    "gameday": {
-    "at": "2026-12-03T17:41:29+00:00",
+    "at": "2026-12-04T00:47:10+00:00",
     "defense": [
      [
       "Vlasic",
@@ -4224,9 +4269,9 @@
     "extra": [],
     "forwards": [
      [
-      "Bertuzzi",
+      "Frondell",
       "Kantserov",
-      "Frondell"
+      "Bertuzzi"
      ],
      [
       "Moore",
@@ -4234,9 +4279,9 @@
       "Donato"
      ],
      [
-      "Teravainen",
+      "Greenway",
       "Greene",
-      "Greenway"
+      "Teravainen"
      ],
      [
       "Smith",
@@ -4244,9 +4289,9 @@
       "Mangiapane"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-03T17:35:30+00:00",
-    "ref": "2128543665488281858",
+    "goalie": "Knight",
+    "info_at": "2026-12-04T00:44:29+00:00",
+    "ref": "2128651622930866199",
     "via": "@kalenalumpkins"
    },
    "nhlcom": {
@@ -5160,6 +5205,50 @@
    }
   },
   "NSH": {
+   "gameday": {
+    "at": "2026-12-04T00:47:11+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Perbix"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Bourque"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Schaefer",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-04T00:44:51+00:00",
+    "ref": "2128651714995896519",
+    "via": "@AlexDaugherty1"
+   },
    "nhlcom": {
     "at": "2026-12-03T18:30:48+00:00",
     "defense": [
@@ -5556,6 +5645,50 @@
    }
   },
   "PHI": {
+   "dfo": {
+    "at": "2026-12-04T00:47:25+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Seeler",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Foerster",
+      "Dvorak",
+      "Martone"
+     ],
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Zegras",
+      "Barkey",
+      "Tippett"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-12-04T00:06:42+00:00",
+    "ref": "2128642111482319326",
+    "via": "Charlie O'Connor"
+   },
    "gameday": {
     "at": "2026-12-04T00:08:25+00:00",
     "defense": [
