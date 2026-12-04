@@ -606,16 +606,16 @@
       "Misa",
       "Nurse",
       "Orlov",
-      "Ostapchuk",
+      "Sherwood",
       "Smith",
       "Stenberg",
       "Toffoli",
       "Trouba",
       "Wennberg"
     ],
-    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Graf\"], [\"Marchment\", \"Misa\", \"Dellandrea\"], [\"Goodrow\", \"Ostapchuk\", \"Gaudette\"]], [[\"Nurse\", \"Kesselring\"], [\"Allan\", \"Trouba\"], [\"Orlov\", \"Cagnoni\"]], [\"Askarov\"], [\"Stenberg\", \"Wennberg\", \"Toffoli\", \"Celebrini\", \"Cagnoni\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020451",
-    "updated_at": "2026-12-04T15:16:57.669Z"
+    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Graf\"], [\"Marchment\", \"Misa\", \"Sherwood\"], [\"Goodrow\", \"Dellandrea\", \"Gaudette\"]], [[\"Nurse\", \"Kesselring\"], [\"Allan\", \"Trouba\"], [\"Orlov\", \"Cagnoni\"]], [\"Askarov\"], [\"Stenberg\", \"Wennberg\", \"Toffoli\", \"Celebrini\", \"Cagnoni\"]]",
+    "source": "",
+    "updated_at": "2026-12-04T21:44:50.428Z"
   },
   "STL": {
     "goalie": "Hofer",
