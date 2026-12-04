@@ -177,9 +177,9 @@
       "Teravainen",
       "Vlasic"
     ],
-    "signature": "[[[\"Bertuzzi\", \"Kantserov\", \"Frondell\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Greene\", \"Teravainen\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Vlasic\", \"Rinzel\"], [\"Kaiser\", \"Cole\"], [\"Del Mastro\", \"Levshunov\"]], [\"Knight\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Rinzel\", \"Frondell\"]]",
-    "source": "https://x.com/BenPopeCST/status/2128543313041199140",
-    "updated_at": "2026-12-03T17:52:35.608Z"
+    "signature": "[[[\"Bertuzzi\", \"Kantserov\", \"Frondell\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Greene\", \"Teravainen\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Vlasic\", \"Kaiser\"], [\"Levshunov\", \"Cole\"], [\"Del Mastro\", \"Rinzel\"]], [\"Knight\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Rinzel\", \"Frondell\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020454",
+    "updated_at": "2026-12-04T15:25:07.001Z"
   },
   "COL": {
     "goalie": "Wedgewood",
@@ -432,8 +432,8 @@
       "Wright"
     ],
     "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Bourque\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Schaefer\", \"Kerfoot\", \"Marchessault\"], [\"Colton\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Perbix\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020430",
-    "updated_at": "2026-12-01T14:36:44.993Z"
+    "source": "https://www.nhl.com/gamecenter/2026020454",
+    "updated_at": "2026-12-04T15:25:54.342Z"
   },
   "NYI": {
     "goalie": "Sorokin",
