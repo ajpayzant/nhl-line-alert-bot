@@ -639,9 +639,9 @@
       "Thomas",
       "Toropchenko"
     ],
-    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"Holloway\", \"McTavish\", \"Stenberg\"], [\"Kaskimaki\", \"Buchnevich\", \"Berggren\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Mailloux\"], [\"Barron\", \"Parayko\"], [\"Fowler\", \"Carlo\"]], [\"Hofer\"], [\"Snuggerud\", \"McTavish\", \"Neighbours\", \"Thomas\", \"Broberg\"]]",
+    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"Holloway\", \"McTavish\", \"Stenberg\"], [\"Kaskimaki\", \"Buchnevich\", \"Berggren\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Mailloux\"], [\"Barron\", \"Parayko\"], [\"Fowler\", \"Carlo\"]], [\"Hofer\"], [\"McTavish\", \"Thomas\", \"Neighbours\", \"Snuggerud\", \"Broberg\"]]",
     "source": "https://www.nhl.com/blues/news/projected-lineup-dec-5-vs-chicago",
-    "updated_at": "2026-12-04T17:18:16.862Z"
+    "updated_at": "2026-12-04T18:12:53.453Z"
   },
   "TBL": {
     "goalie": "Vasilevskiy",
