@@ -4401,6 +4401,52 @@
     "info_at": "2026-12-04T14:07:54+00:00"
    }
   },
+  "PHI": {
+   "gameday": {
+    "at": "2026-12-04T17:15:31+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Seeler",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Foerster",
+      "Dvorak",
+      "Martone"
+     ],
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Zegras",
+      "Barkey",
+      "Tippett"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-04T17:14:57+00:00",
+    "ref": "2128900879797678242",
+    "via": "@JHallNBCS"
+   }
+  },
   "PIT": {
    "gameday": {
     "at": "2026-12-04T16:42:24+00:00",
