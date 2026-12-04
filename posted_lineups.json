@@ -4316,6 +4316,48 @@
     "info_at": "2026-12-04T18:15:12+00:00",
     "ref": "2128916041438994748",
     "via": "@ZachCav"
+   },
+   "nhlcom": {
+    "at": "2026-12-04T19:12:20+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Gauthier",
+      "Carlsson",
+      "Terry"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Malott",
+      "Washe",
+      "Caulfield"
+     ],
+     [
+      "Vatrano",
+      "Poehling",
+      "Nesterenko"
+     ]
+    ],
+    "goalie": "Dostal",
+    "info_at": "2026-12-04T19:11:10+00:00"
    }
   },
   "BOS": {
@@ -4931,6 +4973,50 @@
     ],
     "goalie": "Silovs",
     "info_at": "2026-12-04T18:06:28+00:00"
+   }
+  },
+  "SEA": {
+   "nhlcom": {
+    "at": "2026-12-04T19:12:20+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Larsson"
+     ],
+     [
+      "Evans",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Mahura"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Samoskevich"
+     ],
+     [
+      "Winterton",
+      "Stephenson",
+      "Eberle"
+     ],
+     [
+      "Nyman",
+      "Gaudreau",
+      "Wood"
+     ],
+     [
+      "Melanson",
+      "Meyers",
+      "Firkus"
+     ]
+    ],
+    "goalie": "Daccord",
+    "info_at": "2026-12-04T19:11:10+00:00"
    }
   },
   "SJS": {
