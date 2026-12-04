@@ -54,10 +54,10 @@
   "BUF": {
     "goalie": "Luukkonen",
     "players": [
+      "Benson",
       "Carrick",
       "Crevier",
       "Dahlin",
-      "Danforth",
       "Doan",
       "Helenius",
       "Krebs",
@@ -73,9 +73,9 @@
       "Zellweger",
       "Zucker"
     ],
-    "signature": "[[[\"Krebs\", \"Kulich\", \"Thompson\"], [\"Norris\", \"Helenius\", \"Quinn\"], [\"Zucker\", \"McLeod\", \"Doan\"], [\"Malenstyn\", \"Danforth\", \"Carrick\"]], [[\"Samuelsson\", \"Dahlin\"], [\"Power\", \"Timmins\"], [\"Zellweger\", \"Crevier\"]], [\"Luukkonen\"], [\"Doan\", \"Kulich\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
-    "source": "https://x.com/MatthewFairburn/status/2128547081388544349",
-    "updated_at": "2026-12-03T18:08:20.757Z"
+    "signature": "[[[\"Benson\", \"Kulich\", \"Thompson\"], [\"Krebs\", \"Norris\", \"Quinn\"], [\"Zucker\", \"Helenius\", \"Doan\"], [\"Malenstyn\", \"McLeod\", \"Carrick\"]], [[\"Samuelsson\", \"Dahlin\"], [\"Power\", \"Timmins\"], [\"Zellweger\", \"Crevier\"]], [\"Luukkonen\"], [\"Benson\", \"Kulich\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "source": "https://x.com/MatthewFairburn/status/2128649816938778644",
+    "updated_at": "2026-12-04T00:40:06.229Z"
   },
   "CAR": {
     "goalie": "Kochetkov",

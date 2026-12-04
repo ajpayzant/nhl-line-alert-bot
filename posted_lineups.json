@@ -3764,7 +3764,7 @@
   },
   "BUF": {
    "dfo": {
-    "at": "2026-12-03T18:10:41+00:00",
+    "at": "2026-12-04T00:40:53+00:00",
     "defense": [
      [
       "Samuelsson",
@@ -3782,29 +3782,29 @@
     "extra": [],
     "forwards": [
      [
-      "Krebs",
+      "Benson",
       "Kulich",
       "Thompson"
      ],
      [
+      "Krebs",
       "Norris",
-      "Helenius",
       "Quinn"
      ],
      [
       "Zucker",
-      "McLeod",
+      "Helenius",
       "Doan"
      ],
      [
       "Malenstyn",
-      "Danforth",
+      "McLeod",
       "Carrick"
      ]
     ],
     "goalie": "Luukkonen",
-    "info_at": "2026-12-03T17:49:05+00:00",
-    "ref": "2128547081388544349",
+    "info_at": "2026-12-04T00:37:19+00:00",
+    "ref": "2128649816938778644",
     "via": "Matthew Fairburn"
    },
    "nhlcom": {
