@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-04T22:20:46.188Z",
+ "article_updated": "2026-12-04T22:22:30.159Z",
  "lineups": {
   "2026-12-01:ANA": {
    "article_updated": "2026-12-01T20:18:06.169Z",
@@ -2697,14 +2697,14 @@
    ]
   },
   "2026-12-04:SJS": {
-   "article_updated": "2026-12-04T22:19:08.65Z",
+   "article_updated": "2026-12-04T22:22:30.159Z",
    "defense": [
     [
      "Darnell Nurse",
      "Michael Kesselring"
     ],
     [
-     "Nolan Allan",
+     "Sam Dickinson",
      "Jacob Trouba"
     ],
     [
@@ -2740,7 +2740,7 @@
     "Alex Nedeljkovic"
    ],
    "scratched": [
-    "Sam Dickinson",
+    "Nolan Allan",
     "Zack Ostapchuk",
     "Adam Gaudette"
    ]
