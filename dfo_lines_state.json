@@ -52,7 +52,7 @@
     "updated_at": "2026-12-03T16:09:05.263Z"
   },
   "BUF": {
-    "goalie": "Luukkonen",
+    "goalie": "Lyon",
     "players": [
       "Benson",
       "Carrick",
@@ -73,7 +73,7 @@
       "Zellweger",
       "Zucker"
     ],
-    "signature": "[[[\"Benson\", \"Kulich\", \"Thompson\"], [\"Krebs\", \"Norris\", \"Quinn\"], [\"Zucker\", \"Helenius\", \"Doan\"], [\"Malenstyn\", \"McLeod\", \"Carrick\"]], [[\"Samuelsson\", \"Dahlin\"], [\"Power\", \"Timmins\"], [\"Zellweger\", \"Crevier\"]], [\"Luukkonen\"], [\"Benson\", \"Kulich\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "signature": "[[[\"Benson\", \"Kulich\", \"Thompson\"], [\"Krebs\", \"Norris\", \"Quinn\"], [\"Zucker\", \"Helenius\", \"Doan\"], [\"Malenstyn\", \"McLeod\", \"Carrick\"]], [[\"Samuelsson\", \"Dahlin\"], [\"Power\", \"Timmins\"], [\"Zellweger\", \"Crevier\"]], [\"Lyon\"], [\"Benson\", \"Kulich\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
     "source": "https://x.com/MatthewFairburn/status/2128649816938778644",
     "updated_at": "2026-12-04T00:40:06.229Z"
   },
@@ -592,7 +592,7 @@
     "updated_at": "2026-12-03T18:31:38.479Z"
   },
   "SJS": {
-    "goalie": "Nedeljkovic",
+    "goalie": "Askarov",
     "players": [
       "Allan",
       "Cagnoni",
@@ -613,7 +613,7 @@
       "Trouba",
       "Wennberg"
     ],
-    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Graf\"], [\"Marchment\", \"Misa\", \"Dellandrea\"], [\"Goodrow\", \"Ostapchuk\", \"Gaudette\"]], [[\"Nurse\", \"Kesselring\"], [\"Allan\", \"Trouba\"], [\"Orlov\", \"Cagnoni\"]], [\"Nedeljkovic\"], [\"Stenberg\", \"Wennberg\", \"Toffoli\", \"Celebrini\", \"Cagnoni\"]]",
+    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Graf\"], [\"Marchment\", \"Misa\", \"Dellandrea\"], [\"Goodrow\", \"Ostapchuk\", \"Gaudette\"]], [[\"Nurse\", \"Kesselring\"], [\"Allan\", \"Trouba\"], [\"Orlov\", \"Cagnoni\"]], [\"Askarov\"], [\"Stenberg\", \"Wennberg\", \"Toffoli\", \"Celebrini\", \"Cagnoni\"]]",
     "source": "https://x.com/Real_Max_Miller/status/2128520807433326860",
     "updated_at": "2026-12-03T16:08:20.359Z"
   },
@@ -722,7 +722,7 @@
     "updated_at": "2026-12-04T02:50:58.574Z"
   },
   "VAN": {
-    "goalie": "Lankinen",
+    "goalie": "Merilainen",
     "players": [
       "Boeser",
       "Cotter",
@@ -743,7 +743,7 @@
       "Willander",
       "Wouters"
     ],
-    "signature": "[[[\"O'Connor\", \"Rossi\", \"Boeser\"], [\"Ohgren\", \"Mueller\", \"Lekkerimaki\"], [\"DeBrusk\", \"Quillan\", \"Cotter\"], [\"Reinhardt\", \"Wouters\", \"Karlsson\"]], [[\"Oleksiak\", \"Hronek\"], [\"Nils Pettersson\", \"Willander\"], [\"Kudryavtsev\", \"Schenn\"]], [\"Lankinen\"], [\"DeBrusk\", \"Rossi\", \"Boeser\", \"Lekkerimaki\", \"Hronek\"]]",
+    "signature": "[[[\"O'Connor\", \"Rossi\", \"Boeser\"], [\"Ohgren\", \"Mueller\", \"Lekkerimaki\"], [\"DeBrusk\", \"Quillan\", \"Cotter\"], [\"Reinhardt\", \"Wouters\", \"Karlsson\"]], [[\"Oleksiak\", \"Hronek\"], [\"Nils Pettersson\", \"Willander\"], [\"Kudryavtsev\", \"Schenn\"]], [\"Merilainen\"], [\"DeBrusk\", \"Rossi\", \"Boeser\", \"Lekkerimaki\", \"Hronek\"]]",
     "source": "https://x.com/patersonjeff/status/2128553173623398906",
     "updated_at": "2026-12-03T18:28:59.353Z"
   },
