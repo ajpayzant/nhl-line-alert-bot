@@ -4,7 +4,6 @@
     "players": [
       "Carlsson",
       "Caulfield",
-      "Colangelo",
       "Gauthier",
       "Granlund",
       "Helleson",
@@ -19,9 +18,10 @@
       "Sennecke",
       "Solberg",
       "Terry",
+      "Vatrano",
       "Washe"
     ],
-    "signature": "[[[\"Gauthier\", \"Carlsson\", \"Terry\"], [\"Killorn\", \"Granlund\", \"Sennecke\"], [\"Malott\", \"Washe\", \"Caulfield\"], [\"Nesterenko\", \"Poehling\", \"Colangelo\"]], [[\"Lacombe\", \"Moore\"], [\"Solberg\", \"Luneau\"], [\"Mintyukov\", \"Helleson\"]], [\"Dostal\"], [\"Sennecke\", \"Carlsson\", \"Granlund\", \"Lacombe\", \"Gauthier\"]]",
+    "signature": "[[[\"Gauthier\", \"Carlsson\", \"Terry\"], [\"Killorn\", \"Granlund\", \"Sennecke\"], [\"Malott\", \"Washe\", \"Caulfield\"], [\"Vatrano\", \"Poehling\", \"Nesterenko\"]], [[\"Lacombe\", \"Moore\"], [\"Solberg\", \"Luneau\"], [\"Mintyukov\", \"Helleson\"]], [\"Dostal\"], [\"Sennecke\", \"Carlsson\", \"Granlund\", \"Lacombe\", \"Gauthier\"]]",
     "source": "https://x.com/PatrickCPresent/status/2128913359991193947?s=20",
     "updated_at": "2026-12-04T18:58:49.004Z"
   },
