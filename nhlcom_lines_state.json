@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-04T21:38:52.475Z",
+ "article_updated": "2026-12-04T22:19:08.65Z",
  "lineups": {
   "2026-12-01:ANA": {
    "article_updated": "2026-12-01T20:18:06.169Z",
@@ -2697,7 +2697,7 @@
    ]
   },
   "2026-12-04:SJS": {
-   "article_updated": "2026-12-04T14:07:54.707Z",
+   "article_updated": "2026-12-04T22:19:08.65Z",
    "defense": [
     [
      "Darnell Nurse",
@@ -2731,8 +2731,8 @@
     ],
     [
      "Barclay Goodrow",
-     "Zack Ostapchuk",
-     "Adam Gaudette"
+     "Cam Lund",
+     "Kiefer Sherwood"
     ]
    ],
    "goalies": [
@@ -2740,9 +2740,9 @@
     "Alex Nedeljkovic"
    ],
    "scratched": [
-    "Eric Pohlkamp",
     "Sam Dickinson",
-    "Cam Lund"
+    "Zack Ostapchuk",
+    "Adam Gaudette"
    ]
   },
   "2026-12-04:STL": {
