@@ -4538,6 +4538,50 @@
     "info_at": "2026-12-04T19:00:52+00:00"
    }
   },
+  "CGY": {
+   "nhlcom": {
+    "at": "2026-12-04T20:18:24+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Farabee",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Gridin",
+      "Pospisil",
+      "Strome"
+     ],
+     [
+      "Sharangovich",
+      "Frost",
+      "?Kerins"
+     ],
+     [
+      "Tsyplakov",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Cooley",
+    "info_at": "2026-12-04T20:18:04+00:00"
+   }
+  },
   "CHI": {
    "nhlcom": {
     "at": "2026-12-04T17:36:31+00:00",
@@ -5326,6 +5370,50 @@
     ],
     "goalie": "Meriläinen",
     "info_at": "2026-12-04T19:00:52+00:00"
+   }
+  },
+  "WSH": {
+   "nhlcom": {
+    "at": "2026-12-04T20:18:24+00:00",
+    "defense": [
+     [
+      "Fehérváry",
+      "Roy"
+     ],
+     [
+      "Hutson",
+      "St. Ivany"
+     ],
+     [
+      "Liljegren",
+      "Desharnais"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Wilson"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Tuch"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Miroshnichenko",
+      "Jenner",
+      "Sourdif"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-04T20:18:04+00:00"
    }
   }
  }
