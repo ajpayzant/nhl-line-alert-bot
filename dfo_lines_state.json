@@ -2,11 +2,11 @@
   "ANA": {
     "goalie": "Dostal",
     "players": [
+      "Carlsson",
       "Caulfield",
       "Gauthier",
       "Granlund",
       "Helleson",
-      "Hinds",
       "Killorn",
       "Lacombe",
       "Luneau",
@@ -21,9 +21,9 @@
       "Vatrano",
       "Washe"
     ],
-    "signature": "[[[\"Killorn\", \"Granlund\", \"Sennecke\"], [\"Gauthier\", \"Poehling\", \"Terry\"], [\"Malott\", \"Washe\", \"Caulfield\"], [\"Vatrano\", \"Nesterenko\"]], [[\"Lacombe\", \"Moore\"], [\"Solberg\", \"Luneau\"], [\"Mintyukov\", \"Helleson\"]], [\"Dostal\"], [\"Killorn\", \"Granlund\", \"Sennecke\", \"Lacombe\", \"Gauthier\"], [\"Hinds\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020443",
-    "updated_at": "2026-12-02T15:08:15.068Z"
+    "signature": "[[[\"Gauthier\", \"Carlsson\", \"Terry\"], [\"Killorn\", \"Granlund\", \"Sennecke\"], [\"Malott\", \"Washe\", \"Caulfield\"], [\"Nesterenko\", \"Poehling\", \"Vatrano\"]], [[\"Lacombe\", \"Moore\"], [\"Solberg\", \"Luneau\"], [\"Mintyukov\", \"Helleson\"]], [\"Dostal\"], [\"Sennecke\", \"Carlsson\", \"Granlund\", \"Lacombe\", \"Gauthier\"]]",
+    "source": "https://x.com/ZachCav/status/2128562759302619490",
+    "updated_at": "2026-12-04T01:51:01.234Z"
   },
   "BOS": {
     "goalie": "Swayman",
