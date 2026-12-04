@@ -5074,15 +5074,15 @@
   },
   "MIN": {
    "dfo": {
-    "at": "2026-12-03T20:25:53+00:00",
+    "at": "2026-12-04T02:39:34+00:00",
     "defense": [
      [
       "Hughes",
-      "Spurgeon"
+      "Faber"
      ],
      [
       "Brodin",
-      "Faber"
+      "Spurgeon"
      ],
      [
       "Kiersted",
@@ -5102,20 +5102,20 @@
       "Shabanov"
      ],
      [
-      "Foligno",
+      "Trenin",
       "McCarron",
       "Brink"
      ],
      [
-      "Trenin",
+      "Foligno",
       "Sturm",
       "Foligno"
      ]
     ],
     "goalie": "Wallstedt",
-    "info_at": "2026-12-03T19:20:48+00:00",
-    "ref": "2128570162240786842",
-    "via": "Joe Smith"
+    "info_at": "2026-12-04T02:30:10+00:00",
+    "ref": "2128678215141196100",
+    "via": "Anthony LaPanta"
    },
    "nhlcom": {
     "at": "2026-12-03T19:38:39+00:00",
