@@ -4229,6 +4229,50 @@
  },
  "2026-12-04": {
   "ANA": {
+   "dfo": {
+    "at": "2026-12-04T18:59:56+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Gauthier",
+      "Carlsson",
+      "Terry"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Malott",
+      "Washe",
+      "Caulfield"
+     ],
+     [
+      "Nesterenko",
+      "Poehling",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Dostal",
+    "info_at": "2026-12-04T18:04:32+00:00",
+    "ref": "2128913359991193947",
+    "via": "Patrick Present"
+   },
    "gameday": {
     "at": "2026-12-04T18:19:29+00:00",
     "defense": [
