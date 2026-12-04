@@ -4708,6 +4708,50 @@
    }
   },
   "NYI": {
+   "gameday": {
+    "at": "2026-12-04T23:39:23+00:00",
+    "defense": [
+     [
+      "Pelech",
+      "Schaefer"
+     ],
+     [
+      "Hutton",
+      "DeAngelo"
+     ],
+     [
+      "Stanley",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Maccelli",
+      "Horvat",
+      "Eklund"
+     ],
+     [
+      "Heineman",
+      "Barzal",
+      "Holmstrom"
+     ],
+     [
+      "Engvall",
+      "Schenn",
+      "Ritchie"
+     ],
+     [
+      "Cizikas",
+      "Pageau",
+      "Palat"
+     ]
+    ],
+    "goalie": "Varlamov",
+    "info_at": "2026-12-04T23:38:47+00:00",
+    "ref": "2128997474388045910",
+    "via": "@stefen_rosner"
+   },
    "nhlcom": {
     "at": "2026-12-04T14:09:37+00:00",
     "defense": [
