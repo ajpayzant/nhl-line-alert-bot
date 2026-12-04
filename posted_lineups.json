@@ -6334,6 +6334,50 @@
    }
   },
   "UTA": {
+   "dfo": {
+    "at": "2026-12-04T02:54:37+00:00",
+    "defense": [
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Jones",
+      "Peeke"
+     ],
+     [
+      "Duda",
+      "?Lavoie"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Trocheck",
+      "Crouse"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "But"
+     ],
+     [
+      "Borikov",
+      "Stenlund",
+      "O'Brien"
+     ]
+    ],
+    "goalie": "Cossa",
+    "info_at": "2026-12-04T02:48:08+00:00",
+    "ref": "2128682740476518880",
+    "via": "@VGK_PR"
+   },
    "nhlcom": {
     "at": "2026-12-03T19:59:30+00:00",
     "defense": [

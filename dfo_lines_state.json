@@ -698,28 +698,28 @@
   "UTA": {
     "goalie": "Cossa",
     "players": [
-      "Biber",
       "Borikov",
+      "But",
       "Cooley",
       "Crouse",
-      "DeSimone",
       "Duda",
       "Guenther",
       "Hayton",
       "Jones",
       "Keller",
+      "Lavoie",
       "Lee",
       "McBain",
+      "O'Brien",
       "Peeke",
       "Simashev",
       "Stenlund",
       "Trocheck",
-      "Weegar",
-      "Yamamoto"
+      "Weegar"
     ],
-    "signature": "[[[\"Keller\", \"Trocheck\", \"Crouse\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"Yamamoto\", \"Hayton\", \"Borikov\"], [\"Stenlund\", \"McBain\"]], [[\"Simashev\", \"Weegar\"], [\"Jones\", \"Peeke\"], [\"Duda\", \"DeSimone\"]], [\"Cossa\"], [\"Guenther\", \"Cooley\", \"Trocheck\", \"Keller\", \"Jones\"], [\"Biber\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020447",
-    "updated_at": "2026-12-03T14:59:16.580Z"
+    "signature": "[[[\"Keller\", \"Trocheck\", \"Crouse\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"McBain\", \"Hayton\", \"But\"], [\"Borikov\", \"Stenlund\", \"O'Brien\"]], [[\"Simashev\", \"Weegar\"], [\"Jones\", \"Peeke\"], [\"Duda\", \"Lavoie\"]], [\"Cossa\"], [\"Guenther\", \"Cooley\", \"Trocheck\", \"Keller\", \"Jones\"]]",
+    "source": "https://x.com/VGK_PR/status/2128682740476518880",
+    "updated_at": "2026-12-04T02:50:58.574Z"
   },
   "VAN": {
     "goalie": "Lankinen",
