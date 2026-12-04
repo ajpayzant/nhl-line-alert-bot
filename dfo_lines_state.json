@@ -436,19 +436,19 @@
     "updated_at": "2026-12-04T17:17:06.586Z"
   },
   "NYI": {
-    "goalie": "Sorokin",
+    "goalie": "Varlamov",
     "players": [
       "Barzal",
-      "Chaffee",
       "Cizikas",
       "DeAngelo",
       "Eklund",
+      "Engvall",
       "Heineman",
       "Holmstrom",
       "Horvat",
       "Hutton",
-      "Kessel",
       "Maccelli",
+      "Mayfield",
       "Pageau",
       "Palat",
       "Pelech",
@@ -457,9 +457,9 @@
       "Schenn",
       "Stanley"
     ],
-    "signature": "[[[\"Schenn\", \"Horvat\", \"Eklund\"], [\"Heineman\", \"Barzal\", \"Holmstrom\"], [\"Maccelli\", \"Pageau\", \"Ritchie\"], [\"Palat\", \"Cizikas\", \"Chaffee\"]], [[\"Schaefer\", \"Hutton\"], [\"Pelech\", \"DeAngelo\"], [\"Stanley\", \"Kessel\"]], [\"Sorokin\"], [\"Schenn\", \"Horvat\", \"Maccelli\", \"Barzal\", \"Schaefer\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020452",
-    "updated_at": "2026-12-04T15:18:37.485Z"
+    "signature": "[[[\"Maccelli\", \"Horvat\", \"Eklund\"], [\"Heineman\", \"Barzal\", \"Holmstrom\"], [\"Engvall\", \"Schenn\", \"Ritchie\"], [\"Cizikas\", \"Pageau\", \"Palat\"]], [[\"Pelech\", \"Schaefer\"], [\"Hutton\", \"DeAngelo\"], [\"Stanley\", \"Mayfield\"]], [\"Varlamov\"], [\"Schenn\", \"Horvat\", \"Maccelli\", \"Barzal\", \"Schaefer\"]]",
+    "source": "https://x.com/AGrossNewsday/status/2128997367206850679",
+    "updated_at": "2026-12-04T23:50:11.256Z"
   },
   "NYR": {
     "goalie": "Korpisalo",
@@ -623,8 +623,8 @@
       "Barron",
       "Berggren",
       "Broberg",
-      "Buchnevich",
       "Carlo",
+      "Dvorsky",
       "Fowler",
       "Holloway",
       "Johnston",
@@ -639,7 +639,7 @@
       "Thomas",
       "Toropchenko"
     ],
-    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"Holloway\", \"McTavish\", \"Stenberg\"], [\"Kaskimaki\", \"Buchnevich\", \"Berggren\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Mailloux\"], [\"Barron\", \"Parayko\"], [\"Fowler\", \"Carlo\"]], [\"Hofer\"], [\"McTavish\", \"Thomas\", \"Neighbours\", \"Snuggerud\", \"Broberg\"]]",
+    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"Holloway\", \"McTavish\", \"Stenberg\"], [\"Kaskimaki\", \"Dvorsky\", \"Berggren\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Mailloux\"], [\"Barron\", \"Parayko\"], [\"Fowler\", \"Carlo\"]], [\"Hofer\"], [\"McTavish\", \"Thomas\", \"Neighbours\", \"Snuggerud\", \"Broberg\"]]",
     "source": "https://www.nhl.com/blues/news/projected-lineup-dec-5-vs-chicago",
     "updated_at": "2026-12-04T18:12:53.453Z"
   },
