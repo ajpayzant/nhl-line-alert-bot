@@ -4401,6 +4401,52 @@
     "info_at": "2026-12-04T14:07:54+00:00"
    }
   },
+  "NYR": {
+   "gameday": {
+    "at": "2026-12-04T17:19:22+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Durzi"
+     ],
+     [
+      "Pettersson",
+      "Schneider"
+     ],
+     [
+      "Robertson",
+      "Morrow"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kartye",
+      "Miller",
+      "Lafrenière"
+     ],
+     [
+      "Tolvanen",
+      "Zibanejad",
+      "Chmelar"
+     ],
+     [
+      "Cuylle",
+      "Laba",
+      "Sasson"
+     ],
+     [
+      "Raddysh",
+      "Gawdin",
+      "Rempe"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-04T17:18:40+00:00",
+    "ref": "2128901815119085766",
+    "via": "@vzmercogliano"
+   }
+  },
   "PHI": {
    "gameday": {
     "at": "2026-12-04T17:15:31+00:00",
@@ -4583,7 +4629,7 @@
   },
   "STL": {
    "dfo": {
-    "at": "2026-12-04T16:49:39+00:00",
+    "at": "2026-12-04T17:19:36+00:00",
     "defense": [
      [
       "Broberg",
@@ -4622,8 +4668,7 @@
      ]
     ],
     "goalie": "Hofer",
-    "info_at": "2026-12-03T18:35:00+00:00",
-    "ref": "2128558635793940887",
+    "info_at": "2026-12-04T17:18:16+00:00",
     "via": "Lou Korac"
    }
   },
