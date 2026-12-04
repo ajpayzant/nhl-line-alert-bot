@@ -4670,6 +4670,50 @@
    }
   },
   "PHI": {
+   "dfo": {
+    "at": "2026-12-04T18:29:46+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Seeler",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Foerster",
+      "Dvorak",
+      "Martone"
+     ],
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Zegras",
+      "Barkey",
+      "Tippett"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-12-04T17:12:34+00:00",
+    "ref": "2128900278569046354",
+    "via": "Jordan Hall"
+   },
    "gameday": {
     "at": "2026-12-04T17:15:31+00:00",
     "defense": [
@@ -4976,6 +5020,52 @@
     ],
     "goalie": "Hofer",
     "info_at": "2026-12-04T17:34:33+00:00"
+   }
+  },
+  "TOR": {
+   "dfo": {
+    "at": "2026-12-04T18:29:46+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Ekman-Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Paul",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Joshua",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "Cowan",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "MacEwen"
+     ]
+    ],
+    "goalie": "Bobrovsky",
+    "info_at": "2026-12-04T17:16:00+00:00",
+    "ref": "2128901142998556706",
+    "via": "Andre Leal"
    }
   },
   "VAN": {
