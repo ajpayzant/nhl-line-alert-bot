@@ -4228,6 +4228,52 @@
   }
  },
  "2026-12-04": {
+  "ANA": {
+   "gameday": {
+    "at": "2026-12-04T18:19:29+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Gauthier",
+      "Carlsson",
+      "Terry"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Malott",
+      "Washe",
+      "Caulfield"
+     ],
+     [
+      "Vatrano",
+      "Poehling",
+      "Nesterenko"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-04T18:15:12+00:00",
+    "ref": "2128916041438994748",
+    "via": "@ZachCav"
+   }
+  },
   "BOS": {
    "gameday": {
     "at": "2026-12-04T15:32:37+00:00",
