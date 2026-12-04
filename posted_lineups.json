@@ -4274,6 +4274,50 @@
     "via": "Matthew Fairburn"
    }
   },
+  "NYI": {
+   "nhlcom": {
+    "at": "2026-12-04T14:09:37+00:00",
+    "defense": [
+     [
+      "Hutton",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "DeAngelo"
+     ],
+     [
+      "Stanley",
+      "Kessel"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Schenn",
+      "Horvat",
+      "Eklund"
+     ],
+     [
+      "Heineman",
+      "Barzal",
+      "Holmstrom"
+     ],
+     [
+      "Maccelli",
+      "Pageau",
+      "Ritchie"
+     ],
+     [
+      "Palat",
+      "Cizikas",
+      "Chaffee"
+     ]
+    ],
+    "goalie": "Varlamov",
+    "info_at": "2026-12-04T14:07:54+00:00"
+   }
+  },
   "SJS": {
    "dfo": {
     "at": "2026-12-04T12:44:45+00:00",
@@ -4318,6 +4362,48 @@
     "info_at": "2026-12-03T16:04:41+00:00",
     "ref": "2128520807433326860",
     "via": "Max Miller"
+   },
+   "nhlcom": {
+    "at": "2026-12-04T14:09:37+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Allan",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Graf"
+     ],
+     [
+      "Marchment",
+      "Misa",
+      "Dellandrea"
+     ],
+     [
+      "Goodrow",
+      "Ostapchuk",
+      "Gaudette"
+     ]
+    ],
+    "goalie": "Askarov",
+    "info_at": "2026-12-04T14:07:54+00:00"
    }
   },
   "VAN": {
