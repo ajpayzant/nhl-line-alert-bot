@@ -5249,11 +5249,11 @@
     "via": "Andrew Gross"
    },
    "gameday": {
-    "at": "2026-12-03T16:47:45+00:00",
+    "at": "2026-12-04T00:08:25+00:00",
     "defense": [
      [
-      "Schaefer",
-      "Hutton"
+      "Hutton",
+      "Schaefer"
      ],
      [
       "Pelech",
@@ -5287,10 +5287,10 @@
       "Chaffee"
      ]
     ],
-    "goalie": "Varlamov",
-    "info_at": "2026-12-03T16:41:32+00:00",
-    "ref": "2128530083648278678",
-    "via": "@AGrossNewsday"
+    "goalie": "Sorokin",
+    "info_at": "2026-12-04T00:07:51+00:00",
+    "ref": "2128642399794778528",
+    "via": "@stefen_rosner"
    },
    "nhlcom": {
     "at": "2026-12-03T18:06:27+00:00",
@@ -5556,6 +5556,50 @@
    }
   },
   "PHI": {
+   "gameday": {
+    "at": "2026-12-04T00:08:25+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Seeler",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Foerster",
+      "Dvorak",
+      "Martone"
+     ],
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Zegras",
+      "Barkey",
+      "Tippett"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-04T00:07:30+00:00",
+    "ref": "2128642313366970603",
+    "via": "@JHallNBCS"
+   },
    "nhlcom": {
     "at": "2026-12-03T18:06:27+00:00",
     "defense": [
