@@ -4320,6 +4320,43 @@
     "via": "Matthew Fairburn"
    }
   },
+  "DET": {
+   "gameday": {
+    "at": "2026-12-04T16:42:26+00:00",
+    "defense": [
+     [
+      "Chiarot",
+      "Seider"
+     ],
+     [
+      "Englund",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Finnie",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "DeBrincat",
+      "Kasper",
+      "Arvidsson"
+     ],
+     [
+      "Dach",
+      "Compher",
+      "Brandsegg-Nygård"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-04T16:41:55+00:00",
+    "ref": "2128892566255079895",
+    "via": "@AnsarKhanMLive"
+   }
+  },
   "NYI": {
    "nhlcom": {
     "at": "2026-12-04T14:09:37+00:00",
@@ -4362,6 +4399,52 @@
     ],
     "goalie": "Varlamov",
     "info_at": "2026-12-04T14:07:54+00:00"
+   }
+  },
+  "PIT": {
+   "gameday": {
+    "at": "2026-12-04T16:42:24+00:00",
+    "defense": [
+     [
+      "van Riemsdyk",
+      "Karlsson"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ],
+     [
+      "Stastney",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Dewar",
+      "Lizotte",
+      "Calvert"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-04T16:41:15+00:00",
+    "ref": "2128892397430178294",
+    "via": "@PensInsideScoop"
    }
   },
   "SJS": {
