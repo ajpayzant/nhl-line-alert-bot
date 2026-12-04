@@ -249,13 +249,13 @@
       "Kasper",
       "Kolesar",
       "Mazur",
-      "Rasmussen",
       "Raymond",
-      "Seider"
+      "Seider",
+      "Wallinder"
     ],
-    "signature": "[[[\"DeBrincat\", \"Copp\", \"Raymond\"], [\"Dach\", \"Finnie\", \"Arvidsson\"], [\"Kasper\", \"Compher\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Mazur\", \"Rasmussen\", \"Kolesar\"]], [[\"Chiarot\", \"Seider\"], [\"Faulk\", \"Englund\"], [\"Johansson\", \"Johansson\"]], [\"Gibson\"], [\"Arvidsson\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"]]",
+    "signature": "[[[\"DeBrincat\", \"Copp\", \"Raymond\"], [\"Dach\", \"Finnie\", \"Arvidsson\"], [\"Kasper\", \"Compher\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Mazur\", \"Kolesar\"]], [[\"Chiarot\", \"Seider\"], [\"Faulk\", \"Englund\"], [\"Johansson\", \"Johansson\"]], [\"Gibson\"], [\"Arvidsson\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"], [\"Wallinder\"]]",
     "source": "https://www.nhl.com/gamecenter/2026020450",
-    "updated_at": "2026-12-04T15:11:34.674Z"
+    "updated_at": "2026-12-04T17:23:45.284Z"
   },
   "EDM": {
     "goalie": "Levi",
@@ -467,7 +467,6 @@
       "Chmelar",
       "Cuylle",
       "Durzi",
-      "Fox",
       "Gavrikov",
       "Gawdin",
       "Kartye",
@@ -478,14 +477,15 @@
       "Pettersson",
       "Raddysh",
       "Rempe",
+      "Robertson",
       "Sasson",
       "Schneider",
       "Tolvanen",
       "Zibanejad"
     ],
-    "signature": "[[[\"Cuylle\", \"Zibanejad\", \"Tolvanen\"], [\"Kartye\", \"Miller\", \"Lafreni\\u00e8re\"], [\"Sasson\", \"Laba\", \"Chmelar\"], [\"Raddysh\", \"Gawdin\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Morrow\", \"Schneider\"]], [\"Garand\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Cuylle\", \"Zibanejad\", \"Fox\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020451",
-    "updated_at": "2026-12-04T17:05:38.494Z"
+    "signature": "[[[\"Tolvanen\", \"Zibanejad\", \"Chmelar\"], [\"Kartye\", \"Miller\", \"Lafreni\\u00e8re\"], [\"Cuylle\", \"Laba\", \"Sasson\"], [\"Raddysh\", \"Gawdin\", \"Rempe\"]], [[\"Gavrikov\", \"Durzi\"], [\"Pettersson\", \"Schneider\"], [\"Robertson\", \"Morrow\"]], [\"Garand\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Cuylle\", \"Zibanejad\", \"Morrow\"]]",
+    "source": "https://x.com/vzmercogliano/status/2128901663109095756?a=0HVvGhCUWzocn5sIRcs&s=20",
+    "updated_at": "2026-12-04T17:22:16.360Z"
   },
   "OTT": {
     "goalie": "Ullmark",
