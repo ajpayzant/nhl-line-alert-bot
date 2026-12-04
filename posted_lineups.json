@@ -4516,7 +4516,7 @@
     "via": "Robert Tiffin"
    },
    "gameday": {
-    "at": "2026-12-03T19:45:28+00:00",
+    "at": "2026-12-04T02:42:28+00:00",
     "defense": [
      [
       "Lindell",
@@ -4554,9 +4554,9 @@
       "Perron"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-03T19:44:48+00:00",
-    "ref": "2128576201170309550",
+    "goalie": "DeSmith",
+    "info_at": "2026-12-04T02:41:39+00:00",
+    "ref": "2128681108720218591",
     "via": "@RobertTiffin"
    },
    "nhlcom": {
@@ -5029,6 +5029,50 @@
     "info_at": "2026-12-03T20:14:50+00:00",
     "via": "Zach Dooley"
    },
+   "gameday": {
+    "at": "2026-12-04T02:42:29+00:00",
+    "defense": [
+     [
+      "Anderson",
+      "Doughty"
+     ],
+     [
+      "Dumoulin",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Ceci"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Perry"
+     ]
+    ],
+    "goalie": "Kuemper",
+    "info_at": "2026-12-04T02:42:10+00:00",
+    "ref": "2128681235061125435",
+    "via": "@DooleyLAK"
+   },
    "nhlcom": {
     "at": "2026-12-03T19:38:39+00:00",
     "defense": [
@@ -5382,26 +5426,34 @@
     "via": "Andrew Gross"
    },
    "gameday": {
-    "at": "2026-12-04T01:01:17+00:00",
-    "defense": [
+    "at": "2026-12-04T02:42:27+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
      [
-      "Pelech",
-      "Stanley"
+      "Maccelli",
+      "Horvat",
+      "Eklund"
      ],
      [
-      "Schaefer",
-      "Kessel"
+      "Heineman",
+      "Barzal",
+      "Holmstrom"
      ],
      [
-      "Hutton",
-      "DeAngelo"
+      "Schenn",
+      "Ritchie",
+      "Palat"
+     ],
+     [
+      "Cizikas",
+      "Pageau",
+      "Chaffee"
      ]
     ],
-    "extra": [],
-    "forwards": [],
     "goalie": "",
-    "info_at": "2026-12-04T00:58:52+00:00",
-    "ref": "2128655240576881083",
+    "info_at": "2026-12-04T02:41:18+00:00",
+    "ref": "2128681020564402344",
     "via": "@stefen_rosner"
    },
    "nhlcom": {
