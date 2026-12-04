@@ -4452,6 +4452,48 @@
     "info_at": "2026-12-04T00:37:19+00:00",
     "ref": "2128649816938778644",
     "via": "Matthew Fairburn"
+   },
+   "nhlcom": {
+    "at": "2026-12-04T19:02:23+00:00",
+    "defense": [
+     [
+      "Dahlin",
+      "Samuelsson"
+     ],
+     [
+      "Power",
+      "Timmins"
+     ],
+     [
+      "Zellweger",
+      "Crevier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Kulich",
+      "Thompson"
+     ],
+     [
+      "Zucker",
+      "Helenius",
+      "Doan"
+     ],
+     [
+      "Krebs",
+      "Norris",
+      "Quinn"
+     ],
+     [
+      "Malenstyn",
+      "McLeod",
+      "Carrick"
+     ]
+    ],
+    "goalie": "Ellis",
+    "info_at": "2026-12-04T19:00:52+00:00"
    }
   },
   "CHI": {
@@ -5156,6 +5198,48 @@
     "info_at": "2026-12-03T18:13:17+00:00",
     "ref": "2128553173623398906",
     "via": "Jeff Paterson"
+   },
+   "nhlcom": {
+    "at": "2026-12-04T19:02:23+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Hronek"
+     ],
+     [
+      "Pettersson",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "O'Connor",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "Ohgren",
+      "Mueller",
+      "Lekkerimäki"
+     ],
+     [
+      "DeBrusk",
+      "Quillan",
+      "Cotter"
+     ],
+     [
+      "Reinhardt",
+      "Wouters",
+      "Karlsson"
+     ]
+    ],
+    "goalie": "Meriläinen",
+    "info_at": "2026-12-04T19:00:52+00:00"
    }
   }
  }
