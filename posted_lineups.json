@@ -4673,6 +4673,50 @@
  },
  "2026-12-05": {
   "ANA": {
+   "dfo": {
+    "at": "2026-12-05T19:34:39+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Gauthier",
+      "Carlsson",
+      "Terry"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Malott",
+      "Washe",
+      "Caulfield"
+     ],
+     [
+      "Vatrano",
+      "Poehling",
+      "Nesterenko"
+     ]
+    ],
+    "goalie": "Dostal",
+    "info_at": "2026-12-05T19:27:32+00:00",
+    "ref": "2129296634622410981",
+    "via": "Derek Lee"
+   },
    "gameday": {
     "at": "2026-12-05T19:25:30+00:00",
     "defense": [
@@ -5991,6 +6035,50 @@
    }
   },
   "PIT": {
+   "dfo": {
+    "at": "2026-12-05T19:34:39+00:00",
+    "defense": [
+     [
+      "van Riemsdyk",
+      "Karlsson"
+     ],
+     [
+      "Stastney",
+      "Letang"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Dewar",
+      "Lizotte",
+      "Calvert"
+     ]
+    ],
+    "goalie": "Silovs",
+    "info_at": "2026-12-05T19:29:55+00:00",
+    "ref": "2129297233090924834",
+    "via": "Pittsburgh Penguins"
+   },
    "nhlcom": {
     "at": "2026-12-05T17:24:41+00:00",
     "defense": [
@@ -6249,6 +6337,39 @@
     ],
     "goalie": "Stolarz",
     "info_at": "2026-12-05T17:23:50+00:00"
+   }
+  },
+  "UTA": {
+   "gameday": {
+    "at": "2026-12-05T19:34:25+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Trocheck",
+      "Crouse"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Borikov",
+      "Hayton",
+      "But"
+     ],
+     [
+      "O'Brien",
+      "Stenlund",
+      "McBain"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-05T19:33:38+00:00",
+    "ref": "2129298170232664251",
+    "via": "@ChaseBeardsley_"
    }
   },
   "VGK": {
