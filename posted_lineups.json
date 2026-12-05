@@ -4893,6 +4893,50 @@
    }
   },
   "CBJ": {
+   "dfo": {
+    "at": "2026-12-05T18:54:34+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Fabbro"
+     ],
+     [
+      "Mateychuk",
+      "Gudbranson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Nichushkin",
+      "Fantilli",
+      "Voronkov"
+     ],
+     [
+      "Monahan",
+      "Coyle",
+      "Sillinger"
+     ],
+     [
+      "Pyyhtia",
+      "Lundeström",
+      "Williams"
+     ]
+    ],
+    "goalie": "Talbot",
+    "info_at": "2026-12-05T18:09:15+00:00",
+    "ref": "2129276934215622901",
+    "via": "Columbus Blue Jackets"
+   },
    "nhlcom": {
     "at": "2026-12-05T17:24:41+00:00",
     "defense": [

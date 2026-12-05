@@ -106,7 +106,6 @@
   "CBJ": {
     "goalie": "Talbot",
     "players": [
-      "Christiansen",
       "Coyle",
       "Del Bel Belluz",
       "Fabbro",
@@ -115,6 +114,7 @@
       "Johnson",
       "Knies",
       "Lundestrom",
+      "Mateychuk",
       "Monahan",
       "Nichushkin",
       "Provorov",
@@ -125,9 +125,9 @@
       "Werenski",
       "Williams"
     ],
-    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Nichushkin\", \"Fantilli\", \"Voronkov\"], [\"Monahan\", \"Coyle\", \"Sillinger\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Fabbro\"], [\"Christiansen\", \"Gudbranson\"]], [\"Talbot\"], [\"Knies\", \"Fantilli\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020453",
-    "updated_at": "2026-12-04T15:23:12.389Z"
+    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Nichushkin\", \"Fantilli\", \"Voronkov\"], [\"Monahan\", \"Coyle\", \"Sillinger\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Fabbro\"], [\"Mateychuk\", \"Gudbranson\"]], [\"Talbot\"], [\"Knies\", \"Fantilli\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
+    "source": "https://x.com/bluejacketsnhl/status/2129276934215622901?a=sFK5hzVUGgAUldSocG0&s=46",
+    "updated_at": "2026-12-05T18:53:42.800Z"
   },
   "CGY": {
     "goalie": "Wolf",
