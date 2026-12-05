@@ -4452,11 +4452,11 @@
   },
   "BUF": {
    "dfo": {
-    "at": "2026-12-04T12:44:45+00:00",
+    "at": "2026-12-05T01:49:30+00:00",
     "defense": [
      [
-      "Samuelsson",
-      "Dahlin"
+      "Dahlin",
+      "Metsa"
      ],
      [
       "Power",
@@ -4490,9 +4490,9 @@
       "Carrick"
      ]
     ],
-    "goalie": "Lyon",
-    "info_at": "2026-12-04T00:37:19+00:00",
-    "ref": "2128649816938778644",
+    "goalie": "Ellis",
+    "info_at": "2026-12-05T01:39:02+00:00",
+    "ref": "2129027736056307953",
     "via": "Matthew Fairburn"
    },
    "gameday": {
