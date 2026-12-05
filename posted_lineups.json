@@ -4672,6 +4672,52 @@
   }
  },
  "2026-12-05": {
+  "CAR": {
+   "gameday": {
+    "at": "2026-12-05T15:37:22+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Jarvis"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Martinook",
+      "Staal",
+      "Jankowski"
+     ],
+     [
+      "Robinson",
+      "Kotkaniemi",
+      "Deslauriers"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-05T15:36:34+00:00",
+    "ref": "2129238509969965434",
+    "via": "@OneTrueZach"
+   }
+  },
   "OTT": {
    "dfo": {
     "at": "2026-12-05T15:34:38+00:00",
@@ -4716,6 +4762,45 @@
     "info_at": "2026-12-05T15:30:28+00:00",
     "ref": "2129236972661342624",
     "via": "Andrew Wilimek"
+   },
+   "gameday": {
+    "at": "2026-12-05T15:37:21+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Spence"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zetterlund",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Foegele",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-05T15:36:27+00:00",
+    "ref": "2129238480324563263",
+    "via": "@AlexAdamsCIH"
    }
   },
   "PHI": {
