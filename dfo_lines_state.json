@@ -156,18 +156,18 @@
     "updated_at": "2026-12-04T15:45:47.433Z"
   },
   "CHI": {
-    "goalie": "Knight",
+    "goalie": "Commesso",
     "players": [
       "Bertuzzi",
+      "Boucher",
       "Cole",
-      "Del Mastro",
       "Donato",
       "Frondell",
       "Glendening",
-      "Greene",
       "Greenway",
       "Kaiser",
       "Kantserov",
+      "Korchinski",
       "Levshunov",
       "Mangiapane",
       "Moore",
@@ -177,9 +177,9 @@
       "Teravainen",
       "Vlasic"
     ],
-    "signature": "[[[\"Bertuzzi\", \"Kantserov\", \"Frondell\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Greene\", \"Teravainen\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Vlasic\", \"Kaiser\"], [\"Levshunov\", \"Cole\"], [\"Del Mastro\", \"Rinzel\"]], [\"Knight\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Rinzel\", \"Frondell\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020454",
-    "updated_at": "2026-12-04T15:25:07.001Z"
+    "signature": "[[[\"Mangiapane\", \"Kantserov\", \"Bertuzzi\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Frondell\", \"Teravainen\"], [\"Smith\", \"Glendening\", \"Boucher\"]], [[\"Vlasic\", \"Kaiser\"], [\"Cole\", \"Rinzel\"], [\"Korchinski\", \"Levshunov\"]], [\"Commesso\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Rinzel\", \"Frondell\"]]",
+    "source": "https://x.com/kalenalumpkins/status/2129012120968634851",
+    "updated_at": "2026-12-05T00:41:47.886Z"
   },
   "COL": {
     "goalie": "Wedgewood",

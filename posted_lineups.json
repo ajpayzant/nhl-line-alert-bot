@@ -4583,6 +4583,50 @@
    }
   },
   "CHI": {
+   "dfo": {
+    "at": "2026-12-05T00:44:35+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Kaiser"
+     ],
+     [
+      "Cole",
+      "Rinzel"
+     ],
+     [
+      "Korchinski",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mangiapane",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Frondell",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Boucher"
+     ]
+    ],
+    "goalie": "Commesso",
+    "info_at": "2026-12-05T00:36:59+00:00",
+    "ref": "2129012120968634851",
+    "via": "Kalen Lumpkins"
+   },
    "gameday": {
     "at": "2026-12-05T00:40:30+00:00",
     "defense": [
