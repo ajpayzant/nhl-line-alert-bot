@@ -514,7 +514,7 @@
     "updated_at": "2026-12-04T15:09:10.828Z"
   },
   "PHI": {
-    "goalie": "Woll",
+    "goalie": "Vladar",
     "players": [
       "Acciari",
       "Barkey",
@@ -535,7 +535,7 @@
       "York",
       "Zegras"
     ],
-    "signature": "[[[\"Foerster\", \"Dvorak\", \"Martone\"], [\"Konecny\", \"Cates\", \"Michkov\"], [\"Zegras\", \"Barkey\", \"Tippett\"], [\"Bunting\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Seeler\", \"Bonk\"]], [\"Woll\"], [\"Michkov\", \"Barkey\", \"Martone\", \"Zegras\", \"Drysdale\"]]",
+    "signature": "[[[\"Foerster\", \"Dvorak\", \"Martone\"], [\"Konecny\", \"Cates\", \"Michkov\"], [\"Zegras\", \"Barkey\", \"Tippett\"], [\"Bunting\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Seeler\", \"Bonk\"]], [\"Vladar\"], [\"Michkov\", \"Barkey\", \"Martone\", \"Zegras\", \"Drysdale\"]]",
     "source": "https://x.com/JHallNBCS/status/2128900278569046354?s=20",
     "updated_at": "2026-12-04T18:26:42.362Z"
   },
@@ -670,7 +670,7 @@
     "updated_at": "2026-12-03T14:50:36.537Z"
   },
   "TOR": {
-    "goalie": "Bobrovsky",
+    "goalie": "Stolarz",
     "players": [
       "Blueger",
       "Cowan",
@@ -691,7 +691,7 @@
       "Stecher",
       "Tavares"
     ],
-    "signature": "[[[\"Paul\", \"Matthews\", \"Roslovic\"], [\"McKenna\", \"Tavares\", \"Nylander\"], [\"Cowan\", \"Sissons\", \"Marchenko\"], [\"Duhaime\", \"Blueger\", \"MacEwen\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Mermis\", \"Ekman-Larsson\"]], [\"Bobrovsky\"], [\"Marchenko\", \"Tavares\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
+    "signature": "[[[\"Paul\", \"Matthews\", \"Roslovic\"], [\"McKenna\", \"Tavares\", \"Nylander\"], [\"Cowan\", \"Sissons\", \"Marchenko\"], [\"Duhaime\", \"Blueger\", \"MacEwen\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Mermis\", \"Ekman-Larsson\"]], [\"Stolarz\"], [\"Marchenko\", \"Tavares\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
     "source": "https://x.com/leal_andre19/status/2128901142998556706?s=20",
     "updated_at": "2026-12-05T03:52:41.323Z"
   },
@@ -722,7 +722,7 @@
     "updated_at": "2026-12-04T15:50:38.573Z"
   },
   "VAN": {
-    "goalie": "Merilainen",
+    "goalie": "Lankinen",
     "players": [
       "Boeser",
       "Cotter",
@@ -743,9 +743,9 @@
       "Willander",
       "Wouters"
     ],
-    "signature": "[[[\"O'Connor\", \"Rossi\", \"Boeser\"], [\"Ohgren\", \"Mueller\", \"Lekkerimaki\"], [\"DeBrusk\", \"Quillan\", \"Cotter\"], [\"Reinhardt\", \"Wouters\", \"Karlsson\"]], [[\"Oleksiak\", \"Hronek\"], [\"Nils Pettersson\", \"Willander\"], [\"Kudryavtsev\", \"Schenn\"]], [\"Merilainen\"], [\"DeBrusk\", \"Rossi\", \"Boeser\", \"Lekkerimaki\", \"Hronek\"]]",
+    "signature": "[[[\"O'Connor\", \"Rossi\", \"Boeser\"], [\"Ohgren\", \"Mueller\", \"Lekkerimaki\"], [\"DeBrusk\", \"Quillan\", \"Cotter\"], [\"Reinhardt\", \"Wouters\", \"Karlsson\"]], [[\"Oleksiak\", \"Hronek\"], [\"Nils Pettersson\", \"Willander\"], [\"Kudryavtsev\", \"Schenn\"]], [\"Lankinen\"], [\"DeBrusk\", \"Rossi\", \"Boeser\", \"Lekkerimaki\", \"Hronek\"]]",
     "source": "https://x.com/patersonjeff/status/2128553173623398906",
-    "updated_at": "2026-12-03T18:28:59.353Z"
+    "updated_at": "2026-12-05T13:50:36.507Z"
   },
   "VGK": {
     "goalie": "Hill",
