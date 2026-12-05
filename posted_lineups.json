@@ -5956,7 +5956,7 @@
     "via": "@brooksbratten"
    },
    "nhlcom": {
-    "at": "2026-12-05T17:24:41+00:00",
+    "at": "2026-12-05T21:47:21+00:00",
     "defense": [
      [
       "Josi",
@@ -5994,8 +5994,8 @@
       "Edstrom"
      ]
     ],
-    "goalie": "Saros",
-    "info_at": "2026-12-05T17:23:50+00:00"
+    "goalie": "Annunen",
+    "info_at": "2026-12-05T21:47:19+00:00"
    }
   },
   "NYR": {
@@ -6386,6 +6386,50 @@
     ],
     "goalie": "Silovs",
     "info_at": "2026-12-05T17:23:50+00:00"
+   }
+  },
+  "STL": {
+   "nhlcom": {
+    "at": "2026-12-05T21:47:21+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Mailloux"
+     ],
+     [
+      "Barron",
+      "Parayko"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "Holloway",
+      "McTavish",
+      "Stenberg"
+     ],
+     [
+      "Kaskimaki",
+      "McMichael",
+      "Berggren"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-05T21:47:19+00:00"
    }
   },
   "TBL": {
