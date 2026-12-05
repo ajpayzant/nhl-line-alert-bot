@@ -5247,6 +5247,50 @@
     "info_at": "2026-12-05T22:12:52+00:00",
     "via": "DFO Projections"
    },
+   "gameday": {
+    "at": "2026-12-05T23:38:25+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Juulsen",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Necas"
+     ],
+     [
+      "Schwartz",
+      "Roy",
+      "Beckman"
+     ],
+     [
+      "Makar",
+      "Kelly",
+      "O'Connor"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-12-05T23:37:37+00:00",
+    "ref": "2129359569474511196",
+    "via": "@cmasisak22"
+   },
    "nhlcom": {
     "at": "2026-12-05T17:42:23+00:00",
     "defense": [
