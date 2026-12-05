@@ -139,11 +139,11 @@
       "Frost",
       "Gridin",
       "Hanley",
+      "Kerins",
       "Klapka",
       "Kuznetsov",
       "Middleton",
       "Nemec",
-      "Pachal",
       "Parekh",
       "Pospisil",
       "Sharangovich",
@@ -151,9 +151,9 @@
       "Tsyplakov",
       "Whitecloud"
     ],
-    "signature": "[[[\"Farabee\", \"Backlund\", \"Coronato\"], [\"Sharangovich\", \"Frost\", \"Klapka\"], [\"Gridin\", \"Pospisil\", \"Strome\"], [\"Tsyplakov\", \"Castagna\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Wolf\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"], [\"Pachal\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020455",
-    "updated_at": "2026-12-04T15:45:47.433Z"
+    "signature": "[[[\"Farabee\", \"Backlund\", \"Coronato\"], [\"Sharangovich\", \"Frost\", \"Klapka\"], [\"Gridin\", \"Pospisil\", \"Strome\"], [\"Tsyplakov\", \"Castagna\", \"Kerins\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Wolf\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"]]",
+    "source": "",
+    "updated_at": "2026-12-05T17:22:15.065Z"
   },
   "CHI": {
     "goalie": "Commesso",
