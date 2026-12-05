@@ -6079,6 +6079,49 @@
     "ref": "2129297233090924834",
     "via": "Pittsburgh Penguins"
    },
+   "gameday": {
+    "at": "2026-12-05T19:36:25+00:00",
+    "defense": [
+     [
+      "van Riemsdyk",
+      "Karlsson"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ],
+     [
+      "Stastney",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Dewar",
+      "Lizotte",
+      "Calvert"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-05T19:35:20+00:00",
+    "ref": "2129298595128168722"
+   },
    "nhlcom": {
     "at": "2026-12-05T17:24:41+00:00",
     "defense": [
