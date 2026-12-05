@@ -4672,6 +4672,52 @@
   }
  },
  "2026-12-05": {
+  "OTT": {
+   "dfo": {
+    "at": "2026-12-05T15:34:38+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zetterlund",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Foegele",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Hodgson"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2026-12-05T15:30:28+00:00",
+    "ref": "2129236972661342624",
+    "via": "Andrew Wilimek"
+   }
+  },
   "PHI": {
    "dfo": {
     "at": "2026-12-05T13:54:44+00:00",
