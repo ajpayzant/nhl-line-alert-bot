@@ -6649,6 +6649,50 @@
     "info_at": "2026-12-05T17:12:45+00:00",
     "via": "DFO Projections"
    },
+   "gameday": {
+    "at": "2026-12-05T23:42:30+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Lilleberg"
+     ],
+     [
+      "Moser",
+      "Crozier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Guentzel",
+      "Point",
+      "Goncalves"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Gourde"
+     ],
+     [
+      "Viel",
+      "Mercuri",
+      "Sabourin"
+     ],
+     [
+      "?Duke",
+      "James",
+      "?Pelletier"
+     ]
+    ],
+    "goalie": "Hildeby",
+    "info_at": "2026-12-05T23:42:10+00:00",
+    "ref": "2129360715903578327",
+    "via": "@Gabby_Shirley_"
+   },
    "nhlcom": {
     "at": "2026-12-05T17:59:39+00:00",
     "defense": [
