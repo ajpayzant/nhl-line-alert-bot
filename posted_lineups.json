@@ -4897,7 +4897,7 @@
   },
   "CAR": {
    "gameday": {
-    "at": "2026-12-05T15:37:22+00:00",
+    "at": "2026-12-05T23:46:30+00:00",
     "defense": [
      [
       "Slavin",
@@ -4925,9 +4925,9 @@
       "Blake"
      ],
      [
-      "Martinook",
+      "Jankowski",
       "Staal",
-      "Jankowski"
+      "Martinook"
      ],
      [
       "Robinson",
@@ -4935,10 +4935,10 @@
       "Deslauriers"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-05T15:36:34+00:00",
-    "ref": "2129238509969965434",
-    "via": "@OneTrueZach"
+    "goalie": "Bussi",
+    "info_at": "2026-12-05T23:45:39+00:00",
+    "ref": "2129361590189473965",
+    "via": "@RyanHenkel_"
    },
    "nhlcom": {
     "at": "2026-12-05T17:24:41+00:00",
@@ -7032,6 +7032,50 @@
     "ref": "2129360768177258606",
     "via": "Sin Bin Vegas"
    },
+   "gameday": {
+    "at": "2026-12-05T23:46:29+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Coghlan"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Bowman"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Olofsson",
+      "Hertl",
+      "Holtz"
+     ],
+     [
+      "Lavoie",
+      "Howden",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hart",
+    "info_at": "2026-12-05T23:45:30+00:00",
+    "ref": "2129361553074114701",
+    "via": "@SinBinVegas"
+   },
    "nhlcom": {
     "at": "2026-12-05T17:49:34+00:00",
     "defense": [
@@ -7076,6 +7120,50 @@
    }
   },
   "WPG": {
+   "gameday": {
+    "at": "2026-12-05T23:46:28+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Vilardi"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Björck"
+     ],
+     [
+      "Koepke",
+      "Yager",
+      "Rosen"
+     ]
+    ],
+    "goalie": "Daws",
+    "info_at": "2026-12-05T23:45:23+00:00",
+    "ref": "2129361523533631969",
+    "via": "@MitchellClinton"
+   },
    "nhlcom": {
     "at": "2026-12-05T17:49:34+00:00",
     "defense": [
