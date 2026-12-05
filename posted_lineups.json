@@ -5643,6 +5643,51 @@
     "ref": "2128530033035624747",
     "via": "Amanda Stein"
    },
+   "gameday": {
+    "at": "2026-12-05T19:47:21+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Pesce"
+     ],
+     [
+      "Siegenthaler",
+      "Hamilton"
+     ],
+     [
+      "Silaev",
+      "Chisholm"
+     ]
+    ],
+    "extra": [
+     "Dillon"
+    ],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Boqvist",
+      "Glass",
+      "Rodrigues"
+     ],
+     [
+      "Noesen",
+      "Hameenaho"
+     ]
+    ],
+    "goalie": "Allen",
+    "info_at": "2026-12-05T19:46:22+00:00",
+    "ref": "2129301374815134137",
+    "via": "@InStilettos_NHL"
+   },
    "nhlcom": {
     "at": "2026-12-05T18:28:29+00:00",
     "defense": [
