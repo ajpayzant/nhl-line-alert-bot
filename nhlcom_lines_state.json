@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-05T17:59:09.984Z",
+ "article_updated": "2026-12-05T18:18:04.425Z",
  "lineups": {
   "2026-12-02:MTL": {
    "article_updated": "2026-12-02T18:03:02.096Z",
@@ -2361,6 +2361,54 @@
     "Uvis Balinskis"
    ]
   },
+  "2026-12-05:MIN": {
+   "article_updated": "2026-12-05T18:18:04.425Z",
+   "defense": [
+    [
+     "Quinn Hughes",
+     "Brock Faber"
+    ],
+    [
+     "Jonas Brodin",
+     "Jared Spurgeon"
+    ],
+    [
+     "Matt Kiersted",
+     "Zach Bogosian"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Kirill Kaprizov",
+     "Joel Eriksson Ek",
+     "Matt Boldy"
+    ],
+    [
+     "Blake Coleman",
+     "Ryan Hartman",
+     "Maxim Shabanov"
+    ],
+    [
+     "Yakov Trenin",
+     "Michael McCarron",
+     "Bobby Brink"
+    ],
+    [
+     "Marcus Foligno",
+     "Nico Sturm",
+     "Nick Foligno"
+    ]
+   ],
+   "goalies": [
+    "Filip Gustavsson",
+    "Jesper Wallstedt"
+   ],
+   "scratched": [
+    "Tyler Pitlick",
+    "David Spacek"
+   ]
+  },
   "2026-12-05:MTL": {
    "article_updated": "2026-12-05T17:23:50.263Z",
    "defense": [
@@ -2599,6 +2647,54 @@
    "scratched": [
     "Philip Tomasino",
     "Andre Burakovsky"
+   ]
+  },
+  "2026-12-05:PHI": {
+   "article_updated": "2026-12-05T18:18:04.425Z",
+   "defense": [
+    [
+     "Travis Sanheim",
+     "Rasmus Ristolainen"
+    ],
+    [
+     "Cam York",
+     "Jamie Drysdale"
+    ],
+    [
+     "Nick Seeler",
+     "Oliver Bonk"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Tyson Foerster",
+     "Christian Dvorak",
+     "Porter Martone"
+    ],
+    [
+     "Travis Konecny",
+     "Noah Cates",
+     "Matvei Michkov"
+    ],
+    [
+     "Trevor Zegras",
+     "Denver Barkey",
+     "Owen Tippett"
+    ],
+    [
+     "Michael Bunting",
+     "Sean Couturier",
+     "Cole Knuble"
+    ]
+   ],
+   "goalies": [
+    "Joseph Woll",
+    "Dan Vladar"
+   ],
+   "scratched": [
+    "Simon Benoit",
+    "David Jiricek"
    ]
   },
   "2026-12-05:PIT": {
@@ -3584,6 +3680,104 @@
      "G"
     ]
    ],
+   "MIN": [
+    [
+     "Matt Boldy",
+     "L"
+    ],
+    [
+     "Bobby Brink",
+     "R"
+    ],
+    [
+     "Blake Coleman",
+     "L"
+    ],
+    [
+     "Joel Eriksson Ek",
+     "C"
+    ],
+    [
+     "Marcus Foligno",
+     "L"
+    ],
+    [
+     "Nick Foligno",
+     "L"
+    ],
+    [
+     "Ryan Hartman",
+     "R"
+    ],
+    [
+     "Kirill Kaprizov",
+     "L"
+    ],
+    [
+     "Michael McCarron",
+     "C"
+    ],
+    [
+     "Tyler Pitlick",
+     "C"
+    ],
+    [
+     "Maxim Shabanov",
+     "R"
+    ],
+    [
+     "Nico Sturm",
+     "C"
+    ],
+    [
+     "Yakov Trenin",
+     "C"
+    ],
+    [
+     "Danila Yurov",
+     "R"
+    ],
+    [
+     "Zach Bogosian",
+     "D"
+    ],
+    [
+     "Jonas Brodin",
+     "D"
+    ],
+    [
+     "Brock Faber",
+     "D"
+    ],
+    [
+     "Quinn Hughes",
+     "D"
+    ],
+    [
+     "Matt Kiersted",
+     "D"
+    ],
+    [
+     "Olli Maatta",
+     "D"
+    ],
+    [
+     "David Spacek",
+     "D"
+    ],
+    [
+     "Jared Spurgeon",
+     "D"
+    ],
+    [
+     "Filip Gustavsson",
+     "G"
+    ],
+    [
+     "Jesper Wallstedt",
+     "G"
+    ]
+   ],
    "MTL": [
     [
      "Josh Anderson",
@@ -4087,6 +4281,104 @@
     ],
     [
      "Linus Ullmark",
+     "G"
+    ]
+   ],
+   "PHI": [
+    [
+     "Noel Acciari",
+     "C"
+    ],
+    [
+     "Denver Barkey",
+     "C"
+    ],
+    [
+     "Michael Bunting",
+     "L"
+    ],
+    [
+     "Noah Cates",
+     "L"
+    ],
+    [
+     "Sean Couturier",
+     "C"
+    ],
+    [
+     "Christian Dvorak",
+     "C"
+    ],
+    [
+     "Tyson Foerster",
+     "R"
+    ],
+    [
+     "Nikita Grebenkin",
+     "R"
+    ],
+    [
+     "Cole Knuble",
+     "R"
+    ],
+    [
+     "Travis Konecny",
+     "R"
+    ],
+    [
+     "Porter Martone",
+     "R"
+    ],
+    [
+     "Matvei Michkov",
+     "R"
+    ],
+    [
+     "Owen Tippett",
+     "R"
+    ],
+    [
+     "Trevor Zegras",
+     "C"
+    ],
+    [
+     "Simon Benoit",
+     "D"
+    ],
+    [
+     "Oliver Bonk",
+     "D"
+    ],
+    [
+     "Jamie Drysdale",
+     "D"
+    ],
+    [
+     "David Jiricek",
+     "D"
+    ],
+    [
+     "Rasmus Ristolainen",
+     "D"
+    ],
+    [
+     "Travis Sanheim",
+     "D"
+    ],
+    [
+     "Nick Seeler",
+     "D"
+    ],
+    [
+     "Cam York",
+     "D"
+    ],
+    [
+     "Dan Vladar",
+     "G"
+    ],
+    [
+     "Joseph Woll",
      "G"
     ]
    ],

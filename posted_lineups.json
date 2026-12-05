@@ -5244,6 +5244,50 @@
     "info_at": "2026-12-05T17:23:50+00:00"
    }
   },
+  "MIN": {
+   "nhlcom": {
+    "at": "2026-12-05T18:18:20+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Faber"
+     ],
+     [
+      "Brodin",
+      "Spurgeon"
+     ],
+     [
+      "Kiersted",
+      "Bogosian"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Hartman",
+      "Shabanov"
+     ],
+     [
+      "Trenin",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Foligno",
+      "Sturm",
+      "Foligno"
+     ]
+    ],
+    "goalie": "Gustavsson",
+    "info_at": "2026-12-05T18:18:04+00:00"
+   }
+  },
   "MTL": {
    "dfo": {
     "at": "2026-12-05T17:39:41+00:00",
@@ -5722,6 +5766,48 @@
     "info_at": "2026-12-04T17:12:34+00:00",
     "ref": "2128900278569046354",
     "via": "Jordan Hall"
+   },
+   "nhlcom": {
+    "at": "2026-12-05T18:18:20+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Seeler",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Foerster",
+      "Dvorak",
+      "Martone"
+     ],
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Zegras",
+      "Barkey",
+      "Tippett"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Knuble"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-12-05T18:18:04+00:00"
    }
   },
   "PIT": {
