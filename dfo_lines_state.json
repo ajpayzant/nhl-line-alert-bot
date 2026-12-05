@@ -195,16 +195,16 @@
       "Lehkonen",
       "Makar",
       "Malinski",
+      "Necas",
       "Nelson",
       "O'Connor",
-      "Reilly",
       "Roy",
       "Schwartz",
       "Toews"
     ],
-    "signature": "[[[\"Lehkonen\", \"Nelson\", \"Hughes\"], [\"Landeskog\", \"Kadri\", \"Roy\"], [\"Schwartz\", \"Kelly\", \"O'Connor\"], [\"Makar\", \"Beckman\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Juulsen\", \"Burns\"]], [\"Wedgewood\"], [\"Landeskog\", \"Kadri\", \"Roy\", \"Makar\", \"Beckman\"], [\"Reilly\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020450",
-    "updated_at": "2026-12-04T15:10:22.678Z"
+    "signature": "[[[\"Lehkonen\", \"Nelson\", \"Necas\"], [\"Landeskog\", \"Kadri\", \"Hughes\"], [\"Schwartz\", \"Kelly\", \"O'Connor\"], [\"Makar\", \"Roy\", \"Beckman\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Juulsen\", \"Burns\"]], [\"Wedgewood\"], [\"Landeskog\", \"Kadri\", \"Roy\", \"Makar\", \"Beckman\"]]",
+    "source": "DFO Projection",
+    "updated_at": "2026-12-05T22:12:52.928Z"
   },
   "DAL": {
     "goalie": "Oettinger",
