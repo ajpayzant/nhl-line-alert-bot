@@ -6263,7 +6263,7 @@
     "via": "Andrew Wilimek"
    },
    "gameday": {
-    "at": "2026-12-05T15:37:21+00:00",
+    "at": "2026-12-05T23:47:20+00:00",
     "defense": [
      [
       "Sanderson",
@@ -6275,7 +6275,7 @@
      ],
      [
       "Kleven",
-      "Spence"
+      "Matinpalo"
      ]
     ],
     "extra": [],
@@ -6294,12 +6294,17 @@
       "Amadio",
       "Greig",
       "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Hodgson"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-05T15:36:27+00:00",
-    "ref": "2129238480324563263",
-    "via": "@AlexAdamsCIH"
+    "goalie": "Ullmark",
+    "info_at": "2026-12-05T23:47:01+00:00",
+    "ref": "2129361935041016242",
+    "via": "@SunGarrioch"
    },
    "nhlcom": {
     "at": "2026-12-05T17:59:39+00:00",
