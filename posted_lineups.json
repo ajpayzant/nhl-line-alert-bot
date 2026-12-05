@@ -6042,6 +6042,50 @@
    }
   },
   "NYR": {
+   "gameday": {
+    "at": "2026-12-05T23:37:32+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Durzi"
+     ],
+     [
+      "Pettersson",
+      "Schneider"
+     ],
+     [
+      "Robertson",
+      "Morrow"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tolvanen",
+      "Zibanejad",
+      "Chmelar"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Lafrenière"
+     ],
+     [
+      "Cuylle",
+      "Laba",
+      "Sasson"
+     ],
+     [
+      "Raddysh",
+      "Gawdin",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2026-12-05T23:36:35+00:00",
+    "ref": "2129359308731388216",
+    "via": "@MollieeWalkerr"
+   },
    "nhlcom": {
     "at": "2026-12-05T17:42:23+00:00",
     "defense": [
