@@ -4980,6 +4980,51 @@
     "info_at": "2026-12-05T17:23:50+00:00"
    }
   },
+  "COL": {
+   "nhlcom": {
+    "at": "2026-12-05T17:42:23+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Reilly",
+      "Burns"
+     ]
+    ],
+    "extra": [
+     "Juulsen"
+    ],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Roy"
+     ],
+     [
+      "Schwartz",
+      "Kelly",
+      "O'Connor"
+     ],
+     [
+      "Makar",
+      "Beckman"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-12-05T17:42:18+00:00"
+   }
+  },
   "DET": {
    "dfo": {
     "at": "2026-12-05T17:34:32+00:00",
@@ -5373,6 +5418,50 @@
     ],
     "goalie": "Saros",
     "info_at": "2026-12-05T17:23:50+00:00"
+   }
+  },
+  "NYR": {
+   "nhlcom": {
+    "at": "2026-12-05T17:42:23+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Durzi"
+     ],
+     [
+      "Pettersson",
+      "Schneider"
+     ],
+     [
+      "Robertson",
+      "Morrow"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kartye",
+      "Miller",
+      "Lafrenière"
+     ],
+     [
+      "Tolvanen",
+      "Zibanejad",
+      "Chmelar"
+     ],
+     [
+      "Cuylle",
+      "Laba",
+      "Sasson"
+     ],
+     [
+      "Raddysh",
+      "Gawdin",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2026-12-05T17:42:18+00:00"
    }
   },
   "OTT": {

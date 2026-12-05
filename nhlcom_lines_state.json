@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-05T17:23:50.263Z",
+ "article_updated": "2026-12-05T17:42:18.545Z",
  "lineups": {
   "2026-12-02:MTL": {
    "article_updated": "2026-12-02T18:03:02.096Z",
@@ -2221,6 +2221,52 @@
     "Alex Nylander"
    ]
   },
+  "2026-12-05:COL": {
+   "article_updated": "2026-12-05T17:42:18.545Z",
+   "defense": [
+    [
+     "Brett Kulak",
+     "Cale Makar"
+    ],
+    [
+     "Devon Toews",
+     "Sam Malinski"
+    ],
+    [
+     "Mike Reilly",
+     "Brent Burns"
+    ]
+   ],
+   "extra": [
+    "Noah Juulsen"
+   ],
+   "forwards": [
+    [
+     "Artturi Lehkonen",
+     "Brock Nelson",
+     "T.J. Hughes"
+    ],
+    [
+     "Gabriel Landeskog",
+     "Nazem Kadri",
+     "Nicolas Roy"
+    ],
+    [
+     "Jaden Schwartz",
+     "Parker Kelly",
+     "Logan O'Connor"
+    ],
+    [
+     "Taylor Makar",
+     "Adam Beckman"
+    ]
+   ],
+   "goalies": [
+    "Scott Wedgewood",
+    "Ilya Nabokov"
+   ],
+   "scratched": []
+  },
   "2026-12-05:DET": {
    "article_updated": "2026-12-05T17:23:50.263Z",
    "defense": [
@@ -2457,6 +2503,54 @@
     "Daemon Hunt",
     "Ilya Lyubushkin",
     "Vitali Pinchuk"
+   ]
+  },
+  "2026-12-05:NYR": {
+   "article_updated": "2026-12-05T17:42:18.545Z",
+   "defense": [
+    [
+     "Vladislav Gavrikov",
+     "Sean Durzi"
+    ],
+    [
+     "Marcus Pettersson",
+     "Braden Schneider"
+    ],
+    [
+     "Matthew Robertson",
+     "Scott Morrow"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Tye Kartye",
+     "J.T. Miller",
+     "Alexis Lafrenière"
+    ],
+    [
+     "Eeli Tolvanen",
+     "Mika Zibanejad",
+     "Jaroslav Chmelar"
+    ],
+    [
+     "Will Cuylle",
+     "Noah Laba",
+     "Max Sasson"
+    ],
+    [
+     "Taylor Raddysh",
+     "Glenn Gawdin",
+     "Matt Rempe"
+    ]
+   ],
+   "goalies": [
+    "Joonas Korpisalo",
+    "Dylan Garand"
+   ],
+   "scratched": [
+    "Anton Blidh",
+    "Vladimir Tarasenko"
    ]
   },
   "2026-12-05:PIT": {
@@ -3002,6 +3096,112 @@
      "G"
     ]
    ],
+   "COL": [
+    [
+     "Adam Beckman",
+     "L"
+    ],
+    [
+     "T.J. Hughes",
+     "R"
+    ],
+    [
+     "Nazem Kadri",
+     "C"
+    ],
+    [
+     "Parker Kelly",
+     "C"
+    ],
+    [
+     "Zachary L'Heureux",
+     "L"
+    ],
+    [
+     "Gabriel Landeskog",
+     "L"
+    ],
+    [
+     "Artturi Lehkonen",
+     "L"
+    ],
+    [
+     "Nathan MacKinnon",
+     "C"
+    ],
+    [
+     "Taylor Makar",
+     "L"
+    ],
+    [
+     "Martin Necas",
+     "C"
+    ],
+    [
+     "Brock Nelson",
+     "C"
+    ],
+    [
+     "Logan O'Connor",
+     "R"
+    ],
+    [
+     "Nicolas Roy",
+     "C"
+    ],
+    [
+     "Jaden Schwartz",
+     "L"
+    ],
+    [
+     "Fedor Svechkov",
+     "C"
+    ],
+    [
+     "Brent Burns",
+     "D"
+    ],
+    [
+     "Noah Juulsen",
+     "D"
+    ],
+    [
+     "Brett Kulak",
+     "D"
+    ],
+    [
+     "Cale Makar",
+     "D"
+    ],
+    [
+     "Sam Malinski",
+     "D"
+    ],
+    [
+     "Josh Manson",
+     "D"
+    ],
+    [
+     "Mike Reilly",
+     "D"
+    ],
+    [
+     "Devon Toews",
+     "D"
+    ],
+    [
+     "Mackenzie Blackwood",
+     "G"
+    ],
+    [
+     "Ilya Nabokov",
+     "G"
+    ],
+    [
+     "Scott Wedgewood",
+     "G"
+    ]
+   ],
    "DET": [
     [
      "Mason Appleton",
@@ -3485,6 +3685,124 @@
     ],
     [
      "Juuse Saros",
+     "G"
+    ]
+   ],
+   "NYR": [
+    [
+     "Oliver Bjorkstrand",
+     "R"
+    ],
+    [
+     "Anton Blidh",
+     "L"
+    ],
+    [
+     "Jaroslav Chmelar",
+     "R"
+    ],
+    [
+     "Will Cuylle",
+     "L"
+    ],
+    [
+     "Pavel Dorofeyev",
+     "R"
+    ],
+    [
+     "Glenn Gawdin",
+     "C"
+    ],
+    [
+     "Tye Kartye",
+     "L"
+    ],
+    [
+     "Noah Laba",
+     "C"
+    ],
+    [
+     "Alexis Lafrenière",
+     "L"
+    ],
+    [
+     "J.T. Miller",
+     "C"
+    ],
+    [
+     "Gabe Perreault",
+     "R"
+    ],
+    [
+     "Taylor Raddysh",
+     "R"
+    ],
+    [
+     "Matt Rempe",
+     "C"
+    ],
+    [
+     "Max Sasson",
+     "C"
+    ],
+    [
+     "Adam Sykora",
+     "L"
+    ],
+    [
+     "Eeli Tolvanen",
+     "R"
+    ],
+    [
+     "Joseph Veleno",
+     "C"
+    ],
+    [
+     "Mika Zibanejad",
+     "C"
+    ],
+    [
+     "Sean Durzi",
+     "D"
+    ],
+    [
+     "Adam Fox",
+     "D"
+    ],
+    [
+     "Vladislav Gavrikov",
+     "D"
+    ],
+    [
+     "Scott Morrow",
+     "D"
+    ],
+    [
+     "Marcus Pettersson",
+     "D"
+    ],
+    [
+     "Matthew Robertson",
+     "D"
+    ],
+    [
+     "Braden Schneider",
+     "D"
+    ],
+    [
+     "Alberts Smits",
+     "D"
+    ],
+    [
+     "Dylan Garand",
+     "G"
+    ],
+    [
+     "Joonas Korpisalo",
+     "G"
+    ],
+    [
+     "Igor Shesterkin",
      "G"
     ]
    ],
