@@ -4495,6 +4495,50 @@
     "ref": "2128649816938778644",
     "via": "Matthew Fairburn"
    },
+   "gameday": {
+    "at": "2026-12-05T01:42:20+00:00",
+    "defense": [
+     [
+      "Dahlin",
+      "Metsa"
+     ],
+     [
+      "Power",
+      "Timmins"
+     ],
+     [
+      "Zellweger",
+      "Crevier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Kulich",
+      "Thompson"
+     ],
+     [
+      "Krebs",
+      "Norris",
+      "Quinn"
+     ],
+     [
+      "Zucker",
+      "Helenius",
+      "Doan"
+     ],
+     [
+      "Malenstyn",
+      "McLeod",
+      "Carrick"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-05T01:39:22+00:00",
+    "ref": "2129027821146341539",
+    "via": "@ByMHarrington"
+   },
    "nhlcom": {
     "at": "2026-12-04T19:02:23+00:00",
     "defense": [
@@ -5592,6 +5636,41 @@
     "info_at": "2026-12-03T18:13:17+00:00",
     "ref": "2128553173623398906",
     "via": "Jeff Paterson"
+   },
+   "gameday": {
+    "at": "2026-12-05T01:42:21+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Hronek"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "O'Connor",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "DeBrusk",
+      "Quillan",
+      "Cotter"
+     ],
+     [
+      "Reinhardt",
+      "Wouters",
+      "Karlsson"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-05T01:39:46+00:00",
+    "ref": "2129027920010281015",
+    "via": "@BatchHockey"
    },
    "nhlcom": {
     "at": "2026-12-04T19:02:23+00:00",
