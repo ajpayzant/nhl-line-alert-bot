@@ -4673,6 +4673,50 @@
  },
  "2026-12-05": {
   "BOS": {
+   "dfo": {
+    "at": "2026-12-05T17:39:40+00:00",
+    "defense": [
+     [
+      "Lindholm",
+      "McAvoy"
+     ],
+     [
+      "Zadorov",
+      "Clifton"
+     ],
+     [
+      "Lohrei",
+      "Borgen"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Peterka",
+      "Minten",
+      "Geekie"
+     ],
+     [
+      "Khusnutdinov",
+      "Poitras",
+      "Hagens"
+     ],
+     [
+      "Jeannot",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "Swayman",
+    "info_at": "2026-12-05T17:35:37+00:00",
+    "ref": "2129268470474752106",
+    "via": "Jack Studley"
+   },
    "gameday": {
     "at": "2026-12-05T17:37:33+00:00",
     "defense": [
@@ -5112,6 +5156,94 @@
    }
   },
   "MTL": {
+   "dfo": {
+    "at": "2026-12-05T17:39:41+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Reinbacher"
+     ],
+     [
+      "Engstrom",
+      "Dobson"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Demidov"
+     ],
+     [
+      "Evans",
+      "Danault",
+      "Anderson"
+     ],
+     [
+      "Beck",
+      "Kapanen",
+      "Texier"
+     ]
+    ],
+    "goalie": "Fowler",
+    "info_at": "2026-12-05T17:36:28+00:00",
+    "ref": "2129268682115432660",
+    "via": "J-F Chaumont"
+   },
+   "gameday": {
+    "at": "2026-12-05T17:39:27+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Reinbacher"
+     ],
+     [
+      "Engstrom",
+      "Dobson"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Demidov"
+     ],
+     [
+      "Evans",
+      "Danault",
+      "Anderson"
+     ],
+     [
+      "Texier",
+      "Kapanen",
+      "Beck"
+     ]
+    ],
+    "goalie": "Fowler",
+    "info_at": "2026-12-05T17:38:18+00:00",
+    "ref": "2129269143463678313",
+    "via": "@JFChaumontLNH"
+   },
    "nhlcom": {
     "at": "2026-12-05T17:24:41+00:00",
     "defense": [
