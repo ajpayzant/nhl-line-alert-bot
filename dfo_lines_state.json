@@ -468,7 +468,6 @@
       "Chmelar",
       "Cuylle",
       "Durzi",
-      "Fox",
       "Gavrikov",
       "Gawdin",
       "Kartye",
@@ -479,14 +478,15 @@
       "Pettersson",
       "Raddysh",
       "Rempe",
+      "Robertson",
       "Sasson",
       "Schneider",
       "Tolvanen",
       "Zibanejad"
     ],
-    "signature": "[[[\"Kartye\", \"Miller\", \"Lafreni\\u00e8re\"], [\"Tolvanen\", \"Zibanejad\", \"Chmelar\"], [\"Cuylle\", \"Laba\", \"Sasson\"], [\"Raddysh\", \"Gawdin\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Morrow\", \"Schneider\"]], [\"Garand\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Cuylle\", \"Zibanejad\", \"Fox\"]]",
-    "source": "https://x.com/vzmercogliano/status/2128901663109095756?s=20",
-    "updated_at": "2026-12-05T03:21:17.450Z"
+    "signature": "[[[\"Kartye\", \"Miller\", \"Lafreni\\u00e8re\"], [\"Tolvanen\", \"Zibanejad\", \"Chmelar\"], [\"Cuylle\", \"Laba\", \"Sasson\"], [\"Raddysh\", \"Gawdin\", \"Rempe\"]], [[\"Gavrikov\", \"Durzi\"], [\"Pettersson\", \"Schneider\"], [\"Robertson\", \"Morrow\"]], [\"Garand\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Cuylle\", \"Zibanejad\", \"Morrow\"]]",
+    "source": "https://x.com/vzmercogliano/status/2129358986034262286?a=Yx1eGJ8gpd1_E0rtaoQ&s=20",
+    "updated_at": "2026-12-05T23:37:04.050Z"
   },
   "OTT": {
     "goalie": "Ullmark",
