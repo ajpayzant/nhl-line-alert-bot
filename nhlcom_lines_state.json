@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-05T18:24:26.29Z",
+ "article_updated": "2026-12-05T18:27:26.144Z",
  "lineups": {
   "2026-12-02:MTL": {
    "article_updated": "2026-12-02T18:03:02.096Z",
@@ -2457,7 +2457,7 @@
    ]
   },
   "2026-12-05:NJD": {
-   "article_updated": "2026-12-05T18:24:26.29Z",
+   "article_updated": "2026-12-05T18:27:26.144Z",
    "defense": [
     [
      "Luke Hughes",
@@ -2497,8 +2497,8 @@
     ]
    ],
    "goalies": [
-    "Connor Hellebuyck",
-    "Jake Allen"
+    "Jake Allen",
+    "Connor Hellebuyck"
    ],
    "scratched": [
     "Vladislav Kolyachonok",
