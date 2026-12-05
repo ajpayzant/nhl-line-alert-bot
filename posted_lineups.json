@@ -5285,6 +5285,51 @@
    }
   },
   "SEA": {
+   "dfo": {
+    "at": "2026-12-05T02:59:37+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Larsson"
+     ],
+     [
+      "Evans",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Mahura"
+     ]
+    ],
+    "extra": [
+     "Ottavainen"
+    ],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Samoskevich"
+     ],
+     [
+      "Stephenson",
+      "Gaudreau",
+      "Eberle"
+     ],
+     [
+      "Winterton",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "Meyers",
+      "Melanson"
+     ]
+    ],
+    "goalie": "Daccord",
+    "info_at": "2026-12-05T02:54:05+00:00",
+    "ref": "2129046622520889819",
+    "via": "Seattle Kraken"
+   },
    "nhlcom": {
     "at": "2026-12-04T19:12:20+00:00",
     "defense": [
