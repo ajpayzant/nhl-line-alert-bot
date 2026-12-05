@@ -4893,6 +4893,50 @@
    }
   },
   "DET": {
+   "dfo": {
+    "at": "2026-12-05T17:34:32+00:00",
+    "defense": [
+     [
+      "Chiarot",
+      "Seider"
+     ],
+     [
+      "Johansson",
+      "Faulk"
+     ],
+     [
+      "Englund",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Finnie",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "DeBrincat",
+      "Kasper",
+      "Arvidsson"
+     ],
+     [
+      "Dach",
+      "Compher",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Mazur",
+      "?Danielson",
+      "Kolesar"
+     ]
+    ],
+    "goalie": "Gibson",
+    "info_at": "2026-12-04T16:36:25+00:00",
+    "ref": "2128891182294114787",
+    "via": "Ansar Khan"
+   },
    "nhlcom": {
     "at": "2026-12-05T17:24:41+00:00",
     "defense": [
