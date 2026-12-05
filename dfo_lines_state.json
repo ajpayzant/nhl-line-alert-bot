@@ -659,14 +659,13 @@
       "Mercuri",
       "Mikheyev",
       "Moser",
-      "O'Reilly",
       "Point",
       "Sabourin",
       "Viel"
     ],
-    "signature": "[[[\"Guentzel\", \"O'Reilly\", \"Point\"], [\"Mikheyev\", \"Girgensons\", \"Gourde\"], [\"James\", \"Goncalves\"], [\"Viel\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Lilleberg\"], [\"Moser\", \"Crozier\"]], [\"Vasilevskiy\"], [\"Guentzel\", \"Point\", \"Goncalves\", \"Carlson\", \"D'Astous\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020445",
-    "updated_at": "2026-12-05T16:53:57.569Z"
+    "signature": "[[[\"Guentzel\", \"James\", \"Point\"], [\"Mikheyev\", \"Girgensons\", \"Gourde\"], [\"Viel\", \"Mercuri\", \"Goncalves\"], [\"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Lilleberg\"], [\"Moser\", \"Crozier\"]], [\"Vasilevskiy\"], [\"Guentzel\", \"Point\", \"Goncalves\", \"Carlson\", \"D'Astous\"]]",
+    "source": "DFO Projections",
+    "updated_at": "2026-12-05T17:12:45.339Z"
   },
   "TOR": {
     "goalie": "Stolarz",
