@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-05T18:18:04.425Z",
+ "article_updated": "2026-12-05T18:24:26.29Z",
  "lineups": {
   "2026-12-02:MTL": {
    "article_updated": "2026-12-02T18:03:02.096Z",
@@ -2457,7 +2457,7 @@
    ]
   },
   "2026-12-05:NJD": {
-   "article_updated": "2026-12-05T17:23:50.263Z",
+   "article_updated": "2026-12-05T18:24:26.29Z",
    "defense": [
     [
      "Luke Hughes",
@@ -2472,7 +2472,9 @@
      "Declan Chisholm"
     ]
    ],
-   "extra": [],
+   "extra": [
+    "Brenden Dillon"
+   ],
    "forwards": [
     [
      "Timo Meier",
@@ -2491,7 +2493,6 @@
     ],
     [
      "Stefan Noesen",
-     "Riley Tufte",
      "Lenni Hameenaho"
     ]
    ],
@@ -2501,7 +2502,7 @@
    ],
    "scratched": [
     "Vladislav Kolyachonok",
-    "Brenden Dillon"
+    "Riley Tufte"
    ]
   },
   "2026-12-05:NSH": {

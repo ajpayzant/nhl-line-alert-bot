@@ -5465,7 +5465,7 @@
     "via": "Amanda Stein"
    },
    "nhlcom": {
-    "at": "2026-12-05T17:24:41+00:00",
+    "at": "2026-12-05T18:24:35+00:00",
     "defense": [
      [
       "Hughes",
@@ -5480,7 +5480,9 @@
       "Chisholm"
      ]
     ],
-    "extra": [],
+    "extra": [
+     "Dillon"
+    ],
     "forwards": [
      [
       "Meier",
@@ -5499,12 +5501,11 @@
      ],
      [
       "Noesen",
-      "?Tufte",
       "Hameenaho"
      ]
     ],
     "goalie": "Hellebuyck",
-    "info_at": "2026-12-05T17:23:50+00:00"
+    "info_at": "2026-12-05T18:24:26+00:00"
    }
   },
   "NSH": {
