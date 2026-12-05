@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-05T18:27:26.144Z",
+ "article_updated": "2026-12-05T19:40:03.974Z",
  "lineups": {
   "2026-12-02:MTL": {
    "article_updated": "2026-12-02T18:03:02.096Z",
@@ -2267,6 +2267,55 @@
    ],
    "scratched": []
   },
+  "2026-12-05:DAL": {
+   "article_updated": "2026-12-05T19:40:03.974Z",
+   "defense": [
+    [
+     "Esa Lindell",
+     "Miro Heiskanen"
+    ],
+    [
+     "Thomas Harley",
+     "Nils Lundkvist"
+    ],
+    [
+     "Kyle Burroughs",
+     "Tyler Myers"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Justin Hryckowian",
+     "Wyatt Johnston",
+     "Mikko Rantanen"
+    ],
+    [
+     "Jason Robertson",
+     "Roope Hintz",
+     "Arttu Hyry"
+    ],
+    [
+     "Tyler Seguin",
+     "Sam Steel",
+     "Jamie Benn"
+    ],
+    [
+     "Joel Kiviranta",
+     "Oskar Bäck",
+     "Colin Blackwell"
+    ]
+   ],
+   "goalies": [
+    "Jake Oettinger",
+    "Casey DeSmith"
+   ],
+   "scratched": [
+    "David Perron",
+    "Joel Kiviranta",
+    "Trey Taylor"
+   ]
+  },
   "2026-12-05:DET": {
    "article_updated": "2026-12-05T17:23:50.263Z",
    "defense": [
@@ -2841,6 +2890,54 @@
     "Zack MacEwen",
     "Aatu Räty",
     "Nick Blankenburg"
+   ]
+  },
+  "2026-12-05:VAN": {
+   "article_updated": "2026-12-05T19:40:03.974Z",
+   "defense": [
+    [
+     "Jamie Oleksiak",
+     "Filip Hronek"
+    ],
+    [
+     "Elias Pettersson",
+     "Tom Willander"
+    ],
+    [
+     "Kirill Kudryavtsev",
+     "Luke Schenn"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Drew O'Connor",
+     "Marco Rossi",
+     "Brock Boeser"
+    ],
+    [
+     "Liam Ohgren",
+     "Ty Mueller",
+     "Jonathan Lekkerimäki"
+    ],
+    [
+     "Jake DeBrusk",
+     "Jacob Quillan",
+     "Paul Cotter"
+    ],
+    [
+     "Cole Reinhardt",
+     "Chase Wouters",
+     "Linus Karlsson"
+    ]
+   ],
+   "goalies": [
+    "Kevin Lankinen",
+    "Leevi Meriläinen"
+   ],
+   "scratched": [
+    "Arshdeep Bains",
+    "Cameron Crotty"
    ]
   },
   "2026-12-05:VGK": {
@@ -3486,6 +3583,112 @@
     ],
     [
      "Scott Wedgewood",
+     "G"
+    ]
+   ],
+   "DAL": [
+    [
+     "Jamie Benn",
+     "L"
+    ],
+    [
+     "Colin Blackwell",
+     "C"
+    ],
+    [
+     "Oskar Bäck",
+     "C"
+    ],
+    [
+     "Matt Duchene",
+     "C"
+    ],
+    [
+     "Radek Faksa",
+     "C"
+    ],
+    [
+     "Roope Hintz",
+     "C"
+    ],
+    [
+     "Justin Hryckowian",
+     "C"
+    ],
+    [
+     "Arttu Hyry",
+     "R"
+    ],
+    [
+     "Wyatt Johnston",
+     "C"
+    ],
+    [
+     "Joel Kiviranta",
+     "L"
+    ],
+    [
+     "David Perron",
+     "L"
+    ],
+    [
+     "Mikko Rantanen",
+     "R"
+    ],
+    [
+     "Jason Robertson",
+     "L"
+    ],
+    [
+     "Tyler Seguin",
+     "C"
+    ],
+    [
+     "Sam Steel",
+     "C"
+    ],
+    [
+     "Lian Bichsel",
+     "D"
+    ],
+    [
+     "Kyle Burroughs",
+     "D"
+    ],
+    [
+     "Kyle Capobianco",
+     "D"
+    ],
+    [
+     "Thomas Harley",
+     "D"
+    ],
+    [
+     "Miro Heiskanen",
+     "D"
+    ],
+    [
+     "Esa Lindell",
+     "D"
+    ],
+    [
+     "Nils Lundkvist",
+     "D"
+    ],
+    [
+     "Tyler Myers",
+     "D"
+    ],
+    [
+     "Trey Taylor",
+     "D"
+    ],
+    [
+     "Casey DeSmith",
+     "G"
+    ],
+    [
+     "Jake Oettinger",
      "G"
     ]
    ],
@@ -4706,6 +4909,120 @@
     ],
     [
      "Anthony Stolarz",
+     "G"
+    ]
+   ],
+   "VAN": [
+    [
+     "Arshdeep Bains",
+     "L"
+    ],
+    [
+     "Brock Boeser",
+     "R"
+    ],
+    [
+     "Filip Chytil",
+     "C"
+    ],
+    [
+     "Paul Cotter",
+     "L"
+    ],
+    [
+     "Jake DeBrusk",
+     "L"
+    ],
+    [
+     "Brendan Gallagher",
+     "R"
+    ],
+    [
+     "Linus Karlsson",
+     "C"
+    ],
+    [
+     "Jonathan Lekkerimäki",
+     "R"
+    ],
+    [
+     "Ty Mueller",
+     "C"
+    ],
+    [
+     "Drew O'Connor",
+     "L"
+    ],
+    [
+     "Liam Ohgren",
+     "L"
+    ],
+    [
+     "Elias Pettersson",
+     "C"
+    ],
+    [
+     "Jacob Quillan",
+     "C"
+    ],
+    [
+     "Cole Reinhardt",
+     "L"
+    ],
+    [
+     "Marco Rossi",
+     "C"
+    ],
+    [
+     "Chase Wouters",
+     "C"
+    ],
+    [
+     "Guillaume Brisebois",
+     "D"
+    ],
+    [
+     "Zeev Buium",
+     "D"
+    ],
+    [
+     "Cameron Crotty",
+     "D"
+    ],
+    [
+     "Filip Hronek",
+     "D"
+    ],
+    [
+     "Kirill Kudryavtsev",
+     "D"
+    ],
+    [
+     "Jamie Oleksiak",
+     "D"
+    ],
+    [
+     "Elias Pettersson",
+     "D"
+    ],
+    [
+     "Luke Schenn",
+     "D"
+    ],
+    [
+     "Tom Willander",
+     "D"
+    ],
+    [
+     "Thatcher Demko",
+     "G"
+    ],
+    [
+     "Kevin Lankinen",
+     "G"
+    ],
+    [
+     "Leevi Meriläinen",
      "G"
     ]
    ],

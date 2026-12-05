@@ -5160,6 +5160,50 @@
     "info_at": "2026-12-05T17:42:18+00:00"
    }
   },
+  "DAL": {
+   "nhlcom": {
+    "at": "2026-12-05T19:40:36+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Burroughs",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Hryckowian",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Seguin",
+      "Steel",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Bäck",
+      "Blackwell"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-05T19:40:03+00:00"
+   }
+  },
   "DET": {
    "dfo": {
     "at": "2026-12-05T17:59:39+00:00",
@@ -6413,6 +6457,50 @@
     "info_at": "2026-12-05T19:33:38+00:00",
     "ref": "2129298170232664251",
     "via": "@ChaseBeardsley_"
+   }
+  },
+  "VAN": {
+   "nhlcom": {
+    "at": "2026-12-05T19:40:36+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Hronek"
+     ],
+     [
+      "Pettersson",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "O'Connor",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "Ohgren",
+      "Mueller",
+      "Lekkerimäki"
+     ],
+     [
+      "DeBrusk",
+      "Quillan",
+      "Cotter"
+     ],
+     [
+      "Reinhardt",
+      "Wouters",
+      "Karlsson"
+     ]
+    ],
+    "goalie": "Lankinen",
+    "info_at": "2026-12-05T19:40:03+00:00"
    }
   },
   "VGK": {
