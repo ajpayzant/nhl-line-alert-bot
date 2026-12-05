@@ -4583,6 +4583,50 @@
    }
   },
   "CHI": {
+   "gameday": {
+    "at": "2026-12-05T00:40:30+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Kaiser"
+     ],
+     [
+      "Cole",
+      "Rinzel"
+     ],
+     [
+      "Korchinski",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mangiapane",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Frondell",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Boucher"
+     ]
+    ],
+    "goalie": "Commesso",
+    "info_at": "2026-12-05T00:39:17+00:00",
+    "ref": "2129012702165303653",
+    "via": "@ByScottPowers"
+   },
    "nhlcom": {
     "at": "2026-12-04T17:36:31+00:00",
     "defense": [
