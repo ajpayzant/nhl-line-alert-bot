@@ -6219,7 +6219,7 @@
   },
   "OTT": {
    "dfo": {
-    "at": "2026-12-05T15:34:38+00:00",
+    "at": "2026-12-05T23:49:32+00:00",
     "defense": [
      [
       "Sanderson",
@@ -6258,9 +6258,9 @@
      ]
     ],
     "goalie": "Ullmark",
-    "info_at": "2026-12-05T15:30:28+00:00",
-    "ref": "2129236972661342624",
-    "via": "Andrew Wilimek"
+    "info_at": "2026-12-05T23:42:13+00:00",
+    "ref": "2129360726754000902",
+    "via": "Ottawa Senators"
    },
    "gameday": {
     "at": "2026-12-05T23:47:20+00:00",
@@ -6614,7 +6614,7 @@
   },
   "TBL": {
    "dfo": {
-    "at": "2026-12-05T17:14:38+00:00",
+    "at": "2026-12-05T23:49:32+00:00",
     "defense": [
      [
       "D'Astous",
@@ -6633,8 +6633,8 @@
     "forwards": [
      [
       "Guentzel",
-      "James",
-      "Point"
+      "Point",
+      "Goncalves"
      ],
      [
       "Mikheyev",
@@ -6644,15 +6644,18 @@
      [
       "Viel",
       "Mercuri",
-      "Goncalves"
+      "Sabourin"
      ],
      [
-      "Sabourin"
+      "?Duke",
+      "James",
+      "?Pelletier"
      ]
     ],
     "goalie": "Vasilevskiy",
-    "info_at": "2026-12-05T17:12:45+00:00",
-    "via": "DFO Projections"
+    "info_at": "2026-12-05T23:41:26+00:00",
+    "ref": "2129360529450021142",
+    "via": "Gabby Shirley"
    },
    "gameday": {
     "at": "2026-12-05T23:42:30+00:00",
@@ -6743,51 +6746,7 @@
   },
   "TOR": {
    "dfo": {
-    "at": "2026-12-05T13:54:44+00:00",
-    "defense": [
-     [
-      "McCabe",
-      "Raddysh"
-     ],
-     [
-      "Rielly",
-      "Stecher"
-     ],
-     [
-      "Mermis",
-      "Ekman-Larsson"
-     ]
-    ],
-    "extra": [],
-    "forwards": [
-     [
-      "Paul",
-      "Matthews",
-      "Roslovic"
-     ],
-     [
-      "McKenna",
-      "Tavares",
-      "Nylander"
-     ],
-     [
-      "Cowan",
-      "Sissons",
-      "Marchenko"
-     ],
-     [
-      "Duhaime",
-      "Blueger",
-      "MacEwen"
-     ]
-    ],
-    "goalie": "Stolarz",
-    "info_at": "2026-12-04T17:16:00+00:00",
-    "ref": "2128901142998556706",
-    "via": "Andre Leal"
-   },
-   "gameday": {
-    "at": "2026-12-05T06:06:26+00:00",
+    "at": "2026-12-05T23:49:32+00:00",
     "defense": [
      [
       "McCabe",
@@ -6826,9 +6785,53 @@
      ]
     ],
     "goalie": "Stolarz",
-    "info_at": "2026-12-05T06:05:59+00:00",
-    "ref": "2129094915342623061",
-    "via": "@markhmasters"
+    "info_at": "2026-12-05T23:44:51+00:00",
+    "ref": "2129361390469079135",
+    "via": "David Alter"
+   },
+   "gameday": {
+    "at": "2026-12-05T23:49:19+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Ekman-Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Paul",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Joshua",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "Cowan",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "MacEwen"
+     ]
+    ],
+    "goalie": "Bobrovsky",
+    "info_at": "2026-12-05T23:48:06+00:00",
+    "ref": "2129362208664772774",
+    "via": "@davidalter"
    },
    "nhlcom": {
     "at": "2026-12-05T17:24:41+00:00",
@@ -7125,6 +7128,50 @@
    }
   },
   "WPG": {
+   "dfo": {
+    "at": "2026-12-05T23:49:32+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Vilardi"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Björck"
+     ],
+     [
+      "Koepke",
+      "Yager",
+      "Rosen"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-12-05T23:44:43+00:00",
+    "ref": "2129361357783110055",
+    "via": "Winnipeg Jets"
+   },
    "gameday": {
     "at": "2026-12-05T23:46:28+00:00",
     "defense": [
