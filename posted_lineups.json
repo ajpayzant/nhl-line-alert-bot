@@ -5072,6 +5072,50 @@
    }
   },
   "CGY": {
+   "dfo": {
+    "at": "2026-12-05T20:14:37+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Farabee",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Gridin",
+      "Pospisil",
+      "Strome"
+     ],
+     [
+      "?Kerins",
+      "Frost",
+      "Sharangovich"
+     ],
+     [
+      "Tsyplakov",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-05T20:08:23+00:00",
+    "ref": "2129306911782944796",
+    "via": "Ryan Pike"
+   },
    "gameday": {
     "at": "2026-12-05T20:08:24+00:00",
     "defense": [
@@ -6683,6 +6727,50 @@
    }
   },
   "WSH": {
+   "dfo": {
+    "at": "2026-12-05T20:14:38+00:00",
+    "defense": [
+     [
+      "Fehérváry",
+      "Roy"
+     ],
+     [
+      "Hutson",
+      "St. Ivany"
+     ],
+     [
+      "Liljegren",
+      "Desharnais"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Tuch"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Wilson"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Frank",
+      "Jenner",
+      "Sourdif"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-05T20:10:39+00:00",
+    "ref": "2129307482095034602",
+    "via": "Mike Vogel"
+   },
    "nhlcom": {
     "at": "2026-12-05T17:24:41+00:00",
     "defense": [
