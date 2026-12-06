@@ -5265,6 +5265,50 @@
    }
   },
   "NSH": {
+   "dfo": {
+    "at": "2026-12-06T21:44:37+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Perbix"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Bourque"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Schaefer",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Annunen",
+    "info_at": "2026-12-06T21:35:31+00:00",
+    "ref": "2129691231319896487",
+    "via": "Brooks Bratten"
+   },
    "gameday": {
     "at": "2026-12-06T21:38:32+00:00",
     "defense": [
