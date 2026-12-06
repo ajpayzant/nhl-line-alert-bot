@@ -5644,6 +5644,50 @@
    }
   },
   "LAK": {
+   "gameday": {
+    "at": "2026-12-06T02:37:25+00:00",
+    "defense": [
+     [
+      "Anderson",
+      "Doughty"
+     ],
+     [
+      "Dumoulin",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Ceci"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Turcotte"
+     ]
+    ],
+    "goalie": "Forsberg",
+    "info_at": "2026-12-06T02:36:28+00:00",
+    "ref": "2129404577393017189",
+    "via": "@DooleyLAK"
+   },
    "nhlcom": {
     "at": "2026-12-05T20:31:19+00:00",
     "defense": [
