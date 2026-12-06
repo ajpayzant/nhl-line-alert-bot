@@ -52,7 +52,7 @@
     "updated_at": "2026-12-05T17:39:35.261Z"
   },
   "BUF": {
-    "goalie": "Ellis",
+    "goalie": "Luukkonen",
     "players": [
       "Benson",
       "Carrick",
@@ -73,7 +73,7 @@
       "Zellweger",
       "Zucker"
     ],
-    "signature": "[[[\"Benson\", \"Kulich\", \"Thompson\"], [\"Krebs\", \"Norris\", \"Quinn\"], [\"Zucker\", \"Helenius\", \"Doan\"], [\"Malenstyn\", \"McLeod\", \"Carrick\"]], [[\"Dahlin\", \"Metsa\"], [\"Power\", \"Timmins\"], [\"Zellweger\", \"Crevier\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "signature": "[[[\"Benson\", \"Kulich\", \"Thompson\"], [\"Krebs\", \"Norris\", \"Quinn\"], [\"Zucker\", \"Helenius\", \"Doan\"], [\"Malenstyn\", \"McLeod\", \"Carrick\"]], [[\"Dahlin\", \"Metsa\"], [\"Power\", \"Timmins\"], [\"Zellweger\", \"Crevier\"]], [\"Luukkonen\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
     "source": "https://x.com/MatthewFairburn/status/2129027736056307953",
     "updated_at": "2026-12-05T01:45:46.232Z"
   },
@@ -156,7 +156,7 @@
     "updated_at": "2026-12-05T20:10:45.854Z"
   },
   "CHI": {
-    "goalie": "Commesso",
+    "goalie": "Knight",
     "players": [
       "Bertuzzi",
       "Boucher",
@@ -177,7 +177,7 @@
       "Teravainen",
       "Vlasic"
     ],
-    "signature": "[[[\"Mangiapane\", \"Kantserov\", \"Bertuzzi\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Frondell\", \"Teravainen\"], [\"Smith\", \"Glendening\", \"Boucher\"]], [[\"Vlasic\", \"Kaiser\"], [\"Cole\", \"Rinzel\"], [\"Korchinski\", \"Levshunov\"]], [\"Commesso\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Rinzel\", \"Frondell\"]]",
+    "signature": "[[[\"Mangiapane\", \"Kantserov\", \"Bertuzzi\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Frondell\", \"Teravainen\"], [\"Smith\", \"Glendening\", \"Boucher\"]], [[\"Vlasic\", \"Kaiser\"], [\"Cole\", \"Rinzel\"], [\"Korchinski\", \"Levshunov\"]], [\"Knight\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Rinzel\", \"Frondell\"]]",
     "source": "https://x.com/kalenalumpkins/status/2129012120968634851",
     "updated_at": "2026-12-05T00:41:47.886Z"
   },
@@ -360,7 +360,7 @@
     "updated_at": "2026-12-06T00:36:57.943Z"
   },
   "MTL": {
-    "goalie": "Fowler",
+    "goalie": "Dobes",
     "players": [
       "Anderson",
       "Beck",
@@ -381,7 +381,7 @@
       "Texier",
       "Xhekaj"
     ],
-    "signature": "[[[\"Caufield\", \"Suzuki\", \"Slafkovsky\"], [\"Newhook\", \"Larkin\", \"Demidov\"], [\"Evans\", \"Danault\", \"Anderson\"], [\"Beck\", \"Kapanen\", \"Texier\"]], [[\"Hutson\", \"Reinbacher\"], [\"Engstrom\", \"Dobson\"], [\"Xhekaj\", \"Carrier\"]], [\"Fowler\"], [\"Larkin\", \"Suzuki\", \"Demidov\", \"Caufield\", \"Hutson\"]]",
+    "signature": "[[[\"Caufield\", \"Suzuki\", \"Slafkovsky\"], [\"Newhook\", \"Larkin\", \"Demidov\"], [\"Evans\", \"Danault\", \"Anderson\"], [\"Beck\", \"Kapanen\", \"Texier\"]], [[\"Hutson\", \"Reinbacher\"], [\"Engstrom\", \"Dobson\"], [\"Xhekaj\", \"Carrier\"]], [\"Dobes\"], [\"Larkin\", \"Suzuki\", \"Demidov\", \"Caufield\", \"Hutson\"]]",
     "source": "https://x.com/JFChaumontLNH/status/2129268682115432660?a=RWGuwEK7RedH232ABto&s=20",
     "updated_at": "2026-12-05T17:39:08.494Z"
   },
@@ -411,7 +411,7 @@
     "updated_at": "2026-12-06T00:25:26.775Z"
   },
   "NSH": {
-    "goalie": "Saros",
+    "goalie": "Annunen",
     "players": [
       "Bourque",
       "Colton",
@@ -432,7 +432,7 @@
       "Wilsby",
       "Wright"
     ],
-    "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Bourque\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Schaefer\", \"Kerfoot\", \"Marchessault\"], [\"Colton\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Perbix\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
+    "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Bourque\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Schaefer\", \"Kerfoot\", \"Marchessault\"], [\"Colton\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Perbix\"], [\"Hague\", \"Struble\"]], [\"Annunen\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
     "source": "https://x.com/brooksbratten/status/2129283688550801477?a=_MW5P5kpdkfyBbX232E&s=20",
     "updated_at": "2026-12-05T18:38:18.107Z"
   },
@@ -489,7 +489,7 @@
     "updated_at": "2026-12-05T23:37:04.050Z"
   },
   "OTT": {
-    "goalie": "Ullmark",
+    "goalie": "Ersson",
     "players": [
       "Amadio",
       "Batherson",
@@ -510,7 +510,7 @@
       "Zetterlund",
       "Zub"
     ],
-    "signature": "[[[\"Zetterlund\", \"St\\u00fctzle\", \"Cozens\"], [\"Foegele\", \"Pinto\", \"Batherson\"], [\"Amadio\", \"Greig\", \"Giroux\"], [\"Cousins\", \"Halliday\", \"Hodgson\"]], [[\"Sanderson\", \"Zub\"], [\"Chabot\", \"Spence\"], [\"Kleven\", \"Matinpalo\"]], [\"Ullmark\"], [\"Cozens\", \"Halliday\", \"St\\u00fctzle\", \"Batherson\", \"Sanderson\"]]",
+    "signature": "[[[\"Zetterlund\", \"St\\u00fctzle\", \"Cozens\"], [\"Foegele\", \"Pinto\", \"Batherson\"], [\"Amadio\", \"Greig\", \"Giroux\"], [\"Cousins\", \"Halliday\", \"Hodgson\"]], [[\"Sanderson\", \"Zub\"], [\"Chabot\", \"Spence\"], [\"Kleven\", \"Matinpalo\"]], [\"Ersson\"], [\"Cozens\", \"Halliday\", \"St\\u00fctzle\", \"Batherson\", \"Sanderson\"]]",
     "source": "https://x.com/Senators/status/2129360726754000902?a=LHwOMEj05R59abgyRVU&s=20",
     "updated_at": "2026-12-05T23:46:41.821Z"
   },
@@ -541,7 +541,7 @@
     "updated_at": "2026-12-06T00:44:00.831Z"
   },
   "PIT": {
-    "goalie": "Silovs",
+    "goalie": "Murashov",
     "players": [
       "Calvert",
       "Crosby",
@@ -562,7 +562,7 @@
       "Stastney",
       "van Riemsdyk"
     ],
-    "signature": "[[[\"Rakell\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Calvert\"]], [[\"van Riemsdyk\", \"Karlsson\"], [\"Stastney\", \"Letang\"], [\"Girard\", \"Korczak\"]], [\"Silovs\"], [\"Rust\", \"Malkin\", \"Rakell\", \"Karlsson\", \"Crosby\"]]",
+    "signature": "[[[\"Rakell\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Calvert\"]], [[\"van Riemsdyk\", \"Karlsson\"], [\"Stastney\", \"Letang\"], [\"Girard\", \"Korczak\"]], [\"Murashov\"], [\"Rust\", \"Malkin\", \"Rakell\", \"Karlsson\", \"Crosby\"]]",
     "source": "https://x.com/penguins/status/2129297233090924834?a=kwGT2Rs3XFhgn-gUGRo&s=20",
     "updated_at": "2026-12-05T19:32:15.255Z"
   },

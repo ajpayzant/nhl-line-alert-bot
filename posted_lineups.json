@@ -4895,6 +4895,52 @@
     "info_at": "2026-12-05T17:23:50+00:00"
    }
   },
+  "BUF": {
+   "dfo": {
+    "at": "2026-12-06T02:39:38+00:00",
+    "defense": [
+     [
+      "Dahlin",
+      "Metsa"
+     ],
+     [
+      "Power",
+      "Timmins"
+     ],
+     [
+      "Zellweger",
+      "Crevier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Kulich",
+      "Thompson"
+     ],
+     [
+      "Krebs",
+      "Norris",
+      "Quinn"
+     ],
+     [
+      "Zucker",
+      "Helenius",
+      "Doan"
+     ],
+     [
+      "Malenstyn",
+      "McLeod",
+      "Carrick"
+     ]
+    ],
+    "goalie": "Luukkonen",
+    "info_at": "2026-12-05T01:39:02+00:00",
+    "ref": "2129027736056307953",
+    "via": "Matthew Fairburn"
+   }
+  },
   "CAR": {
    "dfo": {
     "at": "2026-12-06T00:04:32+00:00",
@@ -5245,6 +5291,52 @@
     ],
     "goalie": "Cooley",
     "info_at": "2026-12-05T17:23:50+00:00"
+   }
+  },
+  "CHI": {
+   "dfo": {
+    "at": "2026-12-06T02:39:37+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Kaiser"
+     ],
+     [
+      "Cole",
+      "Rinzel"
+     ],
+     [
+      "Korchinski",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mangiapane",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Frondell",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Boucher"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2026-12-05T00:36:59+00:00",
+    "ref": "2129012120968634851",
+    "via": "Kalen Lumpkins"
    }
   },
   "COL": {
@@ -5865,7 +5957,7 @@
   },
   "MTL": {
    "dfo": {
-    "at": "2026-12-05T17:39:41+00:00",
+    "at": "2026-12-06T02:39:38+00:00",
     "defense": [
      [
       "Hutson",
@@ -5903,7 +5995,7 @@
       "Texier"
      ]
     ],
-    "goalie": "Fowler",
+    "goalie": "Dobes",
     "info_at": "2026-12-05T17:36:28+00:00",
     "ref": "2129268682115432660",
     "via": "J-F Chaumont"
@@ -6132,7 +6224,7 @@
   },
   "NSH": {
    "dfo": {
-    "at": "2026-12-05T18:39:35+00:00",
+    "at": "2026-12-06T02:39:38+00:00",
     "defense": [
      [
       "Josi",
@@ -6170,7 +6262,7 @@
       "Edstrom"
      ]
     ],
-    "goalie": "Saros",
+    "goalie": "Annunen",
     "info_at": "2026-12-05T18:36:06+00:00",
     "ref": "2129283688550801477",
     "via": "Brooks Bratten"
@@ -6396,7 +6488,7 @@
   },
   "OTT": {
    "dfo": {
-    "at": "2026-12-05T23:49:32+00:00",
+    "at": "2026-12-06T02:39:38+00:00",
     "defense": [
      [
       "Sanderson",
@@ -6434,7 +6526,7 @@
       "Hodgson"
      ]
     ],
-    "goalie": "Ullmark",
+    "goalie": "Ersson",
     "info_at": "2026-12-05T23:42:13+00:00",
     "ref": "2129360726754000902",
     "via": "Ottawa Senators"
@@ -6660,7 +6752,7 @@
   },
   "PIT": {
    "dfo": {
-    "at": "2026-12-05T19:34:39+00:00",
+    "at": "2026-12-06T02:39:38+00:00",
     "defense": [
      [
       "van Riemsdyk",
@@ -6698,7 +6790,7 @@
       "Calvert"
      ]
     ],
-    "goalie": "Silovs",
+    "goalie": "Murashov",
     "info_at": "2026-12-05T19:29:55+00:00",
     "ref": "2129297233090924834",
     "via": "Pittsburgh Penguins"
