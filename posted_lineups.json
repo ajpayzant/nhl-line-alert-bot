@@ -4958,15 +4958,15 @@
   },
   "CHI": {
    "dfo": {
-    "at": "2026-12-06T15:59:42+00:00",
+    "at": "2026-12-06T23:39:37+00:00",
     "defense": [
      [
       "Vlasic",
-      "Kaiser"
+      "Rinzel"
      ],
      [
-      "Cole",
-      "Rinzel"
+      "Kaiser",
+      "Cole"
      ],
      [
       "Del Mastro",
@@ -4997,9 +4997,9 @@
      ]
     ],
     "goalie": "Knight",
-    "info_at": "2026-12-06T15:39:08+00:00",
-    "ref": "2129601543905173794",
-    "via": "Charlie Roumeliotis"
+    "info_at": "2026-12-06T23:36:42+00:00",
+    "ref": "2129721727672324103",
+    "via": "Mark Lazerus"
    },
    "gameday": {
     "at": "2026-12-06T23:38:27+00:00",
