@@ -6527,6 +6527,50 @@
     "ref": "2129375952342057357",
     "via": "Jackie Spiegel"
    },
+   "gameday": {
+    "at": "2026-12-06T00:46:24+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Seeler",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Foerster",
+      "Dvorak",
+      "Martone"
+     ],
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Zegras",
+      "Barkey",
+      "Tippett"
+     ],
+     [
+      "Knuble",
+      "Couturier",
+      "Bunting"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-12-06T00:45:24+00:00",
+    "ref": "2129376627125834224",
+    "via": "@jackiespiegel93"
+   },
    "nhlcom": {
     "at": "2026-12-05T18:18:20+00:00",
     "defense": [
