@@ -5736,6 +5736,50 @@
    }
   },
   "LAK": {
+   "dfo": {
+    "at": "2026-12-06T02:44:32+00:00",
+    "defense": [
+     [
+      "Anderson",
+      "Doughty"
+     ],
+     [
+      "Dumoulin",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Ceci"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Turcotte"
+     ]
+    ],
+    "goalie": "Kuemper",
+    "info_at": "2026-12-06T02:36:03+00:00",
+    "ref": "2129404475194720270",
+    "via": "Zach Dooley"
+   },
    "gameday": {
     "at": "2026-12-06T02:37:25+00:00",
     "defense": [
@@ -7190,6 +7234,50 @@
    }
   },
   "UTA": {
+   "dfo": {
+    "at": "2026-12-06T02:44:32+00:00",
+    "defense": [
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Jones",
+      "Peeke"
+     ],
+     [
+      "Duda",
+      "DeSimone"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Trocheck",
+      "Crouse"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Borikov",
+      "Hayton",
+      "But"
+     ],
+     [
+      "McBain",
+      "Stenlund",
+      "O'Brien"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-06T02:36:46+00:00",
+    "ref": "2129404653884555701",
+    "via": "Utah Mammoth"
+   },
    "gameday": {
     "at": "2026-12-05T19:34:25+00:00",
     "defense": [],

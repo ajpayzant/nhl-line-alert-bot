@@ -327,12 +327,12 @@
       "Lee",
       "Moore",
       "Panarin",
-      "Perry",
+      "Turcotte",
       "Zuccarello"
     ],
-    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Fiala\", \"Byfield\", \"Zuccarello\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Laughton\", \"Perry\"]], [[\"Anderson\", \"Doughty\"], [\"Dumoulin\", \"Clarke\"], [\"Edmundson\", \"Ceci\"]], [\"Kuemper\"], [\"Kempe\", \"Byfield\", \"Laferriere\", \"Panarin\", \"Clarke\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020459",
-    "updated_at": "2026-12-04T15:52:47.957Z"
+    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Fiala\", \"Byfield\", \"Zuccarello\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Laughton\", \"Turcotte\"]], [[\"Anderson\", \"Doughty\"], [\"Dumoulin\", \"Clarke\"], [\"Edmundson\", \"Ceci\"]], [\"Kuemper\"], [\"Kempe\", \"Byfield\", \"Laferriere\", \"Panarin\", \"Clarke\"]]",
+    "source": "https://x.com/DooleyLAK/status/2129404475194720270?s=20",
+    "updated_at": "2026-12-06T02:40:50.829Z"
   },
   "MIN": {
     "goalie": "Wallstedt",
@@ -703,12 +703,12 @@
       "But",
       "Cooley",
       "Crouse",
+      "DeSimone",
       "Duda",
       "Guenther",
       "Hayton",
       "Jones",
       "Keller",
-      "Lavoie",
       "Lee",
       "McBain",
       "O'Brien",
@@ -718,9 +718,9 @@
       "Trocheck",
       "Weegar"
     ],
-    "signature": "[[[\"Keller\", \"Trocheck\", \"Crouse\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"McBain\", \"Hayton\", \"O'Brien\"], [\"Borikov\", \"Stenlund\", \"But\"]], [[\"Simashev\", \"Weegar\"], [\"Jones\", \"Peeke\"], [\"Duda\", \"Lavoie\"]], [\"Vejmelka\"], [\"Guenther\", \"Cooley\", \"Trocheck\", \"Keller\", \"Simashev\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020458",
-    "updated_at": "2026-12-04T15:50:38.573Z"
+    "signature": "[[[\"Keller\", \"Trocheck\", \"Crouse\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"Borikov\", \"Hayton\", \"But\"], [\"McBain\", \"Stenlund\", \"O'Brien\"]], [[\"Simashev\", \"Weegar\"], [\"Jones\", \"Peeke\"], [\"Duda\", \"DeSimone\"]], [\"Vejmelka\"], [\"Guenther\", \"Cooley\", \"Trocheck\", \"Keller\", \"Simashev\"]]",
+    "source": "https://x.com/utahmammoth/status/2129404653884555701?s=20",
+    "updated_at": "2026-12-06T02:41:58.923Z"
   },
   "VAN": {
     "goalie": "Lankinen",
