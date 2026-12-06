@@ -4868,6 +4868,52 @@
   }
  },
  "2026-12-06": {
+  "CHI": {
+   "gameday": {
+    "at": "2026-12-06T15:40:28+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Kaiser"
+     ],
+     [
+      "Cole",
+      "Rinzel"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Slaggert",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2026-12-06T15:39:59+00:00",
+    "ref": "2129601758502547466",
+    "via": "@CRoumeliotis"
+   }
+  },
   "NSH": {
    "nhlcom": {
     "at": "2026-12-06T14:47:25+00:00",
