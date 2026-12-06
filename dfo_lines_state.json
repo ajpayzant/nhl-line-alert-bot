@@ -495,7 +495,6 @@
       "Chabot",
       "Cousins",
       "Cozens",
-      "Foegele",
       "Giroux",
       "Greig",
       "Halliday",
@@ -506,12 +505,13 @@
       "Sanderson",
       "Spence",
       "St\u00fctzle",
+      "Tomasino",
       "Zetterlund",
       "Zub"
     ],
-    "signature": "[[[\"Zetterlund\", \"St\\u00fctzle\", \"Cozens\"], [\"Foegele\", \"Pinto\", \"Batherson\"], [\"Amadio\", \"Greig\", \"Giroux\"], [\"Cousins\", \"Halliday\", \"Hodgson\"]], [[\"Sanderson\", \"Zub\"], [\"Chabot\", \"Spence\"], [\"Kleven\", \"Matinpalo\"]], [\"Ersson\"], [\"Cozens\", \"Halliday\", \"St\\u00fctzle\", \"Batherson\", \"Sanderson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020469",
-    "updated_at": "2026-12-06T13:53:20.663Z"
+    "signature": "[[[\"Zetterlund\", \"St\\u00fctzle\", \"Cozens\"], [\"Tomasino\", \"Pinto\", \"Batherson\"], [\"Amadio\", \"Greig\", \"Giroux\"], [\"Cousins\", \"Halliday\", \"Hodgson\"]], [[\"Sanderson\", \"Zub\"], [\"Chabot\", \"Spence\"], [\"Kleven\", \"Matinpalo\"]], [\"Ersson\"], [\"Cozens\", \"Halliday\", \"St\\u00fctzle\", \"Batherson\", \"Sanderson\"]]",
+    "source": "",
+    "updated_at": "2026-12-06T23:27:38.671Z"
   },
   "PHI": {
     "goalie": "Woll",
