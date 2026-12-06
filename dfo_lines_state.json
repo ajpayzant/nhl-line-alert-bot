@@ -159,27 +159,27 @@
     "goalie": "Knight",
     "players": [
       "Bertuzzi",
-      "Boucher",
       "Cole",
+      "Del Mastro",
       "Donato",
       "Frondell",
       "Glendening",
       "Greenway",
       "Kaiser",
       "Kantserov",
-      "Korchinski",
       "Levshunov",
       "Mangiapane",
       "Moore",
       "Nazar",
       "Rinzel",
+      "Slaggert",
       "Smith",
       "Teravainen",
       "Vlasic"
     ],
-    "signature": "[[[\"Mangiapane\", \"Kantserov\", \"Bertuzzi\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Frondell\", \"Teravainen\"], [\"Smith\", \"Glendening\", \"Boucher\"]], [[\"Vlasic\", \"Kaiser\"], [\"Cole\", \"Rinzel\"], [\"Korchinski\", \"Levshunov\"]], [\"Knight\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Rinzel\", \"Frondell\"]]",
-    "source": "https://x.com/kalenalumpkins/status/2129012120968634851",
-    "updated_at": "2026-12-06T02:54:36.686Z"
+    "signature": "[[[\"Frondell\", \"Kantserov\", \"Bertuzzi\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Slaggert\", \"Teravainen\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Vlasic\", \"Kaiser\"], [\"Cole\", \"Rinzel\"], [\"Del Mastro\", \"Levshunov\"]], [\"Knight\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Rinzel\", \"Frondell\"]]",
+    "source": "https://x.com/CRoumeliotis/status/2129601543905173794",
+    "updated_at": "2026-12-06T15:54:30.124Z"
   },
   "COL": {
     "goalie": "Wedgewood",

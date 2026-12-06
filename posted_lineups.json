@@ -4869,6 +4869,50 @@
  },
  "2026-12-06": {
   "CHI": {
+   "dfo": {
+    "at": "2026-12-06T15:59:42+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Kaiser"
+     ],
+     [
+      "Cole",
+      "Rinzel"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Slaggert",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2026-12-06T15:39:08+00:00",
+    "ref": "2129601543905173794",
+    "via": "Charlie Roumeliotis"
+   },
    "gameday": {
     "at": "2026-12-06T15:40:28+00:00",
     "defense": [
@@ -4956,6 +5000,34 @@
     ],
     "goalie": "Annunen",
     "info_at": "2026-12-06T14:46:40+00:00"
+   }
+  },
+  "NYI": {
+   "gameday": {
+    "at": "2026-12-06T15:59:28+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Maccelli",
+      "Horvat",
+      "Eklund"
+     ],
+     [
+      "Heineman",
+      "Barzal",
+      "Holmstrom"
+     ],
+     [
+      "Schenn",
+      "Pageau",
+      "Ritchie"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-06T15:58:44+00:00",
+    "ref": "2129606476583051461",
+    "via": "@AGrossNewsday"
    }
   },
   "PIT": {
