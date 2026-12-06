@@ -619,7 +619,7 @@
     "updated_at": "2026-12-06T20:08:42.896Z"
   },
   "STL": {
-    "goalie": "Hofer",
+    "goalie": "Binnington",
     "players": [
       "Barron",
       "Berggren",
@@ -640,9 +640,9 @@
       "Thomas",
       "Toropchenko"
     ],
-    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"Holloway\", \"McTavish\", \"Stenberg\"], [\"Kaskimaki\", \"McMichael\", \"Berggren\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Mailloux\"], [\"Barron\", \"Parayko\"], [\"Fowler\", \"Carlo\"]], [\"Hofer\"], [\"McTavish\", \"Thomas\", \"Neighbours\", \"Snuggerud\", \"Broberg\"]]",
-    "source": "https://www.nhl.com/blues/news/projected-lineup-dec-5-vs-chicago",
-    "updated_at": "2026-12-04T18:12:53.453Z"
+    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"Holloway\", \"McTavish\", \"Stenberg\"], [\"Kaskimaki\", \"McMichael\", \"Berggren\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Mailloux\"], [\"Barron\", \"Parayko\"], [\"Fowler\", \"Carlo\"]], [\"Binnington\"], [\"McTavish\", \"Thomas\", \"Neighbours\", \"Snuggerud\", \"Broberg\"]]",
+    "source": "https://x.com/MDeFranks/status/2129691274504712418",
+    "updated_at": "2026-12-06T21:39:02.858Z"
   },
   "TBL": {
     "goalie": "Vasilevskiy",

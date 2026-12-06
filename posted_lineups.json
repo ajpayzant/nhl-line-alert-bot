@@ -5734,6 +5734,50 @@
    }
   },
   "STL": {
+   "dfo": {
+    "at": "2026-12-06T21:39:35+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Mailloux"
+     ],
+     [
+      "Barron",
+      "Parayko"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "Holloway",
+      "McTavish",
+      "Stenberg"
+     ],
+     [
+      "Kaskimaki",
+      "McMichael",
+      "Berggren"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Binnington",
+    "info_at": "2026-12-06T21:35:42+00:00",
+    "ref": "2129691274504712418",
+    "via": "Matthew DeFranks"
+   },
    "gameday": {
     "at": "2026-12-06T21:38:32+00:00",
     "defense": [
