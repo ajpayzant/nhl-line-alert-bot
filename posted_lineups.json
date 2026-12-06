@@ -5644,6 +5644,46 @@
     "goalie": "Skinner",
     "info_at": "2026-12-06T17:09:01+00:00"
    }
+  },
+  "WSH": {
+   "gameday": {
+    "at": "2026-12-06T19:28:31+00:00",
+    "defense": [
+     [
+      "Fehérváry",
+      "Roy"
+     ],
+     [
+      "Sandin",
+      "Desharnais"
+     ],
+     [
+      "Hutson",
+      "St. Ivany"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Leonard",
+      "Protas",
+      "Wilson"
+     ],
+     [
+      "Frank",
+      "Sourdif",
+      "Miroshnichenko"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Kyrou"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-06T19:27:02+00:00",
+    "ref": "2129658893831913778"
+   }
   }
  }
 }
