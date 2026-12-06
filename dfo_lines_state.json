@@ -595,15 +595,15 @@
   "SJS": {
     "goalie": "Askarov",
     "players": [
-      "Allan",
       "Cagnoni",
       "Celebrini",
       "Dellandrea",
+      "Dickinson",
       "Gaudette",
       "Goodrow",
       "Graf",
       "Kesselring",
-      "Marchment",
+      "Lund",
       "Misa",
       "Nurse",
       "Orlov",
@@ -614,9 +614,9 @@
       "Trouba",
       "Wennberg"
     ],
-    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Graf\"], [\"Marchment\", \"Misa\", \"Sherwood\"], [\"Goodrow\", \"Dellandrea\", \"Gaudette\"]], [[\"Nurse\", \"Kesselring\"], [\"Allan\", \"Trouba\"], [\"Orlov\", \"Cagnoni\"]], [\"Askarov\"], [\"Stenberg\", \"Wennberg\", \"Toffoli\", \"Celebrini\", \"Cagnoni\"]]",
-    "source": "",
-    "updated_at": "2026-12-04T21:44:50.428Z"
+    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Graf\"], [\"Lund\", \"Misa\", \"Sherwood\"], [\"Goodrow\", \"Dellandrea\", \"Gaudette\"]], [[\"Nurse\", \"Kesselring\"], [\"Dickinson\", \"Trouba\"], [\"Orlov\", \"Cagnoni\"]], [\"Askarov\"], [\"Stenberg\", \"Wennberg\", \"Toffoli\", \"Celebrini\", \"Cagnoni\"]]",
+    "source": "https://x.com/SanJoseSharks/status/2129667624921452577/photo/1",
+    "updated_at": "2026-12-06T20:08:42.896Z"
   },
   "STL": {
     "goalie": "Hofer",

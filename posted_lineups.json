@@ -5558,6 +5558,50 @@
    }
   },
   "SJS": {
+   "dfo": {
+    "at": "2026-12-06T20:09:35+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Graf"
+     ],
+     [
+      "Lund",
+      "Misa",
+      "Sherwood"
+     ],
+     [
+      "Goodrow",
+      "Dellandrea",
+      "Gaudette"
+     ]
+    ],
+    "goalie": "Askarov",
+    "info_at": "2026-12-06T20:01:43+00:00",
+    "ref": "2129667624921452577",
+    "via": "San Jose Sharks"
+   },
    "gameday": {
     "at": "2026-12-06T19:39:21+00:00",
     "defense": [
