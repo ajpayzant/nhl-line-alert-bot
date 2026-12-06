@@ -4868,6 +4868,50 @@
   }
  },
  "2026-12-06": {
+  "ANA": {
+   "nhlcom": {
+    "at": "2026-12-06T17:09:29+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Gauthier",
+      "Carlsson",
+      "Terry"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Malott",
+      "Washe",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Poehling",
+      "Nesterenko"
+     ]
+    ],
+    "goalie": "Dostal",
+    "info_at": "2026-12-06T17:09:01+00:00"
+   }
+  },
   "CHI": {
    "dfo": {
     "at": "2026-12-06T15:59:42+00:00",
@@ -5294,6 +5338,50 @@
     ],
     "goalie": "Hofer",
     "info_at": "2026-12-06T14:46:40+00:00"
+   }
+  },
+  "WPG": {
+   "nhlcom": {
+    "at": "2026-12-06T17:09:29+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Vilardi"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Björck"
+     ],
+     [
+      "Koepke",
+      "Yager",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-12-06T17:09:01+00:00"
    }
   }
  }
