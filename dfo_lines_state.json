@@ -547,11 +547,11 @@
       "Crosby",
       "Dewar",
       "Girard",
+      "Hayes",
       "Karlsson",
       "Kindel",
       "Koivunen",
       "Korczak",
-      "Lapierre",
       "Letang",
       "Lizotte",
       "Malkin",
@@ -562,9 +562,9 @@
       "Stastney",
       "van Riemsdyk"
     ],
-    "signature": "[[[\"Rakell\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Calvert\"]], [[\"van Riemsdyk\", \"Karlsson\"], [\"Stastney\", \"Letang\"], [\"Girard\", \"Korczak\"]], [\"Murashov\"], [\"Rust\", \"Crosby\", \"Rakell\", \"Karlsson\", \"Malkin\"]]",
-    "source": "https://x.com/penguins/status/2129297233090924834?a=kwGT2Rs3XFhgn-gUGRo&s=20",
-    "updated_at": "2026-12-06T14:14:28.588Z"
+    "signature": "[[[\"Rakell\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Hayes\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Calvert\"]], [[\"van Riemsdyk\", \"Karlsson\"], [\"Stastney\", \"Letang\"], [\"Girard\", \"Korczak\"]], [\"Murashov\"], [\"Rust\", \"Crosby\", \"Rakell\", \"Karlsson\", \"Malkin\"]]",
+    "source": "",
+    "updated_at": "2026-12-06T18:41:22.400Z"
   },
   "SEA": {
     "goalie": "Daccord",

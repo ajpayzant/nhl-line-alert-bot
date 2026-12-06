@@ -4912,6 +4912,50 @@
     "info_at": "2026-12-06T17:09:01+00:00"
    }
   },
+  "BUF": {
+   "nhlcom": {
+    "at": "2026-12-06T18:44:38+00:00",
+    "defense": [
+     [
+      "Dahlin",
+      "Metsa"
+     ],
+     [
+      "Power",
+      "Timmins"
+     ],
+     [
+      "Zellweger",
+      "Crevier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Kulich",
+      "Thompson"
+     ],
+     [
+      "Krebs",
+      "Norris",
+      "Quinn"
+     ],
+     [
+      "Zucker",
+      "Helenius",
+      "Doan"
+     ],
+     [
+      "Malenstyn",
+      "McLeod",
+      "Carrick"
+     ]
+    ],
+    "goalie": "Luukkonen",
+    "info_at": "2026-12-06T18:43:50+00:00"
+   }
+  },
   "CHI": {
    "dfo": {
     "at": "2026-12-06T15:59:42+00:00",
@@ -5422,6 +5466,51 @@
     ],
     "goalie": "Murashov",
     "info_at": "2026-12-06T18:10:20+00:00"
+   }
+  },
+  "SEA": {
+   "nhlcom": {
+    "at": "2026-12-06T18:44:38+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Larsson"
+     ],
+     [
+      "Evans",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Mahura"
+     ]
+    ],
+    "extra": [
+     "Fleury"
+    ],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Samoskevich"
+     ],
+     [
+      "Stephenson",
+      "Gaudreau",
+      "Eberle"
+     ],
+     [
+      "Winterton",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "Melanson",
+      "Meyers"
+     ]
+    ],
+    "goalie": "Kokko",
+    "info_at": "2026-12-06T18:43:50+00:00"
    }
   },
   "SJS": {
