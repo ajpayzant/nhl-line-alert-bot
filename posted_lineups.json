@@ -5221,6 +5221,50 @@
    }
   },
   "MTL": {
+   "dfo": {
+    "at": "2026-12-06T23:44:40+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Reinbacher"
+     ],
+     [
+      "Engstrom",
+      "Dobson"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Texier"
+     ],
+     [
+      "Evans",
+      "Danault",
+      "Anderson"
+     ],
+     [
+      "Xhekaj",
+      "Kapanen",
+      "Beck"
+     ]
+    ],
+    "goalie": "Dobes",
+    "info_at": "2026-12-06T23:40:39+00:00",
+    "ref": "2129722719922954492",
+    "via": "J-F Chaumont"
+   },
    "gameday": {
     "at": "2026-12-06T23:42:25+00:00",
     "defense": [
@@ -5513,6 +5557,50 @@
    }
   },
   "OTT": {
+   "dfo": {
+    "at": "2026-12-06T23:44:40+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zetterlund",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Burakovsky",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Hodgson"
+     ]
+    ],
+    "goalie": "Ersson",
+    "info_at": "2026-12-06T23:39:20+00:00",
+    "ref": "2129722387797065797",
+    "via": "@Senators"
+   },
    "nhlcom": {
     "at": "2026-12-06T17:14:36+00:00",
     "defense": [
