@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-06T17:09:01.478Z",
+ "article_updated": "2026-12-06T17:13:56.758Z",
  "lineups": {
   "2026-12-03:BUF": {
    "article_updated": "2026-12-03T19:37:14.98Z",
@@ -2988,6 +2988,53 @@
     "Frank Vatrano"
    ]
   },
+  "2026-12-06:MTL": {
+   "article_updated": "2026-12-06T17:13:56.758Z",
+   "defense": [
+    [
+     "Lane Hutson",
+     "David Reinbacher"
+    ],
+    [
+     "Adam Engstrom",
+     "Noah Dobson"
+    ],
+    [
+     "Arber Xhekaj",
+     "Alexandre Carrier"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Cole Caufield",
+     "Nick Suzuki",
+     "Juraj Slafkovský"
+    ],
+    [
+     "Alex Newhook",
+     "Dylan Larkin",
+     "Ivan Demidov"
+    ],
+    [
+     "Josh Anderson",
+     "Phillip Danault",
+     "Jake Evans"
+    ],
+    [
+     "Alexandre Texier",
+     "Oliver Kapanen",
+     "Owen Beck"
+    ]
+   ],
+   "goalies": [
+    "Jakub Dobes",
+    "Jacob Fowler"
+   ],
+   "scratched": [
+    "Florian Xhekaj"
+   ]
+  },
   "2026-12-06:NSH": {
    "article_updated": "2026-12-06T14:46:40.037Z",
    "defense": [
@@ -3035,6 +3082,54 @@
     "Nino Niederreiter",
     "Vitali Pinchuk",
     "Daemon Hunt"
+   ]
+  },
+  "2026-12-06:OTT": {
+   "article_updated": "2026-12-06T17:13:56.758Z",
+   "defense": [
+    [
+     "Jake Sanderson",
+     "Artem Zub"
+    ],
+    [
+     "Thomas Chabot",
+     "Jordan Spence"
+    ],
+    [
+     "Tyler Kleven",
+     "Nikolas Matinpalo"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Fabian Zetterlund",
+     "Tim Stützle",
+     "Dylan Cozens"
+    ],
+    [
+     "Andre Burakovsky",
+     "Shane Pinto",
+     "Drake Batherson"
+    ],
+    [
+     "Michael Amadio",
+     "Ridly Greig",
+     "Claude Giroux"
+    ],
+    [
+     "Nick Cousins",
+     "Stephen Halliday",
+     "Hayden Hodgson"
+    ]
+   ],
+   "goalies": [
+    "Samuel Ersson",
+    "Jackson Parsons"
+   ],
+   "scratched": [
+    "Philip Tomasino",
+    "Linus Ullmark"
    ]
   },
   "2026-12-06:PIT": {

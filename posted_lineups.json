@@ -5092,6 +5092,50 @@
     "via": "@Bob_Stauffer"
    }
   },
+  "MTL": {
+   "nhlcom": {
+    "at": "2026-12-06T17:14:36+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Reinbacher"
+     ],
+     [
+      "Engstrom",
+      "Dobson"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Demidov"
+     ],
+     [
+      "Anderson",
+      "Danault",
+      "Evans"
+     ],
+     [
+      "Texier",
+      "Kapanen",
+      "Beck"
+     ]
+    ],
+    "goalie": "Dobes",
+    "info_at": "2026-12-06T17:13:56+00:00"
+   }
+  },
   "NSH": {
    "nhlcom": {
     "at": "2026-12-06T14:47:25+00:00",
@@ -5206,6 +5250,50 @@
     "info_at": "2026-12-06T15:58:44+00:00",
     "ref": "2129606476583051461",
     "via": "@AGrossNewsday"
+   }
+  },
+  "OTT": {
+   "nhlcom": {
+    "at": "2026-12-06T17:14:36+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zetterlund",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Burakovsky",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Hodgson"
+     ]
+    ],
+    "goalie": "Ersson",
+    "info_at": "2026-12-06T17:13:56+00:00"
    }
   },
   "PIT": {
