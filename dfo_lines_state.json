@@ -562,9 +562,9 @@
       "Stastney",
       "van Riemsdyk"
     ],
-    "signature": "[[[\"Rakell\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Calvert\"]], [[\"van Riemsdyk\", \"Karlsson\"], [\"Stastney\", \"Letang\"], [\"Girard\", \"Korczak\"]], [\"Murashov\"], [\"Rust\", \"Malkin\", \"Rakell\", \"Karlsson\", \"Crosby\"]]",
+    "signature": "[[[\"Rakell\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Calvert\"]], [[\"van Riemsdyk\", \"Karlsson\"], [\"Stastney\", \"Letang\"], [\"Girard\", \"Korczak\"]], [\"Murashov\"], [\"Rust\", \"Crosby\", \"Rakell\", \"Karlsson\", \"Malkin\"]]",
     "source": "https://x.com/penguins/status/2129297233090924834?a=kwGT2Rs3XFhgn-gUGRo&s=20",
-    "updated_at": "2026-12-05T19:32:15.255Z"
+    "updated_at": "2026-12-06T14:14:28.588Z"
   },
   "SEA": {
     "goalie": "Daccord",
@@ -666,9 +666,9 @@
       "Sabourin",
       "Viel"
     ],
-    "signature": "[[[\"Guentzel\", \"Point\", \"Goncalves\"], [\"Mikheyev\", \"Girgensons\", \"Gourde\"], [\"Viel\", \"Mercuri\", \"Sabourin\"], [\"Duke\", \"James\", \"Pelletier\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Lilleberg\"], [\"Moser\", \"Crozier\"]], [\"Vasilevskiy\"], [\"Guentzel\", \"Point\", \"Goncalves\", \"Carlson\", \"D'Astous\"]]",
-    "source": "https://x.com/Gabby_Shirley_/status/2129360529450021142?a=HXj6_BOyybl3LHzH_UA&s=20",
-    "updated_at": "2026-12-05T23:45:11.599Z"
+    "signature": "[[[\"Guentzel\", \"Point\", \"Goncalves\"], [\"Mikheyev\", \"Girgensons\", \"Gourde\"], [\"Duke\", \"James\", \"Pelletier\"], [\"Viel\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Lilleberg\"], [\"Moser\", \"Crozier\"]], [\"Vasilevskiy\"], [\"Guentzel\", \"Point\", \"Goncalves\", \"Carlson\", \"D'Astous\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020469",
+    "updated_at": "2026-12-06T14:09:41.122Z"
   },
   "TOR": {
     "goalie": "Stolarz",
