@@ -5002,15 +5002,15 @@
     "via": "Charlie Roumeliotis"
    },
    "gameday": {
-    "at": "2026-12-06T15:40:28+00:00",
+    "at": "2026-12-06T23:38:27+00:00",
     "defense": [
      [
       "Vlasic",
-      "Kaiser"
+      "Rinzel"
      ],
      [
-      "Cole",
-      "Rinzel"
+      "Kaiser",
+      "Cole"
      ],
      [
       "Del Mastro",
@@ -5041,9 +5041,9 @@
      ]
     ],
     "goalie": "Knight",
-    "info_at": "2026-12-06T15:39:59+00:00",
-    "ref": "2129601758502547466",
-    "via": "@CRoumeliotis"
+    "info_at": "2026-12-06T23:37:11+00:00",
+    "ref": "2129721846283268183",
+    "via": "@MarkLazerus"
    },
    "nhlcom": {
     "at": "2026-12-06T17:29:35+00:00",
