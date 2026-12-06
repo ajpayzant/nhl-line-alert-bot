@@ -211,6 +211,7 @@
     "players": [
       "Back",
       "Benn",
+      "Blackwell",
       "Burroughs",
       "Harley",
       "Heiskanen",
@@ -222,15 +223,14 @@
       "Lindell",
       "Lundkvist",
       "Myers",
-      "Perron",
       "Rantanen",
       "Robertson",
       "Seguin",
       "Steel"
     ],
-    "signature": "[[[\"Robertson\", \"Hintz\", \"Hyry\"], [\"Hryckowian\", \"Johnston\", \"Rantanen\"], [\"Seguin\", \"Steel\", \"Benn\"], [\"Kiviranta\", \"Back\", \"Perron\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Burroughs\", \"Myers\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Rantanen\", \"Heiskanen\", \"Robertson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020457",
-    "updated_at": "2026-12-04T15:48:21.646Z"
+    "signature": "[[[\"Robertson\", \"Hintz\", \"Hyry\"], [\"Hryckowian\", \"Johnston\", \"Rantanen\"], [\"Seguin\", \"Steel\", \"Benn\"], [\"Kiviranta\", \"Back\", \"Blackwell\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Burroughs\", \"Myers\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Rantanen\", \"Heiskanen\", \"Robertson\"]]",
+    "source": "https://x.com/MikeHeika/status/2129406668446564569?a=BGd-4vyIdyzzoYicIss&s=20",
+    "updated_at": "2026-12-06T02:45:50.121Z"
   },
   "DET": {
     "goalie": "Gibson",
@@ -725,9 +725,9 @@
   "VAN": {
     "goalie": "Lankinen",
     "players": [
+      "Bains",
       "Boeser",
       "Cotter",
-      "DeBrusk",
       "Hronek",
       "Karlsson",
       "Kudryavtsev",
@@ -744,9 +744,9 @@
       "Willander",
       "Wouters"
     ],
-    "signature": "[[[\"O'Connor\", \"Rossi\", \"Boeser\"], [\"Ohgren\", \"Mueller\", \"Lekkerimaki\"], [\"DeBrusk\", \"Quillan\", \"Cotter\"], [\"Reinhardt\", \"Wouters\", \"Karlsson\"]], [[\"Oleksiak\", \"Hronek\"], [\"Nils Pettersson\", \"Willander\"], [\"Kudryavtsev\", \"Schenn\"]], [\"Lankinen\"], [\"DeBrusk\", \"Rossi\", \"Boeser\", \"Lekkerimaki\", \"Hronek\"]]",
-    "source": "https://x.com/patersonjeff/status/2128553173623398906",
-    "updated_at": "2026-12-05T13:50:36.507Z"
+    "signature": "[[[\"O'Connor\", \"Rossi\", \"Boeser\"], [\"Ohgren\", \"Mueller\", \"Lekkerimaki\"], [\"Cotter\", \"Quillan\", \"Bains\"], [\"Reinhardt\", \"Wouters\", \"Karlsson\"]], [[\"Oleksiak\", \"Hronek\"], [\"Nils Pettersson\", \"Willander\"], [\"Kudryavtsev\", \"Schenn\"]], [\"Lankinen\"], [\"Cotter\", \"Rossi\", \"Boeser\", \"Lekkerimaki\", \"Hronek\"]]",
+    "source": "https://x.com/BatchHockey/status/2129404999197450264?s=20",
+    "updated_at": "2026-12-06T02:44:38.352Z"
   },
   "VGK": {
     "goalie": "Hart",

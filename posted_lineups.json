@@ -5473,6 +5473,50 @@
    }
   },
   "DAL": {
+   "dfo": {
+    "at": "2026-12-06T02:49:39+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Burroughs",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Seguin",
+      "Steel",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Bäck",
+      "Blackwell"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-06T02:44:46+00:00",
+    "ref": "2129406668446564569",
+    "via": "Mike Heika"
+   },
    "gameday": {
     "at": "2026-12-06T02:47:25+00:00",
     "defense": [
@@ -7397,6 +7441,50 @@
    }
   },
   "VAN": {
+   "dfo": {
+    "at": "2026-12-06T02:49:39+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Hronek"
+     ],
+     [
+      "?Pettersson",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "O'Connor",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "Ohgren",
+      "Mueller",
+      "Lekkerimäki"
+     ],
+     [
+      "Cotter",
+      "Quillan",
+      "Bains"
+     ],
+     [
+      "Reinhardt",
+      "Wouters",
+      "Karlsson"
+     ]
+    ],
+    "goalie": "Lankinen",
+    "info_at": "2026-12-06T02:38:08+00:00",
+    "ref": "2129404999197450264",
+    "via": "Brendan Batchelor"
+   },
    "gameday": {
     "at": "2026-12-06T02:40:35+00:00",
     "defense": [
