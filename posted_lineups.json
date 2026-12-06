@@ -4896,6 +4896,50 @@
    }
   },
   "CAR": {
+   "dfo": {
+    "at": "2026-12-06T00:04:32+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Jarvis"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Jankowski",
+      "Staal",
+      "Martinook"
+     ],
+     [
+      "Robinson",
+      "Kotkaniemi",
+      "Deslauriers"
+     ]
+    ],
+    "goalie": "Bussi",
+    "info_at": "2026-12-05T23:57:15+00:00",
+    "ref": "2129364511630967117",
+    "via": "Hurricanes PR"
+   },
    "gameday": {
     "at": "2026-12-05T23:46:30+00:00",
     "defense": [
@@ -5205,7 +5249,7 @@
   },
   "COL": {
    "dfo": {
-    "at": "2026-12-05T22:14:36+00:00",
+    "at": "2026-12-06T00:04:32+00:00",
     "defense": [
      [
       "Kulak",
@@ -5225,27 +5269,28 @@
      [
       "Lehkonen",
       "Nelson",
-      "Necas"
+      "Hughes"
      ],
      [
       "Landeskog",
       "Kadri",
-      "Hughes"
+      "Necas"
      ],
      [
       "Schwartz",
-      "Kelly",
-      "O'Connor"
+      "Roy",
+      "Beckman"
      ],
      [
       "Makar",
-      "Roy",
-      "Beckman"
+      "Kelly",
+      "O'Connor"
      ]
     ],
     "goalie": "Wedgewood",
-    "info_at": "2026-12-05T22:12:52+00:00",
-    "via": "DFO Projections"
+    "info_at": "2026-12-05T23:44:09+00:00",
+    "ref": "2129361211502555142",
+    "via": "Colorado Avalanche"
    },
    "gameday": {
     "at": "2026-12-05T23:38:25+00:00",
