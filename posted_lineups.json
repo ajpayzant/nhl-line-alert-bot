@@ -7265,6 +7265,41 @@
    }
   },
   "VAN": {
+   "gameday": {
+    "at": "2026-12-06T02:40:35+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Hronek"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "O'Connor",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "Cotter",
+      "Quillan",
+      "Bains"
+     ],
+     [
+      "Reinhardt",
+      "Wouters",
+      "Karlsson"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-06T02:39:20+00:00",
+    "ref": "2129405297706053804",
+    "via": "@BatchHockey"
+   },
    "nhlcom": {
     "at": "2026-12-05T19:40:36+00:00",
     "defense": [
