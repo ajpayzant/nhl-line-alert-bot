@@ -1,294 +1,6 @@
 {
- "article_updated": "2026-12-06T00:23:05.688Z",
+ "article_updated": "2026-12-06T07:53:24.427Z",
  "lineups": {
-  "2026-12-02:MTL": {
-   "article_updated": "2026-12-02T18:03:02.096Z",
-   "defense": [
-    [
-     "Lane Hutson",
-     "David Reinbacher"
-    ],
-    [
-     "Adam Engstrom",
-     "Noah Dobson"
-    ],
-    [
-     "Arber Xhekaj",
-     "Alexandre Carrier"
-    ]
-   ],
-   "extra": [],
-   "forwards": [
-    [
-     "Alex Newhook",
-     "Nick Suzuki",
-     "Ivan Demidov"
-    ],
-    [
-     "Cole Caufield",
-     "Dylan Larkin",
-     "Juraj Slafkovský"
-    ],
-    [
-     "Alexandre Texier",
-     "Phillip Danault",
-     "Jake Evans"
-    ],
-    [
-     "Florian Xhekaj",
-     "Oliver Kapanen",
-     "Josh Anderson"
-    ]
-   ],
-   "goalies": [
-    "Jacob Fowler",
-    "Jakub Dobes"
-   ],
-   "scratched": [
-    "Brett Berard",
-    "Owen Beck"
-   ]
-  },
-  "2026-12-02:PIT": {
-   "article_updated": "2026-12-02T18:41:51.176Z",
-   "defense": [
-    [
-     "Trevor van Riemsdyk",
-     "Erik Karlsson"
-    ],
-    [
-     "Samuel Girard",
-     "Kaedan Korczak"
-    ],
-    [
-     "Spencer Stastney",
-     "Kris Letang"
-    ]
-   ],
-   "extra": [],
-   "forwards": [
-    [
-     "Rickard Rakell",
-     "Sidney Crosby",
-     "Bryan Rust"
-    ],
-    [
-     "Tommy Novak",
-     "Ben Kindel",
-     "Evgeni Malkin"
-    ],
-    [
-     "Rutger McGroarty",
-     "Hendrix Lapierre",
-     "Ville Koivunen"
-    ],
-    [
-     "Connor Dewar",
-     "Blake Lizotte",
-     "Atley Calvert"
-    ]
-   ],
-   "goalies": [
-    "Arturs Silovs",
-    "Sergei Murashov"
-   ],
-   "scratched": [
-    "Justin Brazeau",
-    "Declan Carlile"
-   ]
-  },
-  "2026-12-02:STL": {
-   "article_updated": "2026-12-02T18:41:51.176Z",
-   "defense": [
-    [
-     "Philip Broberg",
-     "Logan Mailloux"
-    ],
-    [
-     "Justin Barron",
-     "Colton Parayko"
-    ],
-    [
-     "Cam Fowler",
-     "Brandon Carlo"
-    ]
-   ],
-   "extra": [],
-   "forwards": [
-    [
-     "Jake Neighbours",
-     "Robert Thomas",
-     "Jimmy Snuggerud"
-    ],
-    [
-     "Dylan Holloway",
-     "Mason McTavish",
-     "Connor McMichael"
-    ],
-    [
-     "Aleksanteri Kaskimaki",
-     "Pavel Buchnevich",
-     "Jonatan Berggren"
-    ],
-    [
-     "Alexey Toropchenko",
-     "Pius Suter",
-     "Dalibor Dvorsky"
-    ]
-   ],
-   "goalies": [
-    "Joel Hofer",
-    "Jordan Binnington"
-   ],
-   "scratched": [
-    "Otto Stenberg",
-    "Ross Johnston",
-    "Adam Jiricek"
-   ]
-  },
-  "2026-12-02:TBL": {
-   "article_updated": "2026-12-02T18:03:02.096Z",
-   "defense": [
-    [
-     "Charle-Edouard D'Astous",
-     "John Carlson"
-    ],
-    [
-     "Ryan McDonagh",
-     "Max Crozier"
-    ],
-    [
-     "Emil Lilleberg",
-     "J.J. Moser"
-    ]
-   ],
-   "extra": [],
-   "forwards": [
-    [
-     "Anthony Cirelli",
-     "Brayden Point",
-     "Jake Guentzel"
-    ],
-    [
-     "Ilya Mikheyev",
-     "Yanni Gourde",
-     "Zemgus Girgensons"
-    ],
-    [
-     "Dominic James",
-     "Sam O'Reilly",
-     "Gage Goncalves"
-    ],
-    [
-     "Jeffrey Viel",
-     "Lucas Mercuri",
-     "Scott Sabourin"
-    ]
-   ],
-   "goalies": [
-    "Andrei Vasilevskiy",
-    "Dennis Hildeby"
-   ],
-   "scratched": [
-    "Nick Abruzzese"
-   ]
-  },
-  "2026-12-02:UTA": {
-   "article_updated": "2026-12-02T18:57:20.936Z",
-   "defense": [
-    [
-     "Dmitri Simashev",
-     "MacKenzie Weegar"
-    ],
-    [
-     "Zac Jones",
-     "Andrew Peeke"
-    ],
-    [
-     "Nick DeSimone",
-     "Gregor Biber"
-    ]
-   ],
-   "extra": [],
-   "forwards": [
-    [
-     "Clayton Keller",
-     "Vincent Trocheck",
-     "Lawson Crouse"
-    ],
-    [
-     "Anders Lee",
-     "Logan Cooley",
-     "Dylan Guenther"
-    ],
-    [
-     "Jack McBain",
-     "Barrett Hayton",
-     "Daniil But"
-    ],
-    [
-     "Liam O'Brien",
-     "Kevin Stenlund",
-     "Yegor Borikov"
-    ]
-   ],
-   "goalies": [
-    "Karel Vejmelka",
-    "Sebastian Cossa"
-   ],
-   "scratched": [
-    "Kailer Yamamoto",
-    "Artem Duda"
-   ]
-  },
-  "2026-12-02:WPG": {
-   "article_updated": "2026-12-02T18:57:20.936Z",
-   "defense": [
-    [
-     "Josh Morrissey",
-     "Elias Salomonsson"
-    ],
-    [
-     "Dylan Samberg",
-     "Neal Pionk"
-    ],
-    [
-     "Mario Ferraro",
-     "Henry Thrun"
-    ]
-   ],
-   "extra": [],
-   "forwards": [
-    [
-     "Kyle Connor",
-     "Mark Scheifele",
-     "Gabriel Vilardi"
-    ],
-    [
-     "Cole Perfetti",
-     "Morgan Barron",
-     "Dawson Mercer"
-    ],
-    [
-     "Alex Iafallo",
-     "Adam Lowry",
-     "Viggo Björck"
-    ],
-    [
-     "Cole Koepke",
-     "Brayden Yager",
-     "Tyrel Bauer"
-    ]
-   ],
-   "goalies": [
-    "Stuart Skinner",
-    "Nico Daws"
-   ],
-   "scratched": [
-    "Haydn Fleury",
-    "Nino Niederreiter"
-   ]
-  },
   "2026-12-03:BUF": {
    "article_updated": "2026-12-03T19:37:14.98Z",
    "defense": [
@@ -3229,13 +2941,9 @@
   }
  },
  "rosters": {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "teams": {
    "BOS": [
-    [
-     "Riley Duran",
-     "C"
-    ],
     [
      "Morgan Geekie",
      "C"
@@ -3861,6 +3569,10 @@
      "C"
     ],
     [
+     "Nate Danielson",
+     "C"
+    ],
+    [
      "Alex DeBrincat",
      "R"
     ],
@@ -4453,6 +4165,10 @@
      "C"
     ],
     [
+     "Nino Niederreiter",
+     "R"
+    ],
+    [
      "Ryan O'Reilly",
      "C"
     ],
@@ -4485,10 +4201,6 @@
      "D"
     ],
     [
-     "Ilya Lyubushkin",
-     "D"
-    ],
-    [
      "Nick Perbix",
      "D"
     ],
@@ -4517,10 +4229,6 @@
     [
      "Oliver Bjorkstrand",
      "R"
-    ],
-    [
-     "Anton Blidh",
-     "L"
     ],
     [
      "Jaroslav Chmelar",
@@ -4585,6 +4293,10 @@
     [
      "Mika Zibanejad",
      "C"
+    ],
+    [
+     "Marc Del Gaizo",
+     "D"
     ],
     [
      "Sean Durzi",
@@ -4813,6 +4525,10 @@
     [
      "Cam York",
      "D"
+    ],
+    [
+     "Aleksei Kolosov",
+     "G"
     ],
     [
      "Dan Vladar",
