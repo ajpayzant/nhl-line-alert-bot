@@ -5000,6 +5000,48 @@
     "info_at": "2026-12-06T15:39:59+00:00",
     "ref": "2129601758502547466",
     "via": "@CRoumeliotis"
+   },
+   "nhlcom": {
+    "at": "2026-12-06T17:29:35+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Kaiser"
+     ],
+     [
+      "Cole",
+      "Rinzel"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Slaggert",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2026-12-06T17:29:28+00:00"
    }
   },
   "EDM": {
@@ -5090,6 +5132,48 @@
     "info_at": "2026-12-06T16:36:15+00:00",
     "ref": "2129615916770140520",
     "via": "@Bob_Stauffer"
+   },
+   "nhlcom": {
+    "at": "2026-12-06T17:29:35+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Mukhamadullin",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Frederic",
+      "Marjala",
+      "Michaels"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-12-06T17:29:28+00:00"
    }
   },
   "MTL": {
