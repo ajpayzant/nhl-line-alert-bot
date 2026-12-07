@@ -4945,6 +4945,52 @@
     "info_at": "2026-12-07T14:05:42+00:00"
    }
   },
+  "NYR": {
+   "gameday": {
+    "at": "2026-12-07T15:34:25+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Morrow",
+      "Schneider"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cuylle",
+      "Zibanejad",
+      "Tarasenko"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Lafrenière"
+     ],
+     [
+      "Tolvanen",
+      "Laba",
+      "Chmelar"
+     ],
+     [
+      "Raddysh",
+      "Sasson",
+      "Rempe"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-07T15:34:01+00:00",
+    "ref": "2129962643435770071",
+    "via": "@vzmercogliano"
+   }
+  },
   "TBL": {
    "gameday": {
     "at": "2026-12-07T15:33:40+00:00",
