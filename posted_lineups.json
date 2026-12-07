@@ -5045,6 +5045,50 @@
     "ref": "2129739002798612819",
     "via": "Mike Harrington"
    },
+   "gameday": {
+    "at": "2026-12-07T00:52:19+00:00",
+    "defense": [
+     [
+      "Dahlin",
+      "Metsa"
+     ],
+     [
+      "Power",
+      "Timmins"
+     ],
+     [
+      "Zellweger",
+      "Crevier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Krebs",
+      "Thompson"
+     ],
+     [
+      "Krebs",
+      "Norris",
+      "Quinn"
+     ],
+     [
+      "Zucker",
+      "Helenius",
+      "Doan"
+     ],
+     [
+      "Malenstyn",
+      "McLeod",
+      "Carrick"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-07T00:51:36+00:00",
+    "ref": "2129740574056120498",
+    "via": "@ByMHarrington"
+   },
    "nhlcom": {
     "at": "2026-12-06T18:44:38+00:00",
     "defense": [
