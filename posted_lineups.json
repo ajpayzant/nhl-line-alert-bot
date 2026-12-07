@@ -4947,6 +4947,48 @@
     "info_at": "2026-12-07T17:27:53+00:00",
     "ref": "2129991297197027691",
     "via": "Projected"
+   },
+   "nhlcom": {
+    "at": "2026-12-07T18:09:35+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Fabbro"
+     ],
+     [
+      "Christiansen",
+      "Gudbranson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Nichushkin",
+      "Fantilli",
+      "Voronkov"
+     ],
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Monahan",
+      "Coyle",
+      "Sillinger"
+     ],
+     [
+      "Pyyhtia",
+      "Garland",
+      "Williams"
+     ]
+    ],
+    "goalie": "Greaves",
+    "info_at": "2026-12-07T18:08:11+00:00"
    }
   },
   "CGY": {
@@ -5623,6 +5665,48 @@
     "info_at": "2026-12-07T15:32:21+00:00",
     "ref": "2129962222247878675",
     "via": "@Gabby_Shirley_"
+   },
+   "nhlcom": {
+    "at": "2026-12-07T18:09:35+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "Hedman",
+      "McDonagh"
+     ],
+     [
+      "Moser",
+      "Crozier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Guentzel",
+      "Point",
+      "Gourde"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "?Allard"
+     ],
+     [
+      "Pelletier",
+      "James",
+      "Goncalves"
+     ],
+     [
+      "Viel",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Vasilevskiy",
+    "info_at": "2026-12-07T18:08:11+00:00"
    }
   },
   "VAN": {
