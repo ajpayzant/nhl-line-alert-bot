@@ -5001,6 +5001,50 @@
    }
   },
   "BUF": {
+   "dfo": {
+    "at": "2026-12-07T00:49:34+00:00",
+    "defense": [
+     [
+      "Dahlin",
+      "Metsa"
+     ],
+     [
+      "Power",
+      "Timmins"
+     ],
+     [
+      "Zellweger",
+      "Crevier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Kulich",
+      "Thompson"
+     ],
+     [
+      "Krebs",
+      "Norris",
+      "Quinn"
+     ],
+     [
+      "Zucker",
+      "Helenius",
+      "Doan"
+     ],
+     [
+      "Malenstyn",
+      "McLeod",
+      "Carrick"
+     ]
+    ],
+    "goalie": "Luukkonen",
+    "info_at": "2026-12-07T00:45:21+00:00",
+    "ref": "2129739002798612819",
+    "via": "Mike Harrington"
+   },
    "nhlcom": {
     "at": "2026-12-06T18:44:38+00:00",
     "defense": [
