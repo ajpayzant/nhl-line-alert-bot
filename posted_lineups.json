@@ -4768,6 +4768,50 @@
   }
  },
  "2026-12-07": {
+  "COL": {
+   "nhlcom": {
+    "at": "2026-12-07T14:07:22+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Juulsen",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Necas"
+     ],
+     [
+      "Schwartz",
+      "Roy",
+      "Beckman"
+     ],
+     [
+      "Makar",
+      "Kelly",
+      "O'Connor"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-12-07T14:05:42+00:00"
+   }
+  },
   "NYI": {
    "dfo": {
     "at": "2026-12-07T12:59:43+00:00",
@@ -4812,6 +4856,48 @@
     "info_at": "2026-12-06T15:57:27+00:00",
     "ref": "2129606151608135771",
     "via": "Stefen Rosner"
+   },
+   "nhlcom": {
+    "at": "2026-12-07T14:07:22+00:00",
+    "defense": [
+     [
+      "Hutton",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "DeAngelo"
+     ],
+     [
+      "Stanley",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Maccelli",
+      "Horvat",
+      "Eklund"
+     ],
+     [
+      "Heineman",
+      "Barzal",
+      "Holmstrom"
+     ],
+     [
+      "Schenn",
+      "Pageau",
+      "Ritchie"
+     ],
+     [
+      "Palat",
+      "Cizikas",
+      "Engvall"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-12-07T14:05:42+00:00"
    }
   }
  }
