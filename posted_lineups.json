@@ -4903,6 +4903,52 @@
     "via": "@RyanHenkel_"
    }
   },
+  "CBJ": {
+   "dfo": {
+    "at": "2026-12-07T17:39:38+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Fabbro"
+     ],
+     [
+      "Mateychuk",
+      "Gudbranson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Nichushkin",
+      "Fantilli",
+      "Voronkov"
+     ],
+     [
+      "Monahan",
+      "Coyle",
+      "Sillinger"
+     ],
+     [
+      "Pyyhtia",
+      "Williams",
+      "Garland"
+     ]
+    ],
+    "goalie": "Talbot",
+    "info_at": "2026-12-07T17:27:53+00:00",
+    "ref": "2129991297197027691",
+    "via": "Projected"
+   }
+  },
   "CGY": {
    "gameday": {
     "at": "2026-12-07T17:00:42+00:00",
@@ -5204,11 +5250,11 @@
   },
   "NYI": {
    "dfo": {
-    "at": "2026-12-07T12:59:43+00:00",
+    "at": "2026-12-07T17:39:39+00:00",
     "defense": [
      [
-      "Stanley",
-      "Schaefer"
+      "Schaefer",
+      "Kessel"
      ],
      [
       "Pelech",
@@ -5239,12 +5285,12 @@
      [
       "Palat",
       "Cizikas",
-      "Engvall"
+      "Chaffee"
      ]
     ],
     "goalie": "Sorokin",
-    "info_at": "2026-12-06T15:57:27+00:00",
-    "ref": "2129606151608135771",
+    "info_at": "2026-12-07T17:36:02+00:00",
+    "ref": "2129993347259367726",
     "via": "Stefen Rosner"
    },
    "nhlcom": {

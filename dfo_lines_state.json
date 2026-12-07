@@ -110,10 +110,10 @@
       "Del Bel Belluz",
       "Fabbro",
       "Fantilli",
+      "Garland",
       "Gudbranson",
       "Johnson",
       "Knies",
-      "Lundestrom",
       "Mateychuk",
       "Monahan",
       "Nichushkin",
@@ -125,9 +125,9 @@
       "Werenski",
       "Williams"
     ],
-    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Nichushkin\", \"Fantilli\", \"Voronkov\"], [\"Monahan\", \"Coyle\", \"Sillinger\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Fabbro\"], [\"Mateychuk\", \"Gudbranson\"]], [\"Talbot\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020466",
-    "updated_at": "2026-12-06T13:51:23.135Z"
+    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Nichushkin\", \"Fantilli\", \"Voronkov\"], [\"Monahan\", \"Coyle\", \"Sillinger\"], [\"Pyyhtia\", \"Williams\", \"Garland\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Fabbro\"], [\"Mateychuk\", \"Gudbranson\"]], [\"Talbot\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
+    "source": "https://x.com/DMaetzMedia/status/2129991297197027691",
+    "updated_at": "2026-12-07T17:37:15.141Z"
   },
   "CGY": {
     "goalie": "Wolf",
@@ -457,9 +457,9 @@
       "Schaefer",
       "Schenn"
     ],
-    "signature": "[[[\"Maccelli\", \"Horvat\", \"Eklund\"], [\"Heineman\", \"Barzal\", \"Holmstrom\"], [\"Schenn\", \"Pageau\", \"Ritchie\"], [\"Palat\", \"Cizikas\", \"Chaffee\"]], [[\"Kessel\", \"Schaefer\"], [\"Pelech\", \"DeAngelo\"], [\"Hutton\", \"Mayfield\"]], [\"Sorokin\"], [\"Ritchie\", \"Horvat\", \"Maccelli\", \"Barzal\", \"Schaefer\"]]",
-    "source": "",
-    "updated_at": "2026-12-07T16:53:32.880Z"
+    "signature": "[[[\"Maccelli\", \"Horvat\", \"Eklund\"], [\"Heineman\", \"Barzal\", \"Holmstrom\"], [\"Schenn\", \"Pageau\", \"Ritchie\"], [\"Palat\", \"Cizikas\", \"Chaffee\"]], [[\"Schaefer\", \"Kessel\"], [\"Pelech\", \"DeAngelo\"], [\"Hutton\", \"Mayfield\"]], [\"Sorokin\"], [\"Ritchie\", \"Horvat\", \"Maccelli\", \"Barzal\", \"Schaefer\"]]",
+    "source": "https://x.com/stefen_rosner/status/2129993347259367726",
+    "updated_at": "2026-12-07T17:38:21.283Z"
   },
   "NYR": {
     "goalie": "Garand",
