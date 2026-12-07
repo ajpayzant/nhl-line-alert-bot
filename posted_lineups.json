@@ -5158,6 +5158,48 @@
     "info_at": "2026-12-07T15:44:18+00:00",
     "ref": "2129965230088196584",
     "via": "@InStilettos_NHL"
+   },
+   "nhlcom": {
+    "at": "2026-12-07T17:05:30+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "?Tufte",
+      "Rodrigues",
+      "Noesen"
+     ],
+     [
+      "Boqvist",
+      "Glass",
+      "Hameenaho"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-07T17:04:56+00:00"
    }
   },
   "NYI": {
@@ -5336,6 +5378,48 @@
     "info_at": "2026-12-07T15:34:01+00:00",
     "ref": "2129962643435770071",
     "via": "@vzmercogliano"
+   },
+   "nhlcom": {
+    "at": "2026-12-07T17:05:30+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Morrow",
+      "Schneider"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cuylle",
+      "Zibanejad",
+      "Tarasenko"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Lafrenière"
+     ],
+     [
+      "Tolvanen",
+      "Laba",
+      "Chmelar"
+     ],
+     [
+      "Raddysh",
+      "Sasson",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2026-12-07T17:04:56+00:00"
    }
   },
   "TBL": {
