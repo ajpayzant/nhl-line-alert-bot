@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-07T14:05:42.269Z",
+ "article_updated": "2026-12-07T16:12:55.808Z",
  "lineups": {
   "2026-12-04:ANA": {
    "article_updated": "2026-12-04T19:11:10.783Z",
@@ -2362,7 +2362,7 @@
    ]
   },
   "2026-12-07:COL": {
-   "article_updated": "2026-12-07T14:05:42.269Z",
+   "article_updated": "2026-12-07T16:12:55.808Z",
    "defense": [
     [
      "Brett Kulak",
@@ -2373,7 +2373,7 @@
      "Sam Malinski"
     ],
     [
-     "Noah Juulsen",
+     "Mike Reilly",
      "Brent Burns"
     ]
    ],
@@ -2401,11 +2401,11 @@
     ]
    ],
    "goalies": [
-    "Scott Wedgewood",
-    "Ilya Nabokov"
+    "Ilya Nabokov",
+    "Scott Wedgewood"
    ],
    "scratched": [
-    "Mike Reilly"
+    "Noah Juulsen"
    ]
   },
   "2026-12-07:NYI": {
