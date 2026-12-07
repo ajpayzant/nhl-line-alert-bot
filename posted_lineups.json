@@ -4769,6 +4769,50 @@
  },
  "2026-12-07": {
   "BOS": {
+   "dfo": {
+    "at": "2026-12-07T22:43:46+00:00",
+    "defense": [
+     [
+      "Lindholm",
+      "McAvoy"
+     ],
+     [
+      "Zadorov",
+      "Clifton"
+     ],
+     [
+      "Lohrei",
+      "Borgen"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Peterka",
+      "Minten",
+      "Geekie"
+     ],
+     [
+      "Khusnutdinov",
+      "Poitras",
+      "Hagens"
+     ],
+     [
+      "Jeannot",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "Swayman",
+    "info_at": "2026-12-07T15:32:12+00:00",
+    "ref": "2129962187125109075",
+    "via": "Jack Studley"
+   },
    "gameday": {
     "at": "2026-12-07T15:32:35+00:00",
     "defense": [
@@ -4992,6 +5036,50 @@
    }
   },
   "CGY": {
+   "dfo": {
+    "at": "2026-12-07T22:43:46+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Farabee",
+      "Frost",
+      "Coronato"
+     ],
+     [
+      "?Kerins",
+      "Backlund",
+      "Sharangovich"
+     ],
+     [
+      "Gridin",
+      "Pospisil",
+      "Strome"
+     ],
+     [
+      "Tsyplakov",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-07T16:51:45+00:00",
+    "ref": "2129982203514036327",
+    "via": "Pat Steinberg"
+   },
    "gameday": {
     "at": "2026-12-07T17:00:42+00:00",
     "defense": [
@@ -5035,6 +5123,52 @@
     "info_at": "2026-12-07T16:59:38+00:00",
     "ref": "2129984189508247741",
     "via": "@SteinbergYYC"
+   }
+  },
+  "CHI": {
+   "dfo": {
+    "at": "2026-12-07T22:43:46+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Slaggert",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2026-12-07T16:44:03+00:00",
+    "ref": "2129980269092372608",
+    "via": "Ben Pope"
    }
   },
   "COL": {
