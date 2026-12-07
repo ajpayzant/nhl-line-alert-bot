@@ -5601,6 +5601,43 @@
     "ref": "2129962222247878675",
     "via": "@Gabby_Shirley_"
    }
+  },
+  "VAN": {
+   "gameday": {
+    "at": "2026-12-07T17:41:25+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Hronek"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Bains",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Quillan"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-07T17:40:11+00:00",
+    "ref": "2129994393046397227",
+    "via": "@BatchHockey"
+   }
   }
  }
 }
