@@ -5909,6 +5909,50 @@
    }
   },
   "SEA": {
+   "dfo": {
+    "at": "2026-12-07T00:59:32+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Larsson"
+     ],
+     [
+      "Evans",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Mahura"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Samoskevich"
+     ],
+     [
+      "Stephenson",
+      "Gaudreau",
+      "Eberle"
+     ],
+     [
+      "Winterton",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "Nyman",
+      "Meyers",
+      "Melanson"
+     ]
+    ],
+    "goalie": "Kokko",
+    "info_at": "2026-12-07T00:50:38+00:00",
+    "ref": "2129740333189849360",
+    "via": "@EmeraldCityHky"
+   },
    "nhlcom": {
     "at": "2026-12-06T18:44:38+00:00",
     "defense": [

@@ -566,7 +566,7 @@
     "updated_at": "2026-12-06T19:44:18.971Z"
   },
   "SEA": {
-    "goalie": "Daccord",
+    "goalie": "Kokko",
     "players": [
       "Beniers",
       "Dunn",
@@ -581,15 +581,15 @@
       "Melanson",
       "Meyers",
       "Montour",
-      "Ottavainen",
+      "Nyman",
       "Samoskevich",
       "Stephenson",
       "Winterton",
       "Wood"
     ],
-    "signature": "[[[\"Kakko\", \"Beniers\", \"Samoskevich\"], [\"Stephenson\", \"Gaudreau\", \"Eberle\"], [\"Winterton\", \"Wood\", \"Firkus\"], [\"Meyers\", \"Melanson\"]], [[\"Dunn\", \"Larsson\"], [\"Evans\", \"Montour\"], [\"Lindgren\", \"Mahura\"]], [\"Daccord\"], [\"Kakko\", \"Beniers\", \"Eberle\", \"Stephenson\", \"Dunn\"], [\"Ottavainen\"]]",
-    "source": "https://x.com/SeattleKraken/status/2129046622520889819",
-    "updated_at": "2026-12-05T02:58:07.702Z"
+    "signature": "[[[\"Kakko\", \"Beniers\", \"Samoskevich\"], [\"Stephenson\", \"Gaudreau\", \"Eberle\"], [\"Winterton\", \"Wood\", \"Firkus\"], [\"Nyman\", \"Meyers\", \"Melanson\"]], [[\"Dunn\", \"Larsson\"], [\"Evans\", \"Montour\"], [\"Lindgren\", \"Mahura\"]], [\"Kokko\"], [\"Kakko\", \"Beniers\", \"Eberle\", \"Stephenson\", \"Dunn\"]]",
+    "source": "https://x.com/EmeraldCityHky/status/2129740333189849360",
+    "updated_at": "2026-12-07T00:58:22.448Z"
   },
   "SJS": {
     "goalie": "Askarov",
