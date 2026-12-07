@@ -722,10 +722,11 @@
     "updated_at": "2026-12-06T15:34:00.366Z"
   },
   "VAN": {
-    "goalie": "Lankinen",
+    "goalie": "Merilainen",
     "players": [
       "Bains",
       "Boeser",
+      "Cootes",
       "Cotter",
       "Hronek",
       "Karlsson",
@@ -737,15 +738,14 @@
       "Ohgren",
       "Oleksiak",
       "Quillan",
-      "Reinhardt",
       "Rossi",
       "Schenn",
       "Willander",
       "Wouters"
     ],
-    "signature": "[[[\"O'Connor\", \"Rossi\", \"Boeser\"], [\"Ohgren\", \"Mueller\", \"Lekkerimaki\"], [\"Cotter\", \"Quillan\", \"Bains\"], [\"Reinhardt\", \"Wouters\", \"Karlsson\"]], [[\"Oleksiak\", \"Hronek\"], [\"Nils Pettersson\", \"Willander\"], [\"Kudryavtsev\", \"Schenn\"]], [\"Lankinen\"], [\"Ohgren\", \"Rossi\", \"Boeser\", \"Lekkerimaki\", \"Hronek\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020475",
-    "updated_at": "2026-12-06T15:40:16.394Z"
+    "signature": "[[[\"Bains\", \"Rossi\", \"Boeser\"], [\"Ohgren\", \"Cootes\", \"Lekkerimaki\"], [\"O'Connor\", \"Mueller\", \"Karlsson\"], [\"Cotter\", \"Wouters\", \"Quillan\"]], [[\"Oleksiak\", \"Hronek\"], [\"Nils Pettersson\", \"Willander\"], [\"Kudryavtsev\", \"Schenn\"]], [\"Merilainen\"], [\"Lekkerimaki\", \"Rossi\", \"Boeser\", \"Hronek\", \"Ohgren\"]]",
+    "source": "https://x.com/BatchHockey/status/2129993330285281484",
+    "updated_at": "2026-12-07T18:25:36.813Z"
   },
   "VGK": {
     "goalie": "Hart",

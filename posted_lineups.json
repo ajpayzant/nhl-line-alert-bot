@@ -5754,6 +5754,50 @@
    }
   },
   "VAN": {
+   "dfo": {
+    "at": "2026-12-07T18:29:33+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Hronek"
+     ],
+     [
+      "?Pettersson",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Bains",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "Ohgren",
+      "?Cootes",
+      "Lekkerimäki"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Quillan"
+     ]
+    ],
+    "goalie": "Meriläinen",
+    "info_at": "2026-12-07T17:35:57+00:00",
+    "ref": "2129993330285281484",
+    "via": "Brendan Batchelor"
+   },
    "gameday": {
     "at": "2026-12-07T17:41:25+00:00",
     "defense": [
