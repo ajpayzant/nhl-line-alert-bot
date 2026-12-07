@@ -4901,6 +4901,39 @@
     "info_at": "2026-12-07T16:12:55+00:00"
    }
   },
+  "DET": {
+   "gameday": {
+    "at": "2026-12-07T16:28:05+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Finnie",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "DeBrincat",
+      "Danielson",
+      "Arvidsson"
+     ],
+     [
+      "Kasper",
+      "Compher",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Mazur",
+      "Dach",
+      "Kolesar"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-07T16:27:19+00:00",
+    "ref": "2129976055515562114",
+    "via": "@AnsarKhanMLive"
+   }
+  },
   "NJD": {
    "dfo": {
     "at": "2026-12-07T15:59:34+00:00",
