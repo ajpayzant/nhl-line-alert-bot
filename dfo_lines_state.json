@@ -182,12 +182,11 @@
     "updated_at": "2026-12-07T15:11:03.446Z"
   },
   "COL": {
-    "goalie": "Wedgewood",
+    "goalie": "Nabokov",
     "players": [
       "Beckman",
       "Burns",
       "Hughes",
-      "Juulsen",
       "Kadri",
       "Kelly",
       "Kulak",
@@ -198,13 +197,14 @@
       "Necas",
       "Nelson",
       "O'Connor",
+      "Reilly",
       "Roy",
       "Schwartz",
       "Toews"
     ],
-    "signature": "[[[\"Lehkonen\", \"Nelson\", \"Hughes\"], [\"Landeskog\", \"Kadri\", \"Necas\"], [\"Schwartz\", \"Roy\", \"Beckman\"], [\"Makar\", \"Kelly\", \"O'Connor\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Juulsen\", \"Burns\"]], [\"Wedgewood\"], [\"Landeskog\", \"Kadri\", \"Roy\", \"Makar\", \"Necas\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020470",
-    "updated_at": "2026-12-06T15:25:28.566Z"
+    "signature": "[[[\"Lehkonen\", \"Nelson\", \"Hughes\"], [\"Landeskog\", \"Kadri\", \"Necas\"], [\"Schwartz\", \"Roy\", \"Beckman\"], [\"Makar\", \"Kelly\", \"O'Connor\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Reilly\", \"Burns\"]], [\"Nabokov\"], [\"Landeskog\", \"Kadri\", \"Roy\", \"Makar\", \"Necas\"]]",
+    "source": "https://x.com/stefen_rosner/status/2129970088774173068",
+    "updated_at": "2026-12-07T16:06:22.462Z"
   },
   "DAL": {
     "goalie": "Oettinger",

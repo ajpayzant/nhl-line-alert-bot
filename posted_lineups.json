@@ -4814,6 +4814,50 @@
    }
   },
   "COL": {
+   "dfo": {
+    "at": "2026-12-07T16:09:40+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Reilly",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Necas"
+     ],
+     [
+      "Schwartz",
+      "Roy",
+      "Beckman"
+     ],
+     [
+      "Makar",
+      "Kelly",
+      "O'Connor"
+     ]
+    ],
+    "goalie": "Nabokov",
+    "info_at": "2026-12-07T16:03:36+00:00",
+    "ref": "2129970088774173068",
+    "via": "Projected"
+   },
    "nhlcom": {
     "at": "2026-12-07T14:07:22+00:00",
     "defense": [
