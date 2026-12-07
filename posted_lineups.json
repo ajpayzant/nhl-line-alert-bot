@@ -4858,6 +4858,50 @@
    }
   },
   "NJD": {
+   "dfo": {
+    "at": "2026-12-07T15:59:34+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "?Tufte",
+      "Rodrigues",
+      "Noesen"
+     ],
+     [
+      "Boqvist",
+      "Glass",
+      "Hameenaho"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-07T15:43:24+00:00",
+    "ref": "2129965003755376776",
+    "via": "Kristy Flannery"
+   },
    "gameday": {
     "at": "2026-12-07T15:44:28+00:00",
     "defense": [
@@ -4992,6 +5036,50 @@
    }
   },
   "NYR": {
+   "dfo": {
+    "at": "2026-12-07T15:59:34+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Morrow",
+      "Schneider"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cuylle",
+      "Zibanejad",
+      "Tarasenko"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Lafrenière"
+     ],
+     [
+      "Tolvanen",
+      "Laba",
+      "Chmelar"
+     ],
+     [
+      "Raddysh",
+      "Sasson",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Garand",
+    "info_at": "2026-12-07T15:34:13+00:00",
+    "ref": "2129962693956378844",
+    "via": "Colin Stephenson"
+   },
    "gameday": {
     "at": "2026-12-07T15:34:25+00:00",
     "defense": [

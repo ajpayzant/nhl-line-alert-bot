@@ -400,14 +400,14 @@
       "Hughes",
       "Meier",
       "Noesen",
-      "Pesce",
       "Rodrigues",
       "Siegenthaler",
-      "Silayev"
+      "Silayev",
+      "Tufte"
     ],
-    "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Evangelista\"], [\"Boqvist\", \"Glass\", \"Rodrigues\"], [\"Noesen\", \"Hameenaho\"]], [[\"Hughes\", \"Pesce\"], [\"Siegenthaler\", \"Hamilton\"], [\"Silayev\", \"Chisholm\"]], [\"Hellebuyck\"], [\"Meier\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"], [\"Dillon\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020467",
-    "updated_at": "2026-12-06T14:17:00.137Z"
+    "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Evangelista\"], [\"Tufte\", \"Rodrigues\", \"Noesen\"], [\"Boqvist\", \"Glass\", \"Hameenaho\"]], [[\"Siegenthaler\", \"Hughes\"], [\"Silayev\", \"Hamilton\"], [\"Chisholm\", \"Dillon\"]], [\"Hellebuyck\"], [\"Meier\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
+    "source": "https://x.com/InStilettos_NHL/status/2129965003755376776",
+    "updated_at": "2026-12-07T15:57:00.716Z"
   },
   "NSH": {
     "goalie": "Saros",
@@ -467,8 +467,8 @@
       "Chmelar",
       "Cuylle",
       "Durzi",
+      "Fox",
       "Gavrikov",
-      "Gawdin",
       "Kartye",
       "Laba",
       "Lafreni\u00e8re",
@@ -477,15 +477,15 @@
       "Pettersson",
       "Raddysh",
       "Rempe",
-      "Robertson",
       "Sasson",
       "Schneider",
+      "Tarasenko",
       "Tolvanen",
       "Zibanejad"
     ],
-    "signature": "[[[\"Kartye\", \"Miller\", \"Lafreni\\u00e8re\"], [\"Cuylle\", \"Zibanejad\", \"Chmelar\"], [\"Tolvanen\", \"Laba\", \"Sasson\"], [\"Raddysh\", \"Gawdin\", \"Rempe\"]], [[\"Gavrikov\", \"Durzi\"], [\"Pettersson\", \"Schneider\"], [\"Robertson\", \"Morrow\"]], [\"Garand\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Cuylle\", \"Zibanejad\", \"Morrow\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020470",
-    "updated_at": "2026-12-06T15:26:22.913Z"
+    "signature": "[[[\"Cuylle\", \"Zibanejad\", \"Tarasenko\"], [\"Kartye\", \"Miller\", \"Lafreni\\u00e8re\"], [\"Tolvanen\", \"Laba\", \"Chmelar\"], [\"Raddysh\", \"Sasson\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Morrow\", \"Schneider\"]], [\"Garand\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Tarasenko\", \"Zibanejad\", \"Fox\"]]",
+    "source": "https://x.com/ColinSNewsday/status/2129962693956378844?s=20",
+    "updated_at": "2026-12-07T15:55:24.332Z"
   },
   "OTT": {
     "goalie": "Ullmark",
