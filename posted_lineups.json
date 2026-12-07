@@ -4857,6 +4857,52 @@
     "info_at": "2026-12-07T14:05:42+00:00"
    }
   },
+  "NJD": {
+   "gameday": {
+    "at": "2026-12-07T15:44:28+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "?Tufte",
+      "Rodrigues",
+      "Noesen"
+     ],
+     [
+      "Boqvist",
+      "Glass",
+      "Hameenaho"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-07T15:44:18+00:00",
+    "ref": "2129965230088196584",
+    "via": "@InStilettos_NHL"
+   }
+  },
   "NYI": {
    "dfo": {
     "at": "2026-12-07T12:59:43+00:00",
