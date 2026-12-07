@@ -5227,7 +5227,7 @@
   },
   "NJD": {
    "dfo": {
-    "at": "2026-12-07T15:59:34+00:00",
+    "at": "2026-12-07T19:33:51+00:00",
     "defense": [
      [
       "Siegenthaler",
@@ -5832,6 +5832,92 @@
     "info_at": "2026-12-07T17:40:11+00:00",
     "ref": "2129994393046397227",
     "via": "@BatchHockey"
+   },
+   "nhlcom": {
+    "at": "2026-12-07T19:33:51+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Hronek"
+     ],
+     [
+      "Pettersson",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Bains",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "Ohgren",
+      "?Cootes",
+      "Lekkerimäki"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Quillan"
+     ]
+    ],
+    "goalie": "Meriläinen",
+    "info_at": "2026-12-07T19:23:14+00:00"
+   }
+  },
+  "WSH": {
+   "nhlcom": {
+    "at": "2026-12-07T19:33:51+00:00",
+    "defense": [
+     [
+      "Fehérváry",
+      "Roy"
+     ],
+     [
+      "Hutson",
+      "St. Ivany"
+     ],
+     [
+      "Sandin",
+      "Desharnais"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Tuch"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Wilson"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Frank",
+      "Jenner",
+      "Sourdif"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-07T19:23:14+00:00"
    }
   }
  }
