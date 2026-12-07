@@ -5877,6 +5877,49 @@
    }
   },
   "WSH": {
+   "dfo": {
+    "at": "2026-12-07T22:23:39+00:00",
+    "defense": [
+     [
+      "Fehérváry",
+      "Roy"
+     ],
+     [
+      "Hutson",
+      "St. Ivany"
+     ],
+     [
+      "Sandin",
+      "Desharnais"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Wilson"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Tuch"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Frank",
+      "Jenner",
+      "Sourdif"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-07T22:21:25+00:00",
+    "via": "Mike Vogel"
+   },
    "nhlcom": {
     "at": "2026-12-07T19:33:51+00:00",
     "defense": [
