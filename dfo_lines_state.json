@@ -233,7 +233,7 @@
     "updated_at": "2026-12-06T15:39:35.209Z"
   },
   "DET": {
-    "goalie": "Gibson",
+    "goalie": "Tarasov",
     "players": [
       "Arvidsson",
       "Brandsegg-Nyg\u00e5rd",
@@ -253,9 +253,9 @@
       "Raymond",
       "Seider"
     ],
-    "signature": "[[[\"Finnie\", \"Copp\", \"Raymond\"], [\"DeBrincat\", \"Danielson\", \"Arvidsson\"], [\"Dach\", \"Compher\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Mazur\", \"Kasper\", \"Kolesar\"]], [[\"Chiarot\", \"Seider\"], [\"Johansson\", \"Faulk\"], [\"Englund\", \"Johansson\"]], [\"Gibson\"], [\"Arvidsson\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"]]",
-    "source": "https://x.com/DetroitRedWings/status/2129273186483388422?a=SRMeclFOAJsuP6ERVj4&s=20",
-    "updated_at": "2026-12-05T17:56:44.618Z"
+    "signature": "[[[\"Finnie\", \"Copp\", \"Raymond\"], [\"DeBrincat\", \"Danielson\", \"Arvidsson\"], [\"Kasper\", \"Compher\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Mazur\", \"Dach\", \"Kolesar\"]], [[\"Chiarot\", \"Seider\"], [\"Johansson\", \"Faulk\"], [\"Englund\", \"Johansson\"]], [\"Tarasov\"], [\"Arvidsson\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"]]",
+    "source": "https://x.com/AnsarKhanMLive/status/2129975081057038546?s=20",
+    "updated_at": "2026-12-07T18:12:56.721Z"
   },
   "EDM": {
     "goalie": "Levi",

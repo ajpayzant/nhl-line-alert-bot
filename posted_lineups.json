@@ -5149,6 +5149,50 @@
    }
   },
   "DET": {
+   "dfo": {
+    "at": "2026-12-07T18:14:37+00:00",
+    "defense": [
+     [
+      "Chiarot",
+      "Seider"
+     ],
+     [
+      "Johansson",
+      "Faulk"
+     ],
+     [
+      "Englund",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Finnie",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "DeBrincat",
+      "Danielson",
+      "Arvidsson"
+     ],
+     [
+      "Kasper",
+      "Compher",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Mazur",
+      "Dach",
+      "Kolesar"
+     ]
+    ],
+    "goalie": "Tarasov",
+    "info_at": "2026-12-07T16:23:27+00:00",
+    "ref": "2129975081057038546",
+    "via": "Ansar Khan"
+   },
    "gameday": {
     "at": "2026-12-07T16:28:05+00:00",
     "defense": [],
