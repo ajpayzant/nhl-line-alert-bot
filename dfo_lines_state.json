@@ -646,16 +646,16 @@
   "TBL": {
     "goalie": "Vasilevskiy",
     "players": [
+      "Allard",
       "Carlson",
       "Crozier",
       "D'Astous",
-      "Duke",
       "Girgensons",
       "Goncalves",
       "Gourde",
       "Guentzel",
+      "Hedman",
       "James",
-      "Lilleberg",
       "McDonagh",
       "Mercuri",
       "Mikheyev",
@@ -665,9 +665,9 @@
       "Sabourin",
       "Viel"
     ],
-    "signature": "[[[\"Guentzel\", \"Point\", \"Goncalves\"], [\"Mikheyev\", \"Girgensons\", \"Gourde\"], [\"Duke\", \"James\", \"Pelletier\"], [\"Viel\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Lilleberg\"], [\"Moser\", \"Crozier\"]], [\"Vasilevskiy\"], [\"Guentzel\", \"Point\", \"Goncalves\", \"Carlson\", \"D'Astous\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020469",
-    "updated_at": "2026-12-06T14:09:41.122Z"
+    "signature": "[[[\"Guentzel\", \"Point\", \"Gourde\"], [\"Mikheyev\", \"Girgensons\", \"Allard\"], [\"Pelletier\", \"James\", \"Goncalves\"], [\"Viel\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"Hedman\", \"McDonagh\"], [\"Moser\", \"Crozier\"]], [\"Vasilevskiy\"], [\"Guentzel\", \"James\", \"Goncalves\", \"Point\", \"D'Astous\"]]",
+    "source": "https://x.com/Diandra_loux/status/2129963772882067769",
+    "updated_at": "2026-12-07T15:54:06.835Z"
   },
   "TOR": {
     "goalie": "Stolarz",
