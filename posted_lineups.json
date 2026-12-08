@@ -3215,6 +3215,50 @@
     "info_at": "2026-12-08T15:36:15+00:00",
     "ref": "2130325590859514177",
     "via": "@PensInsideScoop"
+   },
+   "gameday": {
+    "at": "2026-12-08T16:04:29+00:00",
+    "defense": [
+     [
+      "van Riemsdyk",
+      "Karlsson"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Dewar",
+      "Lizotte",
+      "Calvert"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-08T16:03:58+00:00",
+    "ref": "2130332567861658065",
+    "via": "@PensInsideScoop"
    }
   }
  }
