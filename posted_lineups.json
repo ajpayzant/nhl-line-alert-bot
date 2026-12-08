@@ -3737,6 +3737,50 @@
     "ref": "2130324497995813356",
     "via": "George Richards"
    },
+   "gameday": {
+    "at": "2026-12-08T23:37:24+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Imama",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2026-12-08T23:37:04+00:00",
+    "ref": "2130446593958773042",
+    "via": "@JamesonCoop"
+   },
    "nhlcom": {
     "at": "2026-12-08T17:01:32+00:00",
     "defense": [
@@ -4968,6 +5012,50 @@
    }
   },
   "WPG": {
+   "gameday": {
+    "at": "2026-12-08T23:37:23+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Rosen",
+      "Lowry",
+      "Vilardi"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Bauer"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-08T23:36:38+00:00",
+    "ref": "2130446484378468600",
+    "via": "@MitchellClinton"
+   },
    "nhlcom": {
     "at": "2026-12-08T17:27:26+00:00",
     "defense": [
