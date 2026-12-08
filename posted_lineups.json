@@ -3648,6 +3648,50 @@
     "via": "@AnsarKhanMLive"
    }
   },
+  "EDM": {
+   "nhlcom": {
+    "at": "2026-12-08T18:41:48+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Mukhamadullin",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Frederic",
+      "Marjala",
+      "Michaels"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-12-08T18:41:25+00:00"
+   }
+  },
   "FLA": {
    "dfo": {
     "at": "2026-12-08T15:38:35+00:00",
@@ -3824,6 +3868,48 @@
     "info_at": "2026-12-08T16:44:55+00:00",
     "ref": "2130342872767660162",
     "via": "@DylanLoucks4"
+   },
+   "nhlcom": {
+    "at": "2026-12-08T18:41:48+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Faber"
+     ],
+     [
+      "Brodin",
+      "Spurgeon"
+     ],
+     [
+      "Kiersted",
+      "Bogosian"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Hartman",
+      "Shabanov"
+     ],
+     [
+      "Foligno",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Foligno",
+      "Sturm",
+      "Pitlick"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2026-12-08T18:41:25+00:00"
    }
   },
   "MTL": {
