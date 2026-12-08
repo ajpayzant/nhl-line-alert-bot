@@ -2855,6 +2855,48 @@
   }
  },
  "2026-12-08": {
+  "BUF": {
+   "gameday": {
+    "at": "2026-12-08T16:22:27+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Timmins"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Kulich",
+      "Thompson"
+     ],
+     [
+      "Krebs",
+      "Helenius",
+      "Doan"
+     ],
+     [
+      "Zucker",
+      "McLeod",
+      "Quinn"
+     ],
+     [
+      "Malenstyn",
+      "Danforth",
+      "Carrick"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-08T16:21:33+00:00",
+    "ref": "2130336992432984217",
+    "via": "@MatthewFairburn"
+   }
+  },
   "CAR": {
    "dfo": {
     "at": "2026-12-08T12:33:30+00:00",
