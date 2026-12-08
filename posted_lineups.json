@@ -2899,6 +2899,48 @@
     "info_at": "2026-12-07T16:26:51+00:00",
     "ref": "2129975938976792619",
     "via": "Ryan Henkel"
+   },
+   "nhlcom": {
+    "at": "2026-12-08T14:02:29+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Martinook",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Deslauriers"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-08T14:02:09+00:00"
    }
   },
   "CGY": {
@@ -2991,6 +3033,50 @@
     "info_at": "2026-12-07T17:49:25+00:00",
     "ref": "2129996715486834732",
     "via": "@Avalanche"
+   }
+  },
+  "NYR": {
+   "nhlcom": {
+    "at": "2026-12-08T14:02:29+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Morrow",
+      "Schneider"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cuylle",
+      "Zibanejad",
+      "Tarasenko"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Lafrenière"
+     ],
+     [
+      "Gawdin",
+      "Laba",
+      "Chmelar"
+     ],
+     [
+      "Raddysh",
+      "Sasson",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Garand",
+    "info_at": "2026-12-08T14:02:09+00:00"
    }
   }
  }
