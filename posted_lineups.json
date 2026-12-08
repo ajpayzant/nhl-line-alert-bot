@@ -2855,6 +2855,52 @@
   }
  },
  "2026-12-08": {
+  "BOS": {
+   "gameday": {
+    "at": "2026-12-08T16:51:25+00:00",
+    "defense": [
+     [
+      "Lindholm",
+      "McAvoy"
+     ],
+     [
+      "Zadorov",
+      "Clifton"
+     ],
+     [
+      "Lohrei",
+      "Borgen"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Peterka",
+      "Minten",
+      "Geekie"
+     ],
+     [
+      "Khusnutdinov",
+      "Poitras",
+      "Hagens"
+     ],
+     [
+      "Jeannot",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-08T16:50:36+00:00",
+    "ref": "2130344302681456956",
+    "via": "@globejimmcbride"
+   }
+  },
   "BUF": {
    "gameday": {
     "at": "2026-12-08T16:22:27+00:00",
