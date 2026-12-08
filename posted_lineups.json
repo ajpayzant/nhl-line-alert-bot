@@ -3170,6 +3170,52 @@
     "ref": "2130325456482431254",
     "via": "@SunGarrioch"
    }
+  },
+  "PIT": {
+   "dfo": {
+    "at": "2026-12-08T15:48:38+00:00",
+    "defense": [
+     [
+      "van Riemsdyk",
+      "Karlsson"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Dewar",
+      "Lizotte",
+      "Calvert"
+     ]
+    ],
+    "goalie": "Murashov",
+    "info_at": "2026-12-08T15:36:15+00:00",
+    "ref": "2130325590859514177",
+    "via": "@PensInsideScoop"
+   }
   }
  }
 }
