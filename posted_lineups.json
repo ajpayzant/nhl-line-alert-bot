@@ -3565,6 +3565,50 @@
     "via": "@DylanLoucks4"
    }
   },
+  "MTL": {
+   "nhlcom": {
+    "at": "2026-12-08T17:42:24+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Reinbacher"
+     ],
+     [
+      "Guhle",
+      "Dobson"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Texier"
+     ],
+     [
+      "Anderson",
+      "Danault",
+      "Evans"
+     ],
+     [
+      "Xhekaj",
+      "Kapanen",
+      "Beck"
+     ]
+    ],
+    "goalie": "Fowler",
+    "info_at": "2026-12-08T17:41:42+00:00"
+   }
+  },
   "NYR": {
    "nhlcom": {
     "at": "2026-12-08T14:02:29+00:00",
@@ -4095,6 +4139,50 @@
     "info_at": "2026-12-08T16:48:22+00:00",
     "ref": "2130343741659762943",
     "via": "@leal_andre19"
+   }
+  },
+  "VGK": {
+   "nhlcom": {
+    "at": "2026-12-08T17:42:24+00:00",
+    "defense": [
+     [
+      "Theodore",
+      "McNabb"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Howden",
+      "Eichel",
+      "Stone"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Barbashev",
+      "Hertl",
+      "Olofsson"
+     ],
+     [
+      "Lavoie",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hill",
+    "info_at": "2026-12-08T17:41:42+00:00"
    }
   },
   "WPG": {
