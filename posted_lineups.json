@@ -3119,6 +3119,50 @@
     "via": "Pat Steinberg"
    }
   },
+  "CHI": {
+   "nhlcom": {
+    "at": "2026-12-08T17:06:27+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Slaggert",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2026-12-08T17:05:36+00:00"
+   }
+  },
   "COL": {
    "dfo": {
     "at": "2026-12-08T12:38:30+00:00",
@@ -3163,6 +3207,52 @@
     "info_at": "2026-12-07T17:49:25+00:00",
     "ref": "2129996715486834732",
     "via": "@Avalanche"
+   }
+  },
+  "DAL": {
+   "gameday": {
+    "at": "2026-12-08T17:06:25+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Burroughs",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Seguin",
+      "Steel",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Bäck",
+      "Perron"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-08T17:05:51+00:00",
+    "ref": "2130348140725408030",
+    "via": "@RobertTiffin"
    }
   },
   "DET": {
@@ -3567,6 +3657,48 @@
     "info_at": "2026-12-08T16:03:58+00:00",
     "ref": "2130332567861658065",
     "via": "@PensInsideScoop"
+   },
+   "nhlcom": {
+    "at": "2026-12-08T17:06:27+00:00",
+    "defense": [
+     [
+      "van Riemsdyk",
+      "Karlsson"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Dewar",
+      "Lizotte",
+      "Calvert"
+     ]
+    ],
+    "goalie": "Murashov",
+    "info_at": "2026-12-08T17:05:36+00:00"
    }
   },
   "STL": {
