@@ -4440,6 +4440,48 @@
     "info_at": "2026-12-08T19:07:44+00:00",
     "ref": "2130378812722745794",
     "via": "@Benton_Mike"
+   },
+   "nhlcom": {
+    "at": "2026-12-08T19:58:27+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Larsson"
+     ],
+     [
+      "Evans",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Mahura"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Samoskevich"
+     ],
+     [
+      "Stephenson",
+      "Gaudreau",
+      "Eberle"
+     ],
+     [
+      "Winterton",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "Melanson",
+      "Meyers",
+      "Nyman"
+     ]
+    ],
+    "goalie": "Daccord",
+    "info_at": "2026-12-08T19:58:15+00:00"
    }
   },
   "SJS": {
@@ -4530,6 +4572,48 @@
     "info_at": "2026-12-08T18:42:57+00:00",
     "ref": "2130372575259951345",
     "via": "@Real_Max_Miller"
+   },
+   "nhlcom": {
+    "at": "2026-12-08T19:58:27+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Graf"
+     ],
+     [
+      "Lund",
+      "Misa",
+      "Sherwood"
+     ],
+     [
+      "Goodrow",
+      "Ostapchuk",
+      "Gaudette"
+     ]
+    ],
+    "goalie": "Askarov",
+    "info_at": "2026-12-08T19:58:15+00:00"
    }
   },
   "STL": {
