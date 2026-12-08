@@ -130,7 +130,7 @@
     "updated_at": "2026-12-07T18:59:11.898Z"
   },
   "CGY": {
-    "goalie": "Wolf",
+    "goalie": "Cooley",
     "players": [
       "Backlund",
       "Castagna",
@@ -151,7 +151,7 @@
       "Tsyplakov",
       "Whitecloud"
     ],
-    "signature": "[[[\"Farabee\", \"Frost\", \"Coronato\"], [\"Kerins\", \"Backlund\", \"Sharangovich\"], [\"Gridin\", \"Pospisil\", \"Strome\"], [\"Tsyplakov\", \"Castagna\", \"Klapka\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Wolf\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"]]",
+    "signature": "[[[\"Farabee\", \"Frost\", \"Coronato\"], [\"Kerins\", \"Backlund\", \"Sharangovich\"], [\"Gridin\", \"Pospisil\", \"Strome\"], [\"Tsyplakov\", \"Castagna\", \"Klapka\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Cooley\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"]]",
     "source": "https://x.com/SteinbergYYC/status/2129982203514036327?s=20",
     "updated_at": "2026-12-07T22:42:16.678Z"
   },
@@ -182,7 +182,7 @@
     "updated_at": "2026-12-07T22:40:58.665Z"
   },
   "COL": {
-    "goalie": "Nabokov",
+    "goalie": "Wedgewood",
     "players": [
       "Beckman",
       "Burns",
@@ -202,7 +202,7 @@
       "Schwartz",
       "Toews"
     ],
-    "signature": "[[[\"Lehkonen\", \"Nelson\", \"Hughes\"], [\"Landeskog\", \"Kadri\", \"Necas\"], [\"Schwartz\", \"Roy\", \"Beckman\"], [\"Makar\", \"Kelly\", \"O'Connor\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Reilly\", \"Burns\"]], [\"Nabokov\"], [\"Landeskog\", \"Kadri\", \"Roy\", \"Makar\", \"Necas\"]]",
+    "signature": "[[[\"Lehkonen\", \"Nelson\", \"Hughes\"], [\"Landeskog\", \"Kadri\", \"Necas\"], [\"Schwartz\", \"Roy\", \"Beckman\"], [\"Makar\", \"Kelly\", \"O'Connor\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Reilly\", \"Burns\"]], [\"Wedgewood\"], [\"Landeskog\", \"Kadri\", \"Roy\", \"Makar\", \"Necas\"]]",
     "source": "https://x.com/Avalanche/status/2129996715486834732",
     "updated_at": "2026-12-07T18:20:57.743Z"
   },
@@ -748,17 +748,17 @@
     "updated_at": "2026-12-07T18:25:36.813Z"
   },
   "VGK": {
-    "goalie": "Hart",
+    "goalie": "Hill",
     "players": [
       "Andersson",
       "Barbashev",
       "Bowman",
-      "Coghlan",
       "Connelly",
+      "Dowd",
       "Eichel",
       "Gatcomb",
+      "Hanifin",
       "Hertl",
-      "Holtz",
       "Howden",
       "Karlsson",
       "Lauzon",
@@ -769,9 +769,9 @@
       "Theodore",
       "Wotherspoon"
     ],
-    "signature": "[[[\"Barbashev\", \"Eichel\", \"Bowman\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Olofsson\", \"Hertl\", \"Holtz\"], [\"Lavoie\", \"Howden\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Wotherspoon\", \"Andersson\"], [\"Lauzon\", \"Coghlan\"]], [\"Hart\"], [\"Hertl\", \"Eichel\", \"Olofsson\", \"Theodore\", \"Marner\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020472",
-    "updated_at": "2026-12-06T14:19:55.799Z"
+    "signature": "[[[\"Barbashev\", \"Eichel\", \"Bowman\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Howden\", \"Hertl\", \"Olofsson\"], [\"Lavoie\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Wotherspoon\", \"Andersson\"], [\"Lauzon\", \"Hanifin\"]], [\"Hill\"], [\"Hertl\", \"Eichel\", \"Olofsson\", \"Theodore\", \"Marner\"]]",
+    "source": "",
+    "updated_at": "2026-12-08T12:33:56.355Z"
   },
   "WPG": {
     "goalie": "Skinner",

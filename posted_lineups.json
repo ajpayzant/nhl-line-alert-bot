@@ -2900,6 +2900,98 @@
     "ref": "2129975938976792619",
     "via": "Ryan Henkel"
    }
+  },
+  "CGY": {
+   "dfo": {
+    "at": "2026-12-08T12:38:32+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Farabee",
+      "Frost",
+      "Coronato"
+     ],
+     [
+      "?Kerins",
+      "Backlund",
+      "Sharangovich"
+     ],
+     [
+      "Gridin",
+      "Pospisil",
+      "Strome"
+     ],
+     [
+      "Tsyplakov",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Cooley",
+    "info_at": "2026-12-07T16:51:45+00:00",
+    "ref": "2129982203514036327",
+    "via": "Pat Steinberg"
+   }
+  },
+  "COL": {
+   "dfo": {
+    "at": "2026-12-08T12:38:30+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Reilly",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Necas"
+     ],
+     [
+      "Schwartz",
+      "Roy",
+      "Beckman"
+     ],
+     [
+      "Makar",
+      "Kelly",
+      "O'Connor"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-12-07T17:49:25+00:00",
+    "ref": "2129996715486834732",
+    "via": "@Avalanche"
+   }
   }
  }
 }
