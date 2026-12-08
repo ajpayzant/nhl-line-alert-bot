@@ -3214,6 +3214,50 @@
    }
   },
   "OTT": {
+   "dfo": {
+    "at": "2026-12-08T16:28:37+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Matinpalo"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "?Yakemchuk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Burakovsky",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Zetterlund",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Hodgson"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2026-12-08T15:32:38+00:00",
+    "ref": "2130324682133962827",
+    "via": "Bruce Garrioch"
+   },
    "gameday": {
     "at": "2026-12-08T15:36:26+00:00",
     "defense": [
