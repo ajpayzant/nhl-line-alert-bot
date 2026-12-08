@@ -6012,7 +6012,7 @@
   },
   "WSH": {
    "dfo": {
-    "at": "2026-12-07T22:23:39+00:00",
+    "at": "2026-12-08T01:48:41+00:00",
     "defense": [
      [
       "Fehérváry",
@@ -6032,12 +6032,12 @@
      [
       "Protas",
       "Dubois",
-      "Wilson"
+      "Tuch"
      ],
      [
       "Leonard",
       "Protas",
-      "Tuch"
+      "Wilson"
      ],
      [
       "Ovechkin",
@@ -6051,7 +6051,8 @@
      ]
     ],
     "goalie": "Thompson",
-    "info_at": "2026-12-07T22:21:25+00:00",
+    "info_at": "2026-12-08T01:39:57+00:00",
+    "ref": "2130115129601818650",
     "via": "Mike Vogel"
    },
    "nhlcom": {
