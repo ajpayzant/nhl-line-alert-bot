@@ -2944,6 +2944,50 @@
    }
   },
   "BUF": {
+   "dfo": {
+    "at": "2026-12-08T17:18:41+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Timmins"
+     ],
+     [
+      "Jones",
+      "Crevier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Kulich",
+      "Thompson"
+     ],
+     [
+      "Zucker",
+      "McLeod",
+      "Quinn"
+     ],
+     [
+      "Krebs",
+      "Helenius",
+      "Doan"
+     ],
+     [
+      "Malenstyn",
+      "Danforth",
+      "Carrick"
+     ]
+    ],
+    "goalie": "Luukkonen",
+    "info_at": "2026-12-08T16:17:19+00:00",
+    "ref": "2130335926018568651",
+    "via": "Paul Hamilton"
+   },
    "gameday": {
     "at": "2026-12-08T16:22:27+00:00",
     "defense": [
@@ -3256,6 +3300,50 @@
    }
   },
   "DET": {
+   "dfo": {
+    "at": "2026-12-08T17:18:41+00:00",
+    "defense": [
+     [
+      "Chiarot",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Johansson"
+     ],
+     [
+      "Johansson",
+      "Faulk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Finnie",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "DeBrincat",
+      "Danielson",
+      "Arvidsson"
+     ],
+     [
+      "Kasper",
+      "Compher",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Mazur",
+      "Dach",
+      "Kolesar"
+     ]
+    ],
+    "goalie": "Tarasov",
+    "info_at": "2026-12-08T16:05:54+00:00",
+    "ref": "2130333053582999776",
+    "via": "Ansar Khan"
+   },
    "gameday": {
     "at": "2026-12-08T16:23:24+00:00",
     "defense": [
@@ -3792,6 +3880,50 @@
    }
   },
   "TOR": {
+   "dfo": {
+    "at": "2026-12-08T17:18:41+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Blankenburg"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Paul",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Joshua",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "Cowan",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "MacEwen"
+     ]
+    ],
+    "goalie": "Bobrovsky",
+    "info_at": "2026-12-08T16:21:34+00:00",
+    "ref": "2130336996476453301",
+    "via": "Mark Masters"
+   },
    "gameday": {
     "at": "2026-12-08T16:49:29+00:00",
     "defense": [

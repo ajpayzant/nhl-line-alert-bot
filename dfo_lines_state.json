@@ -58,14 +58,14 @@
       "Carrick",
       "Crevier",
       "Dahlin",
+      "Danforth",
       "Doan",
       "Helenius",
+      "Jones",
       "Krebs",
       "Kulich",
       "Malenstyn",
       "McLeod",
-      "Metsa",
-      "Norris",
       "Power",
       "Quinn",
       "Thompson",
@@ -73,9 +73,9 @@
       "Zellweger",
       "Zucker"
     ],
-    "signature": "[[[\"Benson\", \"Kulich\", \"Thompson\"], [\"Zucker\", \"Norris\", \"Quinn\"], [\"Krebs\", \"Helenius\", \"Doan\"], [\"Malenstyn\", \"McLeod\", \"Carrick\"]], [[\"Dahlin\", \"Metsa\"], [\"Power\", \"Timmins\"], [\"Zellweger\", \"Crevier\"]], [\"Luukkonen\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020481",
-    "updated_at": "2026-12-07T15:14:42.647Z"
+    "signature": "[[[\"Benson\", \"Kulich\", \"Thompson\"], [\"Zucker\", \"McLeod\", \"Quinn\"], [\"Krebs\", \"Helenius\", \"Doan\"], [\"Malenstyn\", \"Danforth\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Timmins\"], [\"Jones\", \"Crevier\"]], [\"Luukkonen\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "source": "https://x.com/pham1717/status/2130335926018568651",
+    "updated_at": "2026-12-08T17:15:32.704Z"
   },
   "CAR": {
     "goalie": "Kochetkov",
@@ -243,7 +243,7 @@
       "Dach",
       "Danielson",
       "DeBrincat",
-      "Englund",
+      "Edvinsson",
       "Faulk",
       "Finnie",
       "Johansson",
@@ -253,9 +253,9 @@
       "Raymond",
       "Seider"
     ],
-    "signature": "[[[\"Finnie\", \"Copp\", \"Raymond\"], [\"DeBrincat\", \"Danielson\", \"Arvidsson\"], [\"Kasper\", \"Compher\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Mazur\", \"Dach\", \"Kolesar\"]], [[\"Chiarot\", \"Seider\"], [\"Johansson\", \"Faulk\"], [\"Englund\", \"Johansson\"]], [\"Tarasov\"], [\"Arvidsson\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"]]",
-    "source": "https://x.com/AnsarKhanMLive/status/2129975081057038546?s=20",
-    "updated_at": "2026-12-07T18:12:56.721Z"
+    "signature": "[[[\"Finnie\", \"Copp\", \"Raymond\"], [\"DeBrincat\", \"Danielson\", \"Arvidsson\"], [\"Kasper\", \"Compher\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Mazur\", \"Dach\", \"Kolesar\"]], [[\"Chiarot\", \"Seider\"], [\"Edvinsson\", \"Johansson\"], [\"Johansson\", \"Faulk\"]], [\"Tarasov\"], [\"Arvidsson\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"]]",
+    "source": "https://x.com/AnsarKhanMLive/status/2130333053582999776",
+    "updated_at": "2026-12-08T17:18:08.214Z"
   },
   "EDM": {
     "goalie": "Levi",
@@ -671,12 +671,12 @@
     "updated_at": "2026-12-08T14:46:08.859Z"
   },
   "TOR": {
-    "goalie": "Stolarz",
+    "goalie": "Bobrovsky",
     "players": [
+      "Blankenburg",
       "Blueger",
       "Cowan",
       "Duhaime",
-      "Ekman-Larsson",
       "Joshua",
       "MacEwen",
       "Marchenko",
@@ -692,9 +692,9 @@
       "Stecher",
       "Tavares"
     ],
-    "signature": "[[[\"Paul\", \"Matthews\", \"Roslovic\"], [\"Joshua\", \"Tavares\", \"Nylander\"], [\"Cowan\", \"Sissons\", \"Marchenko\"], [\"Duhaime\", \"Blueger\", \"MacEwen\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Mermis\", \"Ekman-Larsson\"]], [\"Stolarz\"], [\"Marchenko\", \"Tavares\", \"Nylander\", \"Raddysh\", \"Matthews\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020471",
-    "updated_at": "2026-12-06T15:27:40.588Z"
+    "signature": "[[[\"Paul\", \"Matthews\", \"Roslovic\"], [\"Joshua\", \"Tavares\", \"Nylander\"], [\"Cowan\", \"Sissons\", \"Marchenko\"], [\"Duhaime\", \"Blueger\", \"MacEwen\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Mermis\", \"Blankenburg\"]], [\"Bobrovsky\"], [\"Marchenko\", \"Tavares\", \"Nylander\", \"Raddysh\", \"Matthews\"]]",
+    "source": "https://x.com/markhmasters/status/2130336996476453301",
+    "updated_at": "2026-12-08T17:16:49.472Z"
   },
   "UTA": {
     "goalie": "Vejmelka",
