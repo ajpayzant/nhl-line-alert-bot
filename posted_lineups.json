@@ -3169,6 +3169,52 @@
     "via": "George Richards"
    }
   },
+  "MIN": {
+   "gameday": {
+    "at": "2026-12-08T16:45:33+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Faber"
+     ],
+     [
+      "Brodin",
+      "Spurgeon"
+     ],
+     [
+      "Kiersted",
+      "Bogosian"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Hartman",
+      "Shabanov"
+     ],
+     [
+      "Foligno",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Foligno",
+      "Sturm",
+      "Pitlick"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-08T16:44:55+00:00",
+    "ref": "2130342872767660162",
+    "via": "@DylanLoucks4"
+   }
+  },
   "NYR": {
    "nhlcom": {
     "at": "2026-12-08T14:02:29+00:00",
