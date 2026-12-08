@@ -4002,7 +4002,7 @@
   },
   "NYR": {
    "nhlcom": {
-    "at": "2026-12-08T20:42:31+00:00",
+    "at": "2026-12-08T20:51:30+00:00",
     "defense": [
      [
       "Gavrikov",
@@ -4020,28 +4020,28 @@
     "extra": [],
     "forwards": [
      [
-      "Cuylle",
-      "Miller",
-      "Tarasenko"
-     ],
-     [
       "Kartye",
-      "Laba",
+      "Miller",
       "Lafrenière"
      ],
      [
-      "Gawdin",
-      "?Dowling",
+      "Cuylle",
+      "Laba",
+      "Tarasenko"
+     ],
+     [
+      "?Blidh",
+      "Sasson",
       "Chmelar"
      ],
      [
       "Raddysh",
-      "Sasson",
+      "Gawdin",
       "Rempe"
      ]
     ],
     "goalie": "Garand",
-    "info_at": "2026-12-08T20:40:50+00:00"
+    "info_at": "2026-12-08T20:50:38+00:00"
    }
   },
   "OTT": {
