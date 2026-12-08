@@ -3657,6 +3657,50 @@
     "via": "@SunGarrioch"
    }
   },
+  "PHI": {
+   "nhlcom": {
+    "at": "2026-12-08T17:27:26+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Seeler",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Foerster",
+      "Dvorak",
+      "Martone"
+     ],
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Zegras",
+      "Barkey",
+      "Tippett"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-12-08T17:26:36+00:00"
+   }
+  },
   "PIT": {
    "dfo": {
     "at": "2026-12-08T15:48:38+00:00",
@@ -3967,6 +4011,50 @@
     "info_at": "2026-12-08T16:48:22+00:00",
     "ref": "2130343741659762943",
     "via": "@leal_andre19"
+   }
+  },
+  "WPG": {
+   "nhlcom": {
+    "at": "2026-12-08T17:27:26+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Vilardi"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Björck"
+     ],
+     [
+      "Koepke",
+      "Yager",
+      "Namestnikov"
+     ]
+    ],
+    "goalie": "Daws",
+    "info_at": "2026-12-08T17:26:36+00:00"
    }
   }
  }
