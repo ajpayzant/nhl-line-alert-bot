@@ -2855,6 +2855,50 @@
   }
  },
  "2026-12-08": {
+  "ANA": {
+   "nhlcom": {
+    "at": "2026-12-08T17:53:44+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Gauthier",
+      "Carlsson",
+      "Terry"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Malott",
+      "Washe",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Poehling",
+      "Nesterenko"
+     ]
+    ],
+    "goalie": "Dostal",
+    "info_at": "2026-12-08T17:53:11+00:00"
+   }
+  },
   "BOS": {
    "dfo": {
     "at": "2026-12-08T17:48:45+00:00",
@@ -3784,6 +3828,48 @@
     "info_at": "2026-12-08T15:35:43+00:00",
     "ref": "2130325456482431254",
     "via": "@SunGarrioch"
+   },
+   "nhlcom": {
+    "at": "2026-12-08T17:53:44+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Matinpalo"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "?Yakemchuk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Burakovsky",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Zetterlund",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Hodgson"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2026-12-08T17:53:11+00:00"
    }
   },
   "PHI": {
