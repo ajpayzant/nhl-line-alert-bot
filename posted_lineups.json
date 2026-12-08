@@ -3162,6 +3162,50 @@
     "ref": "2129975938976792619",
     "via": "Ryan Henkel"
    },
+   "gameday": {
+    "at": "2026-12-08T23:38:26+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Svechnikov",
+      "Aho",
+      "Carrier"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Martinook",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Deslauriers"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-08T23:37:32+00:00",
+    "ref": "2130446713089638558",
+    "via": "@RyanHenkel_"
+   },
    "nhlcom": {
     "at": "2026-12-08T14:02:29+00:00",
     "defense": [
