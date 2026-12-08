@@ -4352,6 +4352,52 @@
     "info_at": "2026-12-08T17:05:36+00:00"
    }
   },
+  "SEA": {
+   "gameday": {
+    "at": "2026-12-08T19:08:43+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Larsson"
+     ],
+     [
+      "Evans",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Mahura"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Samoskevich"
+     ],
+     [
+      "Stephenson",
+      "Gaudreau",
+      "Eberle"
+     ],
+     [
+      "Winterton",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "McMann",
+      "Meyers",
+      "Melanson"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-08T19:07:44+00:00",
+    "ref": "2130378812722745794",
+    "via": "@Benton_Mike"
+   }
+  },
   "SJS": {
    "gameday": {
     "at": "2026-12-08T18:44:32+00:00",
