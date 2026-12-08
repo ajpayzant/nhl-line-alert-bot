@@ -763,16 +763,16 @@
       "Howden",
       "Karlsson",
       "Lauzon",
-      "Lavoie",
       "Marner",
       "McNabb",
       "Olofsson",
+      "Stone",
       "Theodore",
       "Wotherspoon"
     ],
-    "signature": "[[[\"Barbashev\", \"Eichel\", \"Bowman\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Howden\", \"Hertl\", \"Olofsson\"], [\"Lavoie\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Wotherspoon\", \"Andersson\"], [\"Lauzon\", \"Hanifin\"]], [\"Hill\"], [\"Hertl\", \"Eichel\", \"Olofsson\", \"Theodore\", \"Marner\"]]",
+    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Howden\", \"Hertl\", \"Olofsson\"], [\"Bowman\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Wotherspoon\", \"Andersson\"], [\"Lauzon\", \"Hanifin\"]], [\"Hill\"], [\"Hertl\", \"Eichel\", \"Stone\", \"Marner\", \"Olofsson\"]]",
     "source": "",
-    "updated_at": "2026-12-08T12:33:56.355Z"
+    "updated_at": "2026-12-08T18:33:13.815Z"
   },
   "WPG": {
     "goalie": "Skinner",
