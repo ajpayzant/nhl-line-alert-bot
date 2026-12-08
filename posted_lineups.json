@@ -4001,6 +4001,50 @@
    }
   },
   "NYR": {
+   "gameday": {
+    "at": "2026-12-08T23:35:40+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Robertson",
+      "Schneider"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kartye",
+      "Miller",
+      "Lafrenière"
+     ],
+     [
+      "Cuylle",
+      "Laba",
+      "Tarasenko"
+     ],
+     [
+      "Raddysh",
+      "Sasson",
+      "Chmelar"
+     ],
+     [
+      "?Blidh",
+      "Gawdin",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Garand",
+    "info_at": "2026-12-08T23:35:15+00:00",
+    "ref": "2130446135391371679",
+    "via": "@vzmercogliano"
+   },
    "nhlcom": {
     "at": "2026-12-08T20:51:30+00:00",
     "defense": [
