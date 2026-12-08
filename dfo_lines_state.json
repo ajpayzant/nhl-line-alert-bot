@@ -516,6 +516,7 @@
   "PHI": {
     "goalie": "Woll",
     "players": [
+      "Acciari",
       "Barkey",
       "Bonk",
       "Bunting",
@@ -524,7 +525,6 @@
       "Drysdale",
       "Dvorak",
       "Foerster",
-      "Knuble",
       "Konecny",
       "Martone",
       "Michkov",
@@ -535,9 +535,9 @@
       "York",
       "Zegras"
     ],
-    "signature": "[[[\"Foerster\", \"Dvorak\", \"Martone\"], [\"Konecny\", \"Cates\", \"Michkov\"], [\"Zegras\", \"Barkey\", \"Tippett\"], [\"Bunting\", \"Couturier\", \"Knuble\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Seeler\", \"Bonk\"]], [\"Woll\"], [\"Michkov\", \"Barkey\", \"Martone\", \"Zegras\", \"Drysdale\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020473",
-    "updated_at": "2026-12-06T15:30:21.294Z"
+    "signature": "[[[\"Foerster\", \"Dvorak\", \"Martone\"], [\"Konecny\", \"Cates\", \"Michkov\"], [\"Zegras\", \"Barkey\", \"Tippett\"], [\"Bunting\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Seeler\", \"Bonk\"]], [\"Woll\"], [\"Michkov\", \"Barkey\", \"Martone\", \"Zegras\", \"Drysdale\"]]",
+    "source": "",
+    "updated_at": "2026-12-08T16:41:02.290Z"
   },
   "PIT": {
     "goalie": "Murashov",
@@ -785,9 +785,9 @@
       "Lowry",
       "Mercer",
       "Morrissey",
+      "Namestnikov",
       "Perfetti",
       "Pionk",
-      "Rosen",
       "Salomonsson",
       "Samberg",
       "Scheifele",
@@ -795,9 +795,9 @@
       "Vilardi",
       "Yager"
     ],
-    "signature": "[[[\"Connor\", \"Scheifele\", \"Vilardi\"], [\"Perfetti\", \"Barron\", \"Mercer\"], [\"Iafallo\", \"Lowry\", \"Bj\\u00f6rck\"], [\"Koepke\", \"Yager\", \"Rosen\"]], [[\"Morrissey\", \"Salomonsson\"], [\"Samberg\", \"Pionk\"], [\"Ferraro\", \"Thrun\"]], [\"Skinner\"], [\"Vilardi\", \"Scheifele\", \"Perfetti\", \"Morrissey\", \"Connor\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020480",
-    "updated_at": "2026-12-07T15:11:47.703Z"
+    "signature": "[[[\"Connor\", \"Scheifele\", \"Vilardi\"], [\"Perfetti\", \"Barron\", \"Mercer\"], [\"Iafallo\", \"Lowry\", \"Bj\\u00f6rck\"], [\"Koepke\", \"Yager\", \"Namestnikov\"]], [[\"Morrissey\", \"Salomonsson\"], [\"Samberg\", \"Pionk\"], [\"Ferraro\", \"Thrun\"]], [\"Skinner\"], [\"Vilardi\", \"Scheifele\", \"Perfetti\", \"Morrissey\", \"Connor\"]]",
+    "source": "",
+    "updated_at": "2026-12-08T16:40:40.009Z"
   },
   "WSH": {
     "goalie": "Thompson",
