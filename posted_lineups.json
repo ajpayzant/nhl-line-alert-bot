@@ -3251,6 +3251,48 @@
     "info_at": "2026-12-07T17:49:25+00:00",
     "ref": "2129996715486834732",
     "via": "@Avalanche"
+   },
+   "nhlcom": {
+    "at": "2026-12-08T17:34:24+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Reilly",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Necas"
+     ],
+     [
+      "Schwartz",
+      "Roy",
+      "Beckman"
+     ],
+     [
+      "Makar",
+      "Kelly",
+      "O'Connor"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-12-08T17:34:09+00:00"
    }
   },
   "DAL": {
@@ -3921,6 +3963,48 @@
     "info_at": "2026-12-08T17:10:51+00:00",
     "ref": "2130349397733146758",
     "via": "@lkorac10"
+   },
+   "nhlcom": {
+    "at": "2026-12-08T17:34:24+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Mailloux"
+     ],
+     [
+      "Barron",
+      "Parayko"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "Holloway",
+      "McTavish",
+      "Stenberg"
+     ],
+     [
+      "Kaskimaki",
+      "Buchnevich",
+      "Berggren"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-08T17:34:09+00:00"
    }
   },
   "TOR": {
