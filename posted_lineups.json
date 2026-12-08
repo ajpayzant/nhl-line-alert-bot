@@ -3077,6 +3077,52 @@
     "via": "@Avalanche"
    }
   },
+  "DET": {
+   "gameday": {
+    "at": "2026-12-08T16:23:24+00:00",
+    "defense": [
+     [
+      "Chiarot",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Johansson"
+     ],
+     [
+      "Johansson",
+      "Faulk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Finnie",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "DeBrincat",
+      "Danielson",
+      "Arvidsson"
+     ],
+     [
+      "Kasper",
+      "Compher",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Mazur",
+      "Dach",
+      "Kolesar"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-08T16:22:53+00:00",
+    "ref": "2130337328124117380",
+    "via": "@AnsarKhanMLive"
+   }
+  },
   "FLA": {
    "dfo": {
     "at": "2026-12-08T15:38:35+00:00",
