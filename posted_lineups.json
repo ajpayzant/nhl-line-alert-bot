@@ -4001,6 +4001,50 @@
    }
   },
   "MTL": {
+   "dfo": {
+    "at": "2026-12-08T23:49:38+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Reinbacher"
+     ],
+     [
+      "Guhle",
+      "Dobson"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Texier"
+     ],
+     [
+      "Evans",
+      "Danault",
+      "Anderson"
+     ],
+     [
+      "Xhekaj",
+      "Kapanen",
+      "Beck"
+     ]
+    ],
+    "goalie": "Fowler",
+    "info_at": "2026-12-08T23:36:56+00:00",
+    "ref": "2130446561956270558",
+    "via": "Arpon Basu"
+   },
    "gameday": {
     "at": "2026-12-08T23:39:23+00:00",
     "defense": [
