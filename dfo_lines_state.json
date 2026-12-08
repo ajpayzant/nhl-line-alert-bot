@@ -286,12 +286,12 @@
   "FLA": {
     "goalie": "Markstrom",
     "players": [
+      "Balinskis",
       "Barkov",
       "Bennett",
       "Ekblad",
       "Eller",
       "Forsling",
-      "Gudas",
       "Imama",
       "Jones",
       "Kulikov",
@@ -304,9 +304,9 @@
       "Verhaeghe",
       "Vilmanis"
     ],
-    "signature": "[[[\"Tkachuk\", \"Barkov\", \"Reinhart\"], [\"Verhaeghe\", \"Bennett\", \"Tkachuk\"], [\"Luostarinen\", \"Lundell\", \"Marchand\"], [\"Imama\", \"Eller\", \"Vilmanis\"]], [[\"Forsling\", \"Ekblad\"], [\"Mikkola\", \"Jones\"], [\"Kulikov\", \"Gudas\"]], [\"Markstrom\"], [\"Tkachuk\", \"Barkov\", \"Reinhart\", \"Jones\", \"Tkachuk\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020465",
-    "updated_at": "2026-12-06T13:48:30.605Z"
+    "signature": "[[[\"Tkachuk\", \"Barkov\", \"Reinhart\"], [\"Verhaeghe\", \"Bennett\", \"Tkachuk\"], [\"Luostarinen\", \"Lundell\", \"Marchand\"], [\"Imama\", \"Eller\", \"Vilmanis\"]], [[\"Forsling\", \"Ekblad\"], [\"Mikkola\", \"Jones\"], [\"Kulikov\", \"Balinskis\"]], [\"Markstrom\"], [\"Tkachuk\", \"Barkov\", \"Reinhart\", \"Jones\", \"Tkachuk\"]]",
+    "source": "https://x.com/GeorgeRichards/status/2130324497995813356",
+    "updated_at": "2026-12-08T15:33:32.234Z"
   },
   "LAK": {
     "goalie": "Kuemper",
