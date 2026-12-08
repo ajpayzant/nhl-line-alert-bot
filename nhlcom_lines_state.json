@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-08T19:58:15.11Z",
+ "article_updated": "2026-12-08T20:40:50.805Z",
  "lineups": {
   "2026-12-05:BOS": {
    "article_updated": "2026-12-05T17:23:50.263Z",
@@ -2688,7 +2688,7 @@
    ]
   },
   "2026-12-08:NYR": {
-   "article_updated": "2026-12-08T14:02:09.628Z",
+   "article_updated": "2026-12-08T20:40:50.805Z",
    "defense": [
     [
      "Vladislav Gavrikov",
@@ -2707,17 +2707,17 @@
    "forwards": [
     [
      "Will Cuylle",
-     "Mika Zibanejad",
+     "J.T. Miller",
      "Vladimir Tarasenko"
     ],
     [
      "Tye Kartye",
-     "J.T. Miller",
+     "Noah Laba",
      "Alexis Lafrenière"
     ],
     [
      "Glenn Gawdin",
-     "Noah Laba",
+     "Justin Dowling",
      "Jaroslav Chmelar"
     ],
     [
@@ -2732,7 +2732,9 @@
    ],
    "scratched": [
     "Matthew Robertson",
-    "Marc Del Gaizo"
+    "Mika Zibanejad",
+    "Anton Blidh",
+    "Carey Terrance"
    ]
   },
   "2026-12-08:OTT": {

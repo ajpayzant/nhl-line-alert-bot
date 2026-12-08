@@ -4002,7 +4002,7 @@
   },
   "NYR": {
    "nhlcom": {
-    "at": "2026-12-08T14:02:29+00:00",
+    "at": "2026-12-08T20:42:31+00:00",
     "defense": [
      [
       "Gavrikov",
@@ -4021,17 +4021,17 @@
     "forwards": [
      [
       "Cuylle",
-      "Zibanejad",
+      "Miller",
       "Tarasenko"
      ],
      [
       "Kartye",
-      "Miller",
+      "Laba",
       "Lafrenière"
      ],
      [
       "Gawdin",
-      "Laba",
+      "?Dowling",
       "Chmelar"
      ],
      [
@@ -4041,7 +4041,7 @@
      ]
     ],
     "goalie": "Garand",
-    "info_at": "2026-12-08T14:02:09+00:00"
+    "info_at": "2026-12-08T20:40:50+00:00"
    }
   },
   "OTT": {
