@@ -3484,6 +3484,52 @@
     "ref": "2130343206416154848",
     "via": "@lkorac10"
    }
+  },
+  "TOR": {
+   "gameday": {
+    "at": "2026-12-08T16:49:29+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Blankenburg"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Paul",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Joshua",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "Cowan",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "MacEwen"
+     ]
+    ],
+    "goalie": "Bobrovsky",
+    "info_at": "2026-12-08T16:48:22+00:00",
+    "ref": "2130343741659762943",
+    "via": "@leal_andre19"
+   }
   }
  }
 }
