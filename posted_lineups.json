@@ -4001,6 +4001,50 @@
    }
   },
   "MTL": {
+   "gameday": {
+    "at": "2026-12-08T23:39:23+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Reinbacher"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ],
+     [
+      "Guhle",
+      "Dobson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Texier"
+     ],
+     [
+      "Evans",
+      "Danault",
+      "Anderson"
+     ],
+     [
+      "Xhekaj",
+      "Kapanen",
+      "Beck"
+     ]
+    ],
+    "goalie": "Fowler",
+    "info_at": "2026-12-08T23:38:56+00:00",
+    "ref": "2130447064920465823",
+    "via": "@ArponBasu"
+   },
    "nhlcom": {
     "at": "2026-12-08T17:42:24+00:00",
     "defense": [
@@ -4089,6 +4133,50 @@
    }
   },
   "NYR": {
+   "dfo": {
+    "at": "2026-12-08T23:39:37+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Robertson",
+      "Schneider"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kartye",
+      "Miller",
+      "Lafrenière"
+     ],
+     [
+      "Cuylle",
+      "Laba",
+      "Tarasenko"
+     ],
+     [
+      "Raddysh",
+      "Sasson",
+      "Chmelar"
+     ],
+     [
+      "?Blidh",
+      "Gawdin",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Garand",
+    "info_at": "2026-12-08T23:34:55+00:00",
+    "ref": "2130446053304619043",
+    "via": "Mollie Walker"
+   },
    "gameday": {
     "at": "2026-12-08T23:35:40+00:00",
     "defense": [
@@ -5012,6 +5100,50 @@
    }
   },
   "VGK": {
+   "gameday": {
+    "at": "2026-12-08T23:39:22+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Stone"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Howden",
+      "Hertl",
+      "Olofsson"
+     ],
+     [
+      "Lavoie",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hill",
+    "info_at": "2026-12-08T23:38:37+00:00",
+    "ref": "2130446983102128626",
+    "via": "@SinBinVegas"
+   },
    "nhlcom": {
     "at": "2026-12-08T17:42:24+00:00",
     "defense": [
