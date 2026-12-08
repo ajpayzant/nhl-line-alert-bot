@@ -465,8 +465,10 @@
   "NYR": {
     "goalie": "Garand",
     "players": [
+      "Blidh",
       "Chmelar",
       "Cuylle",
+      "Dowling",
       "Durzi",
       "Fox",
       "Gavrikov",
@@ -480,13 +482,11 @@
       "Rempe",
       "Sasson",
       "Schneider",
-      "Tarasenko",
-      "Tolvanen",
-      "Zibanejad"
+      "Tarasenko"
     ],
-    "signature": "[[[\"Cuylle\", \"Zibanejad\", \"Tarasenko\"], [\"Kartye\", \"Miller\", \"Lafreni\\u00e8re\"], [\"Tolvanen\", \"Laba\", \"Chmelar\"], [\"Raddysh\", \"Sasson\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Morrow\", \"Schneider\"]], [\"Garand\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Tarasenko\", \"Zibanejad\", \"Fox\"]]",
+    "signature": "[[[\"Kartye\", \"Miller\", \"Lafreni\\u00e8re\"], [\"Cuylle\", \"Laba\", \"Tarasenko\"], [\"Raddysh\", \"Sasson\", \"Chmelar\"], [\"Blidh\", \"Dowling\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Morrow\", \"Schneider\"]], [\"Garand\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Tarasenko\", \"Morrow\", \"Fox\"]]",
     "source": "https://www.nhl.com/gamecenter/2026020484",
-    "updated_at": "2026-12-08T14:47:47.071Z"
+    "updated_at": "2026-12-08T20:27:19.446Z"
   },
   "OTT": {
     "goalie": "Ullmark",
