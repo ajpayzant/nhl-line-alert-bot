@@ -526,8 +526,8 @@
       "Drysdale",
       "Dvorak",
       "Foerster",
+      "Knuble",
       "Konecny",
-      "Martone",
       "Michkov",
       "Ristolainen",
       "Sanheim",
@@ -536,9 +536,9 @@
       "York",
       "Zegras"
     ],
-    "signature": "[[[\"Foerster\", \"Dvorak\", \"Martone\"], [\"Konecny\", \"Cates\", \"Michkov\"], [\"Zegras\", \"Barkey\", \"Tippett\"], [\"Bunting\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Seeler\", \"Bonk\"]], [\"Woll\"], [\"Michkov\", \"Barkey\", \"Martone\", \"Zegras\", \"Drysdale\"]]",
-    "source": "",
-    "updated_at": "2026-12-08T16:41:02.290Z"
+    "signature": "[[[\"Zegras\", \"Dvorak\", \"Tippett\"], [\"Konecny\", \"Cates\", \"Michkov\"], [\"Knuble\", \"Barkey\", \"Foerster\"], [\"Bunting\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Seeler\", \"Bonk\"]], [\"Woll\"], [\"Bunting\", \"Barkey\", \"Michkov\", \"Zegras\", \"Drysdale\"]]",
+    "source": "https://x.com/WiebesWorld/status/2130446718147895718",
+    "updated_at": "2026-12-08T23:42:26.104Z"
   },
   "PIT": {
     "goalie": "Murashov",
@@ -778,6 +778,7 @@
     "goalie": "Skinner",
     "players": [
       "Barron",
+      "Bauer",
       "Bj\u00f6rck",
       "Connor",
       "Ferraro",
@@ -793,12 +794,11 @@
       "Samberg",
       "Scheifele",
       "Thrun",
-      "Vilardi",
-      "Yager"
+      "Vilardi"
     ],
-    "signature": "[[[\"Connor\", \"Scheifele\", \"Vilardi\"], [\"Perfetti\", \"Barron\", \"Mercer\"], [\"Iafallo\", \"Lowry\", \"Bj\\u00f6rck\"], [\"Koepke\", \"Yager\", \"Namestnikov\"]], [[\"Morrissey\", \"Salomonsson\"], [\"Samberg\", \"Pionk\"], [\"Ferraro\", \"Thrun\"]], [\"Skinner\"], [\"Vilardi\", \"Scheifele\", \"Perfetti\", \"Morrissey\", \"Connor\"]]",
-    "source": "",
-    "updated_at": "2026-12-08T16:40:40.009Z"
+    "signature": "[[[\"Connor\", \"Scheifele\", \"Bj\\u00f6rck\"], [\"Perfetti\", \"Barron\", \"Mercer\"], [\"Iafallo\", \"Lowry\", \"Vilardi\"], [\"Koepke\", \"Namestnikov\", \"Bauer\"]], [[\"Morrissey\", \"Salomonsson\"], [\"Samberg\", \"Pionk\"], [\"Ferraro\", \"Thrun\"]], [\"Skinner\"], [\"Vilardi\", \"Scheifele\", \"Perfetti\", \"Morrissey\", \"Connor\"]]",
+    "source": "https://x.com/WiebesWorld/status/2130446718147895718",
+    "updated_at": "2026-12-08T23:41:11.975Z"
   },
   "WSH": {
     "goalie": "Thompson",

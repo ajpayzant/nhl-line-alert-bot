@@ -4397,6 +4397,50 @@
    }
   },
   "PHI": {
+   "dfo": {
+    "at": "2026-12-08T23:44:38+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Seeler",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zegras",
+      "Dvorak",
+      "Tippett"
+     ],
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Knuble",
+      "Barkey",
+      "Foerster"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-12-08T23:37:34+00:00",
+    "ref": "2130446718147895718",
+    "via": "Ken Wiebe"
+   },
    "gameday": {
     "at": "2026-12-08T23:43:27+00:00",
     "defense": [
@@ -5232,6 +5276,50 @@
    }
   },
   "WPG": {
+   "dfo": {
+    "at": "2026-12-08T23:44:38+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Vilardi"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-12-08T23:37:34+00:00",
+    "ref": "2130446718147895718",
+    "via": "Ken Wiebe"
+   },
    "gameday": {
     "at": "2026-12-08T23:37:23+00:00",
     "defense": [
