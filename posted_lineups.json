@@ -2856,6 +2856,50 @@
  },
  "2026-12-08": {
   "BOS": {
+   "dfo": {
+    "at": "2026-12-08T17:48:45+00:00",
+    "defense": [
+     [
+      "Lindholm",
+      "McAvoy"
+     ],
+     [
+      "Zadorov",
+      "Clifton"
+     ],
+     [
+      "Lohrei",
+      "Borgen"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Peterka",
+      "Minten",
+      "Geekie"
+     ],
+     [
+      "Khusnutdinov",
+      "Poitras",
+      "Hagens"
+     ],
+     [
+      "Jeannot",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "Swayman",
+    "info_at": "2026-12-08T16:24:44+00:00",
+    "ref": "2130337795826909585",
+    "via": "Jim McBride"
+   },
    "gameday": {
     "at": "2026-12-08T16:51:25+00:00",
     "defense": [
@@ -3119,7 +3163,7 @@
   },
   "CGY": {
    "dfo": {
-    "at": "2026-12-08T12:38:32+00:00",
+    "at": "2026-12-08T17:48:44+00:00",
     "defense": [
      [
       "Middleton",
@@ -3158,8 +3202,8 @@
      ]
     ],
     "goalie": "Cooley",
-    "info_at": "2026-12-07T16:51:45+00:00",
-    "ref": "2129982203514036327",
+    "info_at": "2026-12-08T17:37:21+00:00",
+    "ref": "2130356066462687727",
     "via": "Pat Steinberg"
    }
   },
@@ -3209,7 +3253,7 @@
   },
   "COL": {
    "dfo": {
-    "at": "2026-12-08T12:38:30+00:00",
+    "at": "2026-12-08T17:48:44+00:00",
     "defense": [
      [
       "Kulak",
@@ -3248,9 +3292,8 @@
      ]
     ],
     "goalie": "Wedgewood",
-    "info_at": "2026-12-07T17:49:25+00:00",
-    "ref": "2129996715486834732",
-    "via": "@Avalanche"
+    "info_at": "2026-12-08T17:47:36+00:00",
+    "via": "Aarif Deen"
    },
    "nhlcom": {
     "at": "2026-12-08T17:34:24+00:00",
