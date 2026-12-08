@@ -3427,6 +3427,50 @@
    }
   },
   "DAL": {
+   "dfo": {
+    "at": "2026-12-08T17:58:40+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Burroughs",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Seguin",
+      "Steel",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Bäck",
+      "Blackwell"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-08T17:04:25+00:00",
+    "ref": "2130347780400906653",
+    "via": "Robert Tiffin"
+   },
    "gameday": {
     "at": "2026-12-08T17:06:25+00:00",
     "defense": [
@@ -3651,6 +3695,50 @@
    }
   },
   "MIN": {
+   "dfo": {
+    "at": "2026-12-08T17:58:40+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Faber"
+     ],
+     [
+      "Brodin",
+      "Spurgeon"
+     ],
+     [
+      "Kiersted",
+      "Bogosian"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Hartman",
+      "Shabanov"
+     ],
+     [
+      "Foligno",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Foligno",
+      "Sturm",
+      "Pitlick"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2026-12-08T16:39:46+00:00",
+    "ref": "2130341575628882304",
+    "via": "Dylan Loucks"
+   },
    "gameday": {
     "at": "2026-12-08T16:45:33+00:00",
     "defense": [
