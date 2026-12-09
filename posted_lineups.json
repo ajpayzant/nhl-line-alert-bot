@@ -4299,6 +4299,48 @@
     "info_at": "2026-12-09T16:04:41+00:00",
     "ref": "2130695136103600577",
     "via": "Robert Tiffin"
+   },
+   "nhlcom": {
+    "at": "2026-12-09T17:39:23+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Burroughs",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Seguin",
+      "Steel",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Bäck",
+      "Perron"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-09T17:38:38+00:00"
    }
   },
   "DET": {
@@ -4637,6 +4679,50 @@
     "info_at": "2026-12-09T16:14:28+00:00",
     "ref": "2130697597430153474",
     "via": "@Gabby_Shirley_"
+   }
+  },
+  "TOR": {
+   "nhlcom": {
+    "at": "2026-12-09T17:39:23+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Blankenburg"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Paul",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Joshua",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "Cowan",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Joshua",
+      "Blueger",
+      "MacEwen"
+     ]
+    ],
+    "goalie": "Bobrovsky",
+    "info_at": "2026-12-09T17:38:38+00:00"
    }
   }
  }
