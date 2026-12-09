@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-09T18:22:28.222Z",
+ "article_updated": "2026-12-09T19:27:03.628Z",
  "lineups": {
   "2026-12-06:ANA": {
    "article_updated": "2026-12-06T17:09:01.478Z",
@@ -2024,6 +2024,54 @@
     "Andreas Englund"
    ]
   },
+  "2026-12-09:LAK": {
+   "article_updated": "2026-12-09T19:27:03.628Z",
+   "defense": [
+    [
+     "Mikey Anderson",
+     "Drew Doughty"
+    ],
+    [
+     "Brian Dumoulin",
+     "Brandt Clarke"
+    ],
+    [
+     "Joel Edmundson",
+     "Cody Ceci"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Artemi Panarin",
+     "Alex Laferriere",
+     "Adrian Kempe"
+    ],
+    [
+     "Kevin Fiala",
+     "Quinton Byfield",
+     "Mats Zuccarello"
+    ],
+    [
+     "Trevor Moore",
+     "Erik Haula",
+     "Joel Armia"
+    ],
+    [
+     "Andre Lee",
+     "Scott Laughton",
+     "Alex Turcotte"
+    ]
+   ],
+   "goalies": [
+    "Darcy Kuemper",
+    "Anton Forsberg"
+   ],
+   "scratched": [
+    "Samuel Helenius",
+    "Corey Perry"
+   ]
+  },
   "2026-12-09:NJD": {
    "article_updated": "2026-12-09T17:19:36.509Z",
    "defense": [
@@ -2069,6 +2117,54 @@
    ],
    "scratched": [
     "Ethan Edwards"
+   ]
+  },
+  "2026-12-09:SJS": {
+   "article_updated": "2026-12-09T19:27:03.628Z",
+   "defense": [
+    [
+     "Darnell Nurse",
+     "Michael Kesselring"
+    ],
+    [
+     "Sam Dickinson",
+     "Jacob Trouba"
+    ],
+    [
+     "Dmitry Orlov",
+     "Luca Cagnoni"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Ivar Stenberg",
+     "Macklin Celebrini",
+     "Will Smith"
+    ],
+    [
+     "Tyler Toffoli",
+     "Alexander Wennberg",
+     "Collin Graf"
+    ],
+    [
+     "Cam Lund",
+     "Michael Misa",
+     "Kiefer Sherwood"
+    ],
+    [
+     "Barclay Goodrow",
+     "Zack Ostapchuk",
+     "Adam Gaudette"
+    ]
+   ],
+   "goalies": [
+    "Alex Nedeljkovic",
+    "Yaroslav Askarov"
+   ],
+   "scratched": [
+    "Nolan Allan",
+    "Ty Dellandrea"
    ]
   },
   "2026-12-09:TOR": {
@@ -3140,6 +3236,100 @@
     ],
     [
      "Akira Schmid",
+     "G"
+    ]
+   ],
+   "LAK": [
+    [
+     "Joel Armia",
+     "R"
+    ],
+    [
+     "Quinton Byfield",
+     "R"
+    ],
+    [
+     "Kevin Fiala",
+     "L"
+    ],
+    [
+     "Erik Haula",
+     "L"
+    ],
+    [
+     "Samuel Helenius",
+     "C"
+    ],
+    [
+     "Adrian Kempe",
+     "R"
+    ],
+    [
+     "Alex Laferriere",
+     "R"
+    ],
+    [
+     "Scott Laughton",
+     "C"
+    ],
+    [
+     "Andre Lee",
+     "L"
+    ],
+    [
+     "Trevor Moore",
+     "L"
+    ],
+    [
+     "Artemi Panarin",
+     "L"
+    ],
+    [
+     "Corey Perry",
+     "R"
+    ],
+    [
+     "Alex Turcotte",
+     "C"
+    ],
+    [
+     "Mats Zuccarello",
+     "R"
+    ],
+    [
+     "Mikey Anderson",
+     "D"
+    ],
+    [
+     "Cody Ceci",
+     "D"
+    ],
+    [
+     "Brandt Clarke",
+     "D"
+    ],
+    [
+     "Drew Doughty",
+     "D"
+    ],
+    [
+     "Brian Dumoulin",
+     "D"
+    ],
+    [
+     "Joel Edmundson",
+     "D"
+    ],
+    [
+     "Erik Gustafsson",
+     "D"
+    ],
+    [
+     "Anton Forsberg",
+     "G"
+    ],
+    [
+     "Darcy Kuemper",
      "G"
     ]
    ],
