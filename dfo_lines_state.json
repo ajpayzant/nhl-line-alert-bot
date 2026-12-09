@@ -405,9 +405,9 @@
       "Steeves",
       "Tufte"
     ],
-    "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Evangelista\"], [\"Tufte\", \"Boqvist\", \"Noesen\"], [\"Steeves\", \"McLaughlin\", \"Hameenaho\"]], [[\"Siegenthaler\", \"Hughes\"], [\"Silaev\", \"Hamilton\"], [\"Chisholm\", \"Dillon\"]], [\"Hellebuyck\"], [\"Meier\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
-    "source": "",
-    "updated_at": "2026-12-09T17:26:33.783Z"
+    "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Evangelista\"], [\"Tufte\", \"McLaughlin\", \"Noesen\"], [\"Steeves\", \"Boqvist\", \"Hameenaho\"]], [[\"Siegenthaler\", \"Hughes\"], [\"Silaev\", \"Hamilton\"], [\"Chisholm\", \"Dillon\"]], [\"Hellebuyck\"], [\"Meier\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
+    "source": "https://x.com/mikemorrealeNHL/status/2130717058161607020?s=20",
+    "updated_at": "2026-12-09T17:33:10.721Z"
   },
   "NSH": {
     "goalie": "Saros",
@@ -654,20 +654,19 @@
       "Goncalves",
       "Gourde",
       "Guentzel",
-      "Hagel",
       "Hedman",
-      "Kucherov",
       "McDonagh",
       "Mercuri",
       "Mikheyev",
       "Moser",
       "Pelletier",
       "Point",
+      "Sabourin",
       "Viel"
     ],
-    "signature": "[[[\"Pelletier\", \"Point\", \"Goncalves\"], [\"Hagel\", \"Gourde\", \"Kucherov\"], [\"Guentzel\", \"Girgensons\", \"Mikheyev\"], [\"Viel\", \"Mercuri\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Cernak\"], [\"Hedman\", \"Crozier\"]], [\"Vasilevskiy\"], [\"Guentzel\", \"Point\", \"Kucherov\", \"Hagel\", \"D'Astous\"], [\"Moser\"]]",
-    "source": "https://x.com/BenjaminJReport/status/2130695698719064363?s=20",
-    "updated_at": "2026-12-09T16:20:09.788Z"
+    "signature": "[[[\"Pelletier\", \"Point\", \"Goncalves\"], [\"Guentzel\", \"Girgensons\", \"Mikheyev\"], [\"Gourde\"], [\"Viel\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Cernak\"], [\"Hedman\", \"Crozier\"]], [\"Vasilevskiy\"], [\"Guentzel\", \"Point\", \"Goncalves\", \"Carlson\", \"D'Astous\"], [\"Moser\"]]",
+    "source": "",
+    "updated_at": "2026-12-09T17:32:26.667Z"
   },
   "TOR": {
     "goalie": "Bobrovsky",

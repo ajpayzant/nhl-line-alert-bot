@@ -4305,6 +4305,50 @@
    }
   },
   "NJD": {
+   "dfo": {
+    "at": "2026-12-09T17:35:40+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Tufte",
+      "?McLaughlin",
+      "Noesen"
+     ],
+     [
+      "?Steeves",
+      "Boqvist",
+      "Hameenaho"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-09T17:31:48+00:00",
+    "ref": "2130717058161607020",
+    "via": "Mike Morreale (Projected)"
+   },
    "nhlcom": {
     "at": "2026-12-09T17:20:43+00:00",
     "defense": [
