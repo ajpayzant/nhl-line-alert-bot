@@ -4724,6 +4724,47 @@
     "goalie": "Bobrovsky",
     "info_at": "2026-12-09T18:22:28+00:00"
    }
+  },
+  "UTA": {
+   "gameday": {
+    "at": "2026-12-09T19:02:27+00:00",
+    "defense": [
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ],
+     [
+      "Jones",
+      "Peeke"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Schmaltz",
+      "Trocheck"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Crouse",
+      "Hayton",
+      "McBain"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-09T19:01:09+00:00",
+    "ref": "2130739545549443442",
+    "via": "@BagleyKSLsports"
+   }
   }
  }
 }
