@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-09T20:20:28.084Z",
+ "article_updated": "2026-12-09T22:49:12.459Z",
  "lineups": {
   "2026-12-06:ANA": {
    "article_updated": "2026-12-06T17:09:01.478Z",
@@ -1977,7 +1977,7 @@
    ]
   },
   "2026-12-09:DET": {
-   "article_updated": "2026-12-09T17:19:36.509Z",
+   "article_updated": "2026-12-09T22:49:12.459Z",
    "defense": [
     [
      "Ben Chiarot",
@@ -1992,7 +1992,9 @@
      "Justin Faulk"
     ]
    ],
-   "extra": [],
+   "extra": [
+    "William Wallinder"
+   ],
    "forwards": [
     [
      "Emmitt Finnie",
