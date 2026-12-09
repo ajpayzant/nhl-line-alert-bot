@@ -4104,6 +4104,52 @@
   }
  },
  "2026-12-09": {
+  "BUF": {
+   "dfo": {
+    "at": "2026-12-09T16:14:36+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Timmins"
+     ],
+     [
+      "Jones",
+      "Crevier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Kulich",
+      "Thompson"
+     ],
+     [
+      "Zucker",
+      "McLeod",
+      "Quinn"
+     ],
+     [
+      "Krebs",
+      "Helenius",
+      "Doan"
+     ],
+     [
+      "Malenstyn",
+      "Danforth",
+      "Carrick"
+     ]
+    ],
+    "goalie": "Ellis",
+    "info_at": "2026-12-08T16:17:19+00:00",
+    "ref": "2130335926018568651",
+    "via": "Paul Hamilton"
+   }
+  },
   "NYI": {
    "gameday": {
     "at": "2026-12-09T16:01:25+00:00",
