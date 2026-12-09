@@ -3781,6 +3781,50 @@
    }
   },
   "EDM": {
+   "gameday": {
+    "at": "2026-12-09T00:39:35+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Mukhamadullin",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Frederic",
+      "Marjala",
+      "Michaels"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-12-09T00:38:54+00:00",
+    "ref": "2130462154650513773",
+    "via": "@Bob_Stauffer"
+   },
    "nhlcom": {
     "at": "2026-12-08T18:41:48+00:00",
     "defense": [
@@ -4221,6 +4265,50 @@
    }
   },
   "NSH": {
+   "gameday": {
+    "at": "2026-12-09T00:39:33+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Perbix"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Colton"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Pinchuk",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Schaefer",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-09T00:38:41+00:00",
+    "ref": "2130462101189853687",
+    "via": "@brooksbratten"
+   },
    "nhlcom": {
     "at": "2026-12-08T18:13:38+00:00",
     "defense": [
@@ -5102,19 +5190,19 @@
     "via": "Lou Korac"
    },
    "gameday": {
-    "at": "2026-12-08T18:09:21+00:00",
+    "at": "2026-12-09T00:39:34+00:00",
     "defense": [
      [
       "Broberg",
       "Parayko"
      ],
      [
-      "Barron",
-      "Mailloux"
-     ],
-     [
       "Fowler",
       "Carlo"
+     ],
+     [
+      "Barron",
+      "Mailloux"
      ]
     ],
     "extra": [],
@@ -5140,10 +5228,10 @@
       "Johnston"
      ]
     ],
-    "goalie": "Binnington",
-    "info_at": "2026-12-08T18:08:18+00:00",
-    "ref": "2130363855708811663",
-    "via": "@lkorac10"
+    "goalie": "Hofer",
+    "info_at": "2026-12-09T00:38:45+00:00",
+    "ref": "2130462117765767275",
+    "via": "@MDeFranks"
    },
    "nhlcom": {
     "at": "2026-12-08T17:34:24+00:00",
