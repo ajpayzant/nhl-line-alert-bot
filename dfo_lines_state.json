@@ -698,27 +698,27 @@
     "goalie": "Vejmelka",
     "players": [
       "Borikov",
-      "But",
       "Cooley",
       "Crouse",
-      "DeSimone",
-      "Duda",
       "Guenther",
       "Hayton",
       "Jones",
       "Keller",
       "Lee",
+      "Marino",
       "McBain",
       "O'Brien",
       "Peeke",
+      "Schmaltz",
+      "Schmidt",
       "Simashev",
       "Stenlund",
       "Trocheck",
       "Weegar"
     ],
-    "signature": "[[[\"Keller\", \"Trocheck\", \"Crouse\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"Borikov\", \"Hayton\", \"But\"], [\"McBain\", \"Stenlund\", \"O'Brien\"]], [[\"Weegar\", \"Jones\"], [\"DeSimone\", \"Simashev\"], [\"Duda\", \"Peeke\"]], [\"Vejmelka\"], [\"Guenther\", \"Cooley\", \"Trocheck\", \"Keller\", \"Simashev\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020474",
-    "updated_at": "2026-12-06T15:34:00.366Z"
+    "signature": "[[[\"Keller\", \"Schmaltz\", \"Trocheck\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"Crouse\", \"Hayton\", \"McBain\"], [\"O'Brien\", \"Stenlund\", \"Borikov\"]], [[\"Simashev\", \"Weegar\"], [\"Schmidt\", \"Marino\"], [\"Jones\", \"Peeke\"]], [\"Vejmelka\"], [\"Guenther\", \"Cooley\", \"Schmaltz\", \"Keller\", \"Simashev\"]]",
+    "source": "https://x.com/BagleyKSLsports/status/2130737276619812993?s=20",
+    "updated_at": "2026-12-09T19:13:14.936Z"
   },
   "VAN": {
     "goalie": "Merilainen",

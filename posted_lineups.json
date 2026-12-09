@@ -4772,6 +4772,50 @@
    }
   },
   "UTA": {
+   "dfo": {
+    "at": "2026-12-09T19:16:44+00:00",
+    "defense": [
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ],
+     [
+      "Jones",
+      "Peeke"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Schmaltz",
+      "Trocheck"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Crouse",
+      "Hayton",
+      "McBain"
+     ],
+     [
+      "O'Brien",
+      "Stenlund",
+      "Borikov"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-09T18:52:08+00:00",
+    "ref": "2130737276619812993",
+    "via": "Cole Bagley"
+   },
    "gameday": {
     "at": "2026-12-09T19:02:27+00:00",
     "defense": [
