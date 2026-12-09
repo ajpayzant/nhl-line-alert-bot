@@ -78,7 +78,7 @@
     "updated_at": "2026-12-08T17:15:32.704Z"
   },
   "CAR": {
-    "goalie": "Kochetkov",
+    "goalie": "Bussi",
     "players": [
       "Aho",
       "Blake",
@@ -99,9 +99,9 @@
       "Svechnikov",
       "Walker"
     ],
-    "signature": "[[[\"Svechnikov\", \"Aho\", \"Carrier\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Martinook\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Deslauriers\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Kochetkov\"], [\"Svechnikov\", \"Jarvis\", \"Blake\", \"Aho\", \"Gostisbehere\"]]",
-    "source": "https://x.com/RyanHenkel_/status/2129975938976792619?s=20",
-    "updated_at": "2026-12-08T23:09:20.420Z"
+    "signature": "[[[\"Svechnikov\", \"Aho\", \"Carrier\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Martinook\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Deslauriers\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Bussi\"], [\"Svechnikov\", \"Jarvis\", \"Blake\", \"Aho\", \"Gostisbehere\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020490",
+    "updated_at": "2026-12-09T15:12:51.793Z"
   },
   "CBJ": {
     "goalie": "Talbot",
@@ -187,6 +187,7 @@
       "Beckman",
       "Burns",
       "Hughes",
+      "Juulsen",
       "Kadri",
       "Kelly",
       "Kulak",
@@ -197,14 +198,13 @@
       "Necas",
       "Nelson",
       "O'Connor",
-      "Reilly",
       "Roy",
       "Schwartz",
       "Toews"
     ],
-    "signature": "[[[\"Lehkonen\", \"Nelson\", \"Hughes\"], [\"Landeskog\", \"Kadri\", \"Necas\"], [\"Schwartz\", \"Roy\", \"Beckman\"], [\"Makar\", \"Kelly\", \"O'Connor\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Reilly\", \"Burns\"]], [\"Wedgewood\"], [\"Landeskog\", \"Kadri\", \"Roy\", \"Makar\", \"Necas\"]]",
-    "source": "https://coloradohockeynow.com/avalanche-vs-blues-game-31-eight-game-winning-streak-road-trip-finale-lines-notes/",
-    "updated_at": "2026-12-08T17:47:36.668Z"
+    "signature": "[[[\"Lehkonen\", \"Nelson\", \"Hughes\"], [\"Landeskog\", \"Kadri\", \"Necas\"], [\"Schwartz\", \"Roy\", \"Beckman\"], [\"Makar\", \"Kelly\", \"O'Connor\"]], [[\"Toews\", \"Makar\"], [\"Kulak\", \"Malinski\"], [\"Juulsen\", \"Burns\"]], [\"Wedgewood\"], [\"Landeskog\", \"Kadri\", \"Roy\", \"Makar\", \"Necas\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020491",
+    "updated_at": "2026-12-09T15:13:48.150Z"
   },
   "DAL": {
     "goalie": "Oettinger",
@@ -483,9 +483,9 @@
       "Schneider",
       "Tarasenko"
     ],
-    "signature": "[[[\"Kartye\", \"Miller\", \"Lafreni\\u00e8re\"], [\"Cuylle\", \"Laba\", \"Tarasenko\"], [\"Raddysh\", \"Sasson\", \"Chmelar\"], [\"Blidh\", \"Gawdin\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Robertson\", \"Schneider\"]], [\"Garand\"], [\"Cuylle\", \"Miller\", \"Lafreni\\u00e8re\", \"Fox\", \"Tarasenko\"]]",
-    "source": "https://x.com/MollieeWalkerr/status/2130446053304619043",
-    "updated_at": "2026-12-09T13:34:47.137Z"
+    "signature": "[[[\"Kartye\", \"Miller\", \"Lafreni\\u00e8re\"], [\"Cuylle\", \"Laba\", \"Tarasenko\"], [\"Raddysh\", \"Sasson\", \"Chmelar\"], [\"Blidh\", \"Gawdin\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Schneider\"], [\"Robertson\", \"Durzi\"]], [\"Garand\"], [\"Cuylle\", \"Miller\", \"Lafreni\\u00e8re\", \"Fox\", \"Tarasenko\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020490",
+    "updated_at": "2026-12-09T15:12:09.486Z"
   },
   "OTT": {
     "goalie": "Ullmark",
@@ -562,8 +562,8 @@
       "van Riemsdyk"
     ],
     "signature": "[[[\"Rakell\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Calvert\"]], [[\"van Riemsdyk\", \"Karlsson\"], [\"Carlile\", \"Letang\"], [\"Girard\", \"Korczak\"]], [\"Murashov\"], [\"Rust\", \"Crosby\", \"Rakell\", \"Karlsson\", \"Malkin\"]]",
-    "source": "https://x.com/PensInsideScoop/status/2130325590859514177",
-    "updated_at": "2026-12-09T01:05:36.484Z"
+    "source": "https://www.nhl.com/gamecenter/2026020489",
+    "updated_at": "2026-12-09T15:09:56.983Z"
   },
   "SEA": {
     "goalie": "Kokko",
