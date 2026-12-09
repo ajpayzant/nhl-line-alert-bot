@@ -646,28 +646,28 @@
   "TBL": {
     "goalie": "Vasilevskiy",
     "players": [
-      "Allard",
       "Carlson",
+      "Cernak",
       "Crozier",
       "D'Astous",
       "Girgensons",
       "Goncalves",
       "Gourde",
       "Guentzel",
+      "Hagel",
       "Hedman",
-      "James",
+      "Kucherov",
       "McDonagh",
       "Mercuri",
       "Mikheyev",
       "Moser",
       "Pelletier",
       "Point",
-      "Sabourin",
       "Viel"
     ],
-    "signature": "[[[\"Guentzel\", \"James\", \"Gourde\"], [\"Pelletier\", \"Point\", \"Goncalves\"], [\"Allard\", \"Girgensons\", \"Mikheyev\"], [\"Viel\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"Hedman\", \"Crozier\"], [\"Moser\", \"McDonagh\"]], [\"Vasilevskiy\"], [\"Guentzel\", \"James\", \"Goncalves\", \"Point\", \"D'Astous\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020483",
-    "updated_at": "2026-12-08T14:46:08.859Z"
+    "signature": "[[[\"Pelletier\", \"Point\", \"Goncalves\"], [\"Hagel\", \"Gourde\", \"Kucherov\"], [\"Guentzel\", \"Girgensons\", \"Mikheyev\"], [\"Viel\", \"Mercuri\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Cernak\"], [\"Hedman\", \"Crozier\"]], [\"Vasilevskiy\"], [\"Guentzel\", \"Point\", \"Kucherov\", \"Hagel\", \"D'Astous\"], [\"Moser\"]]",
+    "source": "https://x.com/BenjaminJReport/status/2130695698719064363?s=20",
+    "updated_at": "2026-12-09T16:20:09.788Z"
   },
   "TOR": {
     "goalie": "Bobrovsky",
