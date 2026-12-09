@@ -4148,6 +4148,37 @@
     "info_at": "2026-12-08T16:17:19+00:00",
     "ref": "2130335926018568651",
     "via": "Paul Hamilton"
+   },
+   "gameday": {
+    "at": "2026-12-09T16:51:24+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Kulich",
+      "Thompson"
+     ],
+     [
+      "Zucker",
+      "McLeod",
+      "Quinn"
+     ],
+     [
+      "Krebs",
+      "Helenius",
+      "Doan"
+     ],
+     [
+      "Malenstyn",
+      "Danforth",
+      "Carrick"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-09T16:50:56+00:00",
+    "ref": "2130706773615235100",
+    "via": "@rachelmlenzi"
    }
   },
   "DAL": {
