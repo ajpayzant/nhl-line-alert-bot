@@ -3382,6 +3382,50 @@
    }
   },
   "CHI": {
+   "dfo": {
+    "at": "2026-12-09T00:14:37+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Slaggert",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2026-12-09T00:06:43+00:00",
+    "ref": "2130454057420562798",
+    "via": "Ben Pope"
+   },
    "gameday": {
     "at": "2026-12-09T00:08:24+00:00",
     "defense": [
