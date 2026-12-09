@@ -2945,48 +2945,25 @@
     "via": "Jim McBride"
    },
    "gameday": {
-    "at": "2026-12-08T16:51:25+00:00",
-    "defense": [
-     [
-      "Lindholm",
-      "McAvoy"
-     ],
-     [
-      "Zadorov",
-      "Clifton"
-     ],
-     [
-      "Lohrei",
-      "Borgen"
-     ]
-    ],
+    "at": "2026-12-09T02:21:27+00:00",
+    "defense": [],
     "extra": [],
     "forwards": [
      [
-      "Mittelstadt",
-      "Zacha",
-      "Pastrnak"
-     ],
-     [
       "Peterka",
       "Minten",
-      "Geekie"
+      "Khusnutdinov"
      ],
      [
-      "Khusnutdinov",
+      "Hagens",
       "Poitras",
-      "Hagens"
-     ],
-     [
-      "Jeannot",
-      "Kuraly",
-      "Kastelic"
+      "Geekie"
      ]
     ],
     "goalie": "",
-    "info_at": "2026-12-08T16:50:36+00:00",
-    "ref": "2130344302681456956",
-    "via": "@globejimmcbride"
+    "info_at": "2026-12-09T02:20:48+00:00",
+    "ref": "2130487798335787436",
+    "via": "@smclaughlin9"
    },
    "nhlcom": {
     "at": "2026-12-08T17:01:32+00:00",
