@@ -4220,6 +4220,52 @@
     "ref": "2130446053304619043",
     "via": "Mollie Walker"
    }
+  },
+  "TBL": {
+   "gameday": {
+    "at": "2026-12-09T16:15:37+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "Hedman",
+      "Crozier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Pelletier",
+      "Point",
+      "Goncalves"
+     ],
+     [
+      "Hagel",
+      "Gourde",
+      "Kucherov"
+     ],
+     [
+      "Guentzel",
+      "Girgensons",
+      "Mikheyev"
+     ],
+     [
+      "Viel",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-09T16:14:28+00:00",
+    "ref": "2130697597430153474",
+    "via": "@Gabby_Shirley_"
+   }
   }
  }
 }
