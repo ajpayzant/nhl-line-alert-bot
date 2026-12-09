@@ -4181,6 +4181,47 @@
     "via": "@rachelmlenzi"
    }
   },
+  "CAR": {
+   "gameday": {
+    "at": "2026-12-09T17:38:29+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Martinook",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Deslauriers"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-09T17:37:25+00:00",
+    "ref": "2130718473907315083",
+    "via": "@RyanHenkel_"
+   }
+  },
   "CBJ": {
    "gameday": {
     "at": "2026-12-09T16:52:31+00:00",
