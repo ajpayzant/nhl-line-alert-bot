@@ -397,17 +397,17 @@
       "Hamilton",
       "Hischier",
       "Hughes",
+      "McLaughlin",
       "Meier",
       "Noesen",
-      "Rodrigues",
       "Siegenthaler",
       "Silaev",
       "Steeves",
       "Tufte"
     ],
-    "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Evangelista\"], [\"Tufte\", \"Rodrigues\", \"Noesen\"], [\"Steeves\", \"Boqvist\", \"Hameenaho\"]], [[\"Siegenthaler\", \"Hughes\"], [\"Silaev\", \"Hamilton\"], [\"Chisholm\", \"Dillon\"]], [\"Hellebuyck\"], [\"Meier\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
+    "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Evangelista\"], [\"Tufte\", \"Boqvist\", \"Noesen\"], [\"Steeves\", \"McLaughlin\", \"Hameenaho\"]], [[\"Siegenthaler\", \"Hughes\"], [\"Silaev\", \"Hamilton\"], [\"Chisholm\", \"Dillon\"]], [\"Hellebuyck\"], [\"Meier\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
     "source": "",
-    "updated_at": "2026-12-09T16:33:09.397Z"
+    "updated_at": "2026-12-09T17:26:33.783Z"
   },
   "NSH": {
     "goalie": "Saros",
