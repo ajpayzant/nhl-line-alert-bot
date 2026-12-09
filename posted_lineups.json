@@ -4150,7 +4150,97 @@
     "via": "Paul Hamilton"
    }
   },
+  "DAL": {
+   "dfo": {
+    "at": "2026-12-09T16:19:41+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Burroughs",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Seguin",
+      "Steel",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Bäck",
+      "Perron"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-09T16:04:41+00:00",
+    "ref": "2130695136103600577",
+    "via": "Robert Tiffin"
+   }
+  },
   "NYI": {
+   "dfo": {
+    "at": "2026-12-09T16:19:41+00:00",
+    "defense": [
+     [
+      "Schaefer",
+      "Pelech"
+     ],
+     [
+      "Hutton",
+      "DeAngelo"
+     ],
+     [
+      "Kessel",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Horvat",
+      "?Finley"
+     ],
+     [
+      "Heineman",
+      "Barzal",
+      "Maccelli"
+     ],
+     [
+      "Schenn",
+      "Pageau",
+      "Eklund"
+     ],
+     [
+      "Palat",
+      "Cizikas",
+      "Chaffee"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-12-09T15:32:24+00:00",
+    "ref": "2130687010700468438",
+    "via": "Stefen Rosner"
+   },
    "gameday": {
     "at": "2026-12-09T16:01:25+00:00",
     "defense": [

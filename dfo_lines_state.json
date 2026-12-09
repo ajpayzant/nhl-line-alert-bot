@@ -211,7 +211,6 @@
     "players": [
       "Back",
       "Benn",
-      "Blackwell",
       "Burroughs",
       "Harley",
       "Heiskanen",
@@ -223,14 +222,15 @@
       "Lindell",
       "Lundkvist",
       "Myers",
+      "Perron",
       "Rantanen",
       "Robertson",
       "Seguin",
       "Steel"
     ],
-    "signature": "[[[\"Robertson\", \"Hintz\", \"Hyry\"], [\"Hryckowian\", \"Johnston\", \"Rantanen\"], [\"Seguin\", \"Steel\", \"Benn\"], [\"Kiviranta\", \"Back\", \"Blackwell\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Burroughs\", \"Myers\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Rantanen\", \"Heiskanen\", \"Robertson\"]]",
-    "source": "https://x.com/RobertTiffin/status/2130347780400906653",
-    "updated_at": "2026-12-08T17:49:39.857Z"
+    "signature": "[[[\"Robertson\", \"Hintz\", \"Hyry\"], [\"Hryckowian\", \"Johnston\", \"Rantanen\"], [\"Seguin\", \"Steel\", \"Benn\"], [\"Kiviranta\", \"Back\", \"Perron\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Burroughs\", \"Myers\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Rantanen\", \"Heiskanen\", \"Robertson\"]]",
+    "source": "https://x.com/RobertTiffin/status/2130695136103600577?s=20",
+    "updated_at": "2026-12-09T16:17:47.289Z"
   },
   "DET": {
     "goalie": "Tarasov",
@@ -443,6 +443,7 @@
       "Cizikas",
       "DeAngelo",
       "Eklund",
+      "Finley",
       "Heineman",
       "Holmstrom",
       "Horvat",
@@ -453,13 +454,12 @@
       "Pageau",
       "Palat",
       "Pelech",
-      "Ritchie",
       "Schaefer",
       "Schenn"
     ],
-    "signature": "[[[\"Maccelli\", \"Horvat\", \"Eklund\"], [\"Heineman\", \"Barzal\", \"Holmstrom\"], [\"Schenn\", \"Pageau\", \"Ritchie\"], [\"Palat\", \"Cizikas\", \"Chaffee\"]], [[\"Schaefer\", \"Pelech\"], [\"Hutton\", \"DeAngelo\"], [\"Kessel\", \"Mayfield\"]], [\"Sorokin\"], [\"Ritchie\", \"Horvat\", \"Maccelli\", \"Barzal\", \"Schaefer\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020482",
-    "updated_at": "2026-12-08T14:43:59.347Z"
+    "signature": "[[[\"Holmstrom\", \"Horvat\", \"Finley\"], [\"Heineman\", \"Barzal\", \"Maccelli\"], [\"Schenn\", \"Pageau\", \"Eklund\"], [\"Palat\", \"Cizikas\", \"Chaffee\"]], [[\"Schaefer\", \"Pelech\"], [\"Hutton\", \"DeAngelo\"], [\"Kessel\", \"Mayfield\"]], [\"Sorokin\"], [\"Eklund\", \"Horvat\", \"Maccelli\", \"Barzal\", \"Schaefer\"]]",
+    "source": "https://x.com/stefen_rosner/status/2130687010700468438?s=20",
+    "updated_at": "2026-12-09T16:16:23.102Z"
   },
   "NYR": {
     "goalie": "Garand",
