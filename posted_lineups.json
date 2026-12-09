@@ -4260,6 +4260,94 @@
     "via": "Robert Tiffin"
    }
   },
+  "DET": {
+   "nhlcom": {
+    "at": "2026-12-09T17:20:43+00:00",
+    "defense": [
+     [
+      "Chiarot",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Johansson"
+     ],
+     [
+      "Johansson",
+      "Faulk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Finnie",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "DeBrincat",
+      "Danielson",
+      "Arvidsson"
+     ],
+     [
+      "Kasper",
+      "Compher",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Mazur",
+      "Dach",
+      "Kolesar"
+     ]
+    ],
+    "goalie": "Tarasov",
+    "info_at": "2026-12-09T17:19:36+00:00"
+   }
+  },
+  "NJD": {
+   "nhlcom": {
+    "at": "2026-12-09T17:20:43+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Tufte",
+      "?McLaughlin",
+      "Noesen"
+     ],
+     [
+      "?Steeves",
+      "Boqvist",
+      "Hameenaho"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-09T17:19:36+00:00"
+   }
+  },
   "NYI": {
    "dfo": {
     "at": "2026-12-09T16:19:41+00:00",

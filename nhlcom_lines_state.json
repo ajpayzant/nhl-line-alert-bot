@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-09T05:55:47.471Z",
+ "article_updated": "2026-12-09T17:19:36.509Z",
  "lineups": {
   "2026-12-06:ANA": {
    "article_updated": "2026-12-06T17:09:01.478Z",
@@ -1927,6 +1927,101 @@
     "Haydn Fleury",
     "Tyrel Bauer"
    ]
+  },
+  "2026-12-09:DET": {
+   "article_updated": "2026-12-09T17:19:36.509Z",
+   "defense": [
+    [
+     "Ben Chiarot",
+     "Moritz Seider"
+    ],
+    [
+     "Simon Edvinsson",
+     "Anton Johansson"
+    ],
+    [
+     "Albert Johansson",
+     "Justin Faulk"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Emmitt Finnie",
+     "Andrew Copp",
+     "Lucas Raymond"
+    ],
+    [
+     "Alex DeBrincat",
+     "Nate Danielson",
+     "Viktor Arvidsson"
+    ],
+    [
+     "Marco Kasper",
+     "J.T. Compher",
+     "Michael Brandsegg-Nygård"
+    ],
+    [
+     "Carter Mazur",
+     "Kirby Dach",
+     "Keegan Kolesar"
+    ]
+   ],
+   "goalies": [
+    "Daniil Tarasov",
+    "John Gibson"
+   ],
+   "scratched": [
+    "Jacob Bryson",
+    "Andreas Englund"
+   ]
+  },
+  "2026-12-09:NJD": {
+   "article_updated": "2026-12-09T17:19:36.509Z",
+   "defense": [
+    [
+     "Jonas Siegenthaler",
+     "Luke Hughes"
+    ],
+    [
+     "Anton Silaev",
+     "Dougie Hamilton"
+    ],
+    [
+     "Declan Chisholm",
+     "Brenden Dillon"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Timo Meier",
+     "Jack Hughes",
+     "Connor Brown"
+    ],
+    [
+     "Arseny Gritsyuk",
+     "Nico Hischier",
+     "Luke Evangelista"
+    ],
+    [
+     "Riley Tufte",
+     "Marc McLaughlin",
+     "Stefan Noesen"
+    ],
+    [
+     "Ben Steeves",
+     "Jesper Boqvist",
+     "Lenni Hameenaho"
+    ]
+   ],
+   "goalies": [
+    "Connor Hellebuyck",
+    "Jake Allen"
+   ],
+   "scratched": [
+    "Ethan Edwards"
+   ]
   }
  },
  "rosters": {
@@ -2540,6 +2635,104 @@
      "G"
     ]
    ],
+   "DET": [
+    [
+     "Mason Appleton",
+     "C"
+    ],
+    [
+     "Viktor Arvidsson",
+     "L"
+    ],
+    [
+     "Michael Brandsegg-Nygård",
+     "R"
+    ],
+    [
+     "J.T. Compher",
+     "L"
+    ],
+    [
+     "Andrew Copp",
+     "C"
+    ],
+    [
+     "Kirby Dach",
+     "C"
+    ],
+    [
+     "Nate Danielson",
+     "C"
+    ],
+    [
+     "Alex DeBrincat",
+     "R"
+    ],
+    [
+     "Emmitt Finnie",
+     "C"
+    ],
+    [
+     "Marco Kasper",
+     "C"
+    ],
+    [
+     "Keegan Kolesar",
+     "R"
+    ],
+    [
+     "Carter Mazur",
+     "L"
+    ],
+    [
+     "Michael Rasmussen",
+     "C"
+    ],
+    [
+     "Lucas Raymond",
+     "L"
+    ],
+    [
+     "Ben Chiarot",
+     "D"
+    ],
+    [
+     "Simon Edvinsson",
+     "D"
+    ],
+    [
+     "Justin Faulk",
+     "D"
+    ],
+    [
+     "Albert Johansson",
+     "D"
+    ],
+    [
+     "Anton Johansson",
+     "D"
+    ],
+    [
+     "Moritz Seider",
+     "D"
+    ],
+    [
+     "William Wallinder",
+     "D"
+    ],
+    [
+     "John Gibson",
+     "G"
+    ],
+    [
+     "Samuel Montembeault",
+     "G"
+    ],
+    [
+     "Daniil Tarasov",
+     "G"
+    ]
+   ],
    "EDM": [
     [
      "Colton Dach",
@@ -2949,6 +3142,116 @@
     ],
     [
      "Jacob Fowler",
+     "G"
+    ]
+   ],
+   "NJD": [
+    [
+     "Jesper Boqvist",
+     "C"
+    ],
+    [
+     "Jesper Bratt",
+     "L"
+    ],
+    [
+     "Connor Brown",
+     "R"
+    ],
+    [
+     "Luke Evangelista",
+     "R"
+    ],
+    [
+     "Cody Glass",
+     "C"
+    ],
+    [
+     "Arseny Gritsyuk",
+     "R"
+    ],
+    [
+     "Lenni Hameenaho",
+     "R"
+    ],
+    [
+     "Nico Hischier",
+     "C"
+    ],
+    [
+     "Jack Hughes",
+     "C"
+    ],
+    [
+     "Amadeus Lombardi",
+     "C"
+    ],
+    [
+     "Anthony Mantha",
+     "R"
+    ],
+    [
+     "Timo Meier",
+     "R"
+    ],
+    [
+     "Stefan Noesen",
+     "R"
+    ],
+    [
+     "Evan Rodrigues",
+     "C"
+    ],
+    [
+     "Ben Steeves",
+     "L"
+    ],
+    [
+     "Riley Tufte",
+     "L"
+    ],
+    [
+     "Declan Chisholm",
+     "D"
+    ],
+    [
+     "Brenden Dillon",
+     "D"
+    ],
+    [
+     "Ethan Edwards",
+     "D"
+    ],
+    [
+     "Dougie Hamilton",
+     "D"
+    ],
+    [
+     "Luke Hughes",
+     "D"
+    ],
+    [
+     "Johnathan Kovacevic",
+     "D"
+    ],
+    [
+     "Brett Pesce",
+     "D"
+    ],
+    [
+     "Jonas Siegenthaler",
+     "D"
+    ],
+    [
+     "Anton Silaev",
+     "D"
+    ],
+    [
+     "Jake Allen",
+     "G"
+    ],
+    [
+     "Connor Hellebuyck",
      "G"
     ]
    ],
