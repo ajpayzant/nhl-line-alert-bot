@@ -412,7 +412,6 @@
   "NSH": {
     "goalie": "Saros",
     "players": [
-      "Bourque",
       "Colton",
       "Drury",
       "Edstrom",
@@ -424,6 +423,7 @@
       "Marchessault",
       "O'Reilly",
       "Perbix",
+      "Pinchuk",
       "Schaefer",
       "Skjei",
       "Stamkos",
@@ -431,9 +431,9 @@
       "Wilsby",
       "Wright"
     ],
-    "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Bourque\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Schaefer\", \"Kerfoot\", \"Marchessault\"], [\"Colton\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Perbix\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020477",
-    "updated_at": "2026-12-07T15:06:02.533Z"
+    "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Colton\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Pinchuk\", \"Kerfoot\", \"Marchessault\"], [\"Schaefer\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Perbix\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
+    "source": "https://x.com/brooksbratten/status/2130461314581778717",
+    "updated_at": "2026-12-09T00:37:55.259Z"
   },
   "NYI": {
     "goalie": "Sorokin",
