@@ -4765,6 +4765,52 @@
     "ref": "2130739545549443442",
     "via": "@BagleyKSLsports"
    }
+  },
+  "VAN": {
+   "gameday": {
+    "at": "2026-12-09T19:07:21+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Hronek"
+     ],
+     [
+      "Pettersson",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Bains",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "Ohgren",
+      "Cootes",
+      "Lekkerimäki"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Quillan"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-09T19:06:22+00:00",
+    "ref": "2130740857934590455",
+    "via": "@benkuzma"
+   }
   }
  }
 }
