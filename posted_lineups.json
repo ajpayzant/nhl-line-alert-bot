@@ -4104,6 +4104,34 @@
   }
  },
  "2026-12-09": {
+  "NYI": {
+   "gameday": {
+    "at": "2026-12-09T15:35:32+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Horvat",
+      "?Finley"
+     ],
+     [
+      "Heineman",
+      "Barzal",
+      "Maccelli"
+     ],
+     [
+      "Schenn",
+      "Pageau",
+      "Eklund"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-09T15:34:18+00:00",
+    "ref": "2130687491468628472",
+    "via": "@stefen_rosner"
+   }
+  },
   "NYR": {
    "dfo": {
     "at": "2026-12-09T13:39:34+00:00",
