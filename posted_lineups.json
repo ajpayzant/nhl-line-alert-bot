@@ -4146,7 +4146,7 @@
   },
   "CBJ": {
    "dfo": {
-    "at": "2026-12-10T16:32:38+00:00",
+    "at": "2026-12-10T17:42:38+00:00",
     "defense": [
      [
       "Werenski",
@@ -4154,10 +4154,10 @@
      ],
      [
       "Provorov",
-      "Fabbro"
+      "Mateychuk"
      ],
      [
-      "Mateychuk",
+      "Fabbro",
       "Gudbranson"
      ]
     ],
@@ -4169,14 +4169,14 @@
       "Johnson"
      ],
      [
-      "Nichushkin",
+      "Sillinger",
       "Fantilli",
       "Garland"
      ],
      [
       "Monahan",
       "Coyle",
-      "Sillinger"
+      "Nichushkin"
      ],
      [
       "Pyyhtia",
@@ -4184,10 +4184,10 @@
       "Williams"
      ]
     ],
-    "goalie": "Talbot",
-    "info_at": "2026-12-10T16:23:57+00:00",
-    "ref": "2131062373934919841",
-    "via": "Projected"
+    "goalie": "Greaves",
+    "info_at": "2026-12-10T17:25:31+00:00",
+    "ref": "2131077867224412457",
+    "via": "@BlueJacketsNHL"
    }
   },
   "CGY": {

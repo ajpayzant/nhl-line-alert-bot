@@ -104,7 +104,7 @@
     "updated_at": "2026-12-09T15:12:51.793Z"
   },
   "CBJ": {
-    "goalie": "Talbot",
+    "goalie": "Greaves",
     "players": [
       "Coyle",
       "Del Bel Belluz",
@@ -125,9 +125,9 @@
       "Werenski",
       "Williams"
     ],
-    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Nichushkin\", \"Fantilli\", \"Garland\"], [\"Monahan\", \"Coyle\", \"Sillinger\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Fabbro\"], [\"Mateychuk\", \"Gudbranson\"]], [\"Talbot\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
-    "source": "https://x.com/DMaetzMedia/status/2131062373934919841",
-    "updated_at": "2026-12-10T16:29:22.091Z"
+    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Sillinger\", \"Fantilli\", \"Garland\"], [\"Monahan\", \"Coyle\", \"Nichushkin\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Fabbro\", \"Gudbranson\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
+    "source": "https://x.com/BlueJacketsNHL/status/2131077867224412457",
+    "updated_at": "2026-12-10T17:38:52.691Z"
   },
   "CGY": {
     "goalie": "Cooley",
