@@ -4941,6 +4941,50 @@
    }
   },
   "NYR": {
+   "dfo": {
+    "at": "2026-12-10T18:02:40+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Schneider"
+     ],
+     [
+      "Robertson",
+      "Durzi"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kartye",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Cuylle",
+      "Miller",
+      "Tarasenko"
+     ],
+     [
+      "Sasson",
+      "Laba",
+      "Chmelar"
+     ],
+     [
+      "Blidh",
+      "Gawdin",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Garand",
+    "info_at": "2026-12-10T17:12:55+00:00",
+    "ref": "2131074697324642559",
+    "via": "Remy Mastey"
+   },
    "gameday": {
     "at": "2026-12-10T17:10:36+00:00",
     "defense": [
