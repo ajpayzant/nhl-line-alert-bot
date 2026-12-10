@@ -4423,7 +4423,7 @@
   },
   "PHI": {
    "gameday": {
-    "at": "2026-12-10T16:45:37+00:00",
+    "at": "2026-12-10T16:48:26+00:00",
     "defense": [
      [
       "Sanheim",
@@ -4441,19 +4441,14 @@
     "extra": [],
     "forwards": [
      [
-      "Zegras",
-      "Dvorak",
-      "Tippett"
-     ],
-     [
       "Konecny",
       "Cates",
       "Michkov"
      ],
      [
-      "Knuble",
-      "Barkey",
-      "Foerster"
+      "Zegras",
+      "Dvorak",
+      "Tippett"
      ],
      [
       "Bunting",
@@ -4462,9 +4457,9 @@
      ]
     ],
     "goalie": "",
-    "info_at": "2026-12-10T16:45:12+00:00",
-    "ref": "2131067720049553558",
-    "via": "@wmjsports"
+    "info_at": "2026-12-10T16:47:20+00:00",
+    "ref": "2131068258489135319",
+    "via": "@charlieo_conn"
    }
   },
   "UTA": {
