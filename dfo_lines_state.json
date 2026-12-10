@@ -233,7 +233,7 @@
     "updated_at": "2026-12-10T00:20:09.313Z"
   },
   "DET": {
-    "goalie": "Tarasov",
+    "goalie": "Gibson",
     "players": [
       "Arvidsson",
       "Brandsegg-Nyg\u00e5rd",
@@ -253,9 +253,9 @@
       "Seider",
       "Wallinder"
     ],
-    "signature": "[[[\"Finnie\", \"Copp\", \"Raymond\"], [\"DeBrincat\", \"Danielson\", \"Arvidsson\"], [\"Kasper\", \"Compher\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Dach\", \"Kolesar\"]], [[\"Chiarot\", \"Seider\"], [\"Edvinsson\", \"Johansson\"], [\"Johansson\", \"Faulk\"]], [\"Tarasov\"], [\"Arvidsson\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"], [\"Wallinder\"]]",
-    "source": "https://x.com/DetroitRedWings/status/2130813359922770039",
-    "updated_at": "2026-12-10T00:18:41.014Z"
+    "signature": "[[[\"Finnie\", \"Copp\", \"Raymond\"], [\"DeBrincat\", \"Danielson\", \"Arvidsson\"], [\"Kasper\", \"Compher\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Dach\", \"Kolesar\"]], [[\"Johansson\", \"Seider\"], [\"Edvinsson\", \"Faulk\"], [\"Johansson\", \"Chiarot\"]], [\"Gibson\"], [\"Arvidsson\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"], [\"Wallinder\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020496",
+    "updated_at": "2026-12-10T14:29:06.003Z"
   },
   "EDM": {
     "goalie": "Levi",
@@ -406,8 +406,8 @@
       "Tufte"
     ],
     "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Evangelista\"], [\"Tufte\", \"McLaughlin\", \"Noesen\"], [\"Steeves\", \"Boqvist\", \"Hameenaho\"]], [[\"Siegenthaler\", \"Hughes\"], [\"Silaev\", \"Hamilton\"], [\"Chisholm\", \"Dillon\"]], [\"Hellebuyck\"], [\"Meier\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
-    "source": "https://x.com/mikemorrealeNHL/status/2130717058161607020?s=20",
-    "updated_at": "2026-12-09T17:33:10.721Z"
+    "source": "https://www.nhl.com/gamecenter/2026020496",
+    "updated_at": "2026-12-10T14:30:19.056Z"
   },
   "NSH": {
     "goalie": "Saros",
