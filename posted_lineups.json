@@ -4192,6 +4192,52 @@
     "ref": "2130737276619812993",
     "via": "Cole Bagley"
    }
+  },
+  "WPG": {
+   "gameday": {
+    "at": "2026-12-10T15:50:39+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Rosen",
+      "Lowry",
+      "Vilardi"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Daws",
+    "info_at": "2026-12-10T15:49:19+00:00",
+    "ref": "2131053655487119562",
+    "via": "@mikemcintyrewpg"
+   }
   }
  }
 }
