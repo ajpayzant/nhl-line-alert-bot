@@ -4106,7 +4106,7 @@
  "2026-12-09": {
   "BUF": {
    "dfo": {
-    "at": "2026-12-09T16:14:36+00:00",
+    "at": "2026-12-10T02:16:38+00:00",
     "defense": [
      [
       "Zellweger",
@@ -4145,9 +4145,9 @@
      ]
     ],
     "goalie": "Ellis",
-    "info_at": "2026-12-08T16:17:19+00:00",
-    "ref": "2130335926018568651",
-    "via": "Paul Hamilton"
+    "info_at": "2026-12-09T16:39:17+00:00",
+    "ref": "2130703841461162300",
+    "via": "Heather Engel"
    },
    "gameday": {
     "at": "2026-12-09T16:51:24+00:00",
@@ -4612,18 +4612,18 @@
   },
   "NYI": {
    "dfo": {
-    "at": "2026-12-09T16:19:41+00:00",
+    "at": "2026-12-10T02:16:38+00:00",
     "defense": [
      [
-      "Schaefer",
-      "Pelech"
-     ],
-     [
-      "Hutton",
-      "DeAngelo"
+      "Pelech",
+      "Schaefer"
      ],
      [
       "Kessel",
+      "DeAngelo"
+     ],
+     [
+      "Hutton",
       "Mayfield"
      ]
     ],
@@ -4770,6 +4770,50 @@
    }
   },
   "STL": {
+   "dfo": {
+    "at": "2026-12-10T02:16:38+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "Holloway",
+      "McTavish",
+      "Stenberg"
+     ],
+     [
+      "Kaskimaki",
+      "Buchnevich",
+      "Berggren"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-09T18:19:15+00:00",
+    "ref": "2130729001127674179",
+    "via": "Lou Korac"
+   },
    "gameday": {
     "at": "2026-12-09T19:08:26+00:00",
     "defense": [
@@ -5124,6 +5168,50 @@
    }
   },
   "VAN": {
+   "dfo": {
+    "at": "2026-12-10T02:16:38+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Hronek"
+     ],
+     [
+      "?Pettersson",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Bains",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "Ohgren",
+      "Cootes",
+      "Lekkerimäki"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Quillan",
+      "Wouters",
+      "Cotter"
+     ]
+    ],
+    "goalie": "Meriläinen",
+    "info_at": "2026-12-09T18:19:00+00:00",
+    "ref": "2130728937512964165",
+    "via": "Thomas Drance"
+   },
    "gameday": {
     "at": "2026-12-09T19:07:21+00:00",
     "defense": [
