@@ -4054,6 +4054,96 @@
   }
  },
  "2026-12-10": {
+  "BOS": {
+   "dfo": {
+    "at": "2026-12-10T17:17:46+00:00",
+    "defense": [
+     [
+      "Brunet",
+      "McAvoy"
+     ],
+     [
+      "Zadorov",
+      "Clifton"
+     ],
+     [
+      "Lindholm",
+      "Lohrei"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Geekie"
+     ],
+     [
+      "Peterka",
+      "Minten",
+      "Poitras"
+     ],
+     [
+      "Khusnutdinov",
+      "Ivan",
+      "Hagens"
+     ],
+     [
+      "Steeves",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "DiPietro",
+    "info_at": "2026-12-10T17:15:01+00:00",
+    "ref": "2131075223046770815",
+    "via": "Jim McBride"
+   },
+   "gameday": {
+    "at": "2026-12-10T17:17:30+00:00",
+    "defense": [
+     [
+      "Brunet",
+      "McAvoy"
+     ],
+     [
+      "Zadorov",
+      "Clifton"
+     ],
+     [
+      "Lindholm",
+      "Lohrei"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Geekie"
+     ],
+     [
+      "Peterka",
+      "Minten",
+      "Poitras"
+     ],
+     [
+      "Khusnutdinov",
+      "Ivan",
+      "Hagens"
+     ],
+     [
+      "Steeves",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "DiPietro",
+    "info_at": "2026-12-10T17:16:29+00:00",
+    "ref": "2131075593647374378",
+    "via": "@globejimmcbride"
+   }
+  },
   "CBJ": {
    "dfo": {
     "at": "2026-12-10T16:32:38+00:00",
