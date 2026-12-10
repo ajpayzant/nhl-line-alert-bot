@@ -4278,6 +4278,48 @@
     "info_at": "2026-12-10T16:42:56+00:00",
     "ref": "2131067147887825114",
     "via": "@dwillsnhl"
+   },
+   "nhlcom": {
+    "at": "2026-12-10T17:35:34+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Farabee",
+      "Frost",
+      "Coronato"
+     ],
+     [
+      "?Kerins",
+      "Backlund",
+      "Sharangovich"
+     ],
+     [
+      "Gridin",
+      "Pospisil",
+      "Strome"
+     ],
+     [
+      "Tsyplakov",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-10T17:34:53+00:00"
    }
   },
   "CHI": {
@@ -4505,6 +4547,49 @@
     "info_at": "2026-12-10T15:42:47+00:00",
     "ref": "2131052011659337827",
     "via": "Projected"
+   },
+   "nhlcom": {
+    "at": "2026-12-10T17:35:34+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Kulikov",
+      "Balinskis"
+     ]
+    ],
+    "extra": [
+     "Gudas"
+    ],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Imama",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2026-12-10T17:34:53+00:00"
    }
   },
   "MIN": {
@@ -4597,6 +4682,50 @@
     "info_at": "2026-12-10T16:16:29+00:00",
     "ref": "2131060492601061453",
     "via": "Projected"
+   }
+  },
+  "NYI": {
+   "nhlcom": {
+    "at": "2026-12-10T17:35:34+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "DeAngelo"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Horvat",
+      "Finley"
+     ],
+     [
+      "Heineman",
+      "Barzal",
+      "Maccelli"
+     ],
+     [
+      "Schenn",
+      "Pageau",
+      "Eklund"
+     ],
+     [
+      "Palat",
+      "Cizikas",
+      "Chaffee"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-12-10T17:34:53+00:00"
    }
   },
   "NYR": {
@@ -4818,6 +4947,50 @@
     "info_at": "2026-12-10T16:47:20+00:00",
     "ref": "2131068258489135319",
     "via": "@charlieo_conn"
+   }
+  },
+  "PIT": {
+   "nhlcom": {
+    "at": "2026-12-10T17:35:34+00:00",
+    "defense": [
+     [
+      "van Riemsdyk",
+      "Karlsson"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Dewar",
+      "Lizotte",
+      "Calvert"
+     ]
+    ],
+    "goalie": "Silovs",
+    "info_at": "2026-12-10T17:34:53+00:00"
    }
   },
   "UTA": {
