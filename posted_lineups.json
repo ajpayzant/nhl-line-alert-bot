@@ -5463,6 +5463,48 @@
     "info_at": "2026-12-10T17:51:17+00:00",
     "ref": "2131084349986804064",
     "via": "@sound_hockey"
+   },
+   "nhlcom": {
+    "at": "2026-12-10T19:27:37+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Larsson"
+     ],
+     [
+      "Evans",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Mahura"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Firkus"
+     ],
+     [
+      "Stephenson",
+      "Gaudreau",
+      "Eberle"
+     ],
+     [
+      "Winterton",
+      "Wood",
+      "McMann"
+     ],
+     [
+      "Melanson",
+      "?Molgaard",
+      "Meyers"
+     ]
+    ],
+    "goalie": "Daccord",
+    "info_at": "2026-12-10T19:26:26+00:00"
    }
   },
   "STL": {
@@ -5776,6 +5818,50 @@
     ],
     "goalie": "Daws",
     "info_at": "2026-12-10T17:50:58+00:00"
+   }
+  },
+  "WSH": {
+   "nhlcom": {
+    "at": "2026-12-10T19:27:37+00:00",
+    "defense": [
+     [
+      "Fehérváry",
+      "Roy"
+     ],
+     [
+      "Hutson",
+      "St. Ivany"
+     ],
+     [
+      "Sandin",
+      "Desharnais"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Tuch"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Wilson"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Frank",
+      "Jenner",
+      "Sourdif"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-10T19:26:26+00:00"
    }
   }
  }
