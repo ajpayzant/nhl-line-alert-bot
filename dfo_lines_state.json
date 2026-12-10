@@ -58,10 +58,10 @@
       "Carrick",
       "Crevier",
       "Dahlin",
-      "Danforth",
       "Doan",
       "Helenius",
       "Jones",
+      "Kozak",
       "Krebs",
       "Kulich",
       "Malenstyn",
@@ -73,7 +73,7 @@
       "Zellweger",
       "Zucker"
     ],
-    "signature": "[[[\"Benson\", \"Kulich\", \"Thompson\"], [\"Zucker\", \"McLeod\", \"Quinn\"], [\"Krebs\", \"Helenius\", \"Doan\"], [\"Malenstyn\", \"Danforth\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Timmins\"], [\"Jones\", \"Crevier\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "signature": "[[[\"Benson\", \"Kulich\", \"Thompson\"], [\"Zucker\", \"McLeod\", \"Quinn\"], [\"Krebs\", \"Helenius\", \"Doan\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Timmins\"], [\"Jones\", \"Crevier\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
     "source": "https://x.com/engelheather/status/2130703841461162300?s=20",
     "updated_at": "2026-12-10T02:15:34.359Z"
   },

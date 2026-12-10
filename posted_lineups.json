@@ -4275,6 +4275,50 @@
    }
   },
   "BUF": {
+   "dfo": {
+    "at": "2026-12-10T22:37:35+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Timmins"
+     ],
+     [
+      "Jones",
+      "Crevier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Kulich",
+      "Thompson"
+     ],
+     [
+      "Zucker",
+      "McLeod",
+      "Quinn"
+     ],
+     [
+      "Krebs",
+      "Helenius",
+      "Doan"
+     ],
+     [
+      "Malenstyn",
+      "Kozak",
+      "Carrick"
+     ]
+    ],
+    "goalie": "Ellis",
+    "info_at": "2026-12-09T16:39:17+00:00",
+    "ref": "2130703841461162300",
+    "via": "Heather Engel"
+   },
    "nhlcom": {
     "at": "2026-12-10T17:59:26+00:00",
     "defense": [
