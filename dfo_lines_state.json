@@ -669,7 +669,7 @@
     "updated_at": "2026-12-09T17:32:26.667Z"
   },
   "TOR": {
-    "goalie": "Bobrovsky",
+    "goalie": "Stolarz",
     "players": [
       "Blankenburg",
       "Blueger",
@@ -690,9 +690,9 @@
       "Stecher",
       "Tavares"
     ],
-    "signature": "[[[\"Paul\", \"Matthews\", \"Roslovic\"], [\"Joshua\", \"Tavares\", \"Nylander\"], [\"Cowan\", \"Sissons\", \"Marchenko\"], [\"Duhaime\", \"Blueger\", \"MacEwen\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Mermis\", \"Blankenburg\"]], [\"Bobrovsky\"], [\"Marchenko\", \"Tavares\", \"Nylander\", \"Raddysh\", \"Matthews\"]]",
-    "source": "https://x.com/davidalter/status/2130818415384485985",
-    "updated_at": "2026-12-10T00:19:08.530Z"
+    "signature": "[[[\"Paul\", \"Matthews\", \"Roslovic\"], [\"Joshua\", \"Tavares\", \"Nylander\"], [\"Cowan\", \"Sissons\", \"Marchenko\"], [\"Duhaime\", \"Blueger\", \"MacEwen\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Mermis\", \"Blankenburg\"]], [\"Stolarz\"], [\"Marchenko\", \"Tavares\", \"Nylander\", \"Raddysh\", \"Matthews\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020497",
+    "updated_at": "2026-12-10T14:46:39.230Z"
   },
   "UTA": {
     "goalie": "Cossa",
