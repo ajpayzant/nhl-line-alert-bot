@@ -4100,6 +4100,52 @@
     "via": "Projected"
    }
   },
+  "CGY": {
+   "gameday": {
+    "at": "2026-12-10T16:43:23+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Farabee",
+      "Frost",
+      "Coronato"
+     ],
+     [
+      "Gridin",
+      "Pospisil",
+      "Strome"
+     ],
+     [
+      "?Kerins",
+      "Backlund",
+      "Sharangovich"
+     ],
+     [
+      "Tsyplakov",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-10T16:42:56+00:00",
+    "ref": "2131067147887825114",
+    "via": "@dwillsnhl"
+   }
+  },
   "CHI": {
    "gameday": {
     "at": "2026-12-10T16:38:27+00:00",
