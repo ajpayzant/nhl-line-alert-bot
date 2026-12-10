@@ -60,12 +60,12 @@
       "Dahlin",
       "Doan",
       "Helenius",
-      "Jones",
       "Kozak",
       "Krebs",
       "Kulich",
       "Malenstyn",
       "McLeod",
+      "Metsa",
       "Power",
       "Quinn",
       "Thompson",
@@ -73,9 +73,9 @@
       "Zellweger",
       "Zucker"
     ],
-    "signature": "[[[\"Benson\", \"Kulich\", \"Thompson\"], [\"Zucker\", \"McLeod\", \"Quinn\"], [\"Krebs\", \"Helenius\", \"Doan\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Timmins\"], [\"Jones\", \"Crevier\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
-    "source": "https://x.com/engelheather/status/2130703841461162300?s=20",
-    "updated_at": "2026-12-10T02:15:34.359Z"
+    "signature": "[[[\"Benson\", \"Kulich\", \"Thompson\"], [\"Zucker\", \"McLeod\", \"Quinn\"], [\"Krebs\", \"Helenius\", \"Doan\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Timmins\"], [\"Metsa\", \"Crevier\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "source": "https://x.com/JoeYerdon/status/2131171312915628134",
+    "updated_at": "2026-12-10T23:38:35.348Z"
   },
   "CAR": {
     "goalie": "Bussi",
@@ -125,7 +125,7 @@
       "Werenski",
       "Williams"
     ],
-    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Sillinger\", \"Fantilli\", \"Garland\"], [\"Monahan\", \"Coyle\", \"Nichushkin\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Fabbro\", \"Gudbranson\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
+    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Sillinger\", \"Fantilli\", \"Garland\"], [\"Monahan\", \"Coyle\", \"Nichushkin\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Fabbro\"], [\"Mateychuk\", \"Gudbranson\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
     "source": "https://x.com/BlueJacketsNHL/status/2131077867224412457",
     "updated_at": "2026-12-10T17:38:52.691Z"
   },
