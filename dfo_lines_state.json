@@ -573,6 +573,7 @@
       "Eberle",
       "Evans",
       "Firkus",
+      "Fisker M\u00f8lgaard",
       "Gaudreau",
       "Kakko",
       "Larsson",
@@ -582,14 +583,13 @@
       "Melanson",
       "Meyers",
       "Montour",
-      "Samoskevich",
       "Stephenson",
       "Winterton",
       "Wood"
     ],
-    "signature": "[[[\"Kakko\", \"Beniers\", \"Samoskevich\"], [\"Stephenson\", \"Gaudreau\", \"Eberle\"], [\"Winterton\", \"Wood\", \"Firkus\"], [\"McMann\", \"Meyers\", \"Melanson\"]], [[\"Dunn\", \"Larsson\"], [\"Evans\", \"Montour\"], [\"Lindgren\", \"Mahura\"]], [\"Kokko\"], [\"Kakko\", \"Beniers\", \"Samoskevich\", \"Firkus\", \"Montour\"]]",
-    "source": "https://x.com/seattlekraken/status/2130497729743004014?a=XU7VPz7DIijHjRKwyZI&s=46",
-    "updated_at": "2026-12-09T04:23:21.475Z"
+    "signature": "[[[\"McMann\", \"Beniers\", \"Kakko\"], [\"Stephenson\", \"Gaudreau\", \"Eberle\"], [\"Winterton\", \"Wood\", \"Firkus\"], [\"Fisker M\\u00f8lgaard\", \"Meyers\", \"Melanson\"]], [[\"Dunn\", \"Larsson\"], [\"Evans\", \"Montour\"], [\"Lindgren\", \"Mahura\"]], [\"Kokko\"], [\"Kakko\", \"Beniers\", \"Gaudreau\", \"Firkus\", \"Montour\"]]",
+    "source": "",
+    "updated_at": "2026-12-10T17:00:50.330Z"
   },
   "SJS": {
     "goalie": "Nedeljkovic",
