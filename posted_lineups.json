@@ -5728,6 +5728,51 @@
    }
   },
   "TBL": {
+   "dfo": {
+    "at": "2026-12-10T23:37:35+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "Hedman",
+      "Moser"
+     ]
+    ],
+    "extra": [
+     "Crozier"
+    ],
+    "forwards": [
+     [
+      "Pelletier",
+      "Point",
+      "Goncalves"
+     ],
+     [
+      "Guentzel",
+      "Girgensons",
+      "Mikheyev"
+     ],
+     [
+      "?Harkins",
+      "Gourde"
+     ],
+     [
+      "Viel",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Vasilevskiy",
+    "info_at": "2026-12-10T23:35:01+00:00",
+    "ref": "2131170855204093968",
+    "via": "Benjamin Pierce"
+   },
    "nhlcom": {
     "at": "2026-12-10T18:20:43+00:00",
     "defense": [
