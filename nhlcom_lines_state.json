@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-10T17:58:55.565Z",
+ "article_updated": "2026-12-10T18:06:24.257Z",
  "lineups": {
   "2026-12-07:CBJ": {
    "article_updated": "2026-12-07T18:08:11.92Z",
@@ -1637,6 +1637,54 @@
     "Luke Haymes"
    ]
   },
+  "2026-12-10:ANA": {
+   "article_updated": "2026-12-10T18:06:24.257Z",
+   "defense": [
+    [
+     "Jackson LaCombe",
+     "Ian Moore"
+    ],
+    [
+     "Stian Solberg",
+     "Tristan Luneau"
+    ],
+    [
+     "Pavel Mintyukov",
+     "Drew Helleson"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Anton Wahlberg",
+     "Leo Carlsson",
+     "Cutter Gauthier"
+    ],
+    [
+     "Alex Killorn",
+     "Mikael Granlund",
+     "Beckett Sennecke"
+    ],
+    [
+     "Jeff Malott",
+     "Ryan Poehling",
+     "Judd Caulfield"
+    ],
+    [
+     "A.J. Greer",
+     "Nikita Nesterenko",
+     "Sam Colangelo"
+    ]
+   ],
+   "goalies": [
+    "Ville Husso",
+    "Lukas Dostal"
+   ],
+   "scratched": [
+    "Tyson Hinds",
+    "Frank Vatrano"
+   ]
+  },
   "2026-12-10:BUF": {
    "article_updated": "2026-12-10T17:58:55.565Z",
    "defense": [
@@ -1973,6 +2021,53 @@
     "Viking Gustafsson Nyberg"
    ]
   },
+  "2026-12-10:MTL": {
+   "article_updated": "2026-12-10T18:06:24.257Z",
+   "defense": [
+    [
+     "Lane Hutson",
+     "Noah Dobson"
+    ],
+    [
+     "Mike Matheson",
+     "Kaiden Guhle"
+    ],
+    [
+     "Arber Xhekaj",
+     "Alexandre Carrier"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Cole Caufield",
+     "Nick Suzuki",
+     "Juraj Slafkovský"
+    ],
+    [
+     "Alex Newhook",
+     "Dylan Larkin",
+     "Alexandre Texier"
+    ],
+    [
+     "Josh Anderson",
+     "Phillip Danault",
+     "Jake Evans"
+    ],
+    [
+     "Florian Xhekaj",
+     "Oliver Kapanen",
+     "Owen Beck"
+    ]
+   ],
+   "goalies": [
+    "Jacob Fowler",
+    "Jakub Dobes"
+   ],
+   "scratched": [
+    "Adam Engstrom"
+   ]
+  },
   "2026-12-10:NYI": {
    "article_updated": "2026-12-10T17:34:53.995Z",
    "defense": [
@@ -2217,6 +2312,104 @@
  "rosters": {
   "date": "2026-12-10",
   "teams": {
+   "ANA": [
+    [
+     "Leo Carlsson",
+     "C"
+    ],
+    [
+     "Judd Caulfield",
+     "R"
+    ],
+    [
+     "Sam Colangelo",
+     "R"
+    ],
+    [
+     "Cutter Gauthier",
+     "L"
+    ],
+    [
+     "Mikael Granlund",
+     "C"
+    ],
+    [
+     "A.J. Greer",
+     "L"
+    ],
+    [
+     "Alex Killorn",
+     "L"
+    ],
+    [
+     "Jeff Malott",
+     "L"
+    ],
+    [
+     "Nikita Nesterenko",
+     "C"
+    ],
+    [
+     "Ryan Poehling",
+     "C"
+    ],
+    [
+     "Beckett Sennecke",
+     "R"
+    ],
+    [
+     "Troy Terry",
+     "R"
+    ],
+    [
+     "Frank Vatrano",
+     "R"
+    ],
+    [
+     "Anton Wahlberg",
+     "C"
+    ],
+    [
+     "Tim Washe",
+     "C"
+    ],
+    [
+     "Drew Helleson",
+     "D"
+    ],
+    [
+     "Tyson Hinds",
+     "D"
+    ],
+    [
+     "Jackson LaCombe",
+     "D"
+    ],
+    [
+     "Tristan Luneau",
+     "D"
+    ],
+    [
+     "Pavel Mintyukov",
+     "D"
+    ],
+    [
+     "Ian Moore",
+     "D"
+    ],
+    [
+     "Stian Solberg",
+     "D"
+    ],
+    [
+     "Lukas Dostal",
+     "G"
+    ],
+    [
+     "Ville Husso",
+     "G"
+    ]
+   ],
    "BUF": [
     [
      "Zach Benson",
@@ -3238,6 +3431,108 @@
     ],
     [
      "Jesper Wallstedt",
+     "G"
+    ]
+   ],
+   "MTL": [
+    [
+     "Josh Anderson",
+     "R"
+    ],
+    [
+     "Owen Beck",
+     "C"
+    ],
+    [
+     "Zachary Bolduc",
+     "R"
+    ],
+    [
+     "Cole Caufield",
+     "R"
+    ],
+    [
+     "Phillip Danault",
+     "C"
+    ],
+    [
+     "Ivan Demidov",
+     "R"
+    ],
+    [
+     "Jake Evans",
+     "C"
+    ],
+    [
+     "Oliver Kapanen",
+     "C"
+    ],
+    [
+     "Chris Kreider",
+     "L"
+    ],
+    [
+     "Dylan Larkin",
+     "C"
+    ],
+    [
+     "Alex Newhook",
+     "C"
+    ],
+    [
+     "Juraj Slafkovský",
+     "L"
+    ],
+    [
+     "Nick Suzuki",
+     "C"
+    ],
+    [
+     "Alexandre Texier",
+     "L"
+    ],
+    [
+     "Florian Xhekaj",
+     "L"
+    ],
+    [
+     "Alexandre Carrier",
+     "D"
+    ],
+    [
+     "Noah Dobson",
+     "D"
+    ],
+    [
+     "Adam Engstrom",
+     "D"
+    ],
+    [
+     "Kaiden Guhle",
+     "D"
+    ],
+    [
+     "Lane Hutson",
+     "D"
+    ],
+    [
+     "Mike Matheson",
+     "D"
+    ],
+    [
+     "David Reinbacher",
+     "D"
+    ],
+    [
+     "Arber Xhekaj",
+     "D"
+    ],
+    [
+     "Jakub Dobes",
+     "G"
+    ],
+    [
+     "Jacob Fowler",
      "G"
     ]
    ],

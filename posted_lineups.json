@@ -4054,6 +4054,50 @@
   }
  },
  "2026-12-10": {
+  "ANA": {
+   "nhlcom": {
+    "at": "2026-12-10T18:06:29+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Wahlberg",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Malott",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Nesterenko",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Husso",
+    "info_at": "2026-12-10T18:06:24+00:00"
+   }
+  },
   "BOS": {
    "dfo": {
     "at": "2026-12-10T17:17:46+00:00",
@@ -4894,6 +4938,48 @@
     "info_at": "2026-12-10T16:16:29+00:00",
     "ref": "2131060492601061453",
     "via": "Projected"
+   },
+   "nhlcom": {
+    "at": "2026-12-10T18:06:29+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Dobson"
+     ],
+     [
+      "Matheson",
+      "Guhle"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Texier"
+     ],
+     [
+      "Anderson",
+      "Danault",
+      "Evans"
+     ],
+     [
+      "Xhekaj",
+      "Kapanen",
+      "Beck"
+     ]
+    ],
+    "goalie": "Fowler",
+    "info_at": "2026-12-10T18:06:24+00:00"
    }
   },
   "NYI": {
