@@ -4479,6 +4479,45 @@
    }
   },
   "LAK": {
+   "gameday": {
+    "at": "2026-12-10T02:18:30+00:00",
+    "defense": [
+     [
+      "Anderson",
+      "Doughty"
+     ],
+     [
+      "Dumoulin",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Ceci"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ]
+    ],
+    "goalie": "Kuemper",
+    "info_at": "2026-12-10T02:18:07+00:00",
+    "ref": "2130849509953749364",
+    "via": "@DooleyLAK"
+   },
    "nhlcom": {
     "at": "2026-12-09T19:27:25+00:00",
     "defense": [
@@ -4726,6 +4765,50 @@
    }
   },
   "SJS": {
+   "gameday": {
+    "at": "2026-12-10T02:18:29+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Graf"
+     ],
+     [
+      "Marchment",
+      "Misa",
+      "Sherwood"
+     ],
+     [
+      "Goodrow",
+      "Ostapchuk",
+      "Lund"
+     ]
+    ],
+    "goalie": "Askarov",
+    "info_at": "2026-12-10T02:17:46+00:00",
+    "ref": "2130849425459437992",
+    "via": "@Sheng_Peng"
+   },
    "nhlcom": {
     "at": "2026-12-09T19:27:25+00:00",
     "defense": [
