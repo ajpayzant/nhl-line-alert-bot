@@ -114,6 +114,7 @@
       "Gudbranson",
       "Johnson",
       "Knies",
+      "Lundestrom",
       "Mateychuk",
       "Monahan",
       "Nichushkin",
@@ -121,13 +122,12 @@
       "Pyyhtia",
       "Severson",
       "Sillinger",
-      "Voronkov",
       "Werenski",
       "Williams"
     ],
-    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Nichushkin\", \"Fantilli\", \"Voronkov\"], [\"Monahan\", \"Coyle\", \"Sillinger\"], [\"Pyyhtia\", \"Williams\", \"Garland\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Fabbro\"], [\"Mateychuk\", \"Gudbranson\"]], [\"Talbot\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020483",
-    "updated_at": "2026-12-08T14:44:52.374Z"
+    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Nichushkin\", \"Fantilli\", \"Garland\"], [\"Monahan\", \"Coyle\", \"Sillinger\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Fabbro\"], [\"Mateychuk\", \"Gudbranson\"]], [\"Talbot\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
+    "source": "https://x.com/Aportzline/status/2131062224915743027?a=6BFZxqJF3c89Bnp_cT4&s=20",
+    "updated_at": "2026-12-10T16:26:50.689Z"
   },
   "CGY": {
     "goalie": "Wolf",
@@ -373,16 +373,16 @@
       "Hutson",
       "Kapanen",
       "Larkin",
+      "Matheson",
       "Newhook",
-      "Reinbacher",
       "Slafkovsky",
       "Suzuki",
       "Texier",
       "Xhekaj"
     ],
-    "signature": "[[[\"Caufield\", \"Suzuki\", \"Slafkovsky\"], [\"Newhook\", \"Larkin\", \"Texier\"], [\"Evans\", \"Danault\", \"Anderson\"], [\"Xhekaj\", \"Kapanen\", \"Beck\"]], [[\"Hutson\", \"Reinbacher\"], [\"Guhle\", \"Dobson\"], [\"Xhekaj\", \"Carrier\"]], [\"Fowler\"], [\"Larkin\", \"Suzuki\", \"Slafkovsky\", \"Caufield\", \"Hutson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020486",
-    "updated_at": "2026-12-09T15:18:24.174Z"
+    "signature": "[[[\"Caufield\", \"Suzuki\", \"Slafkovsky\"], [\"Newhook\", \"Larkin\", \"Texier\"], [\"Evans\", \"Danault\", \"Anderson\"], [\"Xhekaj\", \"Kapanen\", \"Beck\"]], [[\"Hutson\", \"Dobson\"], [\"Matheson\", \"Guhle\"], [\"Xhekaj\", \"Carrier\"]], [\"Fowler\"], [\"Larkin\", \"Suzuki\", \"Slafkovsky\", \"Caufield\", \"Hutson\"]]",
+    "source": "https://x.com/MAGodin/status/2131060492601061453?s=20",
+    "updated_at": "2026-12-10T16:25:46.473Z"
   },
   "NJD": {
     "goalie": "Hellebuyck",

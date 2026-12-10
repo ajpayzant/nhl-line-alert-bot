@@ -4054,6 +4054,52 @@
   }
  },
  "2026-12-10": {
+  "CBJ": {
+   "dfo": {
+    "at": "2026-12-10T16:27:38+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Fabbro"
+     ],
+     [
+      "Mateychuk",
+      "Gudbranson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Nichushkin",
+      "Fantilli",
+      "Garland"
+     ],
+     [
+      "Monahan",
+      "Coyle",
+      "Sillinger"
+     ],
+     [
+      "Pyyhtia",
+      "Lundeström",
+      "Williams"
+     ]
+    ],
+    "goalie": "Talbot",
+    "info_at": "2026-12-10T16:23:22+00:00",
+    "ref": "2131062224915743027",
+    "via": "Projected"
+   }
+  },
   "FLA": {
    "dfo": {
     "at": "2026-12-10T15:47:40+00:00",
@@ -4098,6 +4144,52 @@
     "goalie": "Markstrom",
     "info_at": "2026-12-10T15:42:47+00:00",
     "ref": "2131052011659337827",
+    "via": "Projected"
+   }
+  },
+  "MTL": {
+   "dfo": {
+    "at": "2026-12-10T16:27:38+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Dobson"
+     ],
+     [
+      "Matheson",
+      "Guhle"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Texier"
+     ],
+     [
+      "Evans",
+      "Danault",
+      "Anderson"
+     ],
+     [
+      "Xhekaj",
+      "Kapanen",
+      "Beck"
+     ]
+    ],
+    "goalie": "Fowler",
+    "info_at": "2026-12-10T16:16:29+00:00",
+    "ref": "2131060492601061453",
     "via": "Projected"
    }
   },
