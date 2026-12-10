@@ -5465,7 +5465,7 @@
   },
   "PIT": {
    "nhlcom": {
-    "at": "2026-12-10T17:35:34+00:00",
+    "at": "2026-12-10T20:42:40+00:00",
     "defense": [
      [
       "van Riemsdyk",
@@ -5488,13 +5488,13 @@
       "Rust"
      ],
      [
-      "Novak",
+      "McGroarty",
       "Kindel",
       "Malkin"
      ],
      [
-      "McGroarty",
-      "Lapierre",
+      "Robertson",
+      "Novak",
       "Koivunen"
      ],
      [
@@ -5504,7 +5504,7 @@
      ]
     ],
     "goalie": "Silovs",
-    "info_at": "2026-12-10T17:34:53+00:00"
+    "info_at": "2026-12-10T20:41:55+00:00"
    }
   },
   "SEA": {
