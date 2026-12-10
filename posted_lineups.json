@@ -5024,6 +5024,50 @@
     "info_at": "2026-12-10T18:06:24+00:00"
    }
   },
+  "NSH": {
+   "nhlcom": {
+    "at": "2026-12-10T19:28:34+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Perbix"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Colton"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Pinchuk",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Schaefer",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-10T19:28:28+00:00"
+   }
+  },
   "NYI": {
    "nhlcom": {
     "at": "2026-12-10T17:35:34+00:00",
@@ -5551,6 +5595,48 @@
     "info_at": "2026-12-10T18:59:31+00:00",
     "ref": "2131101522473754768",
     "via": "Jeremy Rutherford"
+   },
+   "nhlcom": {
+    "at": "2026-12-10T19:28:34+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Mailloux"
+     ],
+     [
+      "Barron",
+      "Parayko"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "Holloway",
+      "McTavish",
+      "Stenberg"
+     ],
+     [
+      "Kaskimaki",
+      "Buchnevich",
+      "Berggren"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-10T19:28:28+00:00"
    }
   },
   "TBL": {
@@ -5642,6 +5728,92 @@
     "info_at": "2026-12-09T18:52:08+00:00",
     "ref": "2130737276619812993",
     "via": "Cole Bagley"
+   },
+   "nhlcom": {
+    "at": "2026-12-10T19:28:34+00:00",
+    "defense": [
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ],
+     [
+      "Jones",
+      "Peeke"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Schmaltz",
+      "Trocheck"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Crouse",
+      "Hayton",
+      "McBain"
+     ],
+     [
+      "O'Brien",
+      "Stenlund",
+      "Borikov"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-10T19:28:28+00:00"
+   }
+  },
+  "VAN": {
+   "nhlcom": {
+    "at": "2026-12-10T19:28:34+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Hronek"
+     ],
+     [
+      "Pettersson",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Bains",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "Ohgren",
+      "Cootes",
+      "Lekkerimäki"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Quillan"
+     ]
+    ],
+    "goalie": "Meriläinen",
+    "info_at": "2026-12-10T19:28:28+00:00"
    }
   },
   "VGK": {
