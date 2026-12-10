@@ -26,12 +26,13 @@
     "updated_at": "2026-12-09T15:20:08.682Z"
   },
   "BOS": {
-    "goalie": "Swayman",
+    "goalie": "DiPietro",
     "players": [
       "Borgen",
       "Clifton",
       "Geekie",
       "Hagens",
+      "Ivan",
       "Jeannot",
       "Kastelic",
       "Khusnutdinov",
@@ -41,15 +42,14 @@
       "McAvoy",
       "Minten",
       "Mittelstadt",
-      "Pastrnak",
       "Peterka",
       "Poitras",
       "Zacha",
       "Zadorov"
     ],
-    "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Pastrnak\"], [\"Peterka\", \"Minten\", \"Geekie\"], [\"Khusnutdinov\", \"Poitras\", \"Hagens\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Lindholm\", \"McAvoy\"], [\"Zadorov\", \"Clifton\"], [\"Lohrei\", \"Borgen\"]], [\"Swayman\"], [\"Geekie\", \"Zacha\", \"Mittelstadt\", \"Pastrnak\", \"McAvoy\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020488",
-    "updated_at": "2026-12-09T15:06:54.523Z"
+    "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Hagens\"], [\"Peterka\", \"Minten\", \"Geekie\"], [\"Ivan\", \"Poitras\", \"Khusnutdinov\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Lindholm\", \"McAvoy\"], [\"Zadorov\", \"Clifton\"], [\"Lohrei\", \"Borgen\"]], [\"DiPietro\"], [\"Geekie\", \"Zacha\", \"Mittelstadt\", \"Peterka\", \"McAvoy\"]]",
+    "source": "",
+    "updated_at": "2026-12-10T12:40:15.416Z"
   },
   "BUF": {
     "goalie": "Ellis",
