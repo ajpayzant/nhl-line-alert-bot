@@ -4101,6 +4101,50 @@
    }
   },
   "CGY": {
+   "dfo": {
+    "at": "2026-12-10T16:57:40+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Farabee",
+      "Frost",
+      "Coronato"
+     ],
+     [
+      "?Kerins",
+      "Backlund",
+      "Sharangovich"
+     ],
+     [
+      "Gridin",
+      "Pospisil",
+      "Strome"
+     ],
+     [
+      "Tsyplakov",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Cooley",
+    "info_at": "2026-12-10T16:39:28+00:00",
+    "ref": "2131066277435498851",
+    "via": "Derek Wills"
+   },
    "gameday": {
     "at": "2026-12-10T16:43:23+00:00",
     "defense": [
@@ -4237,6 +4281,50 @@
    }
   },
   "EDM": {
+   "dfo": {
+    "at": "2026-12-10T16:57:40+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Mukhamadullin",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Frederic",
+      "Marjala",
+      "Michaels"
+     ]
+    ],
+    "goalie": "Jarry",
+    "info_at": "2026-12-10T16:34:14+00:00",
+    "ref": "2131064961606819979",
+    "via": "Bob Stauffer"
+   },
    "gameday": {
     "at": "2026-12-10T16:39:40+00:00",
     "defense": [
@@ -4326,6 +4414,52 @@
     "goalie": "Markstrom",
     "info_at": "2026-12-10T15:42:47+00:00",
     "ref": "2131052011659337827",
+    "via": "Projected"
+   }
+  },
+  "MIN": {
+   "dfo": {
+    "at": "2026-12-10T16:57:40+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Faber"
+     ],
+     [
+      "Kiersted",
+      "Spurgeon"
+     ],
+     [
+      "Bogosian",
+      "Spacek"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Hartman",
+      "Shabanov"
+     ],
+     [
+      "Foligno",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Foligno",
+      "Sturm",
+      "Gambrell"
+     ]
+    ],
+    "goalie": "Gustavsson",
+    "info_at": "2026-12-10T16:35:08+00:00",
+    "ref": "2131065185116750136",
     "via": "Projected"
    }
   },
@@ -4466,6 +4600,50 @@
    }
   },
   "PHI": {
+   "dfo": {
+    "at": "2026-12-10T16:57:41+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Seeler",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Martone",
+      "Barkey",
+      "Foerster"
+     ],
+     [
+      "Zegras",
+      "Dvorak",
+      "Tippett"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-12-10T16:45:45+00:00",
+    "ref": "2131067860000637405",
+    "via": "Jordan Hall"
+   },
    "gameday": {
     "at": "2026-12-10T16:48:26+00:00",
     "defense": [

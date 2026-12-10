@@ -130,7 +130,7 @@
     "updated_at": "2026-12-10T16:29:22.091Z"
   },
   "CGY": {
-    "goalie": "Wolf",
+    "goalie": "Cooley",
     "players": [
       "Backlund",
       "Castagna",
@@ -151,9 +151,9 @@
       "Tsyplakov",
       "Whitecloud"
     ],
-    "signature": "[[[\"Farabee\", \"Frost\", \"Coronato\"], [\"Kerins\", \"Backlund\", \"Sharangovich\"], [\"Gridin\", \"Pospisil\", \"Strome\"], [\"Tsyplakov\", \"Castagna\", \"Klapka\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Wolf\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020493",
-    "updated_at": "2026-12-09T15:23:14.337Z"
+    "signature": "[[[\"Farabee\", \"Frost\", \"Coronato\"], [\"Kerins\", \"Backlund\", \"Sharangovich\"], [\"Gridin\", \"Pospisil\", \"Strome\"], [\"Tsyplakov\", \"Castagna\", \"Klapka\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Cooley\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"]]",
+    "source": "https://x.com/dwillsnhl/status/2131066277435498851?a=0FlhXqRHIQ8ds9Okh3o&s=20",
+    "updated_at": "2026-12-10T16:54:21.083Z"
   },
   "CHI": {
     "goalie": "Commesso",
@@ -258,7 +258,7 @@
     "updated_at": "2026-12-10T14:29:06.003Z"
   },
   "EDM": {
-    "goalie": "Levi",
+    "goalie": "Jarry",
     "players": [
       "Bouchard",
       "Dach",
@@ -279,9 +279,9 @@
       "Podkolzin",
       "Shea"
     ],
-    "signature": "[[[\"Podkolzin\", \"McDavid\", \"Draisaitl\"], [\"Dach\", \"Nugent-Hopkins\", \"Kapanen\"], [\"Formenton\", \"Dickinson\", \"Joseph\"], [\"Frederic\", \"Marjala\", \"Michaels\"]], [[\"Ekholm\", \"Bouchard\"], [\"Shea\", \"Murphy\"], [\"Mukhamadullin\", \"Emberson\"]], [\"Levi\"], [\"Kapanen\", \"Nugent-Hopkins\", \"Draisaitl\", \"McDavid\", \"Bouchard\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020494",
-    "updated_at": "2026-12-09T15:24:13.584Z"
+    "signature": "[[[\"Podkolzin\", \"McDavid\", \"Draisaitl\"], [\"Dach\", \"Nugent-Hopkins\", \"Kapanen\"], [\"Formenton\", \"Dickinson\", \"Joseph\"], [\"Frederic\", \"Marjala\", \"Michaels\"]], [[\"Ekholm\", \"Bouchard\"], [\"Shea\", \"Murphy\"], [\"Mukhamadullin\", \"Emberson\"]], [\"Jarry\"], [\"Kapanen\", \"Nugent-Hopkins\", \"Draisaitl\", \"McDavid\", \"Bouchard\"]]",
+    "source": "https://x.com/Bob_Stauffer/status/2131064961606819979",
+    "updated_at": "2026-12-10T16:53:32.087Z"
   },
   "FLA": {
     "goalie": "Markstrom",
@@ -335,29 +335,29 @@
     "updated_at": "2026-12-10T14:55:14.171Z"
   },
   "MIN": {
-    "goalie": "Wallstedt",
+    "goalie": "Gustavsson",
     "players": [
       "Bogosian",
       "Boldy",
       "Brink",
-      "Brodin",
       "Coleman",
       "Eriksson Ek",
       "Faber",
       "Foligno",
+      "Gambrell",
       "Hartman",
       "Hughes",
       "Kaprizov",
       "Kiersted",
       "McCarron",
-      "Pitlick",
       "Shabanov",
+      "Spacek",
       "Spurgeon",
       "Sturm"
     ],
-    "signature": "[[[\"Kaprizov\", \"Eriksson Ek\", \"Boldy\"], [\"Coleman\", \"Hartman\", \"Shabanov\"], [\"Foligno\", \"McCarron\", \"Brink\"], [\"Foligno\", \"Sturm\", \"Pitlick\"]], [[\"Hughes\", \"Faber\"], [\"Brodin\", \"Spurgeon\"], [\"Kiersted\", \"Bogosian\"]], [\"Wallstedt\"], [\"Shabanov\", \"Eriksson Ek\", \"Kaprizov\", \"Hughes\", \"Boldy\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020494",
-    "updated_at": "2026-12-09T15:25:13.760Z"
+    "signature": "[[[\"Kaprizov\", \"Eriksson Ek\", \"Boldy\"], [\"Coleman\", \"Hartman\", \"Shabanov\"], [\"Foligno\", \"McCarron\", \"Brink\"], [\"Foligno\", \"Sturm\", \"Gambrell\"]], [[\"Hughes\", \"Faber\"], [\"Kiersted\", \"Spurgeon\"], [\"Bogosian\", \"Spacek\"]], [\"Gustavsson\"], [\"Shabanov\", \"Eriksson Ek\", \"Kaprizov\", \"Hughes\", \"Boldy\"]]",
+    "source": "https://x.com/russohockey/status/2131065185116750136",
+    "updated_at": "2026-12-10T16:52:50.248Z"
   },
   "MTL": {
     "goalie": "Fowler",
@@ -525,8 +525,8 @@
       "Drysdale",
       "Dvorak",
       "Foerster",
-      "Knuble",
       "Konecny",
+      "Martone",
       "Michkov",
       "Ristolainen",
       "Sanheim",
@@ -535,9 +535,9 @@
       "York",
       "Zegras"
     ],
-    "signature": "[[[\"Zegras\", \"Dvorak\", \"Tippett\"], [\"Konecny\", \"Cates\", \"Michkov\"], [\"Knuble\", \"Barkey\", \"Foerster\"], [\"Bunting\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Seeler\", \"Bonk\"]], [\"Woll\"], [\"Konecny\", \"Barkey\", \"Michkov\", \"Zegras\", \"Drysdale\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020492",
-    "updated_at": "2026-12-09T15:16:12.036Z"
+    "signature": "[[[\"Konecny\", \"Cates\", \"Michkov\"], [\"Martone\", \"Barkey\", \"Foerster\"], [\"Zegras\", \"Dvorak\", \"Tippett\"], [\"Bunting\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Seeler\", \"Bonk\"]], [\"Woll\"], [\"Konecny\", \"Barkey\", \"Michkov\", \"Zegras\", \"Drysdale\"]]",
+    "source": "https://x.com/JHallNBCS/status/2131067860000637405",
+    "updated_at": "2026-12-10T16:56:22.836Z"
   },
   "PIT": {
     "goalie": "Murashov",
