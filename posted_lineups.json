@@ -4102,6 +4102,50 @@
    }
   },
   "OTT": {
+   "dfo": {
+    "at": "2026-12-10T16:12:38+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Burakovsky",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Zetterlund",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Hodgson"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2026-12-10T15:29:05+00:00",
+    "ref": "2131048566986584292",
+    "via": "TSN1200"
+   },
    "gameday": {
     "at": "2026-12-10T15:36:34+00:00",
     "defense": [
@@ -4194,6 +4238,50 @@
    }
   },
   "WPG": {
+   "dfo": {
+    "at": "2026-12-10T16:12:38+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Rosen",
+      "Lowry",
+      "Vilardi"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Daws",
+    "info_at": "2026-12-10T15:42:48+00:00",
+    "ref": "2131052018118881662",
+    "via": "Connor Hrabchak"
+   },
    "gameday": {
     "at": "2026-12-10T15:50:39+00:00",
     "defense": [
