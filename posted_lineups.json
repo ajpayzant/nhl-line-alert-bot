@@ -4100,6 +4100,52 @@
     "via": "Projected"
    }
   },
+  "CHI": {
+   "gameday": {
+    "at": "2026-12-10T16:38:27+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Mackey"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Teravainen",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Greene",
+      "Boucher"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-10T16:37:53+00:00",
+    "ref": "2131065878502683127",
+    "via": "@MarkLazerus"
+   }
+  },
   "FLA": {
    "dfo": {
     "at": "2026-12-10T15:47:40+00:00",
