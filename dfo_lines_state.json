@@ -566,7 +566,7 @@
     "updated_at": "2026-12-09T15:09:56.983Z"
   },
   "SEA": {
-    "goalie": "Kokko",
+    "goalie": "Daccord",
     "players": [
       "Beniers",
       "Dunn",
@@ -587,7 +587,7 @@
       "Winterton",
       "Wood"
     ],
-    "signature": "[[[\"Kakko\", \"Beniers\", \"Firkus\"], [\"Stephenson\", \"Gaudreau\", \"Eberle\"], [\"Winterton\", \"Wood\", \"McMann\"], [\"Meyers\", \"Fisker M\\u00f8lgaard\", \"Melanson\"]], [[\"Dunn\", \"Larsson\"], [\"Evans\", \"Montour\"], [\"Lindgren\", \"Mahura\"]], [\"Kokko\"], [\"Kakko\", \"Beniers\", \"Gaudreau\", \"Firkus\", \"Montour\"]]",
+    "signature": "[[[\"Kakko\", \"Beniers\", \"Firkus\"], [\"Stephenson\", \"Gaudreau\", \"Eberle\"], [\"Winterton\", \"Wood\", \"McMann\"], [\"Meyers\", \"Fisker M\\u00f8lgaard\", \"Melanson\"]], [[\"Dunn\", \"Larsson\"], [\"Evans\", \"Montour\"], [\"Lindgren\", \"Mahura\"]], [\"Daccord\"], [\"Kakko\", \"Beniers\", \"Gaudreau\", \"Firkus\", \"Montour\"]]",
     "source": "https://x.com/sound_hockey/status/2131084349986804064?s=20",
     "updated_at": "2026-12-10T17:57:17.286Z"
   },
@@ -640,8 +640,8 @@
       "Toropchenko"
     ],
     "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"Holloway\", \"McTavish\", \"Stenberg\"], [\"Kaskimaki\", \"Buchnevich\", \"Berggren\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Barron\", \"Mailloux\"], [\"Fowler\", \"Carlo\"]], [\"Hofer\"], [\"Neighbours\", \"Thomas\", \"McTavish\", \"Snuggerud\", \"Broberg\"]]",
-    "source": "https://x.com/lkorac10/status/2130729001127674179?s=46",
-    "updated_at": "2026-12-10T02:16:02.321Z"
+    "source": "https://x.com/jprutherford/status/2131101522473754768",
+    "updated_at": "2026-12-10T19:09:16.034Z"
   },
   "TBL": {
     "goalie": "Vasilevskiy",
