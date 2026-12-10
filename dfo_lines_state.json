@@ -156,30 +156,30 @@
     "updated_at": "2026-12-09T15:23:14.337Z"
   },
   "CHI": {
-    "goalie": "Knight",
+    "goalie": "Commesso",
     "players": [
       "Bertuzzi",
+      "Boucher",
       "Cole",
       "Del Mastro",
       "Donato",
       "Frondell",
       "Glendening",
+      "Greene",
       "Greenway",
       "Kaiser",
       "Kantserov",
-      "Levshunov",
+      "Mackey",
       "Mangiapane",
-      "Moore",
       "Nazar",
       "Rinzel",
-      "Slaggert",
       "Smith",
       "Teravainen",
       "Vlasic"
     ],
-    "signature": "[[[\"Frondell\", \"Kantserov\", \"Bertuzzi\"], [\"Teravainen\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Slaggert\", \"Moore\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Vlasic\", \"Rinzel\"], [\"Kaiser\", \"Cole\"], [\"Del Mastro\", \"Levshunov\"]], [\"Knight\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Rinzel\", \"Frondell\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020489",
-    "updated_at": "2026-12-09T15:09:11.853Z"
+    "signature": "[[[\"Frondell\", \"Kantserov\", \"Bertuzzi\"], [\"Teravainen\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Greene\", \"Boucher\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Vlasic\", \"Rinzel\"], [\"Kaiser\", \"Cole\"], [\"Del Mastro\", \"Mackey\"]], [\"Commesso\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Rinzel\", \"Frondell\"]]",
+    "source": "https://x.com/MarkLazerus/status/2131064739342250160",
+    "updated_at": "2026-12-10T16:50:10.650Z"
   },
   "COL": {
     "goalie": "Wedgewood",

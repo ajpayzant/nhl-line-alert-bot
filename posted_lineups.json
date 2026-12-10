@@ -4147,6 +4147,50 @@
    }
   },
   "CHI": {
+   "dfo": {
+    "at": "2026-12-10T16:52:42+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Mackey"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Teravainen",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Greene",
+      "Boucher"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Commesso",
+    "info_at": "2026-12-10T16:33:21+00:00",
+    "ref": "2131064739342250160",
+    "via": "Mark Lazerus"
+   },
    "gameday": {
     "at": "2026-12-10T16:38:27+00:00",
     "defense": [
