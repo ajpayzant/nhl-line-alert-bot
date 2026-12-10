@@ -5508,6 +5508,50 @@
    }
   },
   "PIT": {
+   "dfo": {
+    "at": "2026-12-10T23:47:39+00:00",
+    "defense": [
+     [
+      "van Riemsdyk",
+      "Karlsson"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Robertson",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Novak",
+      "Koivunen"
+     ],
+     [
+      "Dewar",
+      "Lizotte",
+      "Calvert"
+     ]
+    ],
+    "goalie": "Murashov",
+    "info_at": "2026-12-10T23:36:42+00:00",
+    "ref": "2131171276261634460",
+    "via": "@penguins"
+   },
    "nhlcom": {
     "at": "2026-12-10T20:42:40+00:00",
     "defense": [
