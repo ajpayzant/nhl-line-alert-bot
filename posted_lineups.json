@@ -5035,6 +5035,52 @@
     "info_at": "2026-12-10T17:34:53+00:00"
    }
   },
+  "SEA": {
+   "dfo": {
+    "at": "2026-12-10T17:57:45+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Larsson"
+     ],
+     [
+      "Evans",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Mahura"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Firkus"
+     ],
+     [
+      "Stephenson",
+      "Gaudreau",
+      "Eberle"
+     ],
+     [
+      "Winterton",
+      "Wood",
+      "McMann"
+     ],
+     [
+      "Meyers",
+      "?Mølgaard",
+      "Melanson"
+     ]
+    ],
+    "goalie": "Kokko",
+    "info_at": "2026-12-10T17:51:17+00:00",
+    "ref": "2131084349986804064",
+    "via": "@sound_hockey"
+   }
+  },
   "UTA": {
    "dfo": {
     "at": "2026-12-10T12:27:37+00:00",
