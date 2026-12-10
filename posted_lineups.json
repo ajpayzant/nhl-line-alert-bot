@@ -4146,6 +4146,52 @@
     "via": "@MarkLazerus"
    }
   },
+  "EDM": {
+   "gameday": {
+    "at": "2026-12-10T16:39:40+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Mukhamadullin",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Frederic",
+      "Marjala",
+      "Michaels"
+     ]
+    ],
+    "goalie": "Jarry",
+    "info_at": "2026-12-10T16:38:14+00:00",
+    "ref": "2131065965995815175",
+    "via": "@Bob_Stauffer"
+   }
+  },
   "FLA": {
    "dfo": {
     "at": "2026-12-10T15:47:40+00:00",
