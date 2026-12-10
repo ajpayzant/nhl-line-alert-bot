@@ -4054,6 +4054,52 @@
   }
  },
  "2026-12-10": {
+  "OTT": {
+   "gameday": {
+    "at": "2026-12-10T15:36:34+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Burakovsky",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Zetterlund",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Hodgson"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-10T15:35:47+00:00",
+    "ref": "2131050249611620663",
+    "via": "@clahanna"
+   }
+  },
   "UTA": {
    "dfo": {
     "at": "2026-12-10T12:27:37+00:00",
