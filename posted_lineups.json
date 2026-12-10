@@ -4257,7 +4257,7 @@
   },
   "DAL": {
    "dfo": {
-    "at": "2026-12-09T16:19:41+00:00",
+    "at": "2026-12-10T00:21:41+00:00",
     "defense": [
      [
       "Lindell",
@@ -4296,8 +4296,8 @@
      ]
     ],
     "goalie": "Oettinger",
-    "info_at": "2026-12-09T16:04:41+00:00",
-    "ref": "2130695136103600577",
+    "info_at": "2026-12-10T00:12:52+00:00",
+    "ref": "2130817990463729796",
     "via": "Robert Tiffin"
    },
    "gameday": {
@@ -4388,6 +4388,51 @@
    }
   },
   "DET": {
+   "dfo": {
+    "at": "2026-12-10T00:21:41+00:00",
+    "defense": [
+     [
+      "Chiarot",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Johansson"
+     ],
+     [
+      "Johansson",
+      "Faulk"
+     ]
+    ],
+    "extra": [
+     "Wallinder"
+    ],
+    "forwards": [
+     [
+      "Finnie",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "DeBrincat",
+      "Danielson",
+      "Arvidsson"
+     ],
+     [
+      "Kasper",
+      "Compher",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Dach",
+      "Kolesar"
+     ]
+    ],
+    "goalie": "Tarasov",
+    "info_at": "2026-12-09T23:54:28+00:00",
+    "ref": "2130813359922770039",
+    "via": "@DetroitRedWings"
+   },
    "nhlcom": {
     "at": "2026-12-09T22:51:40+00:00",
     "defense": [
@@ -4862,6 +4907,50 @@
    }
   },
   "TOR": {
+   "dfo": {
+    "at": "2026-12-10T00:21:41+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Blankenburg"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Paul",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Joshua",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "Cowan",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "MacEwen"
+     ]
+    ],
+    "goalie": "Bobrovsky",
+    "info_at": "2026-12-10T00:14:33+00:00",
+    "ref": "2130818415384485985",
+    "via": "David Alter"
+   },
    "gameday": {
     "at": "2026-12-10T00:18:25+00:00",
     "defense": [
