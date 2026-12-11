@@ -4207,6 +4207,52 @@
     "ref": "2131067860000637405",
     "via": "Jordan Hall"
    }
+  },
+  "WPG": {
+   "gameday": {
+    "at": "2026-12-11T16:55:28+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Rosen",
+      "Lowry",
+      "Vilardi"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Daws",
+    "info_at": "2026-12-11T16:54:38+00:00",
+    "ref": "2131432481169494471",
+    "via": "@WiebesWorld"
+   }
   }
  }
 }
