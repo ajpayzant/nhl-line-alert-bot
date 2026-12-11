@@ -4335,6 +4335,50 @@
    }
   },
   "MIN": {
+   "dfo": {
+    "at": "2026-12-11T19:13:35+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Faber"
+     ],
+     [
+      "Kiersted",
+      "Spurgeon"
+     ],
+     [
+      "Bogosian",
+      "Spacek"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Yurov",
+      "Shabanov"
+     ],
+     [
+      "Foligno",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Sturm",
+      "Hartman",
+      "Gambrell"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2026-12-11T18:31:04+00:00",
+    "ref": "2131456751010464173",
+    "via": "Joe Smith"
+   },
    "gameday": {
     "at": "2026-12-11T18:34:29+00:00",
     "defense": [

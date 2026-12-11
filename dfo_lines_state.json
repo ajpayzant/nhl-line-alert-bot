@@ -354,11 +354,12 @@
       "Shabanov",
       "Spacek",
       "Spurgeon",
-      "Sturm"
+      "Sturm",
+      "Yurov"
     ],
-    "signature": "[[[\"Kaprizov\", \"Eriksson Ek\", \"Boldy\"], [\"Coleman\", \"Hartman\", \"Shabanov\"], [\"Foligno\", \"McCarron\", \"Brink\"], [\"Foligno\", \"Sturm\", \"Gambrell\"]], [[\"Hughes\", \"Faber\"], [\"Kiersted\", \"Spurgeon\"], [\"Bogosian\", \"Spacek\"]], [\"Wallstedt\"], [\"Shabanov\", \"Eriksson Ek\", \"Kaprizov\", \"Hughes\", \"Boldy\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020505",
-    "updated_at": "2026-12-11T15:30:45.623Z"
+    "signature": "[[[\"Kaprizov\", \"Eriksson Ek\", \"Boldy\"], [\"Coleman\", \"Yurov\", \"Shabanov\"], [\"Foligno\", \"McCarron\", \"Brink\"], [\"Sturm\", \"Hartman\", \"Gambrell\"]], [[\"Hughes\", \"Faber\"], [\"Kiersted\", \"Spurgeon\"], [\"Bogosian\", \"Spacek\"]], [\"Wallstedt\"], [\"Shabanov\", \"Eriksson Ek\", \"Kaprizov\", \"Hughes\", \"Boldy\"]]",
+    "source": "https://x.com/JoeSmithNHL/status/2131456751010464173?s=20",
+    "updated_at": "2026-12-11T19:09:04.762Z"
   },
   "MTL": {
     "goalie": "Fowler",
