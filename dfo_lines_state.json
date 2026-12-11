@@ -126,8 +126,8 @@
       "Williams"
     ],
     "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Sillinger\", \"Fantilli\", \"Garland\"], [\"Monahan\", \"Coyle\", \"Nichushkin\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Fabbro\"], [\"Mateychuk\", \"Gudbranson\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
-    "source": "https://x.com/BlueJacketsNHL/status/2131077867224412457",
-    "updated_at": "2026-12-10T17:38:52.691Z"
+    "source": "https://www.nhl.com/gamecenter/2026020505",
+    "updated_at": "2026-12-11T15:31:41.796Z"
   },
   "CGY": {
     "goalie": "Cooley",
@@ -335,7 +335,7 @@
     "updated_at": "2026-12-10T14:55:14.171Z"
   },
   "MIN": {
-    "goalie": "Gustavsson",
+    "goalie": "Wallstedt",
     "players": [
       "Bogosian",
       "Boldy",
@@ -355,9 +355,9 @@
       "Spurgeon",
       "Sturm"
     ],
-    "signature": "[[[\"Kaprizov\", \"Eriksson Ek\", \"Boldy\"], [\"Coleman\", \"Hartman\", \"Shabanov\"], [\"Foligno\", \"McCarron\", \"Brink\"], [\"Foligno\", \"Sturm\", \"Gambrell\"]], [[\"Hughes\", \"Faber\"], [\"Kiersted\", \"Spurgeon\"], [\"Bogosian\", \"Spacek\"]], [\"Gustavsson\"], [\"Shabanov\", \"Eriksson Ek\", \"Kaprizov\", \"Hughes\", \"Boldy\"]]",
-    "source": "https://x.com/russohockey/status/2131065185116750136",
-    "updated_at": "2026-12-10T16:52:50.248Z"
+    "signature": "[[[\"Kaprizov\", \"Eriksson Ek\", \"Boldy\"], [\"Coleman\", \"Hartman\", \"Shabanov\"], [\"Foligno\", \"McCarron\", \"Brink\"], [\"Foligno\", \"Sturm\", \"Gambrell\"]], [[\"Hughes\", \"Faber\"], [\"Kiersted\", \"Spurgeon\"], [\"Bogosian\", \"Spacek\"]], [\"Wallstedt\"], [\"Shabanov\", \"Eriksson Ek\", \"Kaprizov\", \"Hughes\", \"Boldy\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020505",
+    "updated_at": "2026-12-11T15:30:45.623Z"
   },
   "MTL": {
     "goalie": "Fowler",
@@ -448,18 +448,18 @@
       "Holmstrom",
       "Horvat",
       "Hutton",
-      "Kessel",
       "Maccelli",
       "Mayfield",
       "Pageau",
       "Palat",
       "Pelech",
       "Schaefer",
-      "Schenn"
+      "Schenn",
+      "Stanley"
     ],
-    "signature": "[[[\"Holmstrom\", \"Horvat\", \"Finley\"], [\"Heineman\", \"Barzal\", \"Maccelli\"], [\"Schenn\", \"Pageau\", \"Eklund\"], [\"Palat\", \"Cizikas\", \"Chaffee\"]], [[\"Pelech\", \"Schaefer\"], [\"Kessel\", \"DeAngelo\"], [\"Hutton\", \"Mayfield\"]], [\"Sorokin\"], [\"Eklund\", \"Horvat\", \"Maccelli\", \"Barzal\", \"Schaefer\"]]",
-    "source": "https://x.com/stefen_rosner/status/2130687010700468438?s=20",
-    "updated_at": "2026-12-09T16:16:23.102Z"
+    "signature": "[[[\"Holmstrom\", \"Horvat\", \"Finley\"], [\"Heineman\", \"Barzal\", \"Maccelli\"], [\"Schenn\", \"Pageau\", \"Eklund\"], [\"Palat\", \"Cizikas\", \"Chaffee\"]], [[\"Stanley\", \"Schaefer\"], [\"Pelech\", \"DeAngelo\"], [\"Hutton\", \"Mayfield\"]], [\"Sorokin\"], [\"Eklund\", \"Horvat\", \"Maccelli\", \"Barzal\", \"Schaefer\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020504",
+    "updated_at": "2026-12-11T15:29:07.990Z"
   },
   "NYR": {
     "goalie": "Korpisalo",
