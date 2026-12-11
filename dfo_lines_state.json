@@ -466,12 +466,12 @@
   "NYR": {
     "goalie": "Korpisalo",
     "players": [
+      "Blidh",
       "Chmelar",
       "Cuylle",
       "Durzi",
       "Fox",
       "Gavrikov",
-      "Gawdin",
       "Kartye",
       "Laba",
       "Lafreni\u00e8re",
@@ -479,15 +479,15 @@
       "Miller",
       "Morrow",
       "Pettersson",
-      "Rempe",
+      "Raddysh",
       "Robertson",
       "Sasson",
       "Tarasenko",
       "Zibanejad"
     ],
-    "signature": "[[[\"Kartye\", \"Zibanejad\", \"Lafreni\\u00e8re\"], [\"Cuylle\", \"Miller\", \"Tarasenko\"], [\"McLeod\", \"Laba\", \"Chmelar\"], [\"Sasson\", \"Gawdin\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Robertson\", \"Morrow\"]], [\"Korpisalo\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Tarasenko\", \"Zibanejad\", \"Fox\"]]",
-    "source": "",
-    "updated_at": "2026-12-11T12:58:02.928Z"
+    "signature": "[[[\"Kartye\", \"Zibanejad\", \"Lafreni\\u00e8re\"], [\"Cuylle\", \"Miller\", \"Tarasenko\"], [\"Sasson\", \"McLeod\", \"Chmelar\"], [\"Blidh\", \"Laba\", \"Raddysh\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Robertson\", \"Morrow\"]], [\"Korpisalo\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Tarasenko\", \"Zibanejad\", \"Fox\"]]",
+    "source": "https://x.com/Peter_Baugh/status/2131533466319683716",
+    "updated_at": "2026-12-11T23:39:04.819Z"
   },
   "OTT": {
     "goalie": "Ullmark",

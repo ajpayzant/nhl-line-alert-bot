@@ -4670,6 +4670,50 @@
    }
   },
   "NYR": {
+   "dfo": {
+    "at": "2026-12-11T23:43:34+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Robertson",
+      "Morrow"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kartye",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Cuylle",
+      "Miller",
+      "Tarasenko"
+     ],
+     [
+      "Sasson",
+      "McLeod",
+      "Chmelar"
+     ],
+     [
+      "Blidh",
+      "Laba",
+      "Raddysh"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2026-12-11T23:35:55+00:00",
+    "ref": "2131533466319683716",
+    "via": "Peter Baugh"
+   },
    "gameday": {
     "at": "2026-12-11T23:38:26+00:00",
     "defense": [
