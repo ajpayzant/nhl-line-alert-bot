@@ -64,8 +64,8 @@
       "Krebs",
       "Kulich",
       "Malenstyn",
-      "McLeod",
       "Metsa",
+      "Norris",
       "Power",
       "Quinn",
       "Thompson",
@@ -73,9 +73,9 @@
       "Zellweger",
       "Zucker"
     ],
-    "signature": "[[[\"Benson\", \"Kulich\", \"Thompson\"], [\"Zucker\", \"McLeod\", \"Quinn\"], [\"Krebs\", \"Helenius\", \"Doan\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Timmins\"], [\"Metsa\", \"Crevier\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
-    "source": "https://x.com/JoeYerdon/status/2131171312915628134",
-    "updated_at": "2026-12-10T23:38:35.348Z"
+    "signature": "[[[\"Benson\", \"Kulich\", \"Thompson\"], [\"Zucker\", \"Norris\", \"Quinn\"], [\"Krebs\", \"Helenius\", \"Doan\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Timmins\"], [\"Metsa\", \"Crevier\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "source": "",
+    "updated_at": "2026-12-11T12:51:24.550Z"
   },
   "CAR": {
     "goalie": "Bussi",
