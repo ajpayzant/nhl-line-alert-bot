@@ -4075,6 +4075,52 @@
     "ref": "2131415126943076702",
     "via": "@AnsarKhanMLive"
    }
+  },
+  "PHI": {
+   "dfo": {
+    "at": "2026-12-11T16:23:49+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Benoit",
+      "Jiricek"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Knuble",
+      "Barkey",
+      "Foerster"
+     ],
+     [
+      "Zegras",
+      "Dvorak",
+      "Tippett"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-12-10T16:45:45+00:00",
+    "ref": "2131067860000637405",
+    "via": "Jordan Hall"
+   }
   }
  }
 }

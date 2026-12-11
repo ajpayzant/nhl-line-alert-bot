@@ -518,26 +518,26 @@
     "players": [
       "Acciari",
       "Barkey",
-      "Bonk",
+      "Benoit",
       "Bunting",
       "Cates",
       "Couturier",
       "Drysdale",
       "Dvorak",
       "Foerster",
+      "Jiricek",
+      "Knuble",
       "Konecny",
-      "Martone",
       "Michkov",
       "Ristolainen",
       "Sanheim",
-      "Seeler",
       "Tippett",
       "York",
       "Zegras"
     ],
-    "signature": "[[[\"Konecny\", \"Cates\", \"Michkov\"], [\"Martone\", \"Barkey\", \"Foerster\"], [\"Zegras\", \"Dvorak\", \"Tippett\"], [\"Bunting\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Seeler\", \"Bonk\"]], [\"Woll\"], [\"Konecny\", \"Barkey\", \"Michkov\", \"Zegras\", \"Drysdale\"]]",
+    "signature": "[[[\"Konecny\", \"Cates\", \"Michkov\"], [\"Knuble\", \"Barkey\", \"Foerster\"], [\"Zegras\", \"Dvorak\", \"Tippett\"], [\"Bunting\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"York\", \"Drysdale\"], [\"Benoit\", \"Jiricek\"]], [\"Woll\"], [\"Konecny\", \"Barkey\", \"Michkov\", \"Zegras\", \"Drysdale\"]]",
     "source": "https://x.com/JHallNBCS/status/2131067860000637405",
-    "updated_at": "2026-12-10T16:56:22.836Z"
+    "updated_at": "2026-12-11T16:20:13.031Z"
   },
   "PIT": {
     "goalie": "Murashov",
