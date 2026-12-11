@@ -4178,6 +4178,47 @@
     "info_at": "2026-12-11T17:17:56+00:00"
    }
   },
+  "COL": {
+   "gameday": {
+    "at": "2026-12-11T18:10:29+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Juulsen",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Necas"
+     ],
+     [
+      "Schwartz",
+      "Svechkov",
+      "Roy"
+     ]
+    ],
+    "goalie": "Nabokov",
+    "info_at": "2026-12-11T18:08:06+00:00",
+    "ref": "2131450971003773321",
+    "via": "@HockeyMtnHighCO"
+   }
+  },
   "DET": {
    "gameday": {
     "at": "2026-12-11T15:49:26+00:00",
