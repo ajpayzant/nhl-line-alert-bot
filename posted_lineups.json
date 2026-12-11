@@ -4179,6 +4179,50 @@
    }
   },
   "COL": {
+   "dfo": {
+    "at": "2026-12-11T18:13:41+00:00",
+    "defense": [
+     [
+      "Toews",
+      "Makar"
+     ],
+     [
+      "Kulak",
+      "Malinski"
+     ],
+     [
+      "Juulsen",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Necas"
+     ],
+     [
+      "Schwartz",
+      "Svechkov",
+      "Roy"
+     ],
+     [
+      "?Jedlicka",
+      "Kelly",
+      "O'Connor"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-12-11T18:00:09+00:00",
+    "ref": "2131448970836943227",
+    "via": "Evan Rawal"
+   },
    "gameday": {
     "at": "2026-12-11T18:10:29+00:00",
     "defense": [
@@ -4291,6 +4335,50 @@
    }
   },
   "NJD": {
+   "dfo": {
+    "at": "2026-12-11T18:13:41+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Mantha",
+      "Lombardi",
+      "Boqvist"
+     ],
+     [
+      "Steeves",
+      "McLaughlin",
+      "Hameenaho"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-11T16:17:32+00:00",
+    "ref": "2131423143927456004",
+    "via": "Amanda Stein"
+   },
    "nhlcom": {
     "at": "2026-12-11T18:06:24+00:00",
     "defense": [
@@ -4601,6 +4689,50 @@
    }
   },
   "TOR": {
+   "dfo": {
+    "at": "2026-12-11T18:13:41+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Blankenburg"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cowan",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Paul",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2026-12-11T16:11:05+00:00",
+    "ref": "2131421520513909056",
+    "via": "Arun Srinivasan"
+   },
    "gameday": {
     "at": "2026-12-11T16:59:25+00:00",
     "defense": [
@@ -4647,6 +4779,50 @@
    }
   },
   "WPG": {
+   "dfo": {
+    "at": "2026-12-11T18:13:41+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Rosen",
+      "Lowry",
+      "Vilardi"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Daws",
+    "info_at": "2026-12-11T16:47:22+00:00",
+    "ref": "2131430651471765913",
+    "via": "Mitchell Clinton"
+   },
    "gameday": {
     "at": "2026-12-11T16:55:28+00:00",
     "defense": [
