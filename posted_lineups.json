@@ -4090,6 +4090,50 @@
     "info_at": "2026-12-11T16:37:43+00:00"
    }
   },
+  "CGY": {
+   "nhlcom": {
+    "at": "2026-12-11T17:19:25+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Farabee",
+      "Frost",
+      "Coronato"
+     ],
+     [
+      "?Kerins",
+      "Backlund",
+      "Sharangovich"
+     ],
+     [
+      "Gridin",
+      "Pospisil",
+      "Strome"
+     ],
+     [
+      "Tsyplakov",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Cooley",
+    "info_at": "2026-12-11T17:17:56+00:00"
+   }
+  },
   "DET": {
    "gameday": {
     "at": "2026-12-11T15:49:26+00:00",
@@ -4250,6 +4294,48 @@
     "info_at": "2026-12-11T16:57:38+00:00",
     "ref": "2131433239004778802",
     "via": "@JHallNBCS"
+   },
+   "nhlcom": {
+    "at": "2026-12-11T17:19:25+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Seeler",
+      "Jiricek"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Knuble",
+      "Barkey",
+      "Foerster"
+     ],
+     [
+      "Zegras",
+      "Dvorak",
+      "Tippett"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-12-11T17:17:56+00:00"
    }
   },
   "TBL": {
