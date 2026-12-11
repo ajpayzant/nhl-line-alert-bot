@@ -4206,6 +4206,142 @@
     "info_at": "2026-12-10T16:45:45+00:00",
     "ref": "2131067860000637405",
     "via": "Jordan Hall"
+   },
+   "gameday": {
+    "at": "2026-12-11T16:59:27+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Benoit",
+      "Jiricek"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Knuble",
+      "Barkey",
+      "Foerster"
+     ],
+     [
+      "Zegras",
+      "Dvorak",
+      "Tippett"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-11T16:57:38+00:00",
+    "ref": "2131433239004778802",
+    "via": "@JHallNBCS"
+   }
+  },
+  "TBL": {
+   "gameday": {
+    "at": "2026-12-11T16:59:28+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "Hedman",
+      "Crozier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Goncalves",
+      "Cirelli",
+      "Point"
+     ],
+     [
+      "Guentzel",
+      "Girgensons",
+      "Mikheyev"
+     ],
+     [
+      "Viel",
+      "Gourde",
+      "Pelletier"
+     ],
+     [
+      "Harkins",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-11T16:58:02+00:00",
+    "ref": "2131433336274927846",
+    "via": "@Gabby_Shirley_"
+   }
+  },
+  "TOR": {
+   "gameday": {
+    "at": "2026-12-11T16:59:25+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Blankenburg"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cowan",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Paul",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2026-12-11T16:56:24+00:00",
+    "ref": "2131432926696882616",
+    "via": "@markhmasters"
    }
   },
   "WPG": {
