@@ -568,7 +568,7 @@
     "updated_at": "2026-12-11T18:29:51.172Z"
   },
   "SEA": {
-    "goalie": "Daccord",
+    "goalie": "Kokko",
     "players": [
       "Beniers",
       "Dunn",
@@ -589,9 +589,9 @@
       "Winterton",
       "Wood"
     ],
-    "signature": "[[[\"Kakko\", \"Beniers\", \"Firkus\"], [\"Stephenson\", \"Gaudreau\", \"Eberle\"], [\"Winterton\", \"Wood\", \"McMann\"], [\"Meyers\", \"Fisker M\\u00f8lgaard\", \"Melanson\"]], [[\"Dunn\", \"Larsson\"], [\"Evans\", \"Montour\"], [\"Lindgren\", \"Mahura\"]], [\"Daccord\"], [\"Kakko\", \"Beniers\", \"Gaudreau\", \"Firkus\", \"Montour\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020509",
-    "updated_at": "2026-12-11T15:40:58.586Z"
+    "signature": "[[[\"Kakko\", \"Beniers\", \"Eberle\"], [\"Stephenson\", \"Gaudreau\", \"McMann\"], [\"Firkus\", \"Wood\", \"Winterton\"], [\"Melanson\", \"Fisker M\\u00f8lgaard\", \"Meyers\"]], [[\"Dunn\", \"Evans\"], [\"Mahura\", \"Montour\"], [\"Lindgren\", \"Larsson\"]], [\"Kokko\"], [\"Kakko\", \"Beniers\", \"Gaudreau\", \"Firkus\", \"Montour\"]]",
+    "source": "https://x.com/sound_hockey/status/2131468834741854627?s=20",
+    "updated_at": "2026-12-11T20:18:15.317Z"
   },
   "SJS": {
     "goalie": "Nedeljkovic",

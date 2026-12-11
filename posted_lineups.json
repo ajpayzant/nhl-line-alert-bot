@@ -4768,6 +4768,52 @@
     "via": "@king_jemison"
    }
   },
+  "SEA": {
+   "dfo": {
+    "at": "2026-12-11T20:18:49+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Evans"
+     ],
+     [
+      "Mahura",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "Stephenson",
+      "Gaudreau",
+      "McMann"
+     ],
+     [
+      "Firkus",
+      "Wood",
+      "Winterton"
+     ],
+     [
+      "Melanson",
+      "Fisker Molgaard",
+      "Meyers"
+     ]
+    ],
+    "goalie": "Kokko",
+    "info_at": "2026-12-11T19:19:05+00:00",
+    "ref": "2131468834741854627",
+    "via": "@sound_hockey"
+   }
+  },
   "SJS": {
    "gameday": {
     "at": "2026-12-11T19:31:26+00:00",
