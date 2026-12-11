@@ -4135,6 +4135,41 @@
    }
   },
   "CGY": {
+   "gameday": {
+    "at": "2026-12-11T23:40:34+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Farabee",
+      "Frost",
+      "Coronato"
+     ],
+     [
+      "Gridin",
+      "Pospisil",
+      "Strome"
+     ],
+     [
+      "?Kerins",
+      "Backlund",
+      "Sharangovich"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-11T23:38:22+00:00",
+    "ref": "2131534084363227140",
+    "via": "@dwillsnhl"
+   },
    "nhlcom": {
     "at": "2026-12-11T17:19:25+00:00",
     "defense": [
@@ -4547,6 +4582,50 @@
    }
   },
   "NYI": {
+   "gameday": {
+    "at": "2026-12-11T23:40:33+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "DeAngelo"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Horvat",
+      "Barzal"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Palat",
+      "Pageau",
+      "Maccelli"
+     ],
+     [
+      "Engvall",
+      "Cizikas",
+      "Chaffee"
+     ]
+    ],
+    "goalie": "Varlamov",
+    "info_at": "2026-12-11T23:38:11+00:00",
+    "ref": "2131534038146105571",
+    "via": "@AGrossNewsday"
+   },
    "nhlcom": {
     "at": "2026-12-11T16:38:41+00:00",
     "defense": [
@@ -4724,18 +4803,18 @@
     "via": "Jordan Hall"
    },
    "gameday": {
-    "at": "2026-12-11T16:59:27+00:00",
+    "at": "2026-12-11T23:40:35+00:00",
     "defense": [
      [
       "Sanheim",
       "Ristolainen"
      ],
      [
-      "York",
+      "Benoit",
       "Drysdale"
      ],
      [
-      "Benoit",
+      "York",
       "Jiricek"
      ]
     ],
@@ -4747,14 +4826,14 @@
       "Michkov"
      ],
      [
-      "Knuble",
-      "Barkey",
-      "Foerster"
-     ],
-     [
       "Zegras",
       "Dvorak",
       "Tippett"
+     ],
+     [
+      "Knuble",
+      "Barkey",
+      "Foerster"
      ],
      [
       "Bunting",
@@ -4763,9 +4842,9 @@
      ]
     ],
     "goalie": "",
-    "info_at": "2026-12-11T16:57:38+00:00",
-    "ref": "2131433239004778802",
-    "via": "@JHallNBCS"
+    "info_at": "2026-12-11T23:38:31+00:00",
+    "ref": "2131534122573250819",
+    "via": "@SGNolan"
    },
    "nhlcom": {
     "at": "2026-12-11T17:19:25+00:00",
