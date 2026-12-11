@@ -6167,7 +6167,7 @@
   },
   "UTA": {
    "dfo": {
-    "at": "2026-12-10T12:27:37+00:00",
+    "at": "2026-12-11T01:38:34+00:00",
     "defense": [
      [
       "Simashev",
@@ -6186,8 +6186,8 @@
     "forwards": [
      [
       "Keller",
-      "Schmaltz",
-      "Trocheck"
+      "Trocheck",
+      "Schmaltz"
      ],
      [
       "Lee",
@@ -6195,20 +6195,20 @@
       "Guenther"
      ],
      [
-      "Crouse",
+      "McBain",
       "Hayton",
-      "McBain"
+      "Crouse"
      ],
      [
-      "O'Brien",
+      "Borikov",
       "Stenlund",
-      "Borikov"
+      "Yamamoto"
      ]
     ],
     "goalie": "Cossa",
-    "info_at": "2026-12-09T18:52:08+00:00",
-    "ref": "2130737276619812993",
-    "via": "Cole Bagley"
+    "info_at": "2026-12-11T01:31:14+00:00",
+    "ref": "2131200102073237677",
+    "via": "Utah Mammoth"
    },
    "nhlcom": {
     "at": "2026-12-10T19:28:34+00:00",
