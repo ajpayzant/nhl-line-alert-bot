@@ -4048,7 +4048,7 @@
     "via": "Walt Ruff"
    },
    "gameday": {
-    "at": "2026-12-11T15:49:27+00:00",
+    "at": "2026-12-11T23:38:25+00:00",
     "defense": [
      [
       "Slavin",
@@ -4081,14 +4081,14 @@
       "Jarvis"
      ],
      [
-      "Kotkaniemi",
+      "Robinson",
       "Jankowski",
-      "Robinson"
+      "Kotkaniemi"
      ]
     ],
-    "goalie": "Kochetkov",
-    "info_at": "2026-12-11T15:45:54+00:00",
-    "ref": "2131415183226442016",
+    "goalie": "Bussi",
+    "info_at": "2026-12-11T23:36:41+00:00",
+    "ref": "2131533660306457006",
     "via": "@RyanHenkel_"
    },
    "nhlcom": {
@@ -4591,6 +4591,50 @@
    }
   },
   "NYR": {
+   "gameday": {
+    "at": "2026-12-11T23:38:26+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Robertson",
+      "Morrow"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kartye",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Cuylle",
+      "Miller",
+      "Tarasenko"
+     ],
+     [
+      "Sasson",
+      "McLeod",
+      "Chmelar"
+     ],
+     [
+      "Blidh",
+      "Laba",
+      "Raddysh"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2026-12-11T23:36:47+00:00",
+    "ref": "2131533686059483548",
+    "via": "@Peter_Baugh"
+   },
    "nhlcom": {
     "at": "2026-12-11T18:06:24+00:00",
     "defense": [
