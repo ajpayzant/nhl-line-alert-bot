@@ -22,8 +22,8 @@
       "Wahlberg"
     ],
     "signature": "[[[\"Wahlberg\", \"Carlsson\", \"Gauthier\"], [\"Killorn\", \"Granlund\", \"Sennecke\"], [\"Malott\", \"Poehling\", \"Caulfield\"], [\"Greer\", \"Nesterenko\", \"Colangelo\"]], [[\"Lacombe\", \"Moore\"], [\"Solberg\", \"Luneau\"], [\"Mintyukov\", \"Helleson\"]], [\"Husso\"], [\"Sennecke\", \"Carlsson\", \"Granlund\", \"Lacombe\", \"Gauthier\"]]",
-    "source": "https://x.com/ZachCav/status/2131109723995058362",
-    "updated_at": "2026-12-10T19:35:27.325Z"
+    "source": "https://www.nhl.com/gamecenter/2026020500",
+    "updated_at": "2026-12-11T14:57:23.149Z"
   },
   "BOS": {
     "goalie": "DiPietro",
@@ -258,7 +258,7 @@
     "updated_at": "2026-12-10T14:29:06.003Z"
   },
   "EDM": {
-    "goalie": "Jarry",
+    "goalie": "Levi",
     "players": [
       "Bouchard",
       "Dach",
@@ -279,9 +279,9 @@
       "Podkolzin",
       "Shea"
     ],
-    "signature": "[[[\"Podkolzin\", \"McDavid\", \"Draisaitl\"], [\"Dach\", \"Nugent-Hopkins\", \"Kapanen\"], [\"Formenton\", \"Dickinson\", \"Joseph\"], [\"Marjala\", \"Michaels\", \"Frederic\"]], [[\"Ekholm\", \"Bouchard\"], [\"Shea\", \"Murphy\"], [\"Mukhamadullin\", \"Emberson\"]], [\"Jarry\"], [\"Kapanen\", \"Nugent-Hopkins\", \"Draisaitl\", \"McDavid\", \"Bouchard\"]]",
-    "source": "https://x.com/Bob_Stauffer/status/2131064961606819979",
-    "updated_at": "2026-12-10T16:53:32.087Z"
+    "signature": "[[[\"Podkolzin\", \"McDavid\", \"Draisaitl\"], [\"Dach\", \"Nugent-Hopkins\", \"Kapanen\"], [\"Formenton\", \"Dickinson\", \"Joseph\"], [\"Marjala\", \"Michaels\", \"Frederic\"]], [[\"Ekholm\", \"Bouchard\"], [\"Shea\", \"Murphy\"], [\"Mukhamadullin\", \"Emberson\"]], [\"Levi\"], [\"Kapanen\", \"Nugent-Hopkins\", \"Draisaitl\", \"McDavid\", \"Bouchard\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020499",
+    "updated_at": "2026-12-11T14:52:09.977Z"
   },
   "FLA": {
     "goalie": "Markstrom",
@@ -381,8 +381,8 @@
       "Xhekaj"
     ],
     "signature": "[[[\"Caufield\", \"Suzuki\", \"Slafkovsky\"], [\"Newhook\", \"Larkin\", \"Texier\"], [\"Evans\", \"Danault\", \"Anderson\"], [\"Xhekaj\", \"Kapanen\", \"Beck\"]], [[\"Hutson\", \"Dobson\"], [\"Matheson\", \"Guhle\"], [\"Xhekaj\", \"Carrier\"]], [\"Fowler\"], [\"Larkin\", \"Suzuki\", \"Slafkovsky\", \"Caufield\", \"Hutson\"]]",
-    "source": "https://x.com/MAGodin/status/2131060492601061453?s=20",
-    "updated_at": "2026-12-10T16:25:46.473Z"
+    "source": "https://www.nhl.com/gamecenter/2026020500",
+    "updated_at": "2026-12-11T14:58:30.545Z"
   },
   "NJD": {
     "goalie": "Hellebuyck",
