@@ -5993,6 +5993,50 @@
     "ref": "2131101522473754768",
     "via": "Jeremy Rutherford"
    },
+   "gameday": {
+    "at": "2026-12-11T02:04:30+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "Holloway",
+      "McTavish",
+      "Stenberg"
+     ],
+     [
+      "Kaskimaki",
+      "Buchnevich",
+      "Berggren"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-11T01:56:52+00:00",
+    "ref": "2131206553349038122",
+    "via": "@lkorac10"
+   },
    "nhlcom": {
     "at": "2026-12-10T19:28:34+00:00",
     "defense": [
