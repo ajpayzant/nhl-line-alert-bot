@@ -4334,6 +4334,42 @@
     "info_at": "2026-12-11T18:05:51+00:00"
    }
   },
+  "MIN": {
+   "gameday": {
+    "at": "2026-12-11T18:34:29+00:00",
+    "defense": [
+     [
+      "Foligno",
+      "?Sturm"
+     ],
+     [
+      "Hughes",
+      "Faber"
+     ],
+     [
+      "Kiersted",
+      "Spurgeon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Coleman",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Shabanov",
+      "Hartman",
+      "Brink"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-11T18:33:13+00:00",
+    "ref": "2131457291157467451",
+    "via": "@JoeSmithNHL"
+   }
+  },
   "NJD": {
    "dfo": {
     "at": "2026-12-11T18:13:41+00:00",
