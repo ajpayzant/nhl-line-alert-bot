@@ -156,7 +156,7 @@
     "updated_at": "2026-12-11T15:27:26.976Z"
   },
   "CHI": {
-    "goalie": "Commesso",
+    "goalie": "Knight",
     "players": [
       "Bertuzzi",
       "Boucher",
@@ -177,9 +177,9 @@
       "Teravainen",
       "Vlasic"
     ],
-    "signature": "[[[\"Frondell\", \"Kantserov\", \"Bertuzzi\"], [\"Teravainen\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Greene\", \"Boucher\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Vlasic\", \"Rinzel\"], [\"Kaiser\", \"Cole\"], [\"Del Mastro\", \"Mackey\"]], [\"Commesso\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Rinzel\", \"Frondell\"]]",
-    "source": "https://x.com/MarkLazerus/status/2131064739342250160",
-    "updated_at": "2026-12-10T16:50:10.650Z"
+    "signature": "[[[\"Frondell\", \"Kantserov\", \"Bertuzzi\"], [\"Teravainen\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Greene\", \"Boucher\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Vlasic\", \"Rinzel\"], [\"Kaiser\", \"Cole\"], [\"Del Mastro\", \"Mackey\"]], [\"Knight\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Rinzel\", \"Frondell\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020506",
+    "updated_at": "2026-12-11T15:35:31.626Z"
   },
   "COL": {
     "goalie": "Wedgewood",
@@ -432,8 +432,8 @@
       "Wright"
     ],
     "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Bourque\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Schaefer\", \"Kerfoot\", \"Marchessault\"], [\"Colton\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Perbix\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020493",
-    "updated_at": "2026-12-11T02:46:56.914Z"
+    "source": "https://www.nhl.com/gamecenter/2026020508",
+    "updated_at": "2026-12-11T15:38:37.355Z"
   },
   "NYI": {
     "goalie": "Sorokin",
@@ -640,8 +640,8 @@
       "Toropchenko"
     ],
     "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"Holloway\", \"McTavish\", \"Stenberg\"], [\"Kaskimaki\", \"Buchnevich\", \"Berggren\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Barron\", \"Mailloux\"], [\"Fowler\", \"Carlo\"]], [\"Hofer\"], [\"Neighbours\", \"Thomas\", \"McTavish\", \"Snuggerud\", \"Broberg\"]]",
-    "source": "https://x.com/jprutherford/status/2131101522473754768",
-    "updated_at": "2026-12-11T04:27:50.894Z"
+    "source": "https://www.nhl.com/gamecenter/2026020507",
+    "updated_at": "2026-12-11T15:36:43.247Z"
   },
   "TBL": {
     "goalie": "Vasilevskiy",
@@ -718,8 +718,8 @@
       "Yamamoto"
     ],
     "signature": "[[[\"Keller\", \"Trocheck\", \"Schmaltz\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"McBain\", \"Hayton\", \"Crouse\"], [\"Borikov\", \"Stenlund\", \"Yamamoto\"]], [[\"Simashev\", \"Weegar\"], [\"Schmidt\", \"Marino\"], [\"Jones\", \"Peeke\"]], [\"Cossa\"], [\"Guenther\", \"Cooley\", \"Schmaltz\", \"Keller\", \"Simashev\"]]",
-    "source": "https://x.com/utahmammoth/status/2131200102073237677",
-    "updated_at": "2026-12-11T01:38:11.244Z"
+    "source": "https://www.nhl.com/gamecenter/2026020507",
+    "updated_at": "2026-12-11T15:37:43.054Z"
   },
   "VAN": {
     "goalie": "Merilainen",
@@ -796,8 +796,8 @@
       "Vilardi"
     ],
     "signature": "[[[\"Connor\", \"Scheifele\", \"Bj\\u00f6rck\"], [\"Perfetti\", \"Barron\", \"Mercer\"], [\"Rosen\", \"Lowry\", \"Vilardi\"], [\"Koepke\", \"Namestnikov\", \"Bauer\"]], [[\"Morrissey\", \"Salomonsson\"], [\"Samberg\", \"Pionk\"], [\"Ferraro\", \"Thrun\"]], [\"Daws\"], [\"Vilardi\", \"Scheifele\", \"Perfetti\", \"Morrissey\", \"Connor\"]]",
-    "source": "https://x.com/ConnorHrabchak1/status/2131052018118881662",
-    "updated_at": "2026-12-10T16:09:56.637Z"
+    "source": "https://www.nhl.com/gamecenter/2026020506",
+    "updated_at": "2026-12-11T15:36:07.036Z"
   },
   "WSH": {
     "goalie": "Thompson",
