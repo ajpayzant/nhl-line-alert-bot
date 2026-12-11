@@ -464,7 +464,6 @@
   "NYR": {
     "goalie": "Korpisalo",
     "players": [
-      "Blidh",
       "Chmelar",
       "Cuylle",
       "Durzi",
@@ -474,18 +473,19 @@
       "Kartye",
       "Laba",
       "Lafreni\u00e8re",
+      "McLeod",
       "Miller",
+      "Morrow",
       "Pettersson",
       "Rempe",
       "Robertson",
       "Sasson",
-      "Schneider",
       "Tarasenko",
       "Zibanejad"
     ],
-    "signature": "[[[\"Kartye\", \"Zibanejad\", \"Lafreni\\u00e8re\"], [\"Cuylle\", \"Miller\", \"Tarasenko\"], [\"Sasson\", \"Laba\", \"Chmelar\"], [\"Blidh\", \"Gawdin\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Schneider\"], [\"Robertson\", \"Durzi\"]], [\"Korpisalo\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Tarasenko\", \"Zibanejad\", \"Fox\"]]",
-    "source": "https://x.com/MasteyRemy/status/2131074697324642559",
-    "updated_at": "2026-12-10T17:58:47.938Z"
+    "signature": "[[[\"Kartye\", \"Zibanejad\", \"Lafreni\\u00e8re\"], [\"Cuylle\", \"Miller\", \"Tarasenko\"], [\"McLeod\", \"Laba\", \"Chmelar\"], [\"Sasson\", \"Gawdin\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Robertson\", \"Morrow\"]], [\"Korpisalo\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Tarasenko\", \"Zibanejad\", \"Fox\"]]",
+    "source": "",
+    "updated_at": "2026-12-11T12:58:02.928Z"
   },
   "OTT": {
     "goalie": "Ullmark",
