@@ -4722,6 +4722,52 @@
     "info_at": "2026-12-11T17:17:56+00:00"
    }
   },
+  "PIT": {
+   "gameday": {
+    "at": "2026-12-11T19:27:38+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Dewar",
+      "Lizotte",
+      "Robertson"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-11T19:25:11+00:00",
+    "ref": "2131470370377199989",
+    "via": "@king_jemison"
+   }
+  },
   "TBL": {
    "gameday": {
     "at": "2026-12-11T16:59:28+00:00",
