@@ -3958,6 +3958,50 @@
   }
  },
  "2026-12-11": {
+  "BOS": {
+   "nhlcom": {
+    "at": "2026-12-11T18:06:24+00:00",
+    "defense": [
+     [
+      "Brunet",
+      "McAvoy"
+     ],
+     [
+      "Aspirot",
+      "Clifton"
+     ],
+     [
+      "Lindholm",
+      "Lohrei"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Geekie"
+     ],
+     [
+      "Peterka",
+      "Minten",
+      "Poitras"
+     ],
+     [
+      "Hagens",
+      "Ivan",
+      "Khusnutdinov"
+     ],
+     [
+      "Steeves",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "Swayman",
+    "info_at": "2026-12-11T18:05:51+00:00"
+   }
+  },
   "CAR": {
    "dfo": {
     "at": "2026-12-11T15:48:45+00:00",
@@ -4160,6 +4204,93 @@
     "info_at": "2026-12-11T15:45:40+00:00",
     "ref": "2131415126943076702",
     "via": "@AnsarKhanMLive"
+   },
+   "nhlcom": {
+    "at": "2026-12-11T18:06:24+00:00",
+    "defense": [
+     [
+      "Chiarot",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Johansson"
+     ],
+     [
+      "Johansson",
+      "Faulk"
+     ]
+    ],
+    "extra": [
+     "Wallinder"
+    ],
+    "forwards": [
+     [
+      "Finnie",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "DeBrincat",
+      "Danielson",
+      "Arvidsson"
+     ],
+     [
+      "Kasper",
+      "Compher",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Dach",
+      "Kolesar"
+     ]
+    ],
+    "goalie": "Tarasov",
+    "info_at": "2026-12-11T18:05:51+00:00"
+   }
+  },
+  "NJD": {
+   "nhlcom": {
+    "at": "2026-12-11T18:06:24+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Mantha",
+      "Lombardi",
+      "Boqvist"
+     ],
+     [
+      "Steeves",
+      "McLaughlin",
+      "Hameenaho"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-11T18:05:51+00:00"
    }
   },
   "NYI": {
@@ -4204,6 +4335,50 @@
     ],
     "goalie": "Varlamov",
     "info_at": "2026-12-11T16:37:43+00:00"
+   }
+  },
+  "NYR": {
+   "nhlcom": {
+    "at": "2026-12-11T18:06:24+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Morrow",
+      "Robertson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cuylle",
+      "Miller",
+      "Tarasenko"
+     ],
+     [
+      "Kartye",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Sasson",
+      "McLeod",
+      "Chmelar"
+     ],
+     [
+      "Blidh",
+      "Laba",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2026-12-11T18:05:51+00:00"
    }
   },
   "PHI": {
