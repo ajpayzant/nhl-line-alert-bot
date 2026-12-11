@@ -4135,6 +4135,50 @@
    }
   },
   "CGY": {
+   "dfo": {
+    "at": "2026-12-11T23:48:40+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Englund",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Farabee",
+      "Frost",
+      "Coronato"
+     ],
+     [
+      "?Kerins",
+      "Backlund",
+      "Sharangovich"
+     ],
+     [
+      "Gridin",
+      "Pospisil",
+      "Strome"
+     ],
+     [
+      "Nylander",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Cooley",
+    "info_at": "2026-12-11T23:37:14+00:00",
+    "ref": "2131533798026453160",
+    "via": "Derek Wills"
+   },
    "gameday": {
     "at": "2026-12-11T23:40:34+00:00",
     "defense": [
@@ -4582,6 +4626,50 @@
    }
   },
   "NYI": {
+   "dfo": {
+    "at": "2026-12-11T23:48:40+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "DeAngelo"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Horvat",
+      "Barzal"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Palat",
+      "Pageau",
+      "Maccelli"
+     ],
+     [
+      "Engvall",
+      "Cizikas",
+      "Chaffee"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-12-11T23:37:12+00:00",
+    "ref": "2131533791554593121",
+    "via": "Andrew Gross"
+   },
    "gameday": {
     "at": "2026-12-11T23:40:33+00:00",
     "defense": [
