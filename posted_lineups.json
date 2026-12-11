@@ -4002,6 +4002,78 @@
     "info_at": "2026-12-11T15:28:17+00:00",
     "ref": "2131410750841192858",
     "via": "Walt Ruff"
+   },
+   "gameday": {
+    "at": "2026-12-11T15:49:27+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Svechnikov",
+      "Aho",
+      "Carrier"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Martinook",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Kotkaniemi",
+      "Jankowski",
+      "Robinson"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-11T15:45:54+00:00",
+    "ref": "2131415183226442016",
+    "via": "@RyanHenkel_"
+   }
+  },
+  "DET": {
+   "gameday": {
+    "at": "2026-12-11T15:49:26+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Finnie",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "DeBrincat",
+      "Danielson",
+      "Arvidsson"
+     ],
+     [
+      "Kasper",
+      "Compher",
+      "Brandsegg-Nygård"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-11T15:45:40+00:00",
+    "ref": "2131415126943076702",
+    "via": "@AnsarKhanMLive"
    }
   }
  }
