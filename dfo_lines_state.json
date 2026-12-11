@@ -84,11 +84,11 @@
       "Blake",
       "Carrier",
       "Chatfield",
-      "Deslauriers",
       "Gostisbehere",
       "Hall",
       "Jankowski",
       "Jarvis",
+      "Kotkaniemi",
       "Martinook",
       "Miller",
       "Nikishin",
@@ -99,9 +99,9 @@
       "Svechnikov",
       "Walker"
     ],
-    "signature": "[[[\"Svechnikov\", \"Aho\", \"Carrier\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Martinook\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Deslauriers\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Bussi\"], [\"Svechnikov\", \"Jarvis\", \"Blake\", \"Aho\", \"Gostisbehere\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020490",
-    "updated_at": "2026-12-09T15:12:51.793Z"
+    "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Martinook\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Kotkaniemi\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Bussi\"], [\"Svechnikov\", \"Jarvis\", \"Blake\", \"Aho\", \"Gostisbehere\"]]",
+    "source": "https://x.com/WaltRuff/status/2131410750841192858",
+    "updated_at": "2026-12-11T15:44:00.116Z"
   },
   "CBJ": {
     "goalie": "Greaves",
@@ -588,8 +588,8 @@
       "Wood"
     ],
     "signature": "[[[\"Kakko\", \"Beniers\", \"Firkus\"], [\"Stephenson\", \"Gaudreau\", \"Eberle\"], [\"Winterton\", \"Wood\", \"McMann\"], [\"Meyers\", \"Fisker M\\u00f8lgaard\", \"Melanson\"]], [[\"Dunn\", \"Larsson\"], [\"Evans\", \"Montour\"], [\"Lindgren\", \"Mahura\"]], [\"Daccord\"], [\"Kakko\", \"Beniers\", \"Gaudreau\", \"Firkus\", \"Montour\"]]",
-    "source": "https://x.com/sound_hockey/status/2131084349986804064?s=20",
-    "updated_at": "2026-12-10T17:57:17.286Z"
+    "source": "https://www.nhl.com/gamecenter/2026020509",
+    "updated_at": "2026-12-11T15:40:58.586Z"
   },
   "SJS": {
     "goalie": "Nedeljkovic",
@@ -743,9 +743,9 @@
       "Willander",
       "Wouters"
     ],
-    "signature": "[[[\"Bains\", \"Rossi\", \"Boeser\"], [\"Ohgren\", \"Cootes\", \"Lekkerimaki\"], [\"O'Connor\", \"Mueller\", \"Karlsson\"], [\"Quillan\", \"Wouters\", \"Cotter\"]], [[\"Oleksiak\", \"Hronek\"], [\"Nils Pettersson\", \"Willander\"], [\"Kudryavtsev\", \"Schenn\"]], [\"Merilainen\"], [\"Lekkerimaki\", \"Rossi\", \"Boeser\", \"Hronek\", \"Ohgren\"]]",
-    "source": "https://x.com/thomasdrance/status/2130728937512964165?s=46",
-    "updated_at": "2026-12-10T02:16:33.366Z"
+    "signature": "[[[\"Cotter\", \"Rossi\", \"Boeser\"], [\"Ohgren\", \"Cootes\", \"Lekkerimaki\"], [\"O'Connor\", \"Mueller\", \"Karlsson\"], [\"Quillan\", \"Wouters\", \"Bains\"]], [[\"Oleksiak\", \"Hronek\"], [\"Nils Pettersson\", \"Willander\"], [\"Kudryavtsev\", \"Schenn\"]], [\"Merilainen\"], [\"Lekkerimaki\", \"Rossi\", \"Boeser\", \"Hronek\", \"Ohgren\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020508",
+    "updated_at": "2026-12-11T15:39:29.741Z"
   },
   "VGK": {
     "goalie": "Hart",
@@ -821,7 +821,7 @@
       "Wilson"
     ],
     "signature": "[[[\"Protas\", \"Dubois\", \"Tuch\"], [\"Leonard\", \"Protas\", \"Wilson\"], [\"Ovechkin\", \"Strome\", \"Beauvillier\"], [\"Frank\", \"Jenner\", \"Sourdif\"]], [[\"Sandin\", \"Roy\"], [\"Fehervary\", \"Desharnais\"], [\"Hutson\", \"Liljegren\"]], [\"Thompson\"], [\"Protas\", \"Dubois\", \"Tuch\", \"Leonard\", \"Hutson\"]]",
-    "source": "https://x.com/VogsCaps/status/2131210552043294768",
-    "updated_at": "2026-12-11T02:19:10.929Z"
+    "source": "https://www.nhl.com/gamecenter/2026020509",
+    "updated_at": "2026-12-11T15:40:16.996Z"
   }
 }
