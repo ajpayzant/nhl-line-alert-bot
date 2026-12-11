@@ -26,7 +26,7 @@
     "updated_at": "2026-12-11T14:57:23.149Z"
   },
   "BOS": {
-    "goalie": "DiPietro",
+    "goalie": "Swayman",
     "players": [
       "Brunet",
       "Clifton",
@@ -47,9 +47,9 @@
       "Zacha",
       "Zadorov"
     ],
-    "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Geekie\"], [\"Peterka\", \"Minten\", \"Poitras\"], [\"Khusnutdinov\", \"Ivan\", \"Hagens\"], [\"Steeves\", \"Kuraly\", \"Kastelic\"]], [[\"Brunet\", \"McAvoy\"], [\"Zadorov\", \"Clifton\"], [\"Lindholm\", \"Lohrei\"]], [\"DiPietro\"], [\"Geekie\", \"Zacha\", \"Mittelstadt\", \"Peterka\", \"McAvoy\"]]",
-    "source": "https://x.com/globejimmcbride/status/2131075223046770815",
-    "updated_at": "2026-12-10T17:16:59.110Z"
+    "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Geekie\"], [\"Peterka\", \"Minten\", \"Poitras\"], [\"Khusnutdinov\", \"Ivan\", \"Hagens\"], [\"Steeves\", \"Kuraly\", \"Kastelic\"]], [[\"Brunet\", \"McAvoy\"], [\"Zadorov\", \"Clifton\"], [\"Lindholm\", \"Lohrei\"]], [\"Swayman\"], [\"Geekie\", \"Zacha\", \"Mittelstadt\", \"Peterka\", \"McAvoy\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020502",
+    "updated_at": "2026-12-11T15:17:15.452Z"
   },
   "BUF": {
     "goalie": "Ellis",
@@ -510,8 +510,8 @@
       "Zub"
     ],
     "signature": "[[[\"Burakovsky\", \"St\\u00fctzle\", \"Cozens\"], [\"Zetterlund\", \"Pinto\", \"Batherson\"], [\"Amadio\", \"Greig\", \"Giroux\"], [\"Cousins\", \"Halliday\", \"Hodgson\"]], [[\"Sanderson\", \"Zub\"], [\"Chabot\", \"Spence\"], [\"Kleven\", \"Matinpalo\"]], [\"Ullmark\"], [\"Cozens\", \"Halliday\", \"St\\u00fctzle\", \"Batherson\", \"Sanderson\"]]",
-    "source": "https://x.com/TSN1200/status/2131048566986584292",
-    "updated_at": "2026-12-10T16:08:46.643Z"
+    "source": "https://www.nhl.com/gamecenter/2026020501",
+    "updated_at": "2026-12-11T15:15:55.458Z"
   },
   "PHI": {
     "goalie": "Woll",
@@ -769,9 +769,9 @@
       "Theodore",
       "Wotherspoon"
     ],
-    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Howden\", \"Hertl\", \"Olofsson\"], [\"Lavoie\", \"Dowd\", \"Bowman\"]], [[\"McNabb\", \"Theodore\"], [\"Wotherspoon\", \"Andersson\"], [\"Lauzon\", \"Hanifin\"]], [\"Hart\"], [\"Hertl\", \"Eichel\", \"Stone\", \"Marner\", \"Olofsson\"]]",
-    "source": "https://x.com/DannyWebster21/status/2131177477510955034",
-    "updated_at": "2026-12-11T00:02:46.006Z"
+    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Howden\", \"Hertl\", \"Olofsson\"], [\"Lavoie\", \"Dowd\", \"Bowman\"]], [[\"McNabb\", \"Theodore\"], [\"Wotherspoon\", \"Andersson\"], [\"Lauzon\", \"Hanifin\"]], [\"Hart\"], [\"Connelly\", \"Eichel\", \"Stone\", \"Marner\", \"Olofsson\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020501",
+    "updated_at": "2026-12-11T15:14:44.589Z"
   },
   "WPG": {
     "goalie": "Daws",
