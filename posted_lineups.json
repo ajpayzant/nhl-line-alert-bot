@@ -4768,6 +4768,52 @@
     "via": "@king_jemison"
    }
   },
+  "SJS": {
+   "gameday": {
+    "at": "2026-12-11T19:31:26+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Marchment",
+      "Misa",
+      "Sherwood"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Graf"
+     ],
+     [
+      "Goodrow",
+      "Ostapchuk",
+      "Lund"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-11T19:29:55+00:00",
+    "ref": "2131471560921981358",
+    "via": "@CurtisPashelka"
+   }
+  },
   "TBL": {
    "gameday": {
     "at": "2026-12-11T16:59:28+00:00",
