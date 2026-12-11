@@ -4046,6 +4046,48 @@
     "info_at": "2026-12-11T15:45:54+00:00",
     "ref": "2131415183226442016",
     "via": "@RyanHenkel_"
+   },
+   "nhlcom": {
+    "at": "2026-12-11T16:38:41+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Martinook",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Kotkaniemi",
+      "Jankowski",
+      "Robinson"
+     ]
+    ],
+    "goalie": "Bussi",
+    "info_at": "2026-12-11T16:37:43+00:00"
    }
   },
   "DET": {
@@ -4074,6 +4116,50 @@
     "info_at": "2026-12-11T15:45:40+00:00",
     "ref": "2131415126943076702",
     "via": "@AnsarKhanMLive"
+   }
+  },
+  "NYI": {
+   "nhlcom": {
+    "at": "2026-12-11T16:38:41+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "DeAngelo"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Horvat",
+      "Finley"
+     ],
+     [
+      "Heineman",
+      "Barzal",
+      "Maccelli"
+     ],
+     [
+      "Schenn",
+      "Pageau",
+      "Eklund"
+     ],
+     [
+      "Palat",
+      "Cizikas",
+      "Chaffee"
+     ]
+    ],
+    "goalie": "Varlamov",
+    "info_at": "2026-12-11T16:37:43+00:00"
    }
   },
   "PHI": {
