@@ -4343,6 +4343,51 @@
    }
   },
   "DET": {
+   "dfo": {
+    "at": "2026-12-12T00:03:38+00:00",
+    "defense": [
+     [
+      "Johansson",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Faulk"
+     ],
+     [
+      "Chiarot",
+      "Johansson"
+     ]
+    ],
+    "extra": [
+     "Wallinder"
+    ],
+    "forwards": [
+     [
+      "Arvidsson",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Kasper",
+      "Danielson",
+      "Compher"
+     ],
+     [
+      "Dach",
+      "Kolesar"
+     ]
+    ],
+    "goalie": "Gibson",
+    "info_at": "2026-12-11T23:56:43+00:00",
+    "ref": "2131538702254121369",
+    "via": "Ansar Khan"
+   },
    "gameday": {
     "at": "2026-12-11T23:59:30+00:00",
     "defense": [
