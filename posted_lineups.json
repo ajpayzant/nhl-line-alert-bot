@@ -5483,6 +5483,50 @@
     "ref": "2131456751010464173",
     "via": "Joe Smith"
    },
+   "gameday": {
+    "at": "2026-12-12T20:02:23+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Faber"
+     ],
+     [
+      "Kiersted",
+      "Spurgeon"
+     ],
+     [
+      "Maatta",
+      "Bogosian"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Coleman",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Shabanov",
+      "Hartman",
+      "Brink"
+     ],
+     [
+      "Foligno",
+      "Yurov",
+      "McCarron"
+     ],
+     [
+      "Sturm",
+      "Gambrell",
+      "?Pitlick"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2026-12-12T20:01:30+00:00",
+    "ref": "2131841897442451625",
+    "via": "@RussoHockey"
+   },
    "nhlcom": {
     "at": "2026-12-12T19:40:27+00:00",
     "defense": [
