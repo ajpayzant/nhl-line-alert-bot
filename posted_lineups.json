@@ -4653,6 +4653,52 @@
     "via": "Robert Tiffin"
    }
   },
+  "FLA": {
+   "dfo": {
+    "at": "2026-12-12T16:53:37+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Kulikov",
+      "Balinskis"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Verhaeghe",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Tkachuk",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Hathaway",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2026-12-12T16:43:56+00:00",
+    "ref": "2131792179031085214",
+    "via": "Rob Darragh"
+   }
+  },
   "LAK": {
    "dfo": {
     "at": "2026-12-12T12:13:53+00:00",
