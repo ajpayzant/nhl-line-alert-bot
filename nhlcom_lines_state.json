@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-12T17:15:33.309Z",
+ "article_updated": "2026-12-12T17:31:30.694Z",
  "lineups": {
   "2026-12-09:DAL": {
    "article_updated": "2026-12-09T17:38:38.932Z",
@@ -1823,6 +1823,54 @@
     "Adam Gaudette"
    ]
   },
+  "2026-12-12:ANA": {
+   "article_updated": "2026-12-12T17:31:30.694Z",
+   "defense": [
+    [
+     "Jackson LaCombe",
+     "Ian Moore"
+    ],
+    [
+     "Stian Solberg",
+     "Tristan Luneau"
+    ],
+    [
+     "Pavel Mintyukov",
+     "Drew Helleson"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Anton Wahlberg",
+     "Leo Carlsson",
+     "Cutter Gauthier"
+    ],
+    [
+     "Alex Killorn",
+     "Mikael Granlund",
+     "Beckett Sennecke"
+    ],
+    [
+     "Jeff Malott",
+     "Ryan Poehling",
+     "Judd Caulfield"
+    ],
+    [
+     "A.J. Greer",
+     "Nikita Nesterenko",
+     "Sam Colangelo"
+    ]
+   ],
+   "goalies": [
+    "Ville Husso",
+    "Lukas Dostal"
+   ],
+   "scratched": [
+    "Tyson Hinds",
+    "Frank Vatrano"
+   ]
+  },
   "2026-12-12:BOS": {
    "article_updated": "2026-12-12T13:37:45.449Z",
    "defense": [
@@ -1867,6 +1915,55 @@
     "Michael DiPietro"
    ],
    "scratched": []
+  },
+  "2026-12-12:BUF": {
+   "article_updated": "2026-12-12T17:31:30.694Z",
+   "defense": [
+    [
+     "Olen Zellweger",
+     "Rasmus Dahlin"
+    ],
+    [
+     "Owen Power",
+     "Braden Schneider"
+    ],
+    [
+     "Conor Timmins",
+     "Louis Crevier"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Zach Benson",
+     "Tage Thompson",
+     "Josh Doan"
+    ],
+    [
+     "Jason Zucker",
+     "Jiri Kulich",
+     "Jack Quinn"
+    ],
+    [
+     "Josh Norris",
+     "Konsta Helenius",
+     "Peyton Krebs"
+    ],
+    [
+     "Beck Malenstyn",
+     "Tyson Kozak",
+     "Sam Carrick"
+    ]
+   ],
+   "goalies": [
+    "Ukko-Pekka Luukkonen",
+    "Alex Lyon"
+   ],
+   "scratched": [
+    "Colten Ellis",
+    "Zach Metsa",
+    "Justin Danforth"
+   ]
   },
   "2026-12-12:CBJ": {
    "article_updated": "2026-12-12T13:37:45.449Z",
@@ -2301,6 +2398,104 @@
  "rosters": {
   "date": "2026-12-12",
   "teams": {
+   "ANA": [
+    [
+     "Leo Carlsson",
+     "C"
+    ],
+    [
+     "Judd Caulfield",
+     "R"
+    ],
+    [
+     "Sam Colangelo",
+     "R"
+    ],
+    [
+     "Cutter Gauthier",
+     "L"
+    ],
+    [
+     "Mikael Granlund",
+     "C"
+    ],
+    [
+     "A.J. Greer",
+     "L"
+    ],
+    [
+     "Alex Killorn",
+     "L"
+    ],
+    [
+     "Jeff Malott",
+     "L"
+    ],
+    [
+     "Nikita Nesterenko",
+     "C"
+    ],
+    [
+     "Ryan Poehling",
+     "C"
+    ],
+    [
+     "Beckett Sennecke",
+     "R"
+    ],
+    [
+     "Troy Terry",
+     "R"
+    ],
+    [
+     "Frank Vatrano",
+     "R"
+    ],
+    [
+     "Anton Wahlberg",
+     "C"
+    ],
+    [
+     "Tim Washe",
+     "C"
+    ],
+    [
+     "Drew Helleson",
+     "D"
+    ],
+    [
+     "Tyson Hinds",
+     "D"
+    ],
+    [
+     "Jackson LaCombe",
+     "D"
+    ],
+    [
+     "Tristan Luneau",
+     "D"
+    ],
+    [
+     "Pavel Mintyukov",
+     "D"
+    ],
+    [
+     "Ian Moore",
+     "D"
+    ],
+    [
+     "Stian Solberg",
+     "D"
+    ],
+    [
+     "Lukas Dostal",
+     "G"
+    ],
+    [
+     "Ville Husso",
+     "G"
+    ]
+   ],
    "BOS": [
     [
      "Morgan Geekie",
@@ -2400,6 +2595,112 @@
     ],
     [
      "Jeremy Swayman",
+     "G"
+    ]
+   ],
+   "BUF": [
+    [
+     "Zach Benson",
+     "L"
+    ],
+    [
+     "Sam Carrick",
+     "C"
+    ],
+    [
+     "Justin Danforth",
+     "R"
+    ],
+    [
+     "Josh Doan",
+     "R"
+    ],
+    [
+     "Konsta Helenius",
+     "C"
+    ],
+    [
+     "Tyson Kozak",
+     "C"
+    ],
+    [
+     "Peyton Krebs",
+     "C"
+    ],
+    [
+     "Jiri Kulich",
+     "C"
+    ],
+    [
+     "Beck Malenstyn",
+     "L"
+    ],
+    [
+     "Josh Norris",
+     "C"
+    ],
+    [
+     "Noah Ostlund",
+     "C"
+    ],
+    [
+     "Jack Quinn",
+     "R"
+    ],
+    [
+     "Tage Thompson",
+     "C"
+    ],
+    [
+     "Jason Zucker",
+     "L"
+    ],
+    [
+     "Louis Crevier",
+     "D"
+    ],
+    [
+     "Rasmus Dahlin",
+     "D"
+    ],
+    [
+     "Matt Grzelcyk",
+     "D"
+    ],
+    [
+     "Zach Metsa",
+     "D"
+    ],
+    [
+     "Owen Power",
+     "D"
+    ],
+    [
+     "Mattias Samuelsson",
+     "D"
+    ],
+    [
+     "Braden Schneider",
+     "D"
+    ],
+    [
+     "Conor Timmins",
+     "D"
+    ],
+    [
+     "Olen Zellweger",
+     "D"
+    ],
+    [
+     "Colten Ellis",
+     "G"
+    ],
+    [
+     "Ukko-Pekka Luukkonen",
+     "G"
+    ],
+    [
+     "Alex Lyon",
      "G"
     ]
    ],

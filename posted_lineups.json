@@ -4342,6 +4342,50 @@
   }
  },
  "2026-12-12": {
+  "ANA": {
+   "nhlcom": {
+    "at": "2026-12-12T17:32:27+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Wahlberg",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Malott",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Nesterenko",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Husso",
+    "info_at": "2026-12-12T17:31:30+00:00"
+   }
+  },
   "BOS": {
    "nhlcom": {
     "at": "2026-12-12T13:38:40+00:00",
@@ -4474,6 +4518,48 @@
     "info_at": "2026-12-12T16:02:39+00:00",
     "ref": "2131781789752406209",
     "via": "@engelheather"
+   },
+   "nhlcom": {
+    "at": "2026-12-12T17:32:27+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Schneider"
+     ],
+     [
+      "Timmins",
+      "Crevier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Zucker",
+      "Kulich",
+      "Quinn"
+     ],
+     [
+      "Norris",
+      "Helenius",
+      "Krebs"
+     ],
+     [
+      "Malenstyn",
+      "Kozak",
+      "Carrick"
+     ]
+    ],
+    "goalie": "Luukkonen",
+    "info_at": "2026-12-12T17:31:30+00:00"
    }
   },
   "CAR": {
