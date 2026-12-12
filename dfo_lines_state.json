@@ -49,7 +49,7 @@
     ],
     "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Geekie\"], [\"Peterka\", \"Minten\", \"Poitras\"], [\"Khusnutdinov\", \"Ivan\", \"Hagens\"], [\"Steeves\", \"Kuraly\", \"Kastelic\"]], [[\"Brunet\", \"McAvoy\"], [\"Zadorov\", \"Clifton\"], [\"Lindholm\", \"Lohrei\"]], [\"Swayman\"], [\"Geekie\", \"Zacha\", \"Mittelstadt\", \"Peterka\", \"McAvoy\"]]",
     "source": "https://www.nhl.com/gamecenter/2026020502",
-    "updated_at": "2026-12-11T15:17:15.452Z"
+    "updated_at": "2026-12-12T15:07:48.335Z"
   },
   "BUF": {
     "goalie": "Ellis",
@@ -254,9 +254,9 @@
       "Seider",
       "Wallinder"
     ],
-    "signature": "[[[\"Arvidsson\", \"Copp\", \"Raymond\"], [\"DeBrincat\", \"Finnie\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Kasper\", \"Danielson\", \"Compher\"], [\"Dach\", \"Kolesar\"]], [[\"Johansson\", \"Seider\"], [\"Edvinsson\", \"Faulk\"], [\"Chiarot\", \"Johansson\"]], [\"Gibson\"], [\"Arvidsson\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"], [\"Wallinder\"]]",
-    "source": "https://x.com/AnsarKhanMLive/status/2131538702254121369",
-    "updated_at": "2026-12-12T00:00:44.952Z"
+    "signature": "[[[\"Arvidsson\", \"Copp\", \"Raymond\"], [\"DeBrincat\", \"Finnie\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Kasper\", \"Danielson\", \"Compher\"], [\"Dach\", \"Kolesar\"]], [[\"Johansson\", \"Seider\"], [\"Edvinsson\", \"Faulk\"], [\"Chiarot\", \"Wallinder\"]], [\"Gibson\"], [\"Arvidsson\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"], [\"Johansson\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020510",
+    "updated_at": "2026-12-12T15:04:19.468Z"
   },
   "EDM": {
     "goalie": "Levi",
@@ -331,9 +331,9 @@
       "Turcotte",
       "Zuccarello"
     ],
-    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Fiala\", \"Turcotte\", \"Zuccarello\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Laughton\", \"Helenius\"]], [[\"Anderson\", \"Doughty\"], [\"Dumoulin\", \"Clarke\"], [\"Edmundson\", \"Ceci\"]], [\"Forsberg\"], [\"Zuccarello\", \"Laferriere\", \"Kempe\", \"Panarin\", \"Clarke\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020498",
-    "updated_at": "2026-12-12T02:50:05.422Z"
+    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Fiala\", \"Turcotte\", \"Zuccarello\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Laughton\", \"Helenius\"]], [[\"Anderson\", \"Doughty\"], [\"Dumoulin\", \"Clarke\"], [\"Edmundson\", \"Ceci\"]], [\"Forsberg\"], [\"Fiala\", \"Laferriere\", \"Kempe\", \"Panarin\", \"Clarke\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020513",
+    "updated_at": "2026-12-12T15:05:46.576Z"
   },
   "MIN": {
     "goalie": "Wallstedt",
@@ -616,8 +616,8 @@
       "Wennberg"
     ],
     "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Graf\"], [\"Marchment\", \"Misa\", \"Sherwood\"], [\"Goodrow\", \"Ostapchuk\", \"Lund\"]], [[\"Nurse\", \"Kesselring\"], [\"Dickinson\", \"Trouba\"], [\"Orlov\", \"Cagnoni\"]], [\"Nedeljkovic\"], [\"Stenberg\", \"Wennberg\", \"Toffoli\", \"Celebrini\", \"Cagnoni\"]]",
-    "source": "https://x.com/Sheng_Peng/status/2131578768523493733",
-    "updated_at": "2026-12-12T02:38:39.849Z"
+    "source": "https://www.nhl.com/gamecenter/2026020513",
+    "updated_at": "2026-12-12T15:06:20.174Z"
   },
   "STL": {
     "goalie": "Hofer",
