@@ -348,7 +348,6 @@
       "Gambrell",
       "Hartman",
       "Hughes",
-      "Kaprizov",
       "Kiersted",
       "McCarron",
       "Shabanov",
@@ -357,9 +356,9 @@
       "Sturm",
       "Yurov"
     ],
-    "signature": "[[[\"Kaprizov\", \"Eriksson Ek\", \"Boldy\"], [\"Coleman\", \"Yurov\", \"Shabanov\"], [\"Foligno\", \"McCarron\", \"Brink\"], [\"Sturm\", \"Hartman\", \"Gambrell\"]], [[\"Hughes\", \"Faber\"], [\"Kiersted\", \"Spurgeon\"], [\"Bogosian\", \"Spacek\"]], [\"Wallstedt\"], [\"Shabanov\", \"Eriksson Ek\", \"Kaprizov\", \"Hughes\", \"Boldy\"]]",
+    "signature": "[[[\"Eriksson Ek\", \"Boldy\"], [\"Coleman\", \"Yurov\", \"Shabanov\"], [\"Foligno\", \"McCarron\", \"Brink\"], [\"Sturm\", \"Hartman\", \"Gambrell\"]], [[\"Hughes\", \"Faber\"], [\"Kiersted\", \"Spurgeon\"], [\"Bogosian\", \"Spacek\"]], [\"Wallstedt\"], [\"Shabanov\", \"Eriksson Ek\", \"Hartman\", \"Hughes\", \"Boldy\"]]",
     "source": "https://x.com/JoeSmithNHL/status/2131456751010464173?s=20",
-    "updated_at": "2026-12-11T19:09:04.762Z"
+    "updated_at": "2026-12-12T18:27:37.713Z"
   },
   "MTL": {
     "goalie": "Fowler",
