@@ -4478,6 +4478,49 @@
    }
   },
   "LAK": {
+   "dfo": {
+    "at": "2026-12-12T02:53:39+00:00",
+    "defense": [
+     [
+      "Anderson",
+      "Doughty"
+     ],
+     [
+      "Dumoulin",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Ceci"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Turcotte",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Helenius"
+     ]
+    ],
+    "goalie": "Kuemper",
+    "info_at": "2026-12-12T02:50:05+00:00",
+    "via": "Projected"
+   },
    "nhlcom": {
     "at": "2026-12-11T20:33:49+00:00",
     "defense": [
