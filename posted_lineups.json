@@ -6275,6 +6275,45 @@
    }
   },
   "TBL": {
+   "gameday": {
+    "at": "2026-12-12T20:06:23+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "Hedman",
+      "Moser"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Guentzel",
+      "Point",
+      "Goncalves"
+     ],
+     [
+      "Viel",
+      "Gourde",
+      "Pelletier"
+     ],
+     [
+      "Harkins",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-12T20:05:48+00:00",
+    "ref": "2131842977966543012",
+    "via": "@BenjaminJReport"
+   },
    "nhlcom": {
     "at": "2026-12-12T14:20:29+00:00",
     "defense": [
