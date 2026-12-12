@@ -52,11 +52,10 @@
     "updated_at": "2026-12-12T15:07:48.335Z"
   },
   "BUF": {
-    "goalie": "Ellis",
+    "goalie": "Lyon",
     "players": [
       "Benson",
       "Carrick",
-      "Crevier",
       "Dahlin",
       "Doan",
       "Helenius",
@@ -68,14 +67,15 @@
       "Norris",
       "Power",
       "Quinn",
+      "Schneider",
       "Thompson",
       "Timmins",
       "Zellweger",
       "Zucker"
     ],
-    "signature": "[[[\"Benson\", \"Kulich\", \"Thompson\"], [\"Zucker\", \"Norris\", \"Quinn\"], [\"Krebs\", \"Helenius\", \"Doan\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Timmins\"], [\"Metsa\", \"Crevier\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
-    "source": "",
-    "updated_at": "2026-12-11T12:51:24.550Z"
+    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Zucker\", \"Kulich\", \"Quinn\"], [\"Norris\", \"Helenius\", \"Krebs\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Metsa\", \"Timmins\"]], [\"Lyon\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "source": "https://x.com/pham1717/status/2131777349167264115",
+    "updated_at": "2026-12-12T15:47:31.948Z"
   },
   "CAR": {
     "goalie": "Bussi",

@@ -4386,6 +4386,52 @@
     "info_at": "2026-12-12T13:37:45+00:00"
    }
   },
+  "BUF": {
+   "dfo": {
+    "at": "2026-12-12T15:48:34+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Schneider"
+     ],
+     [
+      "Metsa",
+      "Timmins"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Zucker",
+      "Kulich",
+      "Quinn"
+     ],
+     [
+      "Norris",
+      "Helenius",
+      "Krebs"
+     ],
+     [
+      "Malenstyn",
+      "Kozak",
+      "Carrick"
+     ]
+    ],
+    "goalie": "Lyon",
+    "info_at": "2026-12-12T15:45:01+00:00",
+    "ref": "2131777349167264115",
+    "via": "Paul Hamilton"
+   }
+  },
   "CBJ": {
    "nhlcom": {
     "at": "2026-12-12T13:38:40+00:00",
