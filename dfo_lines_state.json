@@ -750,7 +750,7 @@
     "updated_at": "2026-12-11T15:39:29.741Z"
   },
   "VGK": {
-    "goalie": "Hart",
+    "goalie": "Hill",
     "players": [
       "Andersson",
       "Barbashev",
@@ -758,8 +758,8 @@
       "Connelly",
       "Dowd",
       "Eichel",
+      "Gatcomb",
       "Hanifin",
-      "Hertl",
       "Howden",
       "Karlsson",
       "Lauzon",
@@ -771,9 +771,9 @@
       "Theodore",
       "Wotherspoon"
     ],
-    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Howden\", \"Hertl\", \"Olofsson\"], [\"Lavoie\", \"Dowd\", \"Bowman\"]], [[\"McNabb\", \"Theodore\"], [\"Wotherspoon\", \"Andersson\"], [\"Lauzon\", \"Hanifin\"]], [\"Hart\"], [\"Connelly\", \"Eichel\", \"Stone\", \"Marner\", \"Olofsson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020501",
-    "updated_at": "2026-12-11T15:14:44.589Z"
+    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Olofsson\", \"Howden\", \"Bowman\"], [\"Lavoie\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Wotherspoon\", \"Andersson\"], [\"Lauzon\", \"Hanifin\"]], [\"Hill\"], [\"Connelly\", \"Eichel\", \"Stone\", \"Marner\", \"Olofsson\"]]",
+    "source": "",
+    "updated_at": "2026-12-12T15:16:51.349Z"
   },
   "WPG": {
     "goalie": "Daws",
