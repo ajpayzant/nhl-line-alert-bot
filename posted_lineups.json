@@ -4343,6 +4343,50 @@
  },
  "2026-12-12": {
   "ANA": {
+   "dfo": {
+    "at": "2026-12-12T23:58:42+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Wahlberg",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Malott",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Nesterenko",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Husso",
+    "info_at": "2026-12-12T23:55:00+00:00",
+    "ref": "2131900657393131999",
+    "via": "@AnaheimDucks"
+   },
    "nhlcom": {
     "at": "2026-12-12T17:32:27+00:00",
     "defense": [
