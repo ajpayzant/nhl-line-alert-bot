@@ -4430,6 +4430,50 @@
     "info_at": "2026-12-12T15:45:01+00:00",
     "ref": "2131777349167264115",
     "via": "Paul Hamilton"
+   },
+   "gameday": {
+    "at": "2026-12-12T16:04:37+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Schneider"
+     ],
+     [
+      "Timmins",
+      "Crevier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Zucker",
+      "Kulich",
+      "Quinn"
+     ],
+     [
+      "Norris",
+      "Helenius",
+      "Krebs"
+     ],
+     [
+      "Malenstyn",
+      "Kozak",
+      "Carrick"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-12T16:02:39+00:00",
+    "ref": "2131781789752406209",
+    "via": "@engelheather"
    }
   },
   "CBJ": {
@@ -4474,6 +4518,47 @@
     ],
     "goalie": "Talbot",
     "info_at": "2026-12-12T13:37:45+00:00"
+   }
+  },
+  "CHI": {
+   "gameday": {
+    "at": "2026-12-12T16:04:38+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Greene",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2026-12-12T16:03:17+00:00",
+    "ref": "2131781948339036420",
+    "via": "@BenPopeCST"
    }
   },
   "COL": {
