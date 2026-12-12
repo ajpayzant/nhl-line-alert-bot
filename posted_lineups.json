@@ -4830,7 +4830,7 @@
     "via": "@mark_scheig"
    },
    "nhlcom": {
-    "at": "2026-12-12T13:38:40+00:00",
+    "at": "2026-12-12T21:53:36+00:00",
     "defense": [
      [
       "Werenski",
@@ -4868,8 +4868,8 @@
       "Williams"
      ]
     ],
-    "goalie": "Talbot",
-    "info_at": "2026-12-12T13:37:45+00:00"
+    "goalie": "Greaves",
+    "info_at": "2026-12-12T21:52:54+00:00"
    }
   },
   "CHI": {
@@ -5832,6 +5832,50 @@
     ],
     "goalie": "Saros",
     "info_at": "2026-12-12T19:56:54+00:00"
+   }
+  },
+  "NYR": {
+   "nhlcom": {
+    "at": "2026-12-12T21:53:36+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Robertson",
+      "Morrow"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kartye",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Cuylle",
+      "Miller",
+      "Tarasenko"
+     ],
+     [
+      "Sasson",
+      "McLeod",
+      "Chmelar"
+     ],
+     [
+      "Blidh",
+      "Laba",
+      "Raddysh"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2026-12-12T21:52:54+00:00"
    }
   },
   "OTT": {
