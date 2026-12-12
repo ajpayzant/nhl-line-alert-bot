@@ -5177,6 +5177,50 @@
    }
   },
   "EDM": {
+   "dfo": {
+    "at": "2026-12-12T23:38:34+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Mukhamadullin",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Frederic",
+      "Michaels",
+      "Jones"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-12-12T23:35:08+00:00",
+    "ref": "2131895660668694894",
+    "via": "Edmonton Oilers"
+   },
    "nhlcom": {
     "at": "2026-12-12T16:55:30+00:00",
     "defense": [
@@ -5222,7 +5266,7 @@
   },
   "FLA": {
    "dfo": {
-    "at": "2026-12-12T17:23:36+00:00",
+    "at": "2026-12-12T23:38:35+00:00",
     "defense": [
      [
       "Forsling",
@@ -5233,19 +5277,19 @@
       "Jones"
      ],
      [
-      "Kulikov",
-      "Balinskis"
+      "Balinskis",
+      "Kulikov"
      ]
     ],
     "extra": [],
     "forwards": [
      [
-      "Verhaeghe",
+      "Tkachuk",
       "Barkov",
       "Reinhart"
      ],
      [
-      "Tkachuk",
+      "Verhaeghe",
       "Bennett",
       "Tkachuk"
      ],
@@ -5261,8 +5305,8 @@
      ]
     ],
     "goalie": "Markstrom",
-    "info_at": "2026-12-12T16:43:56+00:00",
-    "ref": "2131792179031085214",
+    "info_at": "2026-12-12T23:35:54+00:00",
+    "ref": "2131895852016791754",
     "via": "Rob Darragh"
    },
    "gameday": {
@@ -6492,6 +6536,50 @@
    }
   },
   "UTA": {
+   "dfo": {
+    "at": "2026-12-12T23:38:35+00:00",
+    "defense": [
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ],
+     [
+      "Jones",
+      "Peeke"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Trocheck",
+      "Schmaltz"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "Crouse"
+     ],
+     [
+      "Borikov",
+      "Stenlund",
+      "Yamamoto"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-12T23:36:09+00:00",
+    "ref": "2131895913329361123",
+    "via": "Utah Mammoth"
+   },
    "nhlcom": {
     "at": "2026-12-12T17:47:21+00:00",
     "defense": [
