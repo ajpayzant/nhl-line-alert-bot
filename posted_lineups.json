@@ -4999,6 +4999,48 @@
     "info_at": "2026-12-11T18:00:09+00:00",
     "ref": "2131448970836943227",
     "via": "Evan Rawal"
+   },
+   "nhlcom": {
+    "at": "2026-12-12T19:48:39+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Juulsen",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Necas"
+     ],
+     [
+      "Schwartz",
+      "Svechkov",
+      "Roy"
+     ],
+     [
+      "Jedlicka",
+      "Kelly",
+      "O'Connor"
+     ]
+    ],
+    "goalie": "Nabokov",
+    "info_at": "2026-12-12T19:47:30+00:00"
    }
   },
   "DAL": {
@@ -6443,6 +6485,50 @@
     ],
     "goalie": "Daws",
     "info_at": "2026-12-12T13:37:45+00:00"
+   }
+  },
+  "WSH": {
+   "nhlcom": {
+    "at": "2026-12-12T19:48:39+00:00",
+    "defense": [
+     [
+      "Sandin",
+      "Roy"
+     ],
+     [
+      "Fehérváry",
+      "Desharnais"
+     ],
+     [
+      "Hutson",
+      "Liljegren"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Tuch"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Wilson"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Frank",
+      "Jenner",
+      "Sourdif"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-12T19:47:30+00:00"
    }
   }
  }
