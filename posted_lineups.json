@@ -5179,7 +5179,7 @@
   },
   "SJS": {
    "gameday": {
-    "at": "2026-12-11T19:31:26+00:00",
+    "at": "2026-12-12T02:42:21+00:00",
     "defense": [
      [
       "Nurse",
@@ -5202,14 +5202,14 @@
       "Smith"
      ],
      [
-      "Marchment",
-      "Misa",
-      "Sherwood"
-     ],
-     [
       "Toffoli",
       "Wennberg",
       "Graf"
+     ],
+     [
+      "Marchment",
+      "Misa",
+      "Sherwood"
      ],
      [
       "Goodrow",
@@ -5218,9 +5218,9 @@
      ]
     ],
     "goalie": "",
-    "info_at": "2026-12-11T19:29:55+00:00",
-    "ref": "2131471560921981358",
-    "via": "@CurtisPashelka"
+    "info_at": "2026-12-12T02:37:08+00:00",
+    "ref": "2131579072040116259",
+    "via": "@Real_Max_Miller"
    },
    "nhlcom": {
     "at": "2026-12-11T20:33:49+00:00",
