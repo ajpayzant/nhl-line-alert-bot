@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-12T17:46:59.828Z",
+ "article_updated": "2026-12-12T18:05:01.347Z",
  "lineups": {
   "2026-12-09:DAL": {
    "article_updated": "2026-12-09T17:38:38.932Z",
@@ -2062,6 +2062,55 @@
     "Connor Mackey"
    ]
   },
+  "2026-12-12:DET": {
+   "article_updated": "2026-12-12T18:05:01.347Z",
+   "defense": [
+    [
+     "Ben Chiarot",
+     "Moritz Seider"
+    ],
+    [
+     "Simon Edvinsson",
+     "Anton Johansson"
+    ],
+    [
+     "Albert Johansson",
+     "Justin Faulk"
+    ]
+   ],
+   "extra": [
+    "William Wallinder"
+   ],
+   "forwards": [
+    [
+     "Emmitt Finnie",
+     "Andrew Copp",
+     "Lucas Raymond"
+    ],
+    [
+     "Alex DeBrincat",
+     "Nate Danielson",
+     "Viktor Arvidsson"
+    ],
+    [
+     "Marco Kasper",
+     "J.T. Compher",
+     "Michael Brandsegg-Nygård"
+    ],
+    [
+     "Kirby Dach",
+     "Keegan Kolesar"
+    ]
+   ],
+   "goalies": [
+    "John Gibson"
+   ],
+   "scratched": [
+    "Daniil Tarasov",
+    "Michal Postava",
+    "Carter Mazur"
+   ]
+  },
   "2026-12-12:EDM": {
    "article_updated": "2026-12-12T16:55:17.747Z",
    "defense": [
@@ -2108,6 +2157,54 @@
    "scratched": [
     "Jake Walman",
     "Viljami Marjala"
+   ]
+  },
+  "2026-12-12:FLA": {
+   "article_updated": "2026-12-12T18:05:01.347Z",
+   "defense": [
+    [
+     "Gustav Forsling",
+     "Aaron Ekblad"
+    ],
+    [
+     "Niko Mikkola",
+     "Seth Jones"
+    ],
+    [
+     "Dmitry Kulikov",
+     "Uvis Balinskis"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Brady Tkachuk",
+     "Sam Bennett",
+     "Matthew Tkachuk"
+    ],
+    [
+     "Carter Verhaeghe",
+     "Aleksander Barkov",
+     "Sam Reinhart"
+    ],
+    [
+     "Eetu Luostarinen",
+     "Anton Lundell",
+     "Brad Marchand"
+    ],
+    [
+     "Garnet Hathaway",
+     "Lars Eller",
+     "Sandis Vilmanis"
+    ]
+   ],
+   "goalies": [
+    "Jacob Markstrom",
+    "Akira Schmid"
+   ],
+   "scratched": [
+    "Radko Gudas",
+    "Bokondji Imama"
    ]
   },
   "2026-12-12:MIN": {
@@ -3104,6 +3201,108 @@
      "G"
     ]
    ],
+   "DET": [
+    [
+     "Mason Appleton",
+     "C"
+    ],
+    [
+     "Viktor Arvidsson",
+     "L"
+    ],
+    [
+     "Michael Brandsegg-Nygård",
+     "R"
+    ],
+    [
+     "J.T. Compher",
+     "L"
+    ],
+    [
+     "Andrew Copp",
+     "C"
+    ],
+    [
+     "Kirby Dach",
+     "C"
+    ],
+    [
+     "Nate Danielson",
+     "C"
+    ],
+    [
+     "Alex DeBrincat",
+     "R"
+    ],
+    [
+     "Emmitt Finnie",
+     "C"
+    ],
+    [
+     "Marco Kasper",
+     "C"
+    ],
+    [
+     "Keegan Kolesar",
+     "R"
+    ],
+    [
+     "Carter Mazur",
+     "L"
+    ],
+    [
+     "Michael Rasmussen",
+     "C"
+    ],
+    [
+     "Lucas Raymond",
+     "L"
+    ],
+    [
+     "Ben Chiarot",
+     "D"
+    ],
+    [
+     "Simon Edvinsson",
+     "D"
+    ],
+    [
+     "Justin Faulk",
+     "D"
+    ],
+    [
+     "Albert Johansson",
+     "D"
+    ],
+    [
+     "Anton Johansson",
+     "D"
+    ],
+    [
+     "Moritz Seider",
+     "D"
+    ],
+    [
+     "William Wallinder",
+     "D"
+    ],
+    [
+     "John Gibson",
+     "G"
+    ],
+    [
+     "Samuel Montembeault",
+     "G"
+    ],
+    [
+     "Michal Postava",
+     "G"
+    ],
+    [
+     "Daniil Tarasov",
+     "G"
+    ]
+   ],
    "EDM": [
     [
      "Colton Dach",
@@ -3211,6 +3410,100 @@
     ],
     [
      "Devon Levi",
+     "G"
+    ]
+   ],
+   "FLA": [
+    [
+     "Aleksander Barkov",
+     "C"
+    ],
+    [
+     "Sam Bennett",
+     "C"
+    ],
+    [
+     "Lars Eller",
+     "C"
+    ],
+    [
+     "Jonah Gadjovich",
+     "L"
+    ],
+    [
+     "Garnet Hathaway",
+     "R"
+    ],
+    [
+     "Bokondji Imama",
+     "L"
+    ],
+    [
+     "Anton Lundell",
+     "C"
+    ],
+    [
+     "Eetu Luostarinen",
+     "C"
+    ],
+    [
+     "Brad Marchand",
+     "L"
+    ],
+    [
+     "Sam Reinhart",
+     "C"
+    ],
+    [
+     "Brady Tkachuk",
+     "L"
+    ],
+    [
+     "Matthew Tkachuk",
+     "L"
+    ],
+    [
+     "Carter Verhaeghe",
+     "C"
+    ],
+    [
+     "Sandis Vilmanis",
+     "L"
+    ],
+    [
+     "Uvis Balinskis",
+     "D"
+    ],
+    [
+     "Aaron Ekblad",
+     "D"
+    ],
+    [
+     "Gustav Forsling",
+     "D"
+    ],
+    [
+     "Radko Gudas",
+     "D"
+    ],
+    [
+     "Seth Jones",
+     "D"
+    ],
+    [
+     "Dmitry Kulikov",
+     "D"
+    ],
+    [
+     "Niko Mikkola",
+     "D"
+    ],
+    [
+     "Jacob Markstrom",
+     "G"
+    ],
+    [
+     "Akira Schmid",
      "G"
     ]
    ],

@@ -5047,6 +5047,51 @@
     "via": "Robert Tiffin"
    }
   },
+  "DET": {
+   "nhlcom": {
+    "at": "2026-12-12T18:05:29+00:00",
+    "defense": [
+     [
+      "Chiarot",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Johansson"
+     ],
+     [
+      "Johansson",
+      "Faulk"
+     ]
+    ],
+    "extra": [
+     "Wallinder"
+    ],
+    "forwards": [
+     [
+      "Finnie",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "DeBrincat",
+      "Danielson",
+      "Arvidsson"
+     ],
+     [
+      "Kasper",
+      "Compher",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Dach",
+      "Kolesar"
+     ]
+    ],
+    "goalie": "Gibson",
+    "info_at": "2026-12-12T18:05:01+00:00"
+   }
+  },
   "EDM": {
    "nhlcom": {
     "at": "2026-12-12T16:55:30+00:00",
@@ -5179,6 +5224,48 @@
     "info_at": "2026-12-12T17:02:01+00:00",
     "ref": "2131796728311374281",
     "via": "@darraghfla"
+   },
+   "nhlcom": {
+    "at": "2026-12-12T18:05:29+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Kulikov",
+      "Balinskis"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Verhaeghe",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Hathaway",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2026-12-12T18:05:01+00:00"
    }
   },
   "LAK": {
