@@ -4433,6 +4433,52 @@
     "via": "Projected"
    }
   },
+  "PIT": {
+   "dfo": {
+    "at": "2026-12-12T12:33:37+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Dewar",
+      "Lizotte",
+      "Robertson"
+     ]
+    ],
+    "goalie": "Silovs",
+    "info_at": "2026-12-11T19:08:27+00:00",
+    "ref": "2131466157026869615",
+    "via": "@king_jemison"
+   }
+  },
   "SEA": {
    "dfo": {
     "at": "2026-12-12T12:13:53+00:00",

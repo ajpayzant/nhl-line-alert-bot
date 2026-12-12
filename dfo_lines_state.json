@@ -542,9 +542,8 @@
     "updated_at": "2026-12-11T23:49:12.089Z"
   },
   "PIT": {
-    "goalie": "Murashov",
+    "goalie": "Silovs",
     "players": [
-      "Calvert",
       "Carlile",
       "Crosby",
       "Dewar",
@@ -553,6 +552,7 @@
       "Kindel",
       "Koivunen",
       "Korczak",
+      "Lapierre",
       "Letang",
       "Lizotte",
       "Malkin",
@@ -561,11 +561,11 @@
       "Rakell",
       "Robertson",
       "Rust",
-      "van Riemsdyk"
+      "Stastney"
     ],
-    "signature": "[[[\"Rakell\", \"Crosby\", \"Rust\"], [\"Robertson\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Novak\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Calvert\"]], [[\"van Riemsdyk\", \"Karlsson\"], [\"Carlile\", \"Letang\"], [\"Girard\", \"Korczak\"]], [\"Murashov\"], [\"Rust\", \"Crosby\", \"Rakell\", \"Karlsson\", \"Malkin\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020503",
-    "updated_at": "2026-12-11T18:29:51.172Z"
+    "signature": "[[[\"Rakell\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Robertson\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"Carlile\", \"Letang\"]], [\"Silovs\"], [\"Rust\", \"Crosby\", \"Rakell\", \"Karlsson\", \"Malkin\"]]",
+    "source": "https://x.com/king_jemison/status/2131466157026869615?s=20",
+    "updated_at": "2026-12-12T12:30:39.957Z"
   },
   "SEA": {
     "goalie": "Grubauer",
