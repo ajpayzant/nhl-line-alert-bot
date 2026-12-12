@@ -4874,7 +4874,7 @@
   },
   "CHI": {
    "gameday": {
-    "at": "2026-12-12T16:04:38+00:00",
+    "at": "2026-12-12T23:40:35+00:00",
     "defense": [
      [
       "Vlasic",
@@ -4892,6 +4892,11 @@
     "extra": [],
     "forwards": [
      [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
       "Moore",
       "Nazar",
       "Donato"
@@ -4908,9 +4913,9 @@
      ]
     ],
     "goalie": "Knight",
-    "info_at": "2026-12-12T16:03:17+00:00",
-    "ref": "2131781948339036420",
-    "via": "@BenPopeCST"
+    "info_at": "2026-12-12T23:39:03+00:00",
+    "ref": "2131896645977817310",
+    "via": "@ByScottPowers"
    },
    "nhlcom": {
     "at": "2026-12-12T17:47:21+00:00",
@@ -5132,6 +5137,50 @@
    }
   },
   "DET": {
+   "gameday": {
+    "at": "2026-12-12T23:40:36+00:00",
+    "defense": [
+     [
+      "Johansson",
+      "Seider"
+     ],
+     [
+      "Wallinder",
+      "Faulk"
+     ],
+     [
+      "Chiarot",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Arvidsson",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "Kasper",
+      "Danielson",
+      "Mazur"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-12T23:40:18+00:00",
+    "ref": "2131896959967576558",
+    "via": "@AnsarKhanMLive"
+   },
    "nhlcom": {
     "at": "2026-12-12T18:05:29+00:00",
     "defense": [
