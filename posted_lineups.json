@@ -4653,6 +4653,50 @@
     "via": "Robert Tiffin"
    }
   },
+  "EDM": {
+   "nhlcom": {
+    "at": "2026-12-12T16:55:30+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Mukhamadullin",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Jones",
+      "Michaels",
+      "Frederic"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-12-12T16:55:17+00:00"
+   }
+  },
   "FLA": {
    "dfo": {
     "at": "2026-12-12T16:53:37+00:00",
@@ -4964,6 +5008,48 @@
     "info_at": "2026-12-12T15:35:08+00:00",
     "ref": "2131774864868479069",
     "via": "@AlexAdamsCIH"
+   },
+   "nhlcom": {
+    "at": "2026-12-12T16:55:30+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Burakovsky",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Zetterlund",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Hodgson"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2026-12-12T16:55:17+00:00"
    }
   },
   "PIT": {
