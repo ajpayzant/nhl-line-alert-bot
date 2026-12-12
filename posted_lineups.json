@@ -5402,6 +5402,50 @@
    }
   },
   "NJD": {
+   "dfo": {
+    "at": "2026-12-12T17:58:38+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Mantha",
+      "Lombardi",
+      "Boqvist"
+     ],
+     [
+      "Steeves",
+      "McLaughlin",
+      "Hameenaho"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-12T17:52:57+00:00",
+    "ref": "2131809547350167715",
+    "via": "Kristy Flannery"
+   },
    "nhlcom": {
     "at": "2026-12-12T13:38:40+00:00",
     "defense": [
