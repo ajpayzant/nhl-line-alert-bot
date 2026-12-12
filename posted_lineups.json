@@ -5185,6 +5185,49 @@
    }
   },
   "MTL": {
+   "gameday": {
+    "at": "2026-12-12T17:40:25+00:00",
+    "defense": [
+     [
+      "Matheson",
+      "Dobson"
+     ],
+     [
+      "Hutson",
+      "Reinbacher"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Kapanen"
+     ],
+     [
+      "Beck",
+      "Evans",
+      "Anderson"
+     ],
+     [
+      "Bolduc",
+      "Danault",
+      "Texier"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-12T17:39:15+00:00",
+    "ref": "2131806097929650314"
+   },
    "nhlcom": {
     "at": "2026-12-12T13:38:40+00:00",
     "defense": [
@@ -5581,6 +5624,94 @@
     ],
     "goalie": "Hildeby",
     "info_at": "2026-12-12T14:20:11+00:00"
+   }
+  },
+  "TOR": {
+   "nhlcom": {
+    "at": "2026-12-12T17:40:27+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Blankenburg"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cowan",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Paul",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Joshua",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2026-12-12T17:39:47+00:00"
+   }
+  },
+  "VGK": {
+   "nhlcom": {
+    "at": "2026-12-12T17:40:27+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Stone"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Howden",
+      "Hertl",
+      "Olofsson"
+     ],
+     [
+      "Lavoie",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hill",
+    "info_at": "2026-12-12T17:39:47+00:00"
    }
   },
   "WPG": {
