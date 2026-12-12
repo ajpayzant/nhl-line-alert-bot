@@ -5745,6 +5745,50 @@
     "info_at": "2026-12-12T13:37:45+00:00"
    }
   },
+  "NSH": {
+   "nhlcom": {
+    "at": "2026-12-12T19:57:24+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Perbix"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Bourque"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Schaefer",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-12T19:56:54+00:00"
+   }
+  },
   "OTT": {
    "dfo": {
     "at": "2026-12-12T15:33:32+00:00",
@@ -6009,6 +6053,48 @@
     "info_at": "2026-12-11T19:19:05+00:00",
     "ref": "2131468834741854627",
     "via": "@sound_hockey"
+   },
+   "nhlcom": {
+    "at": "2026-12-12T19:57:24+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Evans"
+     ],
+     [
+      "Mahura",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "Gaudreau",
+      "Stephenson",
+      "McMann"
+     ],
+     [
+      "Firkus",
+      "Wood",
+      "Winterton"
+     ],
+     [
+      "Meyers",
+      "Fisker Molgaard",
+      "Melanson"
+     ]
+    ],
+    "goalie": "Grubauer",
+    "info_at": "2026-12-12T19:56:54+00:00"
    }
   },
   "STL": {
