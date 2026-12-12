@@ -4607,6 +4607,52 @@
     "via": "Evan Rawal"
    }
   },
+  "DAL": {
+   "dfo": {
+    "at": "2026-12-12T16:48:36+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Burroughs",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Seguin",
+      "Steel",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Bäck",
+      "Perron"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-12T16:43:49+00:00",
+    "ref": "2131792147238043791",
+    "via": "Robert Tiffin"
+   }
+  },
   "LAK": {
    "dfo": {
     "at": "2026-12-12T12:13:53+00:00",
