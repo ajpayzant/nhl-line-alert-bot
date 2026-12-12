@@ -4387,6 +4387,50 @@
    }
   },
   "BOS": {
+   "gameday": {
+    "at": "2026-12-12T17:39:24+00:00",
+    "defense": [
+     [
+      "Brunet",
+      "McAvoy"
+     ],
+     [
+      "Lindholm",
+      "Borgen"
+     ],
+     [
+      "Lohrei",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Geekie"
+     ],
+     [
+      "Peterka",
+      "Minten",
+      "Poitras"
+     ],
+     [
+      "Hagens",
+      "Ivan",
+      "Khusnutdinov"
+     ],
+     [
+      "Jeannot",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "Swayman",
+    "info_at": "2026-12-12T17:37:52+00:00",
+    "ref": "2131805751232569619",
+    "via": "@bellefraser1"
+   },
    "nhlcom": {
     "at": "2026-12-12T13:38:40+00:00",
     "defense": [
@@ -4696,6 +4740,50 @@
     "info_at": "2026-12-12T17:36:01+00:00",
     "ref": "2131805283789709562",
     "via": "Mark Scheig"
+   },
+   "gameday": {
+    "at": "2026-12-12T17:39:23+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Mateychuk"
+     ],
+     [
+      "Christiansen",
+      "Gudbranson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Sillinger",
+      "Fantilli",
+      "Garland"
+     ],
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Monahan",
+      "Coyle",
+      "Nichushkin"
+     ],
+     [
+      "Pyyhtia",
+      "Lundeström",
+      "Williams"
+     ]
+    ],
+    "goalie": "Talbot",
+    "info_at": "2026-12-12T17:36:44+00:00",
+    "ref": "2131805463285243966",
+    "via": "@mark_scheig"
    },
    "nhlcom": {
     "at": "2026-12-12T13:38:40+00:00",
