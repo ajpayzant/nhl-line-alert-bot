@@ -6275,6 +6275,51 @@
    }
   },
   "TBL": {
+   "dfo": {
+    "at": "2026-12-12T20:08:34+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "Hedman",
+      "Moser"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ]
+    ],
+    "extra": [
+     "Crozier"
+    ],
+    "forwards": [
+     [
+      "Guentzel",
+      "Point",
+      "Goncalves"
+     ],
+     [
+      "Girgensons",
+      "Mikheyev"
+     ],
+     [
+      "Viel",
+      "Gourde",
+      "Pelletier"
+     ],
+     [
+      "Harkins",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Vasilevskiy",
+    "info_at": "2026-12-12T20:04:32+00:00",
+    "ref": "2131842659983753711",
+    "via": "Benjamin Pierce"
+   },
    "gameday": {
     "at": "2026-12-12T20:06:23+00:00",
     "defense": [
