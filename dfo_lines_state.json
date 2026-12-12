@@ -78,17 +78,17 @@
     "updated_at": "2026-12-12T15:47:31.948Z"
   },
   "CAR": {
-    "goalie": "Bussi",
+    "goalie": "Kochetkov",
     "players": [
       "Aho",
       "Blake",
       "Carrier",
       "Chatfield",
+      "Ehlers",
       "Gostisbehere",
       "Hall",
       "Jankowski",
       "Jarvis",
-      "Kotkaniemi",
       "Martinook",
       "Miller",
       "Nikishin",
@@ -99,9 +99,9 @@
       "Svechnikov",
       "Walker"
     ],
-    "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Martinook\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Kotkaniemi\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Bussi\"], [\"Svechnikov\", \"Jarvis\", \"Blake\", \"Aho\", \"Gostisbehere\"]]",
-    "source": "https://x.com/WaltRuff/status/2131410750841192858",
-    "updated_at": "2026-12-11T15:44:00.116Z"
+    "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Martinook\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Kochetkov\"], [\"Svechnikov\", \"Jarvis\", \"Blake\", \"Aho\", \"Gostisbehere\"]]",
+    "source": "https://x.com/RyanHenkel_/status/2131796934163824915",
+    "updated_at": "2026-12-12T17:05:16.269Z"
   },
   "CBJ": {
     "goalie": "Greaves",

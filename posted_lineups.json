@@ -4476,6 +4476,52 @@
     "via": "@engelheather"
    }
   },
+  "CAR": {
+   "dfo": {
+    "at": "2026-12-12T17:08:39+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-12T17:02:50+00:00",
+    "ref": "2131796934163824915",
+    "via": "Ryan Henkel"
+   }
+  },
   "CBJ": {
    "nhlcom": {
     "at": "2026-12-12T13:38:40+00:00",
