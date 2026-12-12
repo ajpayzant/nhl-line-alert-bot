@@ -4520,6 +4520,50 @@
     "info_at": "2026-12-12T17:02:50+00:00",
     "ref": "2131796934163824915",
     "via": "Ryan Henkel"
+   },
+   "gameday": {
+    "at": "2026-12-12T17:10:28+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Svechnikov",
+      "Aho",
+      "Carrier"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Bussi",
+    "info_at": "2026-12-12T17:06:29+00:00",
+    "ref": "2131797853848690982",
+    "via": "@RyanHenkel_"
    }
   },
   "CBJ": {
