@@ -4564,7 +4564,7 @@
     "via": "Paul Hamilton"
    },
    "gameday": {
-    "at": "2026-12-12T16:04:37+00:00",
+    "at": "2026-12-12T23:39:24+00:00",
     "defense": [
      [
       "Zellweger",
@@ -4592,9 +4592,9 @@
       "Quinn"
      ],
      [
+      "Krebs",
       "Norris",
-      "Helenius",
-      "Krebs"
+      "Helenius"
      ],
      [
       "Malenstyn",
@@ -4602,9 +4602,9 @@
       "Carrick"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-12T16:02:39+00:00",
-    "ref": "2131781789752406209",
+    "goalie": "Luukkonen",
+    "info_at": "2026-12-12T23:37:59+00:00",
+    "ref": "2131896376812597572",
     "via": "@engelheather"
    },
    "nhlcom": {
@@ -5310,7 +5310,7 @@
     "via": "Rob Darragh"
    },
    "gameday": {
-    "at": "2026-12-12T17:06:28+00:00",
+    "at": "2026-12-12T23:39:24+00:00",
     "defense": [
      [
       "Forsling",
@@ -5328,12 +5328,12 @@
     "extra": [],
     "forwards": [
      [
-      "Verhaeghe",
+      "Tkachuk",
       "Barkov",
       "Reinhart"
      ],
      [
-      "Tkachuk",
+      "Verhaeghe",
       "Bennett",
       "Tkachuk"
      ],
@@ -5343,14 +5343,14 @@
       "Marchand"
      ],
      [
-      "Hathaway",
-      "Eller",
-      "Vilmanis"
+      "Imama",
+      "Vilmanis",
+      "Hathaway"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-12T17:02:01+00:00",
-    "ref": "2131796728311374281",
+    "goalie": "Markstrom",
+    "info_at": "2026-12-12T23:38:19+00:00",
+    "ref": "2131896462128923048",
     "via": "@darraghfla"
    },
    "nhlcom": {
