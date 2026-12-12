@@ -4697,6 +4697,50 @@
     "info_at": "2026-12-12T15:29:53+00:00",
     "ref": "2131773543495111134",
     "via": "Andrew Wilimek"
+   },
+   "gameday": {
+    "at": "2026-12-12T15:35:21+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Burakovsky",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Zetterlund",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Hodgson"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2026-12-12T15:34:47+00:00",
+    "ref": "2131774773676085313",
+    "via": "@AndrewWilimek"
    }
   },
   "PIT": {
