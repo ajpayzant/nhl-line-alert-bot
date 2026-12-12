@@ -28,11 +28,13 @@
   "BOS": {
     "goalie": "Swayman",
     "players": [
+      "Borgen",
       "Brunet",
       "Clifton",
       "Geekie",
       "Hagens",
       "Ivan",
+      "Jeannot",
       "Kastelic",
       "Khusnutdinov",
       "Kuraly",
@@ -43,13 +45,11 @@
       "Mittelstadt",
       "Peterka",
       "Poitras",
-      "Steeves",
-      "Zacha",
-      "Zadorov"
+      "Zacha"
     ],
-    "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Geekie\"], [\"Peterka\", \"Minten\", \"Poitras\"], [\"Khusnutdinov\", \"Ivan\", \"Hagens\"], [\"Steeves\", \"Kuraly\", \"Kastelic\"]], [[\"Brunet\", \"McAvoy\"], [\"Zadorov\", \"Clifton\"], [\"Lindholm\", \"Lohrei\"]], [\"Swayman\"], [\"Geekie\", \"Zacha\", \"Mittelstadt\", \"Peterka\", \"McAvoy\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020502",
-    "updated_at": "2026-12-12T15:07:48.335Z"
+    "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Geekie\"], [\"Peterka\", \"Minten\", \"Poitras\"], [\"Khusnutdinov\", \"Ivan\", \"Hagens\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Brunet\", \"McAvoy\"], [\"Lindholm\", \"Borgen\"], [\"Clifton\", \"Lohrei\"]], [\"Swayman\"], [\"Geekie\", \"Zacha\", \"Mittelstadt\", \"Peterka\", \"McAvoy\"]]",
+    "source": "https://x.com/jackstudley13/status/2131805346960486403",
+    "updated_at": "2026-12-12T17:39:13.813Z"
   },
   "BUF": {
     "goalie": "Lyon",
