@@ -4911,6 +4911,48 @@
     "info_at": "2026-12-12T16:03:17+00:00",
     "ref": "2131781948339036420",
     "via": "@BenPopeCST"
+   },
+   "nhlcom": {
+    "at": "2026-12-12T17:47:21+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Greene",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2026-12-12T17:46:59+00:00"
    }
   },
   "COL": {
@@ -5712,6 +5754,50 @@
     ],
     "goalie": "Stolarz",
     "info_at": "2026-12-12T17:39:47+00:00"
+   }
+  },
+  "UTA": {
+   "nhlcom": {
+    "at": "2026-12-12T17:47:21+00:00",
+    "defense": [
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ],
+     [
+      "Jones",
+      "Peeke"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Schmaltz",
+      "Trocheck"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Crouse",
+      "Hayton",
+      "McBain"
+     ],
+     [
+      "Yamamoto",
+      "Stenlund",
+      "Borikov"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-12T17:46:59+00:00"
    }
   },
   "VGK": {
