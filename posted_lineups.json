@@ -4342,6 +4342,94 @@
   }
  },
  "2026-12-12": {
+  "BOS": {
+   "nhlcom": {
+    "at": "2026-12-12T13:38:40+00:00",
+    "defense": [
+     [
+      "Brunet",
+      "McAvoy"
+     ],
+     [
+      "Aspirot",
+      "Clifton"
+     ],
+     [
+      "Lindholm",
+      "Lohrei"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Geekie"
+     ],
+     [
+      "Peterka",
+      "Minten",
+      "Poitras"
+     ],
+     [
+      "Hagens",
+      "Ivan",
+      "Khusnutdinov"
+     ],
+     [
+      "Steeves",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "Swayman",
+    "info_at": "2026-12-12T13:37:45+00:00"
+   }
+  },
+  "CBJ": {
+   "nhlcom": {
+    "at": "2026-12-12T13:38:40+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Fabbro"
+     ],
+     [
+      "Mateychuk",
+      "Gudbranson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Sillinger",
+      "Fantilli",
+      "Garland"
+     ],
+     [
+      "Monahan",
+      "Coyle",
+      "Nichushkin"
+     ],
+     [
+      "Pyyhtia",
+      "Lundeström",
+      "Williams"
+     ]
+    ],
+    "goalie": "Talbot",
+    "info_at": "2026-12-12T13:37:45+00:00"
+   }
+  },
   "COL": {
    "dfo": {
     "at": "2026-12-12T12:13:43+00:00",
@@ -4431,6 +4519,138 @@
     "goalie": "Forsberg",
     "info_at": "2026-12-12T02:50:05+00:00",
     "via": "Projected"
+   }
+  },
+  "MIN": {
+   "nhlcom": {
+    "at": "2026-12-12T13:38:40+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Faber"
+     ],
+     [
+      "Maatta",
+      "Spurgeon"
+     ],
+     [
+      "Kiersted",
+      "Bogosian"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Hartman",
+      "Brink"
+     ],
+     [
+      "Shabanov",
+      "Yurov",
+      "Sturm"
+     ],
+     [
+      "Foligno",
+      "McCarron",
+      "Gambrell"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2026-12-12T13:37:45+00:00"
+   }
+  },
+  "MTL": {
+   "nhlcom": {
+    "at": "2026-12-12T13:38:40+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Dobson"
+     ],
+     [
+      "Matheson",
+      "Reinbacher"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Texier"
+     ],
+     [
+      "Evans",
+      "Danault",
+      "Anderson"
+     ],
+     [
+      "Xhekaj",
+      "Kapanen",
+      "Beck"
+     ]
+    ],
+    "goalie": "Dobes",
+    "info_at": "2026-12-12T13:37:45+00:00"
+   }
+  },
+  "NJD": {
+   "nhlcom": {
+    "at": "2026-12-12T13:38:40+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Mantha",
+      "Lombardi",
+      "Boqvist"
+     ],
+     [
+      "Steeves",
+      "McLaughlin",
+      "Hameenaho"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-12T13:37:45+00:00"
    }
   },
   "PIT": {
@@ -4523,6 +4743,50 @@
     "info_at": "2026-12-11T19:19:05+00:00",
     "ref": "2131468834741854627",
     "via": "@sound_hockey"
+   }
+  },
+  "WPG": {
+   "nhlcom": {
+    "at": "2026-12-12T13:38:40+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Rosen",
+      "Lowry",
+      "Vilardi"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Daws",
+    "info_at": "2026-12-12T13:37:45+00:00"
    }
   }
  }
