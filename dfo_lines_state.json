@@ -56,6 +56,7 @@
     "players": [
       "Benson",
       "Carrick",
+      "Crevier",
       "Dahlin",
       "Doan",
       "Helenius",
@@ -63,7 +64,6 @@
       "Krebs",
       "Kulich",
       "Malenstyn",
-      "Metsa",
       "Norris",
       "Power",
       "Quinn",
@@ -73,7 +73,7 @@
       "Zellweger",
       "Zucker"
     ],
-    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Zucker\", \"Kulich\", \"Quinn\"], [\"Norris\", \"Helenius\", \"Krebs\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Metsa\", \"Timmins\"]], [\"Lyon\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Zucker\", \"Kulich\", \"Quinn\"], [\"Norris\", \"Helenius\", \"Krebs\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Crevier\", \"Timmins\"]], [\"Lyon\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
     "source": "https://x.com/pham1717/status/2131777349167264115",
     "updated_at": "2026-12-12T15:47:31.948Z"
   },
