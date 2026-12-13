@@ -5210,6 +5210,51 @@
     "via": "@dwillsnhl"
    }
   },
+  "MTL": {
+   "dfo": {
+    "at": "2026-12-13T20:08:35+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Reinbacher"
+     ],
+     [
+      "Matheson",
+      "Dobson"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Kapanen"
+     ],
+     [
+      "Beck",
+      "Evans",
+      "Anderson"
+     ],
+     [
+      "Bolduc",
+      "Danault",
+      "Texier"
+     ]
+    ],
+    "goalie": "Fowler",
+    "info_at": "2026-12-13T20:07:23+00:00",
+    "via": "https://www.nhl.com/gamecenter/2026020515"
+   }
+  },
   "NYI": {
    "gameday": {
     "at": "2026-12-13T16:32:27+00:00",

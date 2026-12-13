@@ -52,7 +52,7 @@
     "updated_at": "2026-12-13T17:46:03.906Z"
   },
   "BUF": {
-    "goalie": "Luukkonen",
+    "goalie": "Ellis",
     "players": [
       "Benson",
       "Carrick",
@@ -73,9 +73,9 @@
       "Zellweger",
       "Zucker"
     ],
-    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Zucker\", \"Kulich\", \"Quinn\"], [\"Krebs\", \"Norris\", \"Helenius\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Crevier\"]], [\"Luukkonen\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
-    "source": "https://x.com/rachelmlenzi/status/2131896279739535510",
-    "updated_at": "2026-12-12T23:40:45.656Z"
+    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Zucker\", \"Kulich\", \"Quinn\"], [\"Krebs\", \"Norris\", \"Helenius\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Crevier\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020518",
+    "updated_at": "2026-12-13T20:05:38.803Z"
   },
   "CAR": {
     "goalie": "Kochetkov",
@@ -384,8 +384,8 @@
       "Xhekaj"
     ],
     "signature": "[[[\"Caufield\", \"Suzuki\", \"Slafkovsky\"], [\"Newhook\", \"Larkin\", \"Kapanen\"], [\"Beck\", \"Evans\", \"Anderson\"], [\"Bolduc\", \"Danault\", \"Texier\"]], [[\"Hutson\", \"Reinbacher\"], [\"Matheson\", \"Dobson\"], [\"Xhekaj\", \"Carrier\"]], [\"Fowler\"], [\"Larkin\", \"Suzuki\", \"Slafkovsky\", \"Caufield\", \"Hutson\"]]",
-    "source": "https://x.com/mndamico/status/2131806898735202368",
-    "updated_at": "2026-12-12T17:45:06.630Z"
+    "source": "https://www.nhl.com/gamecenter/2026020515",
+    "updated_at": "2026-12-13T20:07:23.161Z"
   },
   "NJD": {
     "goalie": "Hellebuyck",
