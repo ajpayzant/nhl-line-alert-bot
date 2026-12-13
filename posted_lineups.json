@@ -5302,6 +5302,50 @@
    }
   },
   "NYR": {
+   "dfo": {
+    "at": "2026-12-13T23:41:39+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Robertson",
+      "Morrow"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kartye",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Cuylle",
+      "Miller",
+      "Tarasenko"
+     ],
+     [
+      "Sasson",
+      "McLeod",
+      "Chmelar"
+     ],
+     [
+      "Raddysh",
+      "Laba",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Garand",
+    "info_at": "2026-12-13T22:35:41+00:00",
+    "ref": "2132243085572645010",
+    "via": "Jonny Lazarus"
+   },
    "gameday": {
     "at": "2026-12-13T22:37:33+00:00",
     "defense": [
@@ -5691,7 +5735,7 @@
   },
   "TOR": {
    "dfo": {
-    "at": "2026-12-13T22:01:39+00:00",
+    "at": "2026-12-13T23:41:39+00:00",
     "defense": [
      [
       "McCabe",
@@ -5730,9 +5774,53 @@
      ]
     ],
     "goalie": "Bobrovsky",
-    "info_at": "2026-12-13T21:53:55+00:00",
-    "ref": "2132232572956713009",
-    "via": "Projected"
+    "info_at": "2026-12-13T23:38:13+00:00",
+    "ref": "2132258824795099398",
+    "via": "David Alter"
+   },
+   "gameday": {
+    "at": "2026-12-13T23:41:25+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Danford"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cowan",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Paul",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Bobrovsky",
+    "info_at": "2026-12-13T23:39:25+00:00",
+    "ref": "2132259125799321602",
+    "via": "@koshtorontosun"
    },
    "nhlcom": {
     "at": "2026-12-13T17:44:27+00:00",
