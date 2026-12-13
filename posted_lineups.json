@@ -5599,6 +5599,50 @@
     "info_at": "2026-12-13T23:47:00+00:00",
     "via": "St. Louis Blues"
    },
+   "gameday": {
+    "at": "2026-12-13T23:52:20+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "Holloway",
+      "McTavish",
+      "McMichael"
+     ],
+     [
+      "Kaskimaki",
+      "Buchnevich",
+      "Berggren"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Binnington",
+    "info_at": "2026-12-13T23:51:28+00:00",
+    "ref": "2132262157266075690",
+    "via": "@jprutherford"
+   },
    "nhlcom": {
     "at": "2026-12-13T16:07:23+00:00",
     "defense": [
