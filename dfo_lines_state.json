@@ -47,9 +47,9 @@
       "Poitras",
       "Zacha"
     ],
-    "signature": "[[[\"Geekie\", \"Zacha\", \"Hagens\"], [\"Peterka\", \"Minten\", \"Poitras\"], [\"Mittelstadt\", \"Ivan\", \"Khusnutdinov\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Brunet\", \"McAvoy\"], [\"Aspirot\", \"Borgen\"], [\"Clifton\", \"Lohrei\"]], [\"DiPietro\"], [\"Geekie\", \"Zacha\", \"Mittelstadt\", \"Peterka\", \"McAvoy\"]]",
-    "source": "https://x.com/globejimmcbride/status/2132157639643828552",
-    "updated_at": "2026-12-13T17:01:29.426Z"
+    "signature": "[[[\"Hagens\", \"Zacha\", \"Geekie\"], [\"Peterka\", \"Minten\", \"Poitras\"], [\"Mittelstadt\", \"Ivan\", \"Khusnutdinov\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Brunet\", \"McAvoy\"], [\"Aspirot\", \"Borgen\"], [\"Lohrei\", \"Clifton\"]], [\"DiPietro\"], [\"Geekie\", \"Zacha\", \"Mittelstadt\", \"Peterka\", \"McAvoy\"]]",
+    "source": "https://pro.x.com/CanesPR/status/2132169904677695604/photo/1",
+    "updated_at": "2026-12-13T17:46:03.906Z"
   },
   "BUF": {
     "goalie": "Luukkonen",
@@ -84,6 +84,7 @@
       "Blake",
       "Carrier",
       "Chatfield",
+      "Deslauriers",
       "Ehlers",
       "Gostisbehere",
       "Hall",
@@ -92,16 +93,15 @@
       "Martinook",
       "Miller",
       "Nikishin",
-      "Robinson",
       "Slavin",
       "Staal",
       "Stankoven",
       "Svechnikov",
       "Walker"
     ],
-    "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Martinook\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Kochetkov\"], [\"Svechnikov\", \"Aho\", \"Blake\", \"Ehlers\", \"Gostisbehere\"]]",
-    "source": "https://www.nhl.com/hurricanes/news/projected-lineup-december-13-vs-boston",
-    "updated_at": "2026-12-13T16:54:18.613Z"
+    "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Martinook\", \"Jankowski\", \"Deslauriers\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Kochetkov\"], [\"Svechnikov\", \"Aho\", \"Blake\", \"Ehlers\", \"Gostisbehere\"]]",
+    "source": "https://x.com/WaltRuff/status/2132167659404026287",
+    "updated_at": "2026-12-13T17:43:55.099Z"
   },
   "CBJ": {
     "goalie": "Greaves",
