@@ -314,26 +314,26 @@
     "players": [
       "Anderson",
       "Armia",
-      "Ceci",
       "Clarke",
       "Doughty",
       "Dumoulin",
       "Edmundson",
       "Fiala",
+      "Gustafsson",
       "Haula",
-      "Helenius",
       "Kempe",
       "Laferriere",
       "Laughton",
       "Lee",
       "Moore",
       "Panarin",
+      "Perry",
       "Turcotte",
       "Zuccarello"
     ],
-    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Fiala\", \"Turcotte\", \"Zuccarello\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Laughton\", \"Helenius\"]], [[\"Anderson\", \"Doughty\"], [\"Dumoulin\", \"Clarke\"], [\"Edmundson\", \"Ceci\"]], [\"Forsberg\"], [\"Fiala\", \"Laferriere\", \"Kempe\", \"Panarin\", \"Clarke\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020513",
-    "updated_at": "2026-12-12T15:05:46.576Z"
+    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Fiala\", \"Turcotte\", \"Zuccarello\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Laughton\", \"Perry\"]], [[\"Anderson\", \"Doughty\"], [\"Gustafsson\", \"Clarke\"], [\"Edmundson\", \"Dumoulin\"]], [\"Forsberg\"], [\"Fiala\", \"Laferriere\", \"Kempe\", \"Panarin\", \"Gustafsson\"]]",
+    "source": "",
+    "updated_at": "2026-12-13T01:16:30.271Z"
   },
   "MIN": {
     "goalie": "Wallstedt",
