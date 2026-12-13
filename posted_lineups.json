@@ -5177,6 +5177,39 @@
     "info_at": "2026-12-13T15:00:21+00:00"
    }
   },
+  "CGY": {
+   "gameday": {
+    "at": "2026-12-13T18:57:35+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Farabee",
+      "Frost",
+      "Coronato"
+     ],
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Strome"
+     ],
+     [
+      "?Kerins",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-13T18:55:59+00:00",
+    "ref": "2132187798132408665",
+    "via": "@dwillsnhl"
+   }
+  },
   "NYI": {
    "gameday": {
     "at": "2026-12-13T16:32:27+00:00",
