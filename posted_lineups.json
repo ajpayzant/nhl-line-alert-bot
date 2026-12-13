@@ -5389,6 +5389,39 @@
     "info_at": "2026-12-13T18:46:34+00:00"
    }
   },
+  "PHI": {
+   "gameday": {
+    "at": "2026-12-13T20:21:26+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Martone",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Zegras",
+      "Dvorak",
+      "Tippett"
+     ],
+     [
+      "Knuble",
+      "Barkey",
+      "Foerster"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-13T20:19:39+00:00",
+    "ref": "2132208850480812057",
+    "via": "@jackiespiegel93"
+   }
+  },
   "STL": {
    "dfo": {
     "at": "2026-12-13T12:18:48+00:00",
