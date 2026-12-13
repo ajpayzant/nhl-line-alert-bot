@@ -5621,6 +5621,50 @@
     "info_at": "2026-12-12T02:50:05+00:00",
     "via": "Projected"
    },
+   "gameday": {
+    "at": "2026-12-13T02:40:29+00:00",
+    "defense": [
+     [
+      "Anderson",
+      "Doughty"
+     ],
+     [
+      "Dumoulin",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Gustafsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Laughton",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Helenius",
+      "Perry"
+     ]
+    ],
+    "goalie": "Forsberg",
+    "info_at": "2026-12-13T02:39:40+00:00",
+    "ref": "2131942100350722169",
+    "via": "@DooleyLAK"
+   },
    "nhlcom": {
     "at": "2026-12-13T01:24:27+00:00",
     "defense": [
@@ -7026,7 +7070,7 @@
     "via": "Brendan Batchelor"
    },
    "gameday": {
-    "at": "2026-12-12T19:07:34+00:00",
+    "at": "2026-12-13T02:40:28+00:00",
     "defense": [
      [
       "Oleksiak",
@@ -7048,16 +7092,11 @@
       "Cotter",
       "Wouters",
       "Quillan"
-     ],
-     [
-      "Bains",
-      "Reinhardt",
-      "Gallagher"
      ]
     ],
     "goalie": "",
-    "info_at": "2026-12-12T19:05:58+00:00",
-    "ref": "2131827922604573001",
+    "info_at": "2026-12-13T02:39:35+00:00",
+    "ref": "2131942078955544605",
     "via": "@BatchHockey"
    },
    "nhlcom": {
