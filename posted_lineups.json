@@ -4821,6 +4821,48 @@
     "info_at": "2026-12-12T23:55:00+00:00",
     "ref": "2131900657393131999",
     "via": "@AnaheimDucks"
+   },
+   "nhlcom": {
+    "at": "2026-12-13T17:44:27+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Wahlberg",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Malott",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Nesterenko",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Dostal",
+    "info_at": "2026-12-13T17:43:44+00:00"
    }
   },
   "BOS": {
@@ -5312,6 +5354,50 @@
     ],
     "goalie": "Hildeby",
     "info_at": "2026-12-13T16:06:45+00:00"
+   }
+  },
+  "TOR": {
+   "nhlcom": {
+    "at": "2026-12-13T17:44:27+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Danford"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cowan",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Paul",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Bobrovsky",
+    "info_at": "2026-12-13T17:43:44+00:00"
    }
   }
  }
