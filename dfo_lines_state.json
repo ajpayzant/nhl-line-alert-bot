@@ -1,6 +1,6 @@
 {
   "ANA": {
-    "goalie": "Husso",
+    "goalie": "Dostal",
     "players": [
       "Carlsson",
       "Caulfield",
@@ -21,12 +21,12 @@
       "Solberg",
       "Wahlberg"
     ],
-    "signature": "[[[\"Wahlberg\", \"Carlsson\", \"Gauthier\"], [\"Killorn\", \"Granlund\", \"Sennecke\"], [\"Malott\", \"Poehling\", \"Caulfield\"], [\"Greer\", \"Nesterenko\", \"Colangelo\"]], [[\"Lacombe\", \"Moore\"], [\"Solberg\", \"Luneau\"], [\"Mintyukov\", \"Helleson\"]], [\"Husso\"], [\"Sennecke\", \"Carlsson\", \"Granlund\", \"Lacombe\", \"Gauthier\"]]",
+    "signature": "[[[\"Wahlberg\", \"Carlsson\", \"Gauthier\"], [\"Killorn\", \"Granlund\", \"Sennecke\"], [\"Malott\", \"Poehling\", \"Caulfield\"], [\"Greer\", \"Nesterenko\", \"Colangelo\"]], [[\"Lacombe\", \"Moore\"], [\"Solberg\", \"Luneau\"], [\"Mintyukov\", \"Helleson\"]], [\"Dostal\"], [\"Sennecke\", \"Carlsson\", \"Granlund\", \"Lacombe\", \"Gauthier\"]]",
     "source": "https://x.com/AnaheimDucks/status/2131900657393131999",
     "updated_at": "2026-12-12T23:56:40.569Z"
   },
   "BOS": {
-    "goalie": "Swayman",
+    "goalie": "DiPietro",
     "players": [
       "Borgen",
       "Brunet",
@@ -47,7 +47,7 @@
       "Poitras",
       "Zacha"
     ],
-    "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Geekie\"], [\"Peterka\", \"Minten\", \"Poitras\"], [\"Khusnutdinov\", \"Ivan\", \"Hagens\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Brunet\", \"McAvoy\"], [\"Lindholm\", \"Borgen\"], [\"Clifton\", \"Lohrei\"]], [\"Swayman\"], [\"Geekie\", \"Zacha\", \"Mittelstadt\", \"Peterka\", \"McAvoy\"]]",
+    "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Geekie\"], [\"Peterka\", \"Minten\", \"Poitras\"], [\"Khusnutdinov\", \"Ivan\", \"Hagens\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Brunet\", \"McAvoy\"], [\"Lindholm\", \"Borgen\"], [\"Clifton\", \"Lohrei\"]], [\"DiPietro\"], [\"Geekie\", \"Zacha\", \"Mittelstadt\", \"Peterka\", \"McAvoy\"]]",
     "source": "https://x.com/jackstudley13/status/2131805346960486403",
     "updated_at": "2026-12-12T17:39:13.813Z"
   },
@@ -104,7 +104,7 @@
     "updated_at": "2026-12-12T17:05:16.269Z"
   },
   "CBJ": {
-    "goalie": "Talbot",
+    "goalie": "Greaves",
     "players": [
       "Christiansen",
       "Coyle",
@@ -125,7 +125,7 @@
       "Werenski",
       "Williams"
     ],
-    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Sillinger\", \"Fantilli\", \"Garland\"], [\"Monahan\", \"Coyle\", \"Nichushkin\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Christiansen\", \"Gudbranson\"]], [\"Talbot\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
+    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Sillinger\", \"Fantilli\", \"Garland\"], [\"Monahan\", \"Coyle\", \"Nichushkin\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Christiansen\", \"Gudbranson\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
     "source": "https://x.com/mark_scheig/status/2131805283789709562",
     "updated_at": "2026-12-12T17:37:40.172Z"
   },
@@ -621,7 +621,7 @@
     "updated_at": "2026-12-12T15:06:20.174Z"
   },
   "STL": {
-    "goalie": "Hofer",
+    "goalie": "Binnington",
     "players": [
       "Barron",
       "Berggren",
@@ -642,12 +642,12 @@
       "Suter",
       "Toropchenko"
     ],
-    "signature": "[[[\"Neighbours\", \"McTavish\", \"Snuggerud\"], [\"Holloway\", \"McMichael\", \"Stenberg\"], [\"Kaskimaki\", \"Buchnevich\", \"Berggren\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Barron\", \"Mailloux\"], [\"Fowler\", \"Carlo\"]], [\"Hofer\"], [\"Neighbours\", \"Buchnevich\", \"McTavish\", \"Snuggerud\", \"Broberg\"]]",
+    "signature": "[[[\"Neighbours\", \"McTavish\", \"Snuggerud\"], [\"Holloway\", \"McMichael\", \"Stenberg\"], [\"Kaskimaki\", \"Buchnevich\", \"Berggren\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Barron\", \"Mailloux\"], [\"Fowler\", \"Carlo\"]], [\"Binnington\"], [\"Neighbours\", \"Buchnevich\", \"McTavish\", \"Snuggerud\", \"Broberg\"]]",
     "source": "https://x.com/jprutherford/status/2131820560803864722",
     "updated_at": "2026-12-12T18:38:38.340Z"
   },
   "TBL": {
-    "goalie": "Vasilevskiy",
+    "goalie": "Hildeby",
     "players": [
       "Carlson",
       "Cernak",
@@ -668,7 +668,7 @@
       "Sabourin",
       "Viel"
     ],
-    "signature": "[[[\"Guentzel\", \"Point\", \"Goncalves\"], [\"Girgensons\", \"Mikheyev\"], [\"Viel\", \"Gourde\", \"Pelletier\"], [\"Harkins\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"Hedman\", \"Moser\"], [\"McDonagh\", \"Cernak\"]], [\"Vasilevskiy\"], [\"Guentzel\", \"Point\", \"Goncalves\", \"Carlson\", \"Mercuri\"], [\"Crozier\"]]",
+    "signature": "[[[\"Guentzel\", \"Point\", \"Goncalves\"], [\"Girgensons\", \"Mikheyev\"], [\"Viel\", \"Gourde\", \"Pelletier\"], [\"Harkins\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"Hedman\", \"Moser\"], [\"McDonagh\", \"Cernak\"]], [\"Hildeby\"], [\"Guentzel\", \"Point\", \"Goncalves\", \"Carlson\", \"Mercuri\"], [\"Crozier\"]]",
     "source": "https://x.com/BenjaminJReport/status/2131842659983753711",
     "updated_at": "2026-12-12T20:05:58.838Z"
   },
