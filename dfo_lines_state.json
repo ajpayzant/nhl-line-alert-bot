@@ -543,7 +543,7 @@
     "updated_at": "2026-12-11T23:49:12.089Z"
   },
   "PIT": {
-    "goalie": "Silovs",
+    "goalie": "Murashov",
     "players": [
       "Carlile",
       "Crosby",
@@ -564,9 +564,9 @@
       "Rust",
       "Stastney"
     ],
-    "signature": "[[[\"Rakell\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Robertson\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"Carlile\", \"Letang\"]], [\"Silovs\"], [\"Rust\", \"Crosby\", \"Rakell\", \"Karlsson\", \"Malkin\"]]",
-    "source": "https://x.com/king_jemison/status/2131466157026869615?s=20",
-    "updated_at": "2026-12-12T12:30:39.957Z"
+    "signature": "[[[\"Rakell\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Robertson\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"Carlile\", \"Letang\"]], [\"Murashov\"], [\"Rust\", \"Crosby\", \"Rakell\", \"Karlsson\", \"Malkin\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020516",
+    "updated_at": "2026-12-13T20:22:20.325Z"
   },
   "SEA": {
     "goalie": "Grubauer",
@@ -668,9 +668,9 @@
       "Sabourin",
       "Viel"
     ],
-    "signature": "[[[\"Guentzel\", \"Point\", \"Goncalves\"], [\"Girgensons\", \"Mikheyev\"], [\"Viel\", \"Gourde\", \"Pelletier\"], [\"Harkins\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"Hedman\", \"Moser\"], [\"McDonagh\", \"Cernak\"]], [\"Hildeby\"], [\"Guentzel\", \"Point\", \"Goncalves\", \"Carlson\", \"Mercuri\"], [\"Crozier\"]]",
-    "source": "https://x.com/BenjaminJReport/status/2131842659983753711",
-    "updated_at": "2026-12-12T20:05:58.838Z"
+    "signature": "[[[\"Guentzel\", \"Point\", \"Goncalves\"], [\"Hedman\", \"Girgensons\", \"Mikheyev\"], [\"Viel\", \"Gourde\", \"Pelletier\"], [\"Harkins\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Cernak\"], [\"Moser\", \"Crozier\"]], [\"Hildeby\"], [\"Mercuri\", \"Point\", \"Guentzel\", \"Carlson\", \"Goncalves\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020516",
+    "updated_at": "2026-12-13T20:20:18.420Z"
   },
   "TOR": {
     "goalie": "Bobrovsky",

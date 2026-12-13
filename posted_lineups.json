@@ -5422,6 +5422,51 @@
     "via": "@jackiespiegel93"
    }
   },
+  "PIT": {
+   "dfo": {
+    "at": "2026-12-13T20:23:29+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Dewar",
+      "Lizotte",
+      "Robertson"
+     ]
+    ],
+    "goalie": "Murashov",
+    "info_at": "2026-12-13T20:22:20+00:00",
+    "via": "https://www.nhl.com/gamecenter/2026020516"
+   }
+  },
   "STL": {
    "dfo": {
     "at": "2026-12-13T12:18:48+00:00",
