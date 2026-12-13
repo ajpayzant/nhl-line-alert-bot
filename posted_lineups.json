@@ -5045,6 +5045,48 @@
     "info_at": "2026-12-12T18:36:43+00:00",
     "ref": "2131820560803864722",
     "via": "Jeremy Rutherford"
+   },
+   "nhlcom": {
+    "at": "2026-12-13T16:07:23+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "McTavish",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "Holloway",
+      "Stenberg"
+     ],
+     [
+      "Kaskimaki",
+      "Buchnevich",
+      "Berggren"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Binnington",
+    "info_at": "2026-12-13T16:06:45+00:00"
    }
   },
   "TBL": {
@@ -5092,6 +5134,49 @@
     "info_at": "2026-12-12T20:04:32+00:00",
     "ref": "2131842659983753711",
     "via": "Benjamin Pierce"
+   },
+   "nhlcom": {
+    "at": "2026-12-13T16:07:23+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "Hedman",
+      "Moser"
+     ]
+    ],
+    "extra": [
+     "Crozier"
+    ],
+    "forwards": [
+     [
+      "Guentzel",
+      "Point",
+      "Goncalves"
+     ],
+     [
+      "Girgensons",
+      "Mikheyev"
+     ],
+     [
+      "Viel",
+      "Gourde",
+      "Pelletier"
+     ],
+     [
+      "Harkins",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Hildeby",
+    "info_at": "2026-12-13T16:06:45+00:00"
    }
   }
  }
