@@ -5579,7 +5579,7 @@
   },
   "LAK": {
    "dfo": {
-    "at": "2026-12-12T12:13:53+00:00",
+    "at": "2026-12-13T02:43:42+00:00",
     "defense": [
      [
       "Anderson",
@@ -5591,7 +5591,7 @@
      ],
      [
       "Edmundson",
-      "Ceci"
+      "Gustafsson"
      ]
     ],
     "extra": [],
@@ -5603,7 +5603,7 @@
      ],
      [
       "Fiala",
-      "Turcotte",
+      "Laughton",
       "Zuccarello"
      ],
      [
@@ -5613,13 +5613,14 @@
      ],
      [
       "Lee",
-      "Laughton",
-      "Helenius"
+      "Helenius",
+      "Perry"
      ]
     ],
     "goalie": "Forsberg",
-    "info_at": "2026-12-12T02:50:05+00:00",
-    "via": "Projected"
+    "info_at": "2026-12-13T02:38:42+00:00",
+    "ref": "2131941853297807424",
+    "via": "Zach Dooley"
    },
    "gameday": {
     "at": "2026-12-13T02:40:29+00:00",
@@ -7026,7 +7027,7 @@
   },
   "VAN": {
    "dfo": {
-    "at": "2026-12-12T19:13:32+00:00",
+    "at": "2026-12-13T02:43:42+00:00",
     "defense": [
      [
       "Oleksiak",
@@ -7065,8 +7066,8 @@
      ]
     ],
     "goalie": "Lankinen",
-    "info_at": "2026-12-12T19:04:14+00:00",
-    "ref": "2131827486702829800",
+    "info_at": "2026-12-13T02:38:32+00:00",
+    "ref": "2131941814110208054",
     "via": "Brendan Batchelor"
    },
    "gameday": {

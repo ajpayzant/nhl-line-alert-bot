@@ -321,6 +321,7 @@
       "Fiala",
       "Gustafsson",
       "Haula",
+      "Helenius",
       "Kempe",
       "Laferriere",
       "Laughton",
@@ -328,12 +329,11 @@
       "Moore",
       "Panarin",
       "Perry",
-      "Turcotte",
       "Zuccarello"
     ],
-    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Fiala\", \"Turcotte\", \"Zuccarello\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Laughton\", \"Perry\"]], [[\"Anderson\", \"Doughty\"], [\"Gustafsson\", \"Clarke\"], [\"Edmundson\", \"Dumoulin\"]], [\"Forsberg\"], [\"Fiala\", \"Laferriere\", \"Kempe\", \"Panarin\", \"Gustafsson\"]]",
-    "source": "",
-    "updated_at": "2026-12-13T01:16:30.271Z"
+    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Fiala\", \"Laughton\", \"Zuccarello\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Helenius\", \"Perry\"]], [[\"Anderson\", \"Doughty\"], [\"Dumoulin\", \"Clarke\"], [\"Edmundson\", \"Gustafsson\"]], [\"Forsberg\"], [\"Fiala\", \"Laferriere\", \"Kempe\", \"Panarin\", \"Gustafsson\"]]",
+    "source": "https://x.com/DooleyLAK/status/2131941853297807424",
+    "updated_at": "2026-12-13T02:42:04.583Z"
   },
   "MIN": {
     "goalie": "Wallstedt",
@@ -747,8 +747,8 @@
       "Wouters"
     ],
     "signature": "[[[\"Rossi\", \"Pettersson\", \"Boeser\"], [\"Ohgren\", \"Cootes\", \"Lekkerimaki\"], [\"O'Connor\", \"Mueller\", \"Karlsson\"], [\"Quillan\", \"Wouters\", \"Cotter\"]], [[\"Oleksiak\", \"Hronek\"], [\"Nils Pettersson\", \"Willander\"], [\"Kudryavtsev\", \"Schenn\"]], [\"Lankinen\"], [\"Lekkerimaki\", \"Rossi\", \"Boeser\", \"Hronek\", \"Pettersson\"]]",
-    "source": "https://x.com/BatchHockey/status/2131827486702829800",
-    "updated_at": "2026-12-12T19:09:39.253Z"
+    "source": "https://x.com/BatchHockey/status/2131941814110208054",
+    "updated_at": "2026-12-13T02:40:06.684Z"
   },
   "VGK": {
     "goalie": "Hill",
