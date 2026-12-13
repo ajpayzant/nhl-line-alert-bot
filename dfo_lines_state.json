@@ -675,7 +675,6 @@
   "TOR": {
     "goalie": "Bobrovsky",
     "players": [
-      "Blankenburg",
       "Blueger",
       "Cowan",
       "Danford",
@@ -685,6 +684,7 @@
       "Matthews",
       "McCabe",
       "McKenna",
+      "Mermis",
       "Nylander",
       "Paul",
       "Raddysh",
@@ -694,9 +694,9 @@
       "Stecher",
       "Tavares"
     ],
-    "signature": "[[[\"Cowan\", \"Matthews\", \"Roslovic\"], [\"Paul\", \"Tavares\", \"Nylander\"], [\"McKenna\", \"Sissons\", \"Marchenko\"], [\"Duhaime\", \"Blueger\", \"Joshua\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Blankenburg\", \"Danford\"]], [\"Bobrovsky\"], [\"Marchenko\", \"Tavares\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
-    "source": "",
-    "updated_at": "2026-12-13T19:59:34.250Z"
+    "signature": "[[[\"Cowan\", \"Matthews\", \"Roslovic\"], [\"Paul\", \"Tavares\", \"Nylander\"], [\"McKenna\", \"Sissons\", \"Marchenko\"], [\"Duhaime\", \"Blueger\", \"Joshua\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Mermis\", \"Danford\"]], [\"Bobrovsky\"], [\"Marchenko\", \"Tavares\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
+    "source": "https://x.com/Arunthings/status/2132232572956713009",
+    "updated_at": "2026-12-13T21:57:18.623Z"
   },
   "UTA": {
     "goalie": "Vejmelka",
