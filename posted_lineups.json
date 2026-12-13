@@ -4909,6 +4909,50 @@
     "info_at": "2026-12-13T17:44:53+00:00",
     "ref": "2132169904677695604",
     "via": "@CanesPR"
+   },
+   "gameday": {
+    "at": "2026-12-13T17:55:31+00:00",
+    "defense": [
+     [
+      "Brunet",
+      "McAvoy"
+     ],
+     [
+      "Aspirot",
+      "Borgen"
+     ],
+     [
+      "Lohrei",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Hagens",
+      "Zacha",
+      "Geekie"
+     ],
+     [
+      "Peterka",
+      "Minten",
+      "Poitras"
+     ],
+     [
+      "Mittelstadt",
+      "Ivan",
+      "Khusnutdinov"
+     ],
+     [
+      "Jeannot",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "DiPietro",
+    "info_at": "2026-12-13T17:53:37+00:00",
+    "ref": "2132172099842454007",
+    "via": "@globejimmcbride"
    }
   },
   "CAR": {
