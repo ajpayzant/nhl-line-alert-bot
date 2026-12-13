@@ -28,6 +28,7 @@
   "BOS": {
     "goalie": "DiPietro",
     "players": [
+      "Aspirot",
       "Borgen",
       "Brunet",
       "Clifton",
@@ -38,7 +39,6 @@
       "Kastelic",
       "Khusnutdinov",
       "Kuraly",
-      "Lindholm",
       "Lohrei",
       "McAvoy",
       "Minten",
@@ -47,9 +47,9 @@
       "Poitras",
       "Zacha"
     ],
-    "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Geekie\"], [\"Peterka\", \"Minten\", \"Poitras\"], [\"Khusnutdinov\", \"Ivan\", \"Hagens\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Brunet\", \"McAvoy\"], [\"Lindholm\", \"Borgen\"], [\"Clifton\", \"Lohrei\"]], [\"DiPietro\"], [\"Geekie\", \"Zacha\", \"Mittelstadt\", \"Peterka\", \"McAvoy\"]]",
-    "source": "https://x.com/jackstudley13/status/2131805346960486403",
-    "updated_at": "2026-12-12T17:39:13.813Z"
+    "signature": "[[[\"Geekie\", \"Zacha\", \"Hagens\"], [\"Peterka\", \"Minten\", \"Poitras\"], [\"Mittelstadt\", \"Ivan\", \"Khusnutdinov\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Brunet\", \"McAvoy\"], [\"Aspirot\", \"Borgen\"], [\"Clifton\", \"Lohrei\"]], [\"DiPietro\"], [\"Geekie\", \"Zacha\", \"Mittelstadt\", \"Peterka\", \"McAvoy\"]]",
+    "source": "https://x.com/globejimmcbride/status/2132157639643828552",
+    "updated_at": "2026-12-13T17:01:29.426Z"
   },
   "BUF": {
     "goalie": "Luukkonen",
