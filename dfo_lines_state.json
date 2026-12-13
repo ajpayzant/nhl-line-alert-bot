@@ -638,13 +638,13 @@
       "Neighbours",
       "Parayko",
       "Snuggerud",
-      "Stenberg",
       "Suter",
+      "Thomas",
       "Toropchenko"
     ],
-    "signature": "[[[\"Neighbours\", \"McTavish\", \"Snuggerud\"], [\"Holloway\", \"McMichael\", \"Stenberg\"], [\"Kaskimaki\", \"Buchnevich\", \"Berggren\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Barron\", \"Mailloux\"], [\"Fowler\", \"Carlo\"]], [\"Binnington\"], [\"Neighbours\", \"Buchnevich\", \"McTavish\", \"Snuggerud\", \"Broberg\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020523",
-    "updated_at": "2026-12-13T20:58:20.825Z"
+    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"Holloway\", \"McMichael\", \"McTavish\"], [\"Kaskimaki\", \"Buchnevich\", \"Berggren\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Barron\", \"Mailloux\"], [\"Fowler\", \"Carlo\"]], [\"Binnington\"], [\"Neighbours\", \"Thomas\", \"McTavish\", \"Snuggerud\", \"Broberg\"]]",
+    "source": "https://www.nhl.com/blues/news/projected-lineup-dec-13-vs-tampa-bay",
+    "updated_at": "2026-12-13T23:47:00.726Z"
   },
   "TBL": {
     "goalie": "Hildeby",
