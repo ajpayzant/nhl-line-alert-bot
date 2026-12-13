@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-12T22:53:18.887Z",
+ "article_updated": "2026-12-13T01:22:50.407Z",
  "lineups": {
   "2026-12-09:DAL": {
    "article_updated": "2026-12-09T17:38:38.932Z",
@@ -2302,19 +2302,19 @@
    ]
   },
   "2026-12-12:LAK": {
-   "article_updated": "2026-12-12T19:42:20.033Z",
+   "article_updated": "2026-12-13T01:22:50.407Z",
    "defense": [
     [
      "Mikey Anderson",
      "Drew Doughty"
     ],
     [
-     "Brian Dumoulin",
+     "Erik Gustafsson",
      "Brandt Clarke"
     ],
     [
-     "Joel Edmundson",
-     "Cody Ceci"
+     "Brian Dumoulin",
+     "Joel Edmundson"
     ]
    ],
    "extra": [],
@@ -2337,7 +2337,7 @@
     [
      "Andre Lee",
      "Samuel Helenius",
-     "Alex Turcotte"
+     "Corey Perry"
     ]
    ],
    "goalies": [
@@ -2345,7 +2345,8 @@
     "Darcy Kuemper"
    ],
    "scratched": [
-    "Corey Perry"
+    "Cody Ceci",
+    "Alex Turcotte"
    ]
   },
   "2026-12-12:MIN": {

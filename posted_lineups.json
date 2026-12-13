@@ -5622,19 +5622,19 @@
     "via": "Projected"
    },
    "nhlcom": {
-    "at": "2026-12-12T19:42:30+00:00",
+    "at": "2026-12-13T01:24:27+00:00",
     "defense": [
      [
       "Anderson",
       "Doughty"
      ],
      [
-      "Dumoulin",
+      "Gustafsson",
       "Clarke"
      ],
      [
-      "Edmundson",
-      "Ceci"
+      "Dumoulin",
+      "Edmundson"
      ]
     ],
     "extra": [],
@@ -5657,11 +5657,11 @@
      [
       "Lee",
       "Helenius",
-      "Turcotte"
+      "Perry"
      ]
     ],
     "goalie": "Forsberg",
-    "info_at": "2026-12-12T19:42:20+00:00"
+    "info_at": "2026-12-13T01:22:50+00:00"
    }
   },
   "MIN": {
