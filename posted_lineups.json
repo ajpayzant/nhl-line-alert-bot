@@ -5091,7 +5091,7 @@
   },
   "CBJ": {
    "dfo": {
-    "at": "2026-12-13T20:50:50+00:00",
+    "at": "2026-12-13T22:36:42+00:00",
     "defense": [
      [
       "Werenski",
@@ -5102,8 +5102,8 @@
       "Mateychuk"
      ],
      [
-      "Fabbro",
-      "Gudbranson"
+      "Gudbranson",
+      "Fabbro"
      ]
     ],
     "extra": [],
@@ -5130,9 +5130,9 @@
      ]
     ],
     "goalie": "Greaves",
-    "info_at": "2026-12-13T20:36:14+00:00",
-    "ref": "2132213024156987426",
-    "via": "Dave Maetzold"
+    "info_at": "2026-12-13T22:21:53+00:00",
+    "ref": "2132239612701487272",
+    "via": "@BlueJacketsNHL"
    },
    "nhlcom": {
     "at": "2026-12-13T15:00:38+00:00",
