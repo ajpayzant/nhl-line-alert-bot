@@ -291,6 +291,7 @@
       "Barkov",
       "Bennett",
       "Ekblad",
+      "Eller",
       "Forsling",
       "Hathaway",
       "Imama",
@@ -302,12 +303,11 @@
       "Mikkola",
       "Reinhart",
       "Tkachuk",
-      "Verhaeghe",
-      "Vilmanis"
+      "Verhaeghe"
     ],
-    "signature": "[[[\"Tkachuk\", \"Barkov\", \"Reinhart\"], [\"Verhaeghe\", \"Bennett\", \"Tkachuk\"], [\"Luostarinen\", \"Lundell\", \"Marchand\"], [\"Imama\", \"Vilmanis\", \"Hathaway\"]], [[\"Forsling\", \"Ekblad\"], [\"Mikkola\", \"Jones\"], [\"Balinskis\", \"Kulikov\"]], [\"Schmid\"], [\"Tkachuk\", \"Barkov\", \"Reinhart\", \"Jones\", \"Tkachuk\"]]",
-    "source": "https://x.com/darraghfla/status/2131895852016791754",
-    "updated_at": "2026-12-13T02:06:16.278Z"
+    "signature": "[[[\"Tkachuk\", \"Barkov\", \"Reinhart\"], [\"Verhaeghe\", \"Bennett\", \"Tkachuk\"], [\"Luostarinen\", \"Lundell\", \"Marchand\"], [\"Imama\", \"Eller\", \"Hathaway\"]], [[\"Forsling\", \"Ekblad\"], [\"Mikkola\", \"Jones\"], [\"Balinskis\", \"Kulikov\"]], [\"Schmid\"], [\"Tkachuk\", \"Barkov\", \"Reinhart\", \"Jones\", \"Tkachuk\"]]",
+    "source": "https://x.com/darraghfla/status/2132511078794092610",
+    "updated_at": "2026-12-14T17:10:53.977Z"
   },
   "LAK": {
     "goalie": "Forsberg",
