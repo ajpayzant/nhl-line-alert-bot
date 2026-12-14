@@ -5604,6 +5604,50 @@
     "ref": "2132155990061822063",
     "via": "Jackie Spiegel"
    },
+   "gameday": {
+    "at": "2026-12-14T23:39:28+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "York",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Zegras",
+      "Dvorak",
+      "Tippett"
+     ],
+     [
+      "Foerster",
+      "Barkey",
+      "Knuble"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-14T23:36:38+00:00",
+    "ref": "2132620811664331023",
+    "via": "@SGNolan"
+   },
    "nhlcom": {
     "at": "2026-12-14T17:48:34+00:00",
     "defense": [
