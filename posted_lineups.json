@@ -4531,6 +4531,52 @@
     "via": "@dwillsnhl"
    }
   },
+  "CHI": {
+   "gameday": {
+    "at": "2026-12-14T17:53:27+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Mangiapane"
+     ],
+     [
+      "Greenway",
+      "Greene",
+      "Donato"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Boucher"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-14T17:50:23+00:00",
+    "ref": "2132533676294500520",
+    "via": "@CHGO_Blackhawks"
+   }
+  },
   "DET": {
    "dfo": {
     "at": "2026-12-14T17:17:43+00:00",
@@ -5091,6 +5137,52 @@
     "via": "Amanda Stein"
    }
   },
+  "NSH": {
+   "gameday": {
+    "at": "2026-12-14T17:53:28+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Perbix"
+     ],
+     [
+      "Hague",
+      "Hunt"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Bourque"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Niederreiter",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-14T17:50:34+00:00",
+    "ref": "2132533722477944901",
+    "via": "@MaxHerzTalks"
+   }
+  },
   "OTT": {
    "nhlcom": {
     "at": "2026-12-14T16:36:24+00:00",
@@ -5267,6 +5359,52 @@
     "info_at": "2026-12-14T16:53:20+00:00",
     "ref": "2132519317065335171",
     "via": "@PensInsideScoop"
+   }
+  },
+  "WPG": {
+   "gameday": {
+    "at": "2026-12-14T17:53:29+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Fleury",
+      "Ferraro"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Vilardi"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Mercer"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Yager"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-14T17:51:48+00:00",
+    "ref": "2132534031535222916",
+    "via": "@mikemcintyrewpg"
    }
   }
  }
