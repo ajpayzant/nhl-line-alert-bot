@@ -4752,6 +4752,48 @@
     "goalie": "Wedgewood",
     "info_at": "2026-12-14T19:00:30+00:00",
     "via": "Aarif Deen"
+   },
+   "nhlcom": {
+    "at": "2026-12-14T19:26:25+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Reilly",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Necas"
+     ],
+     [
+      "Schwartz",
+      "Svechkov",
+      "Roy"
+     ],
+     [
+      "L'Heureux",
+      "Kelly",
+      "O'Connor"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-12-14T19:25:57+00:00"
    }
   },
   "DET": {
@@ -5714,6 +5756,50 @@
     "info_at": "2026-12-14T18:48:35+00:00",
     "ref": "2132548321281773711",
     "via": "@Real_Max_Miller"
+   }
+  },
+  "UTA": {
+   "nhlcom": {
+    "at": "2026-12-14T19:26:25+00:00",
+    "defense": [
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ],
+     [
+      "Jones",
+      "Peeke"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Trocheck",
+      "Schmaltz"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Crouse",
+      "Hayton",
+      "McBain"
+     ],
+     [
+      "Yamamoto",
+      "Stenlund",
+      "Borikov"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-14T19:25:57+00:00"
    }
   },
   "VAN": {
