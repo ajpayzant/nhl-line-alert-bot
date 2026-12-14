@@ -342,6 +342,7 @@
       "Bogosian",
       "Boldy",
       "Brink",
+      "Brodin",
       "Coleman",
       "Eriksson Ek",
       "Faber",
@@ -349,18 +350,16 @@
       "Gambrell",
       "Hartman",
       "Hughes",
-      "Kiersted",
       "Maatta",
       "McCarron",
-      "Pitlick",
       "Shabanov",
       "Spurgeon",
       "Sturm",
       "Yurov"
     ],
-    "signature": "[[[\"Coleman\", \"Eriksson Ek\", \"Boldy\"], [\"Brink\", \"Hartman\", \"Shabanov\"], [\"Foligno\", \"Yurov\", \"McCarron\"], [\"Sturm\", \"Gambrell\", \"Pitlick\"]], [[\"Hughes\", \"Faber\"], [\"Kiersted\", \"Spurgeon\"], [\"Bogosian\", \"Maatta\"]], [\"Wallstedt\"], [\"Shabanov\", \"Eriksson Ek\", \"Brink\", \"Hughes\", \"Boldy\"]]",
-    "source": "https://x.com/RussoHockey/status/2131841433808310588",
-    "updated_at": "2026-12-12T20:02:51.912Z"
+    "signature": "[[[\"Coleman\", \"Eriksson Ek\", \"Boldy\"], [\"Shabanov\", \"Hartman\", \"Brink\"], [\"Foligno\", \"Yurov\", \"McCarron\"], [\"Sturm\", \"Gambrell\", \"Foligno\"]], [[\"Hughes\", \"Faber\"], [\"Brodin\", \"Spurgeon\"], [\"Maatta\", \"Bogosian\"]], [\"Wallstedt\"], [\"Brink\", \"Eriksson Ek\", \"Shabanov\", \"Hughes\", \"Boldy\"]]",
+    "source": "https://x.com/RussoHockey/status/2132529230965575854?s=20",
+    "updated_at": "2026-12-14T18:54:15.607Z"
   },
   "MTL": {
     "goalie": "Dobes",
