@@ -4442,6 +4442,52 @@
     "ref": "2131895852016791754",
     "via": "Rob Darragh"
    }
+  },
+  "MTL": {
+   "gameday": {
+    "at": "2026-12-14T15:52:30+00:00",
+    "defense": [
+     [
+      "Matheson",
+      "Carrier"
+     ],
+     [
+      "Hutson",
+      "Dobson"
+     ],
+     [
+      "Xhekaj",
+      "Engstrom"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Kapanen"
+     ],
+     [
+      "Beck",
+      "Evans",
+      "Anderson"
+     ],
+     [
+      "Bolduc",
+      "Danault",
+      "Texier"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-14T15:49:14+00:00",
+    "ref": "2132503185566704086",
+    "via": "@PFrioletRDS"
+   }
   }
  }
 }
