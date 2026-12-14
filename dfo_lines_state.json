@@ -522,13 +522,13 @@
       "Acciari",
       "Barkey",
       "Benoit",
+      "Bonk",
       "Bunting",
       "Cates",
       "Couturier",
       "Drysdale",
       "Dvorak",
       "Foerster",
-      "Jiricek",
       "Knuble",
       "Konecny",
       "Michkov",
@@ -538,9 +538,9 @@
       "York",
       "Zegras"
     ],
-    "signature": "[[[\"Konecny\", \"Cates\", \"Michkov\"], [\"Zegras\", \"Dvorak\", \"Tippett\"], [\"Knuble\", \"Barkey\", \"Foerster\"], [\"Bunting\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"Benoit\", \"Drysdale\"], [\"York\", \"Jiricek\"]], [\"Woll\"], [\"Konecny\", \"Barkey\", \"Michkov\", \"Zegras\", \"Drysdale\"]]",
+    "signature": "[[[\"Konecny\", \"Cates\", \"Michkov\"], [\"Zegras\", \"Dvorak\", \"Tippett\"], [\"Knuble\", \"Barkey\", \"Foerster\"], [\"Bunting\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"Benoit\", \"Drysdale\"], [\"York\", \"Bonk\"]], [\"Woll\"], [\"Konecny\", \"Barkey\", \"Michkov\", \"Zegras\", \"Drysdale\"]]",
     "source": "https://x.com/jackiespiegel93/status/2132155990061822063",
-    "updated_at": "2026-12-14T00:15:06.708Z"
+    "updated_at": "2026-12-14T23:36:37.748Z"
   },
   "PIT": {
     "goalie": "Murashov",
