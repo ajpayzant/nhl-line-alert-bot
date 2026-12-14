@@ -4488,6 +4488,50 @@
    }
   },
   "DET": {
+   "dfo": {
+    "at": "2026-12-14T17:17:43+00:00",
+    "defense": [
+     [
+      "Johansson",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Faulk"
+     ],
+     [
+      "Chiarot",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Arvidsson",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "Kasper",
+      "Danielson",
+      "Mazur"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ]
+    ],
+    "goalie": "Tarasov",
+    "info_at": "2026-12-14T16:29:31+00:00",
+    "ref": "2132513326840373400",
+    "via": "Ansar Khan"
+   },
    "gameday": {
     "at": "2026-12-14T16:53:32+00:00",
     "defense": [],
@@ -4516,6 +4560,50 @@
    }
   },
   "EDM": {
+   "dfo": {
+    "at": "2026-12-14T17:17:43+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Mukhamadullin",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Jones",
+      "Michaels",
+      "Frederic"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-12-14T16:31:51+00:00",
+    "ref": "2132513910875930681",
+    "via": "Bob Stauffer"
+   },
    "gameday": {
     "at": "2026-12-14T16:56:27+00:00",
     "defense": [
@@ -4742,6 +4830,50 @@
    }
   },
   "PIT": {
+   "dfo": {
+    "at": "2026-12-14T17:17:43+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Dewar",
+      "Lizotte",
+      "Robertson"
+     ]
+    ],
+    "goalie": "Murashov",
+    "info_at": "2026-12-14T16:27:12+00:00",
+    "ref": "2132512742376714254",
+    "via": "@PensInsideScoop"
+   },
    "gameday": {
     "at": "2026-12-14T16:56:28+00:00",
     "defense": [

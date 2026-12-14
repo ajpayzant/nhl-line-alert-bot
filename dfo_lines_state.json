@@ -244,6 +244,7 @@
       "Dach",
       "Danielson",
       "DeBrincat",
+      "Edvinsson",
       "Faulk",
       "Finnie",
       "Johansson",
@@ -251,12 +252,11 @@
       "Kolesar",
       "Mazur",
       "Raymond",
-      "Seider",
-      "Wallinder"
+      "Seider"
     ],
-    "signature": "[[[\"DeBrincat\", \"Finnie\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Arvidsson\", \"Copp\", \"Raymond\"], [\"Kasper\", \"Danielson\", \"Mazur\"], [\"Compher\", \"Dach\", \"Kolesar\"]], [[\"Johansson\", \"Seider\"], [\"Wallinder\", \"Faulk\"], [\"Chiarot\", \"Johansson\"]], [\"Tarasov\"], [\"Arvidsson\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"]]",
-    "source": "https://x.com/AnsarKhanMLive/status/2131896855193944487",
-    "updated_at": "2026-12-12T23:44:02.531Z"
+    "signature": "[[[\"DeBrincat\", \"Finnie\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Arvidsson\", \"Copp\", \"Raymond\"], [\"Kasper\", \"Danielson\", \"Mazur\"], [\"Compher\", \"Dach\", \"Kolesar\"]], [[\"Johansson\", \"Seider\"], [\"Edvinsson\", \"Faulk\"], [\"Chiarot\", \"Johansson\"]], [\"Tarasov\"], [\"Arvidsson\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"]]",
+    "source": "https://x.com/AnsarKhanMLive/status/2132513326840373400",
+    "updated_at": "2026-12-14T17:13:08.182Z"
   },
   "EDM": {
     "goalie": "Levi",
@@ -280,9 +280,9 @@
       "Podkolzin",
       "Shea"
     ],
-    "signature": "[[[\"Podkolzin\", \"McDavid\", \"Draisaitl\"], [\"Dach\", \"Nugent-Hopkins\", \"Kapanen\"], [\"Formenton\", \"Dickinson\", \"Joseph\"], [\"Frederic\", \"Michaels\", \"Jones\"]], [[\"Ekholm\", \"Bouchard\"], [\"Shea\", \"Murphy\"], [\"Mukhamadullin\", \"Emberson\"]], [\"Levi\"], [\"Kapanen\", \"Nugent-Hopkins\", \"Draisaitl\", \"McDavid\", \"Bouchard\"]]",
-    "source": "https://x.com/EdmontonOilers/status/2131895660668694894",
-    "updated_at": "2026-12-12T23:36:49.848Z"
+    "signature": "[[[\"Podkolzin\", \"McDavid\", \"Draisaitl\"], [\"Dach\", \"Nugent-Hopkins\", \"Kapanen\"], [\"Formenton\", \"Dickinson\", \"Joseph\"], [\"Jones\", \"Michaels\", \"Frederic\"]], [[\"Ekholm\", \"Bouchard\"], [\"Shea\", \"Murphy\"], [\"Mukhamadullin\", \"Emberson\"]], [\"Levi\"], [\"Kapanen\", \"Nugent-Hopkins\", \"Draisaitl\", \"McDavid\", \"Bouchard\"]]",
+    "source": "https://x.com/Bob_Stauffer/status/2132513910875930681",
+    "updated_at": "2026-12-14T17:14:00.712Z"
   },
   "FLA": {
     "goalie": "Schmid",
@@ -565,8 +565,8 @@
       "Stastney"
     ],
     "signature": "[[[\"Rakell\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Dewar\", \"Lizotte\", \"Robertson\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"Carlile\", \"Letang\"]], [\"Murashov\"], [\"Rust\", \"Crosby\", \"Rakell\", \"Karlsson\", \"Malkin\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020516",
-    "updated_at": "2026-12-13T20:22:20.325Z"
+    "source": "https://x.com/PensInsideScoop/status/2132512742376714254",
+    "updated_at": "2026-12-14T17:15:04.014Z"
   },
   "SEA": {
     "goalie": "Grubauer",
