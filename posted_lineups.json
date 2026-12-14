@@ -4784,6 +4784,50 @@
    }
   },
   "MTL": {
+   "dfo": {
+    "at": "2026-12-14T17:42:39+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Dobson"
+     ],
+     [
+      "Matheson",
+      "Carrier"
+     ],
+     [
+      "Xhekaj",
+      "Engstrom"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Kapanen"
+     ],
+     [
+      "Beck",
+      "Evans",
+      "Anderson"
+     ],
+     [
+      "Bolduc",
+      "Danault",
+      "Texier"
+     ]
+    ],
+    "goalie": "Dobes",
+    "info_at": "2026-12-14T16:18:27+00:00",
+    "ref": "2132510541344280916",
+    "via": "Marc Antoine Godin"
+   },
    "gameday": {
     "at": "2026-12-14T15:52:30+00:00",
     "defense": [
@@ -4827,6 +4871,52 @@
     "info_at": "2026-12-14T15:49:14+00:00",
     "ref": "2132503185566704086",
     "via": "@PFrioletRDS"
+   }
+  },
+  "NJD": {
+   "dfo": {
+    "at": "2026-12-14T17:42:39+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Mantha",
+      "Rodrigues",
+      "Bratt"
+     ],
+     [
+      "Steeves",
+      "Lombardi",
+      "Boqvist"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-14T16:15:22+00:00",
+    "ref": "2132509765389500838",
+    "via": "Amanda Stein"
    }
   },
   "OTT": {
