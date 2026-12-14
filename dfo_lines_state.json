@@ -22,8 +22,8 @@
       "Wahlberg"
     ],
     "signature": "[[[\"Wahlberg\", \"Carlsson\", \"Gauthier\"], [\"Killorn\", \"Granlund\", \"Sennecke\"], [\"Malott\", \"Poehling\", \"Caulfield\"], [\"Greer\", \"Nesterenko\", \"Colangelo\"]], [[\"Lacombe\", \"Moore\"], [\"Solberg\", \"Luneau\"], [\"Mintyukov\", \"Helleson\"]], [\"Husso\"], [\"Sennecke\", \"Carlsson\", \"Granlund\", \"Lacombe\", \"Gauthier\"]]",
-    "source": "https://x.com/AnaheimDucks/status/2132263045477130681",
-    "updated_at": "2026-12-13T23:55:58.868Z"
+    "source": "www.nhl.com",
+    "updated_at": "2026-12-14T15:02:37.093Z"
   },
   "BOS": {
     "goalie": "Swayman",
@@ -621,7 +621,7 @@
     "updated_at": "2026-12-12T15:06:20.174Z"
   },
   "STL": {
-    "goalie": "Binnington",
+    "goalie": "Hofer",
     "players": [
       "Barron",
       "Berggren",
@@ -642,12 +642,12 @@
       "Thomas",
       "Toropchenko"
     ],
-    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"Holloway\", \"McTavish\", \"McMichael\"], [\"Kaskimaki\", \"Buchnevich\", \"Berggren\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Barron\", \"Mailloux\"], [\"Fowler\", \"Carlo\"]], [\"Binnington\"], [\"Neighbours\", \"Thomas\", \"McTavish\", \"Snuggerud\", \"Broberg\"]]",
-    "source": "https://x.com/MDeFranks/status/2132273280031522908",
-    "updated_at": "2026-12-14T00:37:30.259Z"
+    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"Holloway\", \"McTavish\", \"McMichael\"], [\"Kaskimaki\", \"Buchnevich\", \"Berggren\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Mailloux\"], [\"Barron\", \"Parayko\"], [\"Fowler\", \"Carlo\"]], [\"Hofer\"], [\"Neighbours\", \"Thomas\", \"McTavish\", \"Snuggerud\", \"Broberg\"]]",
+    "source": "www.nhl.com",
+    "updated_at": "2026-12-14T15:06:20.389Z"
   },
   "TBL": {
-    "goalie": "Hildeby",
+    "goalie": "Vasilevskiy",
     "players": [
       "Carlson",
       "Cernak",
@@ -668,12 +668,12 @@
       "Sabourin",
       "Viel"
     ],
-    "signature": "[[[\"Guentzel\", \"Point\", \"Goncalves\"], [\"Mikheyev\", \"Girgensons\", \"Hedman\"], [\"Viel\", \"Gourde\", \"Pelletier\"], [\"Harkins\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Cernak\"], [\"Moser\", \"Crozier\"]], [\"Hildeby\"], [\"Mercuri\", \"Point\", \"Guentzel\", \"Carlson\", \"Goncalves\"]]",
-    "source": "https://x.com/BenjaminJReport/status/2132273107297562714",
-    "updated_at": "2026-12-14T00:36:50.274Z"
+    "signature": "[[[\"Guentzel\", \"Point\", \"Goncalves\"], [\"Mikheyev\", \"Girgensons\", \"Hedman\"], [\"Viel\", \"Gourde\", \"Pelletier\"], [\"Harkins\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Cernak\"], [\"Moser\", \"Crozier\"]], [\"Vasilevskiy\"], [\"Goncalves\", \"Point\", \"Guentzel\", \"Carlson\", \"D'Astous\"]]",
+    "source": "www.nhl.com",
+    "updated_at": "2026-12-14T15:05:27.544Z"
   },
   "TOR": {
-    "goalie": "Bobrovsky",
+    "goalie": "Stolarz",
     "players": [
       "Blueger",
       "Cowan",
@@ -694,9 +694,9 @@
       "Stecher",
       "Tavares"
     ],
-    "signature": "[[[\"Cowan\", \"Matthews\", \"Roslovic\"], [\"Paul\", \"Tavares\", \"Nylander\"], [\"McKenna\", \"Sissons\", \"Marchenko\"], [\"Duhaime\", \"Blueger\", \"Joshua\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Mermis\", \"Danford\"]], [\"Bobrovsky\"], [\"Marchenko\", \"Tavares\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
-    "source": "https://x.com/davidalter/status/2132258824795099398",
-    "updated_at": "2026-12-13T23:40:50.534Z"
+    "signature": "[[[\"Cowan\", \"Matthews\", \"Roslovic\"], [\"Paul\", \"Tavares\", \"Nylander\"], [\"McKenna\", \"Sissons\", \"Marchenko\"], [\"Duhaime\", \"Blueger\", \"Joshua\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Mermis\", \"Danford\"]], [\"Stolarz\"], [\"Marchenko\", \"Tavares\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
+    "source": "www.nhl.com",
+    "updated_at": "2026-12-14T15:03:57.361Z"
   },
   "UTA": {
     "goalie": "Vejmelka",
