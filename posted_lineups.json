@@ -5448,29 +5448,26 @@
   },
   "NYI": {
    "gameday": {
-    "at": "2026-12-14T20:11:31+00:00",
-    "defense": [],
-    "extra": [],
-    "forwards": [
+    "at": "2026-12-14T20:20:34+00:00",
+    "defense": [
      [
-      "Holmstrom",
-      "Horvat",
-      "Barzal"
+      "Stanley",
+      "Schaefer"
      ],
      [
-      "Heineman",
-      "Schenn",
-      "Eklund"
+      "Pelech",
+      "DeAngelo"
      ],
      [
-      "Palat",
-      "Pageau",
-      "Maccelli"
+      "Hutton",
+      "Mayfield"
      ]
     ],
+    "extra": [],
+    "forwards": [],
     "goalie": "",
-    "info_at": "2026-12-14T20:08:42+00:00",
-    "ref": "2132568482600673315",
+    "info_at": "2026-12-14T20:18:09+00:00",
+    "ref": "2132570861614018771",
     "via": "@ethan_sears"
    }
   },
