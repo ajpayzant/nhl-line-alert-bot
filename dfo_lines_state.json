@@ -26,7 +26,7 @@
     "updated_at": "2026-12-13T23:55:58.868Z"
   },
   "BOS": {
-    "goalie": "DiPietro",
+    "goalie": "Swayman",
     "players": [
       "Aspirot",
       "Borgen",
@@ -47,9 +47,9 @@
       "Poitras",
       "Zacha"
     ],
-    "signature": "[[[\"Hagens\", \"Zacha\", \"Geekie\"], [\"Peterka\", \"Minten\", \"Poitras\"], [\"Mittelstadt\", \"Ivan\", \"Khusnutdinov\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Brunet\", \"McAvoy\"], [\"Aspirot\", \"Borgen\"], [\"Lohrei\", \"Clifton\"]], [\"DiPietro\"], [\"Geekie\", \"Zacha\", \"Mittelstadt\", \"Peterka\", \"McAvoy\"]]",
-    "source": "https://pro.x.com/CanesPR/status/2132169904677695604/photo/1",
-    "updated_at": "2026-12-13T17:46:03.906Z"
+    "signature": "[[[\"Hagens\", \"Zacha\", \"Geekie\"], [\"Peterka\", \"Minten\", \"Poitras\"], [\"Mittelstadt\", \"Ivan\", \"Khusnutdinov\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Brunet\", \"McAvoy\"], [\"Aspirot\", \"Borgen\"], [\"Lohrei\", \"Clifton\"]], [\"Swayman\"], [\"Geekie\", \"Zacha\", \"Mittelstadt\", \"Peterka\", \"McAvoy\"]]",
+    "source": "www.nhl.com",
+    "updated_at": "2026-12-14T14:58:54.539Z"
   },
   "BUF": {
     "goalie": "Ellis",
@@ -100,8 +100,8 @@
       "Walker"
     ],
     "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Martinook\", \"Jankowski\", \"Deslauriers\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Kochetkov\"], [\"Svechnikov\", \"Aho\", \"Blake\", \"Ehlers\", \"Gostisbehere\"]]",
-    "source": "https://x.com/WaltRuff/status/2132167659404026287",
-    "updated_at": "2026-12-13T17:43:55.099Z"
+    "source": "www.nhl.com",
+    "updated_at": "2026-12-14T14:59:38.848Z"
   },
   "CBJ": {
     "goalie": "Greaves",
@@ -126,8 +126,8 @@
       "Williams"
     ],
     "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Sillinger\", \"Fantilli\", \"Garland\"], [\"Monahan\", \"Coyle\", \"Nichushkin\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Gudbranson\", \"Fabbro\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
-    "source": "https://x.com/BlueJacketsNHL/status/2132239612701487272/photo/1",
-    "updated_at": "2026-12-13T22:29:30.692Z"
+    "source": "www.nhl.com",
+    "updated_at": "2026-12-14T15:00:47.156Z"
   },
   "CGY": {
     "goalie": "Cooley",
@@ -486,9 +486,9 @@
       "Tarasenko",
       "Zibanejad"
     ],
-    "signature": "[[[\"Kartye\", \"Zibanejad\", \"Lafreni\\u00e8re\"], [\"Cuylle\", \"Miller\", \"Tarasenko\"], [\"Sasson\", \"McLeod\", \"Chmelar\"], [\"Raddysh\", \"Laba\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Robertson\", \"Morrow\"]], [\"Garand\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Tarasenko\", \"Zibanejad\", \"Fox\"]]",
-    "source": "https://x.com/JLazzy23/status/2132243085572645010",
-    "updated_at": "2026-12-13T23:41:30.825Z"
+    "signature": "[[[\"Lafreni\\u00e8re\", \"Zibanejad\", \"Tarasenko\"], [\"Kartye\", \"Miller\", \"Cuylle\"], [\"Sasson\", \"McLeod\", \"Chmelar\"], [\"Raddysh\", \"Laba\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Robertson\", \"Morrow\"]], [\"Garand\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Tarasenko\", \"Zibanejad\", \"Fox\"]]",
+    "source": "www.nhl.com",
+    "updated_at": "2026-12-14T15:01:49.308Z"
   },
   "OTT": {
     "goalie": "Ullmark",
