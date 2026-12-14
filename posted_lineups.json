@@ -4487,6 +4487,34 @@
     "via": "@dwillsnhl"
    }
   },
+  "DET": {
+   "gameday": {
+    "at": "2026-12-14T16:53:32+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Kasper",
+      "Danielson",
+      "Mazur"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-14T16:52:28+00:00",
+    "ref": "2132519101255798964",
+    "via": "@AnsarKhanMLive"
+   }
+  },
   "FLA": {
    "dfo": {
     "at": "2026-12-14T12:32:34+00:00",
