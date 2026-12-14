@@ -4867,6 +4867,52 @@
     "info_at": "2026-12-14T17:48:31+00:00"
    }
   },
+  "MIN": {
+   "gameday": {
+    "at": "2026-12-14T17:50:32+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Faber"
+     ],
+     [
+      "Brodin",
+      "Spurgeon"
+     ],
+     [
+      "Maatta",
+      "Bogosian"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Coleman",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Shabanov",
+      "Hartman",
+      "Brink"
+     ],
+     [
+      "Foligno",
+      "Yurov",
+      "McCarron"
+     ],
+     [
+      "Sturm",
+      "Gambrell",
+      "Foligno"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-14T17:50:00+00:00",
+    "ref": "2132533578663612839",
+    "via": "@RussoHockey"
+   }
+  },
   "MTL": {
    "dfo": {
     "at": "2026-12-14T17:42:39+00:00",
