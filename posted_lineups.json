@@ -4487,6 +4487,50 @@
     "info_at": "2026-12-12T23:35:54+00:00",
     "ref": "2131895852016791754",
     "via": "Rob Darragh"
+   },
+   "gameday": {
+    "at": "2026-12-14T16:23:24+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Vilmanis"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Imama",
+      "Eller",
+      "Hathaway"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-14T16:22:51+00:00",
+    "ref": "2132511645465199023",
+    "via": "@darraghfla"
    }
   },
   "MTL": {
