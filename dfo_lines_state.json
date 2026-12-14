@@ -182,15 +182,15 @@
     "updated_at": "2026-12-12T23:41:19.518Z"
   },
   "COL": {
-    "goalie": "Nabokov",
+    "goalie": "Wedgewood",
     "players": [
       "Burns",
       "Hughes",
-      "Jedlicka",
       "Juulsen",
       "Kadri",
       "Kelly",
       "Kulak",
+      "L'Heureux",
       "Landeskog",
       "Lehkonen",
       "Makar",
@@ -203,9 +203,9 @@
       "Svechkov",
       "Toews"
     ],
-    "signature": "[[[\"Lehkonen\", \"Nelson\", \"Hughes\"], [\"Landeskog\", \"Kadri\", \"Necas\"], [\"Schwartz\", \"Svechkov\", \"Roy\"], [\"Jedlicka\", \"Kelly\", \"O'Connor\"]], [[\"Toews\", \"Makar\"], [\"Kulak\", \"Malinski\"], [\"Juulsen\", \"Burns\"]], [\"Nabokov\"], [\"Landeskog\", \"Kadri\", \"Roy\", \"Makar\", \"Necas\"]]",
-    "source": "https://x.com/evanrawal/status/2131448970836943227?s=20",
-    "updated_at": "2026-12-13T06:19:38.106Z"
+    "signature": "[[[\"Lehkonen\", \"Nelson\", \"Hughes\"], [\"Landeskog\", \"Kadri\", \"Necas\"], [\"Schwartz\", \"Svechkov\", \"Roy\"], [\"L'Heureux\", \"Kelly\", \"O'Connor\"]], [[\"Toews\", \"Makar\"], [\"Kulak\", \"Malinski\"], [\"Juulsen\", \"Burns\"]], [\"Wedgewood\"], [\"Landeskog\", \"Kadri\", \"Roy\", \"Makar\", \"Necas\"]]",
+    "source": "https://x.com/runwriteAarif/status/2132540326464381189",
+    "updated_at": "2026-12-14T18:19:15.980Z"
   },
   "DAL": {
     "goalie": "Oettinger",

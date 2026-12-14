@@ -4577,6 +4577,52 @@
     "via": "@CHGO_Blackhawks"
    }
   },
+  "COL": {
+   "dfo": {
+    "at": "2026-12-14T18:22:38+00:00",
+    "defense": [
+     [
+      "Toews",
+      "Makar"
+     ],
+     [
+      "Kulak",
+      "Malinski"
+     ],
+     [
+      "Juulsen",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Necas"
+     ],
+     [
+      "Schwartz",
+      "Svechkov",
+      "Roy"
+     ],
+     [
+      "L'Heureux",
+      "Kelly",
+      "O'Connor"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-12-14T18:16:49+00:00",
+    "ref": "2132540326464381189",
+    "via": "Aarif Deen"
+   }
+  },
   "DET": {
    "dfo": {
     "at": "2026-12-14T17:17:43+00:00",
