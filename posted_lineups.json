@@ -5716,6 +5716,38 @@
     "via": "@Real_Max_Miller"
    }
   },
+  "VAN": {
+   "gameday": {
+    "at": "2026-12-14T19:06:30+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Quillan",
+      "Wouters",
+      "Gallagher"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-14T19:04:52+00:00",
+    "ref": "2132552419192279295",
+    "via": "@BatchHockey"
+   }
+  },
   "WPG": {
    "gameday": {
     "at": "2026-12-14T17:53:29+00:00",
