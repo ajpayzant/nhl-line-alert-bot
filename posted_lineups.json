@@ -5666,7 +5666,7 @@
   },
   "STL": {
    "dfo": {
-    "at": "2026-12-13T23:51:41+00:00",
+    "at": "2026-12-14T00:41:35+00:00",
     "defense": [
      [
       "Broberg",
@@ -5690,8 +5690,8 @@
      ],
      [
       "Holloway",
-      "McMichael",
-      "McTavish"
+      "McTavish",
+      "McMichael"
      ],
      [
       "Kaskimaki",
@@ -5705,8 +5705,9 @@
      ]
     ],
     "goalie": "Binnington",
-    "info_at": "2026-12-13T23:47:00+00:00",
-    "via": "St. Louis Blues"
+    "info_at": "2026-12-14T00:35:40+00:00",
+    "ref": "2132273280031522908",
+    "via": "Matthew DeFranks"
    },
    "gameday": {
     "at": "2026-12-13T23:52:20+00:00",
@@ -5797,24 +5798,22 @@
   },
   "TBL": {
    "dfo": {
-    "at": "2026-12-13T12:18:49+00:00",
+    "at": "2026-12-14T00:41:35+00:00",
     "defense": [
      [
       "D'Astous",
       "Carlson"
      ],
      [
-      "Hedman",
-      "Moser"
-     ],
-     [
       "McDonagh",
       "Cernak"
+     ],
+     [
+      "Moser",
+      "Crozier"
      ]
     ],
-    "extra": [
-     "Crozier"
-    ],
+    "extra": [],
     "forwards": [
      [
       "Guentzel",
@@ -5822,8 +5821,9 @@
       "Goncalves"
      ],
      [
+      "Mikheyev",
       "Girgensons",
-      "Mikheyev"
+      "Hedman"
      ],
      [
       "Viel",
@@ -5837,8 +5837,8 @@
      ]
     ],
     "goalie": "Hildeby",
-    "info_at": "2026-12-12T20:04:32+00:00",
-    "ref": "2131842659983753711",
+    "info_at": "2026-12-14T00:34:59+00:00",
+    "ref": "2132273107297562714",
     "via": "Benjamin Pierce"
    },
    "gameday": {
