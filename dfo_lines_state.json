@@ -728,8 +728,8 @@
     "goalie": "Lankinen",
     "players": [
       "Boeser",
-      "Cootes",
       "Cotter",
+      "Gallagher",
       "Hronek",
       "Karlsson",
       "Kudryavtsev",
@@ -746,9 +746,9 @@
       "Willander",
       "Wouters"
     ],
-    "signature": "[[[\"Rossi\", \"Pettersson\", \"Boeser\"], [\"Ohgren\", \"Cootes\", \"Lekkerimaki\"], [\"O'Connor\", \"Mueller\", \"Karlsson\"], [\"Quillan\", \"Wouters\", \"Cotter\"]], [[\"Oleksiak\", \"Hronek\"], [\"Nils Pettersson\", \"Willander\"], [\"Kudryavtsev\", \"Schenn\"]], [\"Lankinen\"], [\"Lekkerimaki\", \"Rossi\", \"Boeser\", \"Hronek\", \"Pettersson\"]]",
-    "source": "https://x.com/BatchHockey/status/2131941814110208054",
-    "updated_at": "2026-12-13T02:40:06.684Z"
+    "signature": "[[[\"Cotter\", \"Pettersson\", \"Boeser\"], [\"Ohgren\", \"Rossi\", \"Lekkerimaki\"], [\"O'Connor\", \"Mueller\", \"Karlsson\"], [\"Quillan\", \"Wouters\", \"Gallagher\"]], [[\"Nils Pettersson\", \"Hronek\"], [\"Oleksiak\", \"Willander\"], [\"Kudryavtsev\", \"Schenn\"]], [\"Lankinen\"], [\"Lekkerimaki\", \"Rossi\", \"Boeser\", \"Hronek\", \"Pettersson\"]]",
+    "source": "https://x.com/BatchHockey/status/2132552225041871279",
+    "updated_at": "2026-12-14T19:59:19.341Z"
   },
   "VGK": {
     "goalie": "Hart",
