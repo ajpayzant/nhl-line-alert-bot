@@ -4515,6 +4515,52 @@
     "via": "@AnsarKhanMLive"
    }
   },
+  "EDM": {
+   "gameday": {
+    "at": "2026-12-14T16:56:27+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Mukhamadullin",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Jones",
+      "Michaels",
+      "Frederic"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-12-14T16:53:01+00:00",
+    "ref": "2132519240716427298",
+    "via": "@Bob_Stauffer"
+   }
+  },
   "FLA": {
    "dfo": {
     "at": "2026-12-14T12:32:34+00:00",
@@ -4693,6 +4739,52 @@
     ],
     "goalie": "Ersson",
     "info_at": "2026-12-14T16:36:04+00:00"
+   }
+  },
+  "PIT": {
+   "gameday": {
+    "at": "2026-12-14T16:56:28+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Dewar",
+      "Lizotte",
+      "Robertson"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-14T16:53:20+00:00",
+    "ref": "2132519317065335171",
+    "via": "@PensInsideScoop"
    }
   }
  }
