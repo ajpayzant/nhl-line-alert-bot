@@ -4823,6 +4823,48 @@
     "info_at": "2026-12-14T16:22:51+00:00",
     "ref": "2132511645465199023",
     "via": "@darraghfla"
+   },
+   "nhlcom": {
+    "at": "2026-12-14T17:48:34+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Vilmanis"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Imama",
+      "Eller",
+      "Hathaway"
+     ]
+    ],
+    "goalie": "Schmid",
+    "info_at": "2026-12-14T17:48:31+00:00"
    }
   },
   "MTL": {
@@ -5045,6 +5087,50 @@
     ],
     "goalie": "Ersson",
     "info_at": "2026-12-14T16:36:04+00:00"
+   }
+  },
+  "PHI": {
+   "nhlcom": {
+    "at": "2026-12-14T17:48:34+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "York",
+      "Drysdale"
+     ],
+     [
+      "Benoit",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Knuble",
+      "Barkey",
+      "Foerster"
+     ],
+     [
+      "Zegras",
+      "Dvorak",
+      "Tippett"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-12-14T17:48:31+00:00"
    }
   },
   "PIT": {
