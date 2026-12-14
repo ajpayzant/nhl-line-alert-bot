@@ -139,21 +139,21 @@
       "Farabee",
       "Frost",
       "Gridin",
+      "Huberdeau",
       "Kerins",
       "Klapka",
       "Kuznetsov",
       "Middleton",
       "Nemec",
-      "Nylander",
       "Parekh",
       "Pospisil",
       "Sharangovich",
       "Strome",
       "Whitecloud"
     ],
-    "signature": "[[[\"Farabee\", \"Frost\", \"Coronato\"], [\"Kerins\", \"Backlund\", \"Sharangovich\"], [\"Gridin\", \"Pospisil\", \"Strome\"], [\"Nylander\", \"Castagna\", \"Klapka\"]], [[\"Middleton\", \"Whitecloud\"], [\"Englund\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Cooley\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"]]",
-    "source": "https://x.com/dwillsnhl/status/2131533798026453160",
-    "updated_at": "2026-12-11T23:46:32.448Z"
+    "signature": "[[[\"Farabee\", \"Frost\", \"Coronato\"], [\"Huberdeau\", \"Pospisil\", \"Gridin\"], [\"Sharangovich\", \"Backlund\", \"Strome\"], [\"Kerins\", \"Castagna\", \"Klapka\"]], [[\"Middleton\", \"Whitecloud\"], [\"Englund\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Cooley\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"]]",
+    "source": "https://x.com/dwillsnhl/status/2132187547984183695",
+    "updated_at": "2026-12-14T00:16:00.771Z"
   },
   "CHI": {
     "goalie": "Knight",
@@ -446,7 +446,7 @@
       "Cizikas",
       "DeAngelo",
       "Eklund",
-      "Engvall",
+      "Finley",
       "Heineman",
       "Holmstrom",
       "Horvat",
@@ -460,9 +460,9 @@
       "Schenn",
       "Stanley"
     ],
-    "signature": "[[[\"Holmstrom\", \"Horvat\", \"Barzal\"], [\"Heineman\", \"Schenn\", \"Eklund\"], [\"Palat\", \"Pageau\", \"Maccelli\"], [\"Engvall\", \"Cizikas\", \"Chaffee\"]], [[\"Stanley\", \"Schaefer\"], [\"Pelech\", \"DeAngelo\"], [\"Hutton\", \"Mayfield\"]], [\"Sorokin\"], [\"Eklund\", \"Horvat\", \"Maccelli\", \"Barzal\", \"Schaefer\"]]",
-    "source": "https://x.com/AGrossNewsday/status/2131533791554593121",
-    "updated_at": "2026-12-11T23:45:17.205Z"
+    "signature": "[[[\"Holmstrom\", \"Horvat\", \"Barzal\"], [\"Heineman\", \"Schenn\", \"Eklund\"], [\"Palat\", \"Pageau\", \"Maccelli\"], [\"Finley\", \"Cizikas\", \"Chaffee\"]], [[\"Stanley\", \"Schaefer\"], [\"Pelech\", \"DeAngelo\"], [\"Hutton\", \"Mayfield\"]], [\"Sorokin\"], [\"Holmstrom\", \"Horvat\", \"Maccelli\", \"Barzal\", \"Schaefer\"]]",
+    "source": "https://x.com/stefen_rosner/status/2132149990373916870",
+    "updated_at": "2026-12-14T00:13:17.955Z"
   },
   "NYR": {
     "goalie": "Garand",
@@ -538,9 +538,9 @@
       "York",
       "Zegras"
     ],
-    "signature": "[[[\"Konecny\", \"Cates\", \"Michkov\"], [\"Knuble\", \"Barkey\", \"Foerster\"], [\"Zegras\", \"Dvorak\", \"Tippett\"], [\"Bunting\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"Benoit\", \"Drysdale\"], [\"York\", \"Jiricek\"]], [\"Woll\"], [\"Konecny\", \"Barkey\", \"Michkov\", \"Zegras\", \"Drysdale\"]]",
-    "source": "https://x.com/jackiespiegel93/status/2131534801530458594",
-    "updated_at": "2026-12-11T23:49:12.089Z"
+    "signature": "[[[\"Konecny\", \"Cates\", \"Michkov\"], [\"Zegras\", \"Dvorak\", \"Tippett\"], [\"Knuble\", \"Barkey\", \"Foerster\"], [\"Bunting\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"Benoit\", \"Drysdale\"], [\"York\", \"Jiricek\"]], [\"Woll\"], [\"Konecny\", \"Barkey\", \"Michkov\", \"Zegras\", \"Drysdale\"]]",
+    "source": "https://x.com/jackiespiegel93/status/2132155990061822063",
+    "updated_at": "2026-12-14T00:15:06.708Z"
   },
   "PIT": {
     "goalie": "Murashov",
