@@ -3236,6 +3236,52 @@
   }
  },
  "2026-12-15": {
+  "BOS": {
+   "dfo": {
+    "at": "2026-12-15T15:46:37+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Lohrei",
+      "Borgen"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Khusnutdinov"
+     ],
+     [
+      "Peterka",
+      "Poitras",
+      "Geekie"
+     ],
+     [
+      "Jeannot",
+      "Minten",
+      "Hagens"
+     ],
+     [
+      "Steeves",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "Swayman",
+    "info_at": "2026-12-15T15:34:44+00:00",
+    "ref": "2132861925965082787",
+    "via": "Jack Studley"
+   }
+  },
   "BUF": {
    "dfo": {
     "at": "2026-12-15T12:27:44+00:00",
@@ -3417,6 +3463,52 @@
     "goalie": "Kuemper",
     "info_at": "2026-12-15T12:36:36+00:00",
     "via": "Zach Dooley"
+   }
+  },
+  "NJD": {
+   "dfo": {
+    "at": "2026-12-15T15:46:37+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Mantha",
+      "Rodrigues",
+      "Bratt"
+     ],
+     [
+      "Steeves",
+      "Lombardi",
+      "Boqvist"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-15T15:38:28+00:00",
+    "ref": "2132862865446993997",
+    "via": "Amanda Stein"
    }
   },
   "NSH": {

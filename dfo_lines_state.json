@@ -34,7 +34,6 @@
       "Clifton",
       "Geekie",
       "Hagens",
-      "Ivan",
       "Jeannot",
       "Kastelic",
       "Khusnutdinov",
@@ -45,11 +44,12 @@
       "Mittelstadt",
       "Peterka",
       "Poitras",
+      "Steeves",
       "Zacha"
     ],
-    "signature": "[[[\"Hagens\", \"Zacha\", \"Geekie\"], [\"Peterka\", \"Minten\", \"Poitras\"], [\"Mittelstadt\", \"Ivan\", \"Khusnutdinov\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Brunet\", \"McAvoy\"], [\"Aspirot\", \"Borgen\"], [\"Lohrei\", \"Clifton\"]], [\"Swayman\"], [\"Geekie\", \"Zacha\", \"Mittelstadt\", \"Peterka\", \"McAvoy\"]]",
-    "source": "www.nhl.com",
-    "updated_at": "2026-12-14T14:58:54.539Z"
+    "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Khusnutdinov\"], [\"Peterka\", \"Poitras\", \"Geekie\"], [\"Jeannot\", \"Minten\", \"Hagens\"], [\"Steeves\", \"Kuraly\", \"Kastelic\"]], [[\"Aspirot\", \"McAvoy\"], [\"Lohrei\", \"Borgen\"], [\"Brunet\", \"Clifton\"]], [\"Swayman\"], [\"Geekie\", \"Zacha\", \"Mittelstadt\", \"Peterka\", \"McAvoy\"]]",
+    "source": "https://x.com/jackstudley13/status/2132861925965082787",
+    "updated_at": "2026-12-15T15:42:42.783Z"
   },
   "BUF": {
     "goalie": "Luukkonen",
@@ -409,8 +409,8 @@
       "Steeves"
     ],
     "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Evangelista\"], [\"Mantha\", \"Rodrigues\", \"Bratt\"], [\"Steeves\", \"Lombardi\", \"Boqvist\"]], [[\"Siegenthaler\", \"Hughes\"], [\"Silaev\", \"Hamilton\"], [\"Chisholm\", \"Dillon\"]], [\"Hellebuyck\"], [\"Meier\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
-    "source": "https://x.com/amandacstein/status/2132509765389500838",
-    "updated_at": "2026-12-14T17:40:53.008Z"
+    "source": "https://x.com/amandacstein/status/2132862865446993997?s=20",
+    "updated_at": "2026-12-15T15:41:54.240Z"
   },
   "NSH": {
     "goalie": "Saros",
