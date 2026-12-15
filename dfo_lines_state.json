@@ -410,7 +410,7 @@
     ],
     "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Evangelista\"], [\"Mantha\", \"Rodrigues\", \"Bratt\"], [\"Steeves\", \"Lombardi\", \"Boqvist\"]], [[\"Siegenthaler\", \"Hughes\"], [\"Silaev\", \"Hamilton\"], [\"Chisholm\", \"Dillon\"]], [\"Hellebuyck\"], [\"Meier\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
     "source": "https://x.com/amandacstein/status/2132862865446993997?s=20",
-    "updated_at": "2026-12-15T15:41:54.240Z"
+    "updated_at": "2026-12-15T17:13:47.807Z"
   },
   "NSH": {
     "goalie": "Saros",
@@ -465,7 +465,7 @@
     "updated_at": "2026-12-14T00:13:17.955Z"
   },
   "NYR": {
-    "goalie": "Garand",
+    "goalie": "Korpisalo",
     "players": [
       "Chmelar",
       "Cuylle",
@@ -486,9 +486,9 @@
       "Tarasenko",
       "Zibanejad"
     ],
-    "signature": "[[[\"Lafreni\\u00e8re\", \"Zibanejad\", \"Tarasenko\"], [\"Kartye\", \"Miller\", \"Cuylle\"], [\"Sasson\", \"McLeod\", \"Chmelar\"], [\"Raddysh\", \"Laba\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Robertson\", \"Morrow\"]], [\"Garand\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Tarasenko\", \"Zibanejad\", \"Fox\"]]",
-    "source": "www.nhl.com",
-    "updated_at": "2026-12-14T15:01:49.308Z"
+    "signature": "[[[\"Tarasenko\", \"Zibanejad\", \"Lafreni\\u00e8re\"], [\"Kartye\", \"Miller\", \"Cuylle\"], [\"Sasson\", \"McLeod\", \"Chmelar\"], [\"Raddysh\", \"Laba\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Robertson\", \"Morrow\"]], [\"Korpisalo\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Tarasenko\", \"Zibanejad\", \"Fox\"]]",
+    "source": "https://x.com/Peter_Baugh/status/2132877168149442990",
+    "updated_at": "2026-12-15T17:15:05.636Z"
   },
   "OTT": {
     "goalie": "Ullmark",
@@ -624,7 +624,6 @@
     "goalie": "Hofer",
     "players": [
       "Barron",
-      "Berggren",
       "Broberg",
       "Buchnevich",
       "Carlo",
@@ -638,13 +637,14 @@
       "Neighbours",
       "Parayko",
       "Snuggerud",
+      "Stenberg",
       "Suter",
       "Thomas",
       "Toropchenko"
     ],
-    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"Holloway\", \"McTavish\", \"McMichael\"], [\"Kaskimaki\", \"Buchnevich\", \"Berggren\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Mailloux\"], [\"Barron\", \"Parayko\"], [\"Fowler\", \"Carlo\"]], [\"Hofer\"], [\"Neighbours\", \"Thomas\", \"McTavish\", \"Snuggerud\", \"Broberg\"]]",
-    "source": "www.nhl.com",
-    "updated_at": "2026-12-14T15:06:20.389Z"
+    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"Holloway\", \"McTavish\", \"McMichael\"], [\"Kaskimaki\", \"Buchnevich\", \"Stenberg\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Fowler\", \"Carlo\"], [\"Barron\", \"Mailloux\"]], [\"Hofer\"], [\"Neighbours\", \"Thomas\", \"McTavish\", \"Snuggerud\", \"Broberg\"]]",
+    "source": "https://x.com/MDeFranks/status/2132876608776409286",
+    "updated_at": "2026-12-15T17:16:05.780Z"
   },
   "TBL": {
     "goalie": "Vasilevskiy",

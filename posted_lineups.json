@@ -3733,6 +3733,52 @@
     "via": "Brooks Bratten"
    }
   },
+  "NYR": {
+   "dfo": {
+    "at": "2026-12-15T17:16:42+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Robertson",
+      "Morrow"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tarasenko",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Cuylle"
+     ],
+     [
+      "Sasson",
+      "McLeod",
+      "Chmelar"
+     ],
+     [
+      "Raddysh",
+      "Laba",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2026-12-15T16:35:18+00:00",
+    "ref": "2132877168149442990",
+    "via": "Peter Baugh"
+   }
+  },
   "PIT": {
    "dfo": {
     "at": "2026-12-15T12:27:44+00:00",
@@ -3822,6 +3868,50 @@
    }
   },
   "STL": {
+   "dfo": {
+    "at": "2026-12-15T17:16:43+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "Holloway",
+      "McTavish",
+      "McMichael"
+     ],
+     [
+      "Kaskimaki",
+      "Buchnevich",
+      "Stenberg"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-15T16:33:05+00:00",
+    "ref": "2132876608776409286",
+    "via": "Matthew DeFranks"
+   },
    "gameday": {
     "at": "2026-12-15T16:47:29+00:00",
     "defense": [
