@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-15T16:48:06.469Z",
+ "article_updated": "2026-12-15T17:14:52.049Z",
  "lineups": {
   "2026-12-12:ANA": {
    "article_updated": "2026-12-12T17:31:30.694Z",
@@ -2157,6 +2157,101 @@
     "Arshdeep Bains"
    ]
   },
+  "2026-12-15:BOS": {
+   "article_updated": "2026-12-15T17:14:52.049Z",
+   "defense": [
+    [
+     "Jonathan Aspirot",
+     "Charlie McAvoy"
+    ],
+    [
+     "Mason Lohrei",
+     "Will Borgen"
+    ],
+    [
+     "Frederic Brunet",
+     "Connor Clifton"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Casey Mittelstadt",
+     "Pavel Zacha",
+     "Marat Khusnutdinov"
+    ],
+    [
+     "JJ Peterka",
+     "Matthew Poitras",
+     "Morgan Geekie"
+    ],
+    [
+     "Tanner Jeannot",
+     "Fraser Minten",
+     "James Hagens"
+    ],
+    [
+     "Alex Steeves",
+     "Sean Kuraly",
+     "Mark Kastelic"
+    ]
+   ],
+   "goalies": [
+    "Jeremy Swayman",
+    "Michael DiPietro"
+   ],
+   "scratched": [
+    "Ivan Ivan",
+    "Jordan Harris"
+   ]
+  },
+  "2026-12-15:FLA": {
+   "article_updated": "2026-12-15T17:14:52.049Z",
+   "defense": [
+    [
+     "Gustav Forsling",
+     "Aaron Ekblad"
+    ],
+    [
+     "Niko Mikkola",
+     "Seth Jones"
+    ],
+    [
+     "Uvis Balinskis",
+     "Dmitry Kulikov"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Brady Tkachuk",
+     "Aleksander Barkov",
+     "Sam Reinhart"
+    ],
+    [
+     "Carter Verhaeghe",
+     "Sam Bennett",
+     "Sandis Vilmanis"
+    ],
+    [
+     "Eetu Luostarinen",
+     "Anton Lundell",
+     "Brad Marchand"
+    ],
+    [
+     "Bokondji Imama",
+     "Lars Eller",
+     "Garnet Hathaway"
+    ]
+   ],
+   "goalies": [
+    "Jacob Markstrom",
+    "Akira Schmid"
+   ],
+   "scratched": [
+    "Radko Gudas"
+   ]
+  },
   "2026-12-15:PIT": {
    "article_updated": "2026-12-15T16:48:06.469Z",
    "defense": [
@@ -2255,6 +2350,206 @@
  "rosters": {
   "date": "2026-12-15",
   "teams": {
+   "BOS": [
+    [
+     "Morgan Geekie",
+     "C"
+    ],
+    [
+     "James Hagens",
+     "C"
+    ],
+    [
+     "Ivan Ivan",
+     "C"
+    ],
+    [
+     "Tanner Jeannot",
+     "L"
+    ],
+    [
+     "Mark Kastelic",
+     "C"
+    ],
+    [
+     "Marat Khusnutdinov",
+     "C"
+    ],
+    [
+     "Sean Kuraly",
+     "C"
+    ],
+    [
+     "Elias Lindholm",
+     "C"
+    ],
+    [
+     "Fraser Minten",
+     "C"
+    ],
+    [
+     "Casey Mittelstadt",
+     "C"
+    ],
+    [
+     "David Pastrnak",
+     "R"
+    ],
+    [
+     "JJ Peterka",
+     "R"
+    ],
+    [
+     "Matthew Poitras",
+     "C"
+    ],
+    [
+     "Alex Steeves",
+     "C"
+    ],
+    [
+     "Pavel Zacha",
+     "C"
+    ],
+    [
+     "Jonathan Aspirot",
+     "D"
+    ],
+    [
+     "Will Borgen",
+     "D"
+    ],
+    [
+     "Frederic Brunet",
+     "D"
+    ],
+    [
+     "Connor Clifton",
+     "D"
+    ],
+    [
+     "Jordan Harris",
+     "D"
+    ],
+    [
+     "Hampus Lindholm",
+     "D"
+    ],
+    [
+     "Mason Lohrei",
+     "D"
+    ],
+    [
+     "Charlie McAvoy",
+     "D"
+    ],
+    [
+     "Nikita Zadorov",
+     "D"
+    ],
+    [
+     "Michael DiPietro",
+     "G"
+    ],
+    [
+     "Jeremy Swayman",
+     "G"
+    ]
+   ],
+   "FLA": [
+    [
+     "Aleksander Barkov",
+     "C"
+    ],
+    [
+     "Sam Bennett",
+     "C"
+    ],
+    [
+     "Lars Eller",
+     "C"
+    ],
+    [
+     "Jonah Gadjovich",
+     "L"
+    ],
+    [
+     "Garnet Hathaway",
+     "R"
+    ],
+    [
+     "Bokondji Imama",
+     "L"
+    ],
+    [
+     "Anton Lundell",
+     "C"
+    ],
+    [
+     "Eetu Luostarinen",
+     "C"
+    ],
+    [
+     "Brad Marchand",
+     "L"
+    ],
+    [
+     "Sam Reinhart",
+     "C"
+    ],
+    [
+     "Brady Tkachuk",
+     "L"
+    ],
+    [
+     "Matthew Tkachuk",
+     "L"
+    ],
+    [
+     "Carter Verhaeghe",
+     "C"
+    ],
+    [
+     "Sandis Vilmanis",
+     "L"
+    ],
+    [
+     "Uvis Balinskis",
+     "D"
+    ],
+    [
+     "Aaron Ekblad",
+     "D"
+    ],
+    [
+     "Gustav Forsling",
+     "D"
+    ],
+    [
+     "Radko Gudas",
+     "D"
+    ],
+    [
+     "Seth Jones",
+     "D"
+    ],
+    [
+     "Dmitry Kulikov",
+     "D"
+    ],
+    [
+     "Niko Mikkola",
+     "D"
+    ],
+    [
+     "Jacob Markstrom",
+     "G"
+    ],
+    [
+     "Akira Schmid",
+     "G"
+    ]
+   ],
    "PIT": [
     [
      "Justin Brazeau",
