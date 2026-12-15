@@ -22,8 +22,8 @@
       "Wahlberg"
     ],
     "signature": "[[[\"Wahlberg\", \"Carlsson\", \"Gauthier\"], [\"Killorn\", \"Granlund\", \"Sennecke\"], [\"Malott\", \"Poehling\", \"Caulfield\"], [\"Greer\", \"Nesterenko\", \"Colangelo\"]], [[\"Lacombe\", \"Moore\"], [\"Solberg\", \"Luneau\"], [\"Mintyukov\", \"Helleson\"]], [\"Husso\"], [\"Sennecke\", \"Carlsson\", \"Granlund\", \"Lacombe\", \"Gauthier\"]]",
-    "source": "www.nhl.com",
-    "updated_at": "2026-12-14T15:02:37.093Z"
+    "source": "https://x.com/PatrickCPresent/status/2132909807837610075?s=20",
+    "updated_at": "2026-12-15T18:47:17.009Z"
   },
   "BOS": {
     "goalie": "Swayman",
@@ -84,7 +84,6 @@
       "Blake",
       "Carrier",
       "Chatfield",
-      "Deslauriers",
       "Ehlers",
       "Gostisbehere",
       "Hall",
@@ -93,15 +92,16 @@
       "Martinook",
       "Miller",
       "Nikishin",
+      "Robinson",
       "Slavin",
       "Staal",
       "Stankoven",
       "Svechnikov",
       "Walker"
     ],
-    "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Martinook\", \"Jankowski\", \"Deslauriers\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Kochetkov\"], [\"Svechnikov\", \"Aho\", \"Blake\", \"Ehlers\", \"Gostisbehere\"]]",
-    "source": "www.nhl.com",
-    "updated_at": "2026-12-14T14:59:38.848Z"
+    "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Martinook\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Kochetkov\"], [\"Svechnikov\", \"Aho\", \"Blake\", \"Ehlers\", \"Gostisbehere\"]]",
+    "source": "https://x.com/WaltRuff/status/2132894628911186331",
+    "updated_at": "2026-12-15T18:46:25.319Z"
   },
   "CBJ": {
     "goalie": "Greaves",
@@ -333,8 +333,8 @@
       "Zuccarello"
     ],
     "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Fiala\", \"Byfield\", \"Zuccarello\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Laughton\", \"Perry\"]], [[\"Anderson\", \"Doughty\"], [\"Gustafsson\", \"Clarke\"], [\"Edmundson\", \"Dumoulin\"]], [\"Kuemper\"], [\"Byfield\", \"Laferriere\", \"Kempe\", \"Panarin\", \"Gustafsson\"]]",
-    "source": "https://lakingsinsider.com/2026/12/14/12-14-practice-report-byfield-skates-haula-maintenance-day-gustafsson-talks-return-to-kings-lineup/",
-    "updated_at": "2026-12-15T12:36:36.765Z"
+    "source": "https://lakingsinsider.com/2026/12/15/12-15-preview-byfield-expected-haula-to-play-emphasis-on-secondary-scoring-kuemper-starts-laferrieres-play/",
+    "updated_at": "2026-12-15T18:47:53.364Z"
   },
   "MIN": {
     "goalie": "Wallstedt",
@@ -696,7 +696,7 @@
     ],
     "signature": "[[[\"Cowan\", \"Matthews\", \"Roslovic\"], [\"Paul\", \"Tavares\", \"Nylander\"], [\"McKenna\", \"Sissons\", \"Marchenko\"], [\"Duhaime\", \"Blueger\", \"Joshua\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Ekman-Larsson\", \"Danford\"]], [\"Stolarz\"], [\"Marchenko\", \"Tavares\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
     "source": "https://x.com/davidalter/status/2132886749680439657?s=20",
-    "updated_at": "2026-12-15T17:21:36.948Z"
+    "updated_at": "2026-12-15T18:48:32.776Z"
   },
   "UTA": {
     "goalie": "Cossa",

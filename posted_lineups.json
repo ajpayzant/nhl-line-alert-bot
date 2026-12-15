@@ -3237,6 +3237,50 @@
  },
  "2026-12-15": {
   "ANA": {
+   "dfo": {
+    "at": "2026-12-15T18:51:38+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Wahlberg",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Malott",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Nesterenko",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Husso",
+    "info_at": "2026-12-15T18:45:00+00:00",
+    "ref": "2132909807837610075",
+    "via": "Patrick Present"
+   },
    "gameday": {
     "at": "2026-12-15T18:47:26+00:00",
     "defense": [
@@ -3503,6 +3547,50 @@
    }
   },
   "CAR": {
+   "dfo": {
+    "at": "2026-12-15T18:51:38+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-15T17:44:41+00:00",
+    "ref": "2132894628911186331",
+    "via": "Walt Ruff"
+   },
    "gameday": {
     "at": "2026-12-15T17:54:28+00:00",
     "defense": [
@@ -3947,7 +4035,7 @@
   },
   "LAK": {
    "dfo": {
-    "at": "2026-12-15T12:37:37+00:00",
+    "at": "2026-12-15T18:51:38+00:00",
     "defense": [
      [
       "Anderson",
@@ -3986,7 +4074,7 @@
      ]
     ],
     "goalie": "Kuemper",
-    "info_at": "2026-12-15T12:36:36+00:00",
+    "info_at": "2026-12-15T18:47:53+00:00",
     "via": "Zach Dooley"
    },
    "nhlcom": {
