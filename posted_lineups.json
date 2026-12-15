@@ -3280,6 +3280,50 @@
     "info_at": "2026-12-15T15:34:44+00:00",
     "ref": "2132861925965082787",
     "via": "Jack Studley"
+   },
+   "gameday": {
+    "at": "2026-12-15T15:48:23+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Lohrei",
+      "Borgen"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Khusnutdinov"
+     ],
+     [
+      "Peterka",
+      "Poitras",
+      "Geekie"
+     ],
+     [
+      "Jeannot",
+      "Minten",
+      "Hagens"
+     ],
+     [
+      "Steeves",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-15T15:46:33+00:00",
+    "ref": "2132864900246454763",
+    "via": "@globejimmcbride"
    }
   },
   "BUF": {
