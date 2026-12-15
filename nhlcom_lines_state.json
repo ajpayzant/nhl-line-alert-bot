@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-15T17:22:24.559Z",
+ "article_updated": "2026-12-15T17:30:44.908Z",
  "lineups": {
   "2026-12-12:ANA": {
    "article_updated": "2026-12-12T17:31:30.694Z",
@@ -2205,6 +2205,104 @@
     "Jordan Harris"
    ]
   },
+  "2026-12-15:CAR": {
+   "article_updated": "2026-12-15T17:30:44.908Z",
+   "defense": [
+    [
+     "Jaccob Slavin",
+     "Jalen Chatfield"
+    ],
+    [
+     "K'Andre Miller",
+     "Sean Walker"
+    ],
+    [
+     "Shayne Gostisbehere",
+     "Alexander Nikishin"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "William Carrier",
+     "Sebastian Aho",
+     "Andrei Svechnikov"
+    ],
+    [
+     "Taylor Hall",
+     "Logan Stankoven",
+     "Jackson Blake"
+    ],
+    [
+     "Nikolaj Ehlers",
+     "Jordan Staal",
+     "Seth Jarvis"
+    ],
+    [
+     "Eric Robinson",
+     "Mark Jankowski",
+     "Jordan Martinook"
+    ]
+   ],
+   "goalies": [
+    "Pyotr Kochetkov",
+    "Brandon Bussi"
+   ],
+   "scratched": [
+    "Juuso Välimäki",
+    "Jesperi Kotkaniemi",
+    "Nicolas Deslauriers"
+   ]
+  },
+  "2026-12-15:CBJ": {
+   "article_updated": "2026-12-15T17:30:44.908Z",
+   "defense": [
+    [
+     "Zach Werenski",
+     "Damon Severson"
+    ],
+    [
+     "Ivan Provorov",
+     "Dante Fabbro"
+    ],
+    [
+     "Denton Mateychuk",
+     "Erik Gudbranson"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Matthew Knies",
+     "Luca Del Bel Belluz",
+     "Kent Johnson"
+    ],
+    [
+     "Cole Sillinger",
+     "Adam Fantilli",
+     "Conor Garland"
+    ],
+    [
+     "Sean Monahan",
+     "Charlie Coyle",
+     "Valeri Nichushkin"
+    ],
+    [
+     "Mikael Pyyhtia",
+     "Isac Lundeström",
+     "Jack Williams"
+    ]
+   ],
+   "goalies": [
+    "Jet Greaves",
+    "Cam Talbot"
+   ],
+   "scratched": [
+    "Ryan Lomberg",
+    "Dmitri Voronkov",
+    "Jake Christiansen"
+   ]
+  },
   "2026-12-15:FLA": {
    "article_updated": "2026-12-15T17:14:52.049Z",
    "defense": [
@@ -2552,6 +2650,198 @@
     ],
     [
      "Jeremy Swayman",
+     "G"
+    ]
+   ],
+   "CAR": [
+    [
+     "Sebastian Aho",
+     "C"
+    ],
+    [
+     "Jackson Blake",
+     "R"
+    ],
+    [
+     "William Carrier",
+     "L"
+    ],
+    [
+     "Nicolas Deslauriers",
+     "L"
+    ],
+    [
+     "Nikolaj Ehlers",
+     "L"
+    ],
+    [
+     "Taylor Hall",
+     "L"
+    ],
+    [
+     "Mark Jankowski",
+     "L"
+    ],
+    [
+     "Seth Jarvis",
+     "R"
+    ],
+    [
+     "Jesperi Kotkaniemi",
+     "C"
+    ],
+    [
+     "Jordan Martinook",
+     "L"
+    ],
+    [
+     "Eric Robinson",
+     "L"
+    ],
+    [
+     "Jordan Staal",
+     "C"
+    ],
+    [
+     "Logan Stankoven",
+     "C"
+    ],
+    [
+     "Andrei Svechnikov",
+     "R"
+    ],
+    [
+     "Jalen Chatfield",
+     "D"
+    ],
+    [
+     "Shayne Gostisbehere",
+     "D"
+    ],
+    [
+     "K'Andre Miller",
+     "D"
+    ],
+    [
+     "Alexander Nikishin",
+     "D"
+    ],
+    [
+     "Jaccob Slavin",
+     "D"
+    ],
+    [
+     "Juuso Välimäki",
+     "D"
+    ],
+    [
+     "Sean Walker",
+     "D"
+    ],
+    [
+     "Brandon Bussi",
+     "G"
+    ],
+    [
+     "Pyotr Kochetkov",
+     "G"
+    ]
+   ],
+   "CBJ": [
+    [
+     "Charlie Coyle",
+     "C"
+    ],
+    [
+     "Luca Del Bel Belluz",
+     "C"
+    ],
+    [
+     "Adam Fantilli",
+     "C"
+    ],
+    [
+     "Conor Garland",
+     "R"
+    ],
+    [
+     "Kent Johnson",
+     "C"
+    ],
+    [
+     "Matthew Knies",
+     "L"
+    ],
+    [
+     "Ryan Lomberg",
+     "L"
+    ],
+    [
+     "Isac Lundeström",
+     "C"
+    ],
+    [
+     "Sean Monahan",
+     "C"
+    ],
+    [
+     "Valeri Nichushkin",
+     "R"
+    ],
+    [
+     "Mathieu Olivier",
+     "R"
+    ],
+    [
+     "Mikael Pyyhtia",
+     "L"
+    ],
+    [
+     "Cole Sillinger",
+     "C"
+    ],
+    [
+     "Dmitri Voronkov",
+     "L"
+    ],
+    [
+     "Jack Williams",
+     "C"
+    ],
+    [
+     "Jake Christiansen",
+     "D"
+    ],
+    [
+     "Dante Fabbro",
+     "D"
+    ],
+    [
+     "Erik Gudbranson",
+     "D"
+    ],
+    [
+     "Denton Mateychuk",
+     "D"
+    ],
+    [
+     "Ivan Provorov",
+     "D"
+    ],
+    [
+     "Damon Severson",
+     "D"
+    ],
+    [
+     "Zach Werenski",
+     "D"
+    ],
+    [
+     "Jet Greaves",
+     "G"
+    ],
+    [
+     "Cam Talbot",
      "G"
     ]
    ],
