@@ -4711,7 +4711,7 @@
   },
   "COL": {
    "dfo": {
-    "at": "2026-12-14T19:02:42+00:00",
+    "at": "2026-12-15T01:52:39+00:00",
     "defense": [
      [
       "Kulak",
@@ -4736,12 +4736,12 @@
      [
       "Landeskog",
       "Kadri",
-      "Necas"
+      "Roy"
      ],
      [
       "Schwartz",
       "Svechkov",
-      "Roy"
+      "Necas"
      ],
      [
       "L'Heureux",
@@ -4750,8 +4750,9 @@
      ]
     ],
     "goalie": "Wedgewood",
-    "info_at": "2026-12-14T19:00:30+00:00",
-    "via": "Aarif Deen"
+    "info_at": "2026-12-15T01:44:13+00:00",
+    "ref": "2132652918411321655",
+    "via": "@Avalanche"
    },
    "gameday": {
     "at": "2026-12-15T01:38:31+00:00",
