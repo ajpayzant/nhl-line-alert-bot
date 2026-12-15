@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-15T18:27:51.185Z",
+ "article_updated": "2026-12-15T18:41:32.763Z",
  "lineups": {
   "2026-12-12:ANA": {
    "article_updated": "2026-12-12T17:31:30.694Z",
@@ -2545,6 +2545,54 @@
     "Samuel Helenius"
    ]
   },
+  "2026-12-15:MIN": {
+   "article_updated": "2026-12-15T18:41:32.763Z",
+   "defense": [
+    [
+     "Quinn Hughes",
+     "Brock Faber"
+    ],
+    [
+     "Jonas Brodin",
+     "Jared Spurgeon"
+    ],
+    [
+     "Olli Maatta",
+     "Zach Bogosian"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Blake Coleman",
+     "Joel Eriksson Ek",
+     "Matt Boldy"
+    ],
+    [
+     "Maxim Shabanov",
+     "Ryan Hartman",
+     "Bobby Brink"
+    ],
+    [
+     "Marcus Foligno",
+     "Danila Yurov",
+     "Michael McCarron"
+    ],
+    [
+     "Nico Sturm",
+     "Dylan Gambrell",
+     "Nick Foligno"
+    ]
+   ],
+   "goalies": [
+    "Jesper Wallstedt",
+    "Filip Gustavsson"
+   ],
+   "scratched": [
+    "Matt Kiersted",
+    "David Spacek"
+   ]
+  },
   "2026-12-15:NJD": {
    "article_updated": "2026-12-15T17:22:24.559Z",
    "defense": [
@@ -2832,6 +2880,55 @@
     "Dennis Hildeby"
    ],
    "scratched": []
+  },
+  "2026-12-15:TOR": {
+   "article_updated": "2026-12-15T18:41:32.763Z",
+   "defense": [
+    [
+     "Jake McCabe",
+     "Darren Raddysh"
+    ],
+    [
+     "Morgan Rielly",
+     "Troy Stecher"
+    ],
+    [
+     "Oliver Ekman-Larsson",
+     "Ben Danford"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Easton Cowan",
+     "Auston Matthews",
+     "Jack Roslovic"
+    ],
+    [
+     "Nick Paul",
+     "John Tavares",
+     "William Nylander"
+    ],
+    [
+     "Gavin McKenna",
+     "Colton Sissons",
+     "Kirill Marchenko"
+    ],
+    [
+     "Brandon Duhaime",
+     "Teddy Blueger",
+     "Dakota Joshua"
+    ]
+   ],
+   "goalies": [
+    "Anthony Stolarz",
+    "Sergei Bobrovsky"
+   ],
+   "scratched": [
+    "Zack MacEwen",
+    "Nick Blankenburg",
+    "Dakota Mermis"
+   ]
   },
   "2026-12-15:UTA": {
    "article_updated": "2026-12-15T18:18:28.402Z",
@@ -3730,6 +3827,104 @@
      "G"
     ]
    ],
+   "MIN": [
+    [
+     "Matt Boldy",
+     "L"
+    ],
+    [
+     "Bobby Brink",
+     "R"
+    ],
+    [
+     "Blake Coleman",
+     "L"
+    ],
+    [
+     "Joel Eriksson Ek",
+     "C"
+    ],
+    [
+     "Marcus Foligno",
+     "L"
+    ],
+    [
+     "Nick Foligno",
+     "L"
+    ],
+    [
+     "Dylan Gambrell",
+     "C"
+    ],
+    [
+     "Ryan Hartman",
+     "R"
+    ],
+    [
+     "Kirill Kaprizov",
+     "L"
+    ],
+    [
+     "Michael McCarron",
+     "C"
+    ],
+    [
+     "Maxim Shabanov",
+     "R"
+    ],
+    [
+     "Nico Sturm",
+     "C"
+    ],
+    [
+     "Yakov Trenin",
+     "C"
+    ],
+    [
+     "Danila Yurov",
+     "R"
+    ],
+    [
+     "Zach Bogosian",
+     "D"
+    ],
+    [
+     "Jonas Brodin",
+     "D"
+    ],
+    [
+     "Brock Faber",
+     "D"
+    ],
+    [
+     "Quinn Hughes",
+     "D"
+    ],
+    [
+     "Matt Kiersted",
+     "D"
+    ],
+    [
+     "Olli Maatta",
+     "D"
+    ],
+    [
+     "David Spacek",
+     "D"
+    ],
+    [
+     "Jared Spurgeon",
+     "D"
+    ],
+    [
+     "Filip Gustavsson",
+     "G"
+    ],
+    [
+     "Jesper Wallstedt",
+     "G"
+    ]
+   ],
    "NJD": [
     [
      "Jesper Boqvist",
@@ -4383,6 +4578,128 @@
     ],
     [
      "Andrei Vasilevskiy",
+     "G"
+    ]
+   ],
+   "TOR": [
+    [
+     "Teddy Blueger",
+     "C"
+    ],
+    [
+     "Easton Cowan",
+     "R"
+    ],
+    [
+     "Brandon Duhaime",
+     "L"
+    ],
+    [
+     "Luke Haymes",
+     "C"
+    ],
+    [
+     "Dakota Joshua",
+     "C"
+    ],
+    [
+     "Zack MacEwen",
+     "R"
+    ],
+    [
+     "Kirill Marchenko",
+     "R"
+    ],
+    [
+     "Auston Matthews",
+     "C"
+    ],
+    [
+     "Gavin McKenna",
+     "L"
+    ],
+    [
+     "William Nylander",
+     "R"
+    ],
+    [
+     "Nick Paul",
+     "L"
+    ],
+    [
+     "Jack Roslovic",
+     "C"
+    ],
+    [
+     "Colton Sissons",
+     "C"
+    ],
+    [
+     "John Tavares",
+     "C"
+    ],
+    [
+     "Miles Wood",
+     "L"
+    ],
+    [
+     "Nick Blankenburg",
+     "D"
+    ],
+    [
+     "Noah Chadwick",
+     "D"
+    ],
+    [
+     "Ben Danford",
+     "D"
+    ],
+    [
+     "Oliver Ekman-Larsson",
+     "D"
+    ],
+    [
+     "Jake McCabe",
+     "D"
+    ],
+    [
+     "Cole McWard",
+     "D"
+    ],
+    [
+     "Dakota Mermis",
+     "D"
+    ],
+    [
+     "Darren Raddysh",
+     "D"
+    ],
+    [
+     "Morgan Rielly",
+     "D"
+    ],
+    [
+     "Marshall Rifai",
+     "D"
+    ],
+    [
+     "Troy Stecher",
+     "D"
+    ],
+    [
+     "Chris Tanev",
+     "D"
+    ],
+    [
+     "Artur Akhtyamov",
+     "G"
+    ],
+    [
+     "Sergei Bobrovsky",
+     "G"
+    ],
+    [
+     "Anthony Stolarz",
      "G"
     ]
    ],

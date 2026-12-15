@@ -3986,6 +3986,50 @@
     "info_at": "2026-12-15T17:50:03+00:00"
    }
   },
+  "MIN": {
+   "nhlcom": {
+    "at": "2026-12-15T18:41:43+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Faber"
+     ],
+     [
+      "Brodin",
+      "Spurgeon"
+     ],
+     [
+      "Maatta",
+      "Bogosian"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Coleman",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Shabanov",
+      "Hartman",
+      "Brink"
+     ],
+     [
+      "Foligno",
+      "Yurov",
+      "McCarron"
+     ],
+     [
+      "Sturm",
+      "Gambrell",
+      "Foligno"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2026-12-15T18:41:32+00:00"
+   }
+  },
   "NJD": {
    "dfo": {
     "at": "2026-12-15T15:46:37+00:00",
@@ -4591,6 +4635,48 @@
     "info_at": "2026-12-15T17:16:42+00:00",
     "ref": "2132887586788307111",
     "via": "@davidalter"
+   },
+   "nhlcom": {
+    "at": "2026-12-15T18:41:43+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Ekman-Larsson",
+      "Danford"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cowan",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Paul",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2026-12-15T18:41:32+00:00"
    }
   },
   "UTA": {
@@ -4683,7 +4769,7 @@
   },
   "WPG": {
    "dfo": {
-    "at": "2026-12-15T13:12:41+00:00",
+    "at": "2026-12-15T18:41:42+00:00",
     "defense": [
      [
       "Morrissey",
@@ -4722,9 +4808,9 @@
      ]
     ],
     "goalie": "Skinner",
-    "info_at": "2026-12-14T17:15:01+00:00",
-    "ref": "2132524776677617912",
-    "via": "Mitchell Clinton"
+    "info_at": "2026-12-15T17:40:18+00:00",
+    "ref": "2132893525272404373",
+    "via": "Mike McIntyre"
    },
    "gameday": {
     "at": "2026-12-15T17:46:34+00:00",
