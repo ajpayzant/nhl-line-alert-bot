@@ -3236,6 +3236,52 @@
   }
  },
  "2026-12-15": {
+  "ANA": {
+   "gameday": {
+    "at": "2026-12-15T18:47:26+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Wahlberg",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Malott",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Nesterenko",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Husso",
+    "info_at": "2026-12-15T18:46:10+00:00",
+    "ref": "2132910103171125366",
+    "via": "@PatrickCPresent"
+   }
+  },
   "BOS": {
    "dfo": {
     "at": "2026-12-15T15:46:37+00:00",
