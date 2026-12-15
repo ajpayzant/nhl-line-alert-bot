@@ -3768,7 +3768,7 @@
   },
   "CGY": {
    "dfo": {
-    "at": "2026-12-15T12:27:44+00:00",
+    "at": "2026-12-15T23:41:39+00:00",
     "defense": [
      [
       "Middleton",
@@ -3801,14 +3801,14 @@
       "Strome"
      ],
      [
-      "?Kerins",
+      "Suniev",
       "Castagna",
       "Klapka"
      ]
     ],
     "goalie": "Wolf",
-    "info_at": "2026-12-14T16:11:06+00:00",
-    "ref": "2132508688351207604",
+    "info_at": "2026-12-15T23:36:52+00:00",
+    "ref": "2132983260259258438",
     "via": "Derek Wills"
    },
    "gameday": {
@@ -4120,6 +4120,50 @@
    }
   },
   "FLA": {
+   "dfo": {
+    "at": "2026-12-15T23:41:39+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Verhaeghe",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Tkachuk",
+      "Bennett",
+      "Vilmanis"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Imama",
+      "Eller",
+      "Hathaway"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2026-12-15T23:35:29+00:00",
+    "ref": "2132982912727568514",
+    "via": "Rob Darragh"
+   },
    "gameday": {
     "at": "2026-12-15T23:40:32+00:00",
     "defense": [
