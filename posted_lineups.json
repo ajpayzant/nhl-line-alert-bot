@@ -4646,6 +4646,52 @@
     "info_at": "2026-12-15T18:56:26+00:00"
    }
   },
+  "SJS": {
+   "gameday": {
+    "at": "2026-12-15T19:53:25+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Graf"
+     ],
+     [
+      "Marchment",
+      "Misa",
+      "Sherwood"
+     ],
+     [
+      "Goodrow",
+      "Ostapchuk",
+      "Dellandrea"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-15T19:51:12+00:00",
+    "ref": "2132926467239755866",
+    "via": "@Real_Max_Miller"
+   }
+  },
   "STL": {
    "dfo": {
     "at": "2026-12-15T17:26:40+00:00",
