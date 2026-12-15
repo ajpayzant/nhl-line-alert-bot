@@ -4296,6 +4296,48 @@
     "info_at": "2026-12-14T17:28:33+00:00",
     "ref": "2132528180238164334",
     "via": "Brooks Bratten"
+   },
+   "nhlcom": {
+    "at": "2026-12-15T18:56:31+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Perbix"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Bourque"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Niederreiter",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-15T18:56:26+00:00"
    }
   },
   "NYI": {
@@ -4516,6 +4558,50 @@
     ],
     "goalie": "Silovs",
     "info_at": "2026-12-15T16:48:06+00:00"
+   }
+  },
+  "SEA": {
+   "nhlcom": {
+    "at": "2026-12-15T18:56:31+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Evans"
+     ],
+     [
+      "Mahura",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "McMann",
+      "Stephenson",
+      "Gaudreau"
+     ],
+     [
+      "Firkus",
+      "Wood",
+      "Winterton"
+     ],
+     [
+      "Meyers",
+      "Fisker Molgaard",
+      "Melanson"
+     ]
+    ],
+    "goalie": "Grubauer",
+    "info_at": "2026-12-15T18:56:26+00:00"
    }
   },
   "STL": {
