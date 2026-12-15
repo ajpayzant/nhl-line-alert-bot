@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-15T17:30:44.908Z",
+ "article_updated": "2026-12-15T17:50:03.364Z",
  "lineups": {
   "2026-12-12:ANA": {
    "article_updated": "2026-12-12T17:31:30.694Z",
@@ -2303,6 +2303,54 @@
     "Jake Christiansen"
    ]
   },
+  "2026-12-15:DET": {
+   "article_updated": "2026-12-15T17:50:03.364Z",
+   "defense": [
+    [
+     "Ben Chiarot",
+     "Moritz Seider"
+    ],
+    [
+     "Simon Edvinsson",
+     "Anton Johansson"
+    ],
+    [
+     "Albert Johansson",
+     "Justin Faulk"
+    ]
+   ],
+   "extra": [
+    "William Wallinder"
+   ],
+   "forwards": [
+    [
+     "Emmitt Finnie",
+     "Andrew Copp",
+     "Lucas Raymond"
+    ],
+    [
+     "Alex DeBrincat",
+     "Nate Danielson",
+     "Viktor Arvidsson"
+    ],
+    [
+     "Marco Kasper",
+     "J.T. Compher",
+     "Michael Brandsegg-Nygård"
+    ],
+    [
+     "Kirby Dach",
+     "Keegan Kolesar"
+    ]
+   ],
+   "goalies": [
+    "Michal Postava",
+    "Daniil Tarasov"
+   ],
+   "scratched": [
+    "Carter Mazur"
+   ]
+  },
   "2026-12-15:FLA": {
    "article_updated": "2026-12-15T17:14:52.049Z",
    "defense": [
@@ -2348,6 +2396,55 @@
    ],
    "scratched": [
     "Radko Gudas"
+   ]
+  },
+  "2026-12-15:LAK": {
+   "article_updated": "2026-12-15T17:50:03.364Z",
+   "defense": [
+    [
+     "Erik Gustafsson",
+     "Brandt Clarke"
+    ],
+    [
+     "Mikey Anderson",
+     "Drew Doughty"
+    ],
+    [
+     "Brian Dumoulin",
+     "Joel Edmundson"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Artemi Panarin",
+     "Alex Laferriere",
+     "Adrian Kempe"
+    ],
+    [
+     "Kevin Fiala",
+     "Quinton Byfield",
+     "Mats Zuccarello"
+    ],
+    [
+     "Trevor Moore",
+     "Erik Haula",
+     "Joel Armia"
+    ],
+    [
+     "Andre Lee",
+     "Scott Laughton",
+     "Corey Perry"
+    ]
+   ],
+   "goalies": [
+    "Darcy Kuemper",
+    "Anton Forsberg"
+   ],
+   "scratched": [
+    "Cody Ceci",
+    "Alex Turcotte",
+    "Samuel Helenius"
    ]
   },
   "2026-12-15:NJD": {
@@ -2845,6 +2942,108 @@
      "G"
     ]
    ],
+   "DET": [
+    [
+     "Mason Appleton",
+     "C"
+    ],
+    [
+     "Viktor Arvidsson",
+     "L"
+    ],
+    [
+     "Michael Brandsegg-Nygård",
+     "R"
+    ],
+    [
+     "J.T. Compher",
+     "L"
+    ],
+    [
+     "Andrew Copp",
+     "C"
+    ],
+    [
+     "Kirby Dach",
+     "C"
+    ],
+    [
+     "Nate Danielson",
+     "C"
+    ],
+    [
+     "Alex DeBrincat",
+     "R"
+    ],
+    [
+     "Emmitt Finnie",
+     "C"
+    ],
+    [
+     "Marco Kasper",
+     "C"
+    ],
+    [
+     "Keegan Kolesar",
+     "R"
+    ],
+    [
+     "Carter Mazur",
+     "L"
+    ],
+    [
+     "Michael Rasmussen",
+     "C"
+    ],
+    [
+     "Lucas Raymond",
+     "L"
+    ],
+    [
+     "Ben Chiarot",
+     "D"
+    ],
+    [
+     "Simon Edvinsson",
+     "D"
+    ],
+    [
+     "Justin Faulk",
+     "D"
+    ],
+    [
+     "Albert Johansson",
+     "D"
+    ],
+    [
+     "Anton Johansson",
+     "D"
+    ],
+    [
+     "Moritz Seider",
+     "D"
+    ],
+    [
+     "William Wallinder",
+     "D"
+    ],
+    [
+     "John Gibson",
+     "G"
+    ],
+    [
+     "Samuel Montembeault",
+     "G"
+    ],
+    [
+     "Michal Postava",
+     "G"
+    ],
+    [
+     "Daniil Tarasov",
+     "G"
+    ]
+   ],
    "FLA": [
     [
      "Aleksander Barkov",
@@ -2936,6 +3135,100 @@
     ],
     [
      "Akira Schmid",
+     "G"
+    ]
+   ],
+   "LAK": [
+    [
+     "Joel Armia",
+     "R"
+    ],
+    [
+     "Quinton Byfield",
+     "R"
+    ],
+    [
+     "Kevin Fiala",
+     "L"
+    ],
+    [
+     "Erik Haula",
+     "L"
+    ],
+    [
+     "Samuel Helenius",
+     "C"
+    ],
+    [
+     "Adrian Kempe",
+     "R"
+    ],
+    [
+     "Alex Laferriere",
+     "R"
+    ],
+    [
+     "Scott Laughton",
+     "C"
+    ],
+    [
+     "Andre Lee",
+     "L"
+    ],
+    [
+     "Trevor Moore",
+     "L"
+    ],
+    [
+     "Artemi Panarin",
+     "L"
+    ],
+    [
+     "Corey Perry",
+     "R"
+    ],
+    [
+     "Alex Turcotte",
+     "C"
+    ],
+    [
+     "Mats Zuccarello",
+     "R"
+    ],
+    [
+     "Mikey Anderson",
+     "D"
+    ],
+    [
+     "Cody Ceci",
+     "D"
+    ],
+    [
+     "Brandt Clarke",
+     "D"
+    ],
+    [
+     "Drew Doughty",
+     "D"
+    ],
+    [
+     "Brian Dumoulin",
+     "D"
+    ],
+    [
+     "Joel Edmundson",
+     "D"
+    ],
+    [
+     "Erik Gustafsson",
+     "D"
+    ],
+    [
+     "Anton Forsberg",
+     "G"
+    ],
+    [
+     "Darcy Kuemper",
      "G"
     ]
    ],
