@@ -651,26 +651,26 @@
     "players": [
       "Carlson",
       "Cernak",
+      "Cirelli",
       "Crozier",
       "D'Astous",
       "Girgensons",
       "Goncalves",
       "Gourde",
       "Guentzel",
-      "Harkins",
       "Hedman",
       "McDonagh",
       "Mercuri",
       "Mikheyev",
       "Moser",
-      "Pelletier",
+      "O'Reilly",
       "Point",
       "Sabourin",
       "Viel"
     ],
-    "signature": "[[[\"Guentzel\", \"Point\", \"Goncalves\"], [\"Mikheyev\", \"Girgensons\", \"Hedman\"], [\"Viel\", \"Gourde\", \"Pelletier\"], [\"Harkins\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Cernak\"], [\"Moser\", \"Crozier\"]], [\"Vasilevskiy\"], [\"Goncalves\", \"Point\", \"Guentzel\", \"Carlson\", \"D'Astous\"]]",
-    "source": "www.nhl.com",
-    "updated_at": "2026-12-14T15:05:27.544Z"
+    "signature": "[[[\"Guentzel\", \"Point\", \"Goncalves\"], [\"Cirelli\", \"O'Reilly\", \"Gourde\"], [\"Mikheyev\", \"Girgensons\", \"Hedman\"], [\"Viel\", \"Mercuri\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Cernak\"], [\"Moser\", \"Crozier\"]], [\"Vasilevskiy\"], [\"O'Reilly\", \"Point\", \"Guentzel\", \"Carlson\", \"D'Astous\"]]",
+    "source": "https://x.com/Gabby_Shirley_/status/2132984808670118135",
+    "updated_at": "2026-12-15T23:46:29.552Z"
   },
   "TOR": {
     "goalie": "Stolarz",
