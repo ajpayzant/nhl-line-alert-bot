@@ -4036,6 +4036,50 @@
     "via": "Brooks Bratten"
    }
   },
+  "NYI": {
+   "nhlcom": {
+    "at": "2026-12-15T18:19:24+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "DeAngelo"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Horvat",
+      "Barzal"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Palat",
+      "Pageau",
+      "Maccelli"
+     ],
+     [
+      "Finley",
+      "Cizikas",
+      "Chaffee"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-12-15T18:18:28+00:00"
+   }
+  },
   "NYR": {
    "dfo": {
     "at": "2026-12-15T17:16:42+00:00",
@@ -4509,6 +4553,48 @@
     "info_at": "2026-12-12T23:36:09+00:00",
     "ref": "2131895913329361123",
     "via": "Utah Mammoth"
+   },
+   "nhlcom": {
+    "at": "2026-12-15T18:19:24+00:00",
+    "defense": [
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ],
+     [
+      "Jones",
+      "Peeke"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Trocheck",
+      "Schmaltz"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Crouse",
+      "Hayton",
+      "McBain"
+     ],
+     [
+      "Yamamoto",
+      "Stenlund",
+      "Borikov"
+     ]
+    ],
+    "goalie": "Cossa",
+    "info_at": "2026-12-15T18:18:28+00:00"
    }
   },
   "WPG": {
