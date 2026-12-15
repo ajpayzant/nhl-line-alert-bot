@@ -3412,6 +3412,48 @@
     "info_at": "2026-12-14T18:37:19+00:00",
     "ref": "2132545485928022351",
     "via": "Rachel Lenzi"
+   },
+   "nhlcom": {
+    "at": "2026-12-15T18:28:26+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Schneider"
+     ],
+     [
+      "Timmins",
+      "Crevier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Zucker",
+      "Kulich",
+      "Quinn"
+     ],
+     [
+      "Krebs",
+      "Norris",
+      "Helenius"
+     ],
+     [
+      "Malenstyn",
+      "Kozak",
+      "Carrick"
+     ]
+    ],
+    "goalie": "Luukkonen",
+    "info_at": "2026-12-15T18:27:51+00:00"
    }
   },
   "CAR": {
@@ -3590,6 +3632,48 @@
     "info_at": "2026-12-14T16:11:06+00:00",
     "ref": "2132508688351207604",
     "via": "Derek Wills"
+   },
+   "nhlcom": {
+    "at": "2026-12-15T18:28:26+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Farabee",
+      "Frost",
+      "Coronato"
+     ],
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Strome"
+     ],
+     [
+      "Tsyplakov",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-15T18:27:51+00:00"
    }
   },
   "DAL": {

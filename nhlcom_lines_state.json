@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-15T18:18:28.402Z",
+ "article_updated": "2026-12-15T18:27:51.185Z",
  "lineups": {
   "2026-12-12:ANA": {
    "article_updated": "2026-12-12T17:31:30.694Z",
@@ -2205,6 +2205,55 @@
     "Jordan Harris"
    ]
   },
+  "2026-12-15:BUF": {
+   "article_updated": "2026-12-15T18:27:51.185Z",
+   "defense": [
+    [
+     "Olen Zellweger",
+     "Rasmus Dahlin"
+    ],
+    [
+     "Owen Power",
+     "Braden Schneider"
+    ],
+    [
+     "Conor Timmins",
+     "Louis Crevier"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Zach Benson",
+     "Tage Thompson",
+     "Josh Doan"
+    ],
+    [
+     "Jason Zucker",
+     "Jiri Kulich",
+     "Jack Quinn"
+    ],
+    [
+     "Peyton Krebs",
+     "Josh Norris",
+     "Konsta Helenius"
+    ],
+    [
+     "Beck Malenstyn",
+     "Tyson Kozak",
+     "Sam Carrick"
+    ]
+   ],
+   "goalies": [
+    "Ukko-Pekka Luukkonen",
+    "Alex Lyon"
+   ],
+   "scratched": [
+    "Colten Ellis",
+    "Zach Metsa",
+    "Justin Danforth"
+   ]
+  },
   "2026-12-15:CAR": {
    "article_updated": "2026-12-15T17:30:44.908Z",
    "defense": [
@@ -2301,6 +2350,55 @@
     "Ryan Lomberg",
     "Dmitri Voronkov",
     "Jake Christiansen"
+   ]
+  },
+  "2026-12-15:CGY": {
+   "article_updated": "2026-12-15T18:27:51.185Z",
+   "defense": [
+    [
+     "Jake Middleton",
+     "Zach Whitecloud"
+    ],
+    [
+     "Joel Hanley",
+     "Simon Nemec"
+    ],
+    [
+     "Yan Kuznetsov",
+     "Zayne Parekh"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Joel Farabee",
+     "Morgan Frost",
+     "Matt Coronato"
+    ],
+    [
+     "Jonathan Huberdeau",
+     "Martin Pospisil",
+     "Matvei Gridin"
+    ],
+    [
+     "Yegor Sharangovich",
+     "Mikael Backlund",
+     "Ryan Strome"
+    ],
+    [
+     "Maxim Tsyplakov",
+     "Jonathan Castagna",
+     "Adam Klapka"
+    ]
+   ],
+   "goalies": [
+    "Dustin Wolf",
+    "Devin Cooley"
+   ],
+   "scratched": [
+    "Aydar Suniev",
+    "Andreas Englund",
+    "Brayden Pachal"
    ]
   },
   "2026-12-15:DET": {
@@ -2942,6 +3040,112 @@
      "G"
     ]
    ],
+   "BUF": [
+    [
+     "Zach Benson",
+     "L"
+    ],
+    [
+     "Sam Carrick",
+     "C"
+    ],
+    [
+     "Justin Danforth",
+     "R"
+    ],
+    [
+     "Josh Doan",
+     "R"
+    ],
+    [
+     "Konsta Helenius",
+     "C"
+    ],
+    [
+     "Tyson Kozak",
+     "C"
+    ],
+    [
+     "Peyton Krebs",
+     "C"
+    ],
+    [
+     "Jiri Kulich",
+     "C"
+    ],
+    [
+     "Beck Malenstyn",
+     "L"
+    ],
+    [
+     "Josh Norris",
+     "C"
+    ],
+    [
+     "Noah Ostlund",
+     "C"
+    ],
+    [
+     "Jack Quinn",
+     "R"
+    ],
+    [
+     "Tage Thompson",
+     "C"
+    ],
+    [
+     "Jason Zucker",
+     "L"
+    ],
+    [
+     "Louis Crevier",
+     "D"
+    ],
+    [
+     "Rasmus Dahlin",
+     "D"
+    ],
+    [
+     "Matt Grzelcyk",
+     "D"
+    ],
+    [
+     "Zach Metsa",
+     "D"
+    ],
+    [
+     "Owen Power",
+     "D"
+    ],
+    [
+     "Mattias Samuelsson",
+     "D"
+    ],
+    [
+     "Braden Schneider",
+     "D"
+    ],
+    [
+     "Conor Timmins",
+     "D"
+    ],
+    [
+     "Olen Zellweger",
+     "D"
+    ],
+    [
+     "Colten Ellis",
+     "G"
+    ],
+    [
+     "Ukko-Pekka Luukkonen",
+     "G"
+    ],
+    [
+     "Alex Lyon",
+     "G"
+    ]
+   ],
    "CAR": [
     [
      "Sebastian Aho",
@@ -3131,6 +3335,108 @@
     ],
     [
      "Cam Talbot",
+     "G"
+    ]
+   ],
+   "CGY": [
+    [
+     "Mikael Backlund",
+     "C"
+    ],
+    [
+     "Jonathan Castagna",
+     "C"
+    ],
+    [
+     "Matt Coronato",
+     "R"
+    ],
+    [
+     "Joel Farabee",
+     "L"
+    ],
+    [
+     "Morgan Frost",
+     "C"
+    ],
+    [
+     "Matvei Gridin",
+     "R"
+    ],
+    [
+     "Jonathan Huberdeau",
+     "L"
+    ],
+    [
+     "Adam Klapka",
+     "R"
+    ],
+    [
+     "Brennan Othmann",
+     "L"
+    ],
+    [
+     "Martin Pospisil",
+     "C"
+    ],
+    [
+     "Yegor Sharangovich",
+     "C"
+    ],
+    [
+     "Ryan Strome",
+     "C"
+    ],
+    [
+     "Aydar Suniev",
+     "L"
+    ],
+    [
+     "Maxim Tsyplakov",
+     "R"
+    ],
+    [
+     "Kevin Bahl",
+     "D"
+    ],
+    [
+     "Andreas Englund",
+     "D"
+    ],
+    [
+     "Joel Hanley",
+     "D"
+    ],
+    [
+     "Yan Kuznetsov",
+     "D"
+    ],
+    [
+     "Jake Middleton",
+     "D"
+    ],
+    [
+     "Simon Nemec",
+     "D"
+    ],
+    [
+     "Brayden Pachal",
+     "D"
+    ],
+    [
+     "Zayne Parekh",
+     "D"
+    ],
+    [
+     "Zach Whitecloud",
+     "D"
+    ],
+    [
+     "Devin Cooley",
+     "G"
+    ],
+    [
+     "Dustin Wolf",
      "G"
     ]
    ],
