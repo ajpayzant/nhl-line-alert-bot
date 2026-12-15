@@ -3898,6 +3898,48 @@
     "info_at": "2026-12-15T17:02:32+00:00",
     "ref": "2132884021625680124",
     "via": "@RobertTiffin"
+   },
+   "nhlcom": {
+    "at": "2026-12-15T19:09:26+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Capobianco",
+      "Burroughs"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Seguin",
+      "Steel",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Bäck",
+      "Perron"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-15T19:07:32+00:00"
    }
   },
   "DET": {
@@ -5117,6 +5159,50 @@
     ],
     "goalie": "Skinner",
     "info_at": "2026-12-15T18:06:12+00:00"
+   }
+  },
+  "WSH": {
+   "nhlcom": {
+    "at": "2026-12-15T19:09:26+00:00",
+    "defense": [
+     [
+      "Sandin",
+      "Roy"
+     ],
+     [
+      "Fehérváry",
+      "Desharnais"
+     ],
+     [
+      "Hutson",
+      "Liljegren"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Tuch"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Wilson"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Frank",
+      "Jenner",
+      "Sourdif"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-15T19:07:32+00:00"
    }
   }
  }
