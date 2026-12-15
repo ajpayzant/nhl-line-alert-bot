@@ -3647,6 +3647,52 @@
     "via": "@PensInsideScoop"
    }
   },
+  "STL": {
+   "gameday": {
+    "at": "2026-12-15T16:47:29+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "Holloway",
+      "McTavish",
+      "McMichael"
+     ],
+     [
+      "Kaskimaki",
+      "Buchnevich",
+      "Stenberg"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Binnington",
+    "info_at": "2026-12-15T16:45:58+00:00",
+    "ref": "2132879851141161398",
+    "via": "@lkorac10"
+   }
+  },
   "UTA": {
    "dfo": {
     "at": "2026-12-15T12:27:43+00:00",
