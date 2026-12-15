@@ -3997,7 +3997,7 @@
   },
   "STL": {
    "dfo": {
-    "at": "2026-12-15T17:16:43+00:00",
+    "at": "2026-12-15T17:26:40+00:00",
     "defense": [
      [
       "Broberg",
@@ -4016,17 +4016,17 @@
     "forwards": [
      [
       "Neighbours",
-      "Thomas",
+      "Buchnevich",
       "Snuggerud"
      ],
      [
-      "Holloway",
+      "McMichael",
       "McTavish",
-      "McMichael"
+      "Berggren"
      ],
      [
       "Kaskimaki",
-      "Buchnevich",
+      "Holloway",
       "Stenberg"
      ],
      [
@@ -4036,8 +4036,8 @@
      ]
     ],
     "goalie": "Hofer",
-    "info_at": "2026-12-15T16:33:05+00:00",
-    "ref": "2132876608776409286",
+    "info_at": "2026-12-15T17:22:19+00:00",
+    "ref": "2132888999425703950",
     "via": "Matthew DeFranks"
    },
    "gameday": {

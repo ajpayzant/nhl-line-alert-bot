@@ -624,6 +624,7 @@
     "goalie": "Hofer",
     "players": [
       "Barron",
+      "Berggren",
       "Broberg",
       "Buchnevich",
       "Carlo",
@@ -639,12 +640,11 @@
       "Snuggerud",
       "Stenberg",
       "Suter",
-      "Thomas",
       "Toropchenko"
     ],
-    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"Holloway\", \"McTavish\", \"McMichael\"], [\"Kaskimaki\", \"Buchnevich\", \"Stenberg\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Fowler\", \"Carlo\"], [\"Barron\", \"Mailloux\"]], [\"Hofer\"], [\"Neighbours\", \"Thomas\", \"McTavish\", \"Snuggerud\", \"Broberg\"]]",
-    "source": "https://x.com/MDeFranks/status/2132876608776409286",
-    "updated_at": "2026-12-15T17:16:05.780Z"
+    "signature": "[[[\"Neighbours\", \"Buchnevich\", \"Snuggerud\"], [\"McMichael\", \"McTavish\", \"Berggren\"], [\"Kaskimaki\", \"Holloway\", \"Stenberg\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Fowler\", \"Carlo\"], [\"Barron\", \"Mailloux\"]], [\"Hofer\"], [\"Neighbours\", \"Buchnevich\", \"McTavish\", \"Snuggerud\", \"Broberg\"]]",
+    "source": "https://x.com/MDeFranks/status/2132888999425703950",
+    "updated_at": "2026-12-15T17:25:15.699Z"
   },
   "TBL": {
     "goalie": "Vasilevskiy",
