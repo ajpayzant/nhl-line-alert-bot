@@ -3645,6 +3645,48 @@
     "info_at": "2026-12-14T16:27:12+00:00",
     "ref": "2132512742376714254",
     "via": "@PensInsideScoop"
+   },
+   "nhlcom": {
+    "at": "2026-12-15T16:48:37+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Dewar",
+      "Lizotte",
+      "Robertson"
+     ]
+    ],
+    "goalie": "Silovs",
+    "info_at": "2026-12-15T16:48:06+00:00"
    }
   },
   "STL": {
@@ -3691,6 +3733,50 @@
     "info_at": "2026-12-15T16:45:58+00:00",
     "ref": "2132879851141161398",
     "via": "@lkorac10"
+   }
+  },
+  "TBL": {
+   "nhlcom": {
+    "at": "2026-12-15T16:48:37+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "Crozier",
+      "Moser"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Guentzel",
+      "Point",
+      "Goncalves"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Hedman"
+     ],
+     [
+      "Viel",
+      "Gourde",
+      "Pelletier"
+     ],
+     [
+      "?Abruzzese",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Vasilevskiy",
+    "info_at": "2026-12-15T16:48:06+00:00"
    }
   },
   "UTA": {
