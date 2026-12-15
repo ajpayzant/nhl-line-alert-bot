@@ -3636,7 +3636,7 @@
     "via": "Walt Ruff"
    },
    "gameday": {
-    "at": "2026-12-15T17:54:28+00:00",
+    "at": "2026-12-15T23:47:20+00:00",
     "defense": [
      [
       "Slavin",
@@ -3651,10 +3651,13 @@
       "Nikishin"
      ]
     ],
-    "extra": [
-     "Välimäki"
-    ],
+    "extra": [],
     "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
      [
       "Hall",
       "Stankoven",
@@ -3669,15 +3672,12 @@
       "Robinson",
       "Jankowski",
       "Martinook"
-     ],
-     [
-      "Kotkaniemi",
-      "Deslauriers"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-15T17:52:49+00:00",
-    "ref": "2132896677124345993"
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-15T23:42:43+00:00",
+    "ref": "2132984730337653229",
+    "via": "@WaltRuff"
    },
    "nhlcom": {
     "at": "2026-12-15T17:31:41+00:00",
@@ -3766,6 +3766,50 @@
     "info_at": "2026-12-15T23:37:45+00:00",
     "ref": "2132983480489218344",
     "via": "Mark Scheig"
+   },
+   "gameday": {
+    "at": "2026-12-15T23:47:22+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Mateychuk"
+     ],
+     [
+      "Christiansen",
+      "Gudbranson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Voronkov",
+      "Fantilli",
+      "Nichushkin"
+     ],
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Monahan",
+      "Coyle",
+      "Sillinger"
+     ],
+     [
+      "Lundeström",
+      "Williams",
+      "Garland"
+     ]
+    ],
+    "goalie": "Greaves",
+    "info_at": "2026-12-15T23:44:39+00:00",
+    "ref": "2132985217661153531",
+    "via": "@mark_scheig"
    },
    "nhlcom": {
     "at": "2026-12-15T17:31:41+00:00",
@@ -5076,6 +5120,27 @@
    }
   },
   "TBL": {
+   "gameday": {
+    "at": "2026-12-15T23:47:21+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Guentzel",
+      "Point",
+      "Goncalves"
+     ],
+     [
+      "Cirelli",
+      "O'Reilly",
+      "Gourde"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-15T23:43:40+00:00",
+    "ref": "2132984970109124818",
+    "via": "@Gabby_Shirley_"
+   },
    "nhlcom": {
     "at": "2026-12-15T16:48:37+00:00",
     "defense": [
