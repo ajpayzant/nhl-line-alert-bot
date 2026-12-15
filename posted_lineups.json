@@ -3415,6 +3415,50 @@
    }
   },
   "CAR": {
+   "gameday": {
+    "at": "2026-12-15T17:54:28+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [
+     "Välimäki"
+    ],
+    "forwards": [
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ],
+     [
+      "Kotkaniemi",
+      "Deslauriers"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-15T17:52:49+00:00",
+    "ref": "2132896677124345993"
+   },
    "nhlcom": {
     "at": "2026-12-15T17:31:41+00:00",
     "defense": [
