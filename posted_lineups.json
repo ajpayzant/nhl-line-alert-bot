@@ -4384,6 +4384,50 @@
     "info_at": "2026-12-14T17:15:01+00:00",
     "ref": "2132524776677617912",
     "via": "Mitchell Clinton"
+   },
+   "gameday": {
+    "at": "2026-12-15T17:46:34+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Fleury",
+      "Ferraro"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Vilardi"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Mercer"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Yager"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-12-15T17:45:49+00:00",
+    "ref": "2132894916187672859",
+    "via": "@MitchellClinton"
    }
   }
  }
