@@ -4041,36 +4041,23 @@
     "via": "Matthew DeFranks"
    },
    "gameday": {
-    "at": "2026-12-15T16:47:29+00:00",
-    "defense": [
-     [
-      "Broberg",
-      "Parayko"
-     ],
-     [
-      "Barron",
-      "Mailloux"
-     ],
-     [
-      "Fowler",
-      "Carlo"
-     ]
-    ],
+    "at": "2026-12-15T17:27:37+00:00",
+    "defense": [],
     "extra": [],
     "forwards": [
      [
       "Neighbours",
-      "Thomas",
+      "Buchnevich",
       "Snuggerud"
      ],
      [
-      "Holloway",
+      "McMichael",
       "McTavish",
-      "McMichael"
+      "Berggren"
      ],
      [
       "Kaskimaki",
-      "Buchnevich",
+      "Holloway",
       "Stenberg"
      ],
      [
@@ -4079,10 +4066,10 @@
       "Johnston"
      ]
     ],
-    "goalie": "Binnington",
-    "info_at": "2026-12-15T16:45:58+00:00",
-    "ref": "2132879851141161398",
-    "via": "@lkorac10"
+    "goalie": "",
+    "info_at": "2026-12-15T17:25:45+00:00",
+    "ref": "2132889865327091817",
+    "via": "@MDeFranks"
    }
   },
   "TBL": {
