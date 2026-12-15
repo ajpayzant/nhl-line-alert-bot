@@ -4753,6 +4753,49 @@
     "info_at": "2026-12-14T19:00:30+00:00",
     "via": "Aarif Deen"
    },
+   "gameday": {
+    "at": "2026-12-15T01:38:31+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Reilly",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Roy"
+     ],
+     [
+      "Schwartz",
+      "Svechkov",
+      "Necas"
+     ],
+     [
+      "L'Heureux",
+      "Kelly",
+      "O'Connor"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-15T01:37:29+00:00",
+    "ref": "2132651225682477558"
+   },
    "nhlcom": {
     "at": "2026-12-14T19:26:25+00:00",
     "defense": [
