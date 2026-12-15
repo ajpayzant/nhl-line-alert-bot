@@ -3461,6 +3461,50 @@
    }
   },
   "DAL": {
+   "dfo": {
+    "at": "2026-12-15T17:21:41+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Capobianco",
+      "Burroughs"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Hryckowian",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Seguin",
+      "Steel",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Bäck",
+      "Perron"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-15T17:00:12+00:00",
+    "ref": "2132883435857264985",
+    "via": "Robert Tiffin"
+   },
    "gameday": {
     "at": "2026-12-15T17:03:28+00:00",
     "defense": [
@@ -4002,6 +4046,50 @@
    }
   },
   "TOR": {
+   "dfo": {
+    "at": "2026-12-15T17:21:41+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Ekman-Larsson",
+      "Danford"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cowan",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Paul",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2026-12-15T17:13:22+00:00",
+    "ref": "2132886749680439657",
+    "via": "David Alter"
+   },
    "gameday": {
     "at": "2026-12-15T17:18:26+00:00",
     "defense": [
