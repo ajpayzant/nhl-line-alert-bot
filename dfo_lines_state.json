@@ -595,7 +595,7 @@
     "updated_at": "2026-12-13T02:44:19.536Z"
   },
   "SJS": {
-    "goalie": "Nedeljkovic",
+    "goalie": "Askarov",
     "players": [
       "Cagnoni",
       "Celebrini",
@@ -616,9 +616,9 @@
       "Trouba",
       "Wennberg"
     ],
-    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Marchment\", \"Wennberg\", \"Graf\"], [\"Lund\", \"Misa\", \"Sherwood\"], [\"Goodrow\", \"Ostapchuk\", \"Gaudette\"]], [[\"Nurse\", \"Kesselring\"], [\"Dickinson\", \"Trouba\"], [\"Orlov\", \"Cagnoni\"]], [\"Nedeljkovic\"], [\"Stenberg\", \"Wennberg\", \"Smith\", \"Celebrini\", \"Cagnoni\"]]",
-    "source": "https://x.com/Sheng_Peng/status/2132545531826389394",
-    "updated_at": "2026-12-14T19:02:03.018Z"
+    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Marchment\", \"Wennberg\", \"Graf\"], [\"Lund\", \"Misa\", \"Sherwood\"], [\"Goodrow\", \"Ostapchuk\", \"Gaudette\"]], [[\"Nurse\", \"Kesselring\"], [\"Dickinson\", \"Trouba\"], [\"Orlov\", \"Cagnoni\"]], [\"Askarov\"], [\"Stenberg\", \"Wennberg\", \"Smith\", \"Celebrini\", \"Cagnoni\"]]",
+    "source": "https://x.com/CurtisPashelka/status/2132667047540920719",
+    "updated_at": "2026-12-15T02:41:12.863Z"
   },
   "STL": {
     "goalie": "Hofer",
@@ -762,9 +762,9 @@
       "Gatcomb",
       "Hanifin",
       "Hertl",
-      "Howden",
       "Karlsson",
       "Lauzon",
+      "Lavoie",
       "Marner",
       "McNabb",
       "Olofsson",
@@ -772,9 +772,9 @@
       "Theodore",
       "Wotherspoon"
     ],
-    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Howden\", \"Hertl\", \"Olofsson\"], [\"Gatcomb\", \"Dowd\", \"Bowman\"]], [[\"McNabb\", \"Theodore\"], [\"Wotherspoon\", \"Andersson\"], [\"Lauzon\", \"Hanifin\"]], [\"Hart\"], [\"Hertl\", \"Eichel\", \"Stone\", \"Marner\", \"Olofsson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020519",
-    "updated_at": "2026-12-13T20:17:19.674Z"
+    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Bowman\", \"Hertl\", \"Olofsson\"], [\"Lavoie\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Wotherspoon\", \"Andersson\"], [\"Lauzon\", \"Hanifin\"]], [\"Hart\"], [\"Hertl\", \"Eichel\", \"Stone\", \"Marner\", \"Olofsson\"]]",
+    "source": "https://x.com/dannywebster21/status/2132552401102176688",
+    "updated_at": "2026-12-15T02:39:47.962Z"
   },
   "WPG": {
     "goalie": "Daws",

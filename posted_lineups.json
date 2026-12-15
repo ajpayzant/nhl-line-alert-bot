@@ -5827,7 +5827,7 @@
   },
   "SJS": {
    "dfo": {
-    "at": "2026-12-14T19:02:42+00:00",
+    "at": "2026-12-15T02:42:43+00:00",
     "defense": [
      [
       "Nurse",
@@ -5865,13 +5865,13 @@
       "Gaudette"
      ]
     ],
-    "goalie": "Nedeljkovic",
-    "info_at": "2026-12-14T18:37:30+00:00",
-    "ref": "2132545531826389394",
-    "via": "Sheng Peng"
+    "goalie": "Askarov",
+    "info_at": "2026-12-15T02:40:21+00:00",
+    "ref": "2132667047540920719",
+    "via": "Curtis Pashelka"
    },
    "gameday": {
-    "at": "2026-12-14T18:50:33+00:00",
+    "at": "2026-12-15T02:42:29+00:00",
     "defense": [
      [
       "Nurse",
@@ -5910,8 +5910,8 @@
      ]
     ],
     "goalie": "",
-    "info_at": "2026-12-14T18:48:35+00:00",
-    "ref": "2132548321281773711",
+    "info_at": "2026-12-15T02:41:15+00:00",
+    "ref": "2132667272594591857",
     "via": "@Real_Max_Miller"
    },
    "nhlcom": {
@@ -6120,6 +6120,50 @@
    }
   },
   "VGK": {
+   "dfo": {
+    "at": "2026-12-15T02:42:43+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Stone"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Bowman",
+      "Hertl",
+      "Olofsson"
+     ],
+     [
+      "Lavoie",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hart",
+    "info_at": "2026-12-14T19:04:47+00:00",
+    "ref": "2132552401102176688",
+    "via": "Danny Webster"
+   },
    "gameday": {
     "at": "2026-12-14T19:10:30+00:00",
     "defense": [
