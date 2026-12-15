@@ -3376,19 +3376,19 @@
   },
   "LAK": {
    "dfo": {
-    "at": "2026-12-15T12:27:44+00:00",
+    "at": "2026-12-15T12:37:37+00:00",
     "defense": [
      [
       "Anderson",
       "Doughty"
      ],
      [
-      "Dumoulin",
+      "Gustafsson",
       "Clarke"
      ],
      [
       "Edmundson",
-      "Gustafsson"
+      "Dumoulin"
      ]
     ],
     "extra": [],
@@ -3400,7 +3400,7 @@
      ],
      [
       "Fiala",
-      "Laughton",
+      "Byfield",
       "Zuccarello"
      ],
      [
@@ -3410,13 +3410,12 @@
      ],
      [
       "Lee",
-      "Helenius",
+      "Laughton",
       "Perry"
      ]
     ],
     "goalie": "Kuemper",
-    "info_at": "2026-12-13T02:38:42+00:00",
-    "ref": "2131941853297807424",
+    "info_at": "2026-12-15T12:36:36+00:00",
     "via": "Zach Dooley"
    }
   },

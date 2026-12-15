@@ -315,6 +315,7 @@
     "players": [
       "Anderson",
       "Armia",
+      "Byfield",
       "Clarke",
       "Doughty",
       "Dumoulin",
@@ -322,7 +323,6 @@
       "Fiala",
       "Gustafsson",
       "Haula",
-      "Helenius",
       "Kempe",
       "Laferriere",
       "Laughton",
@@ -332,9 +332,9 @@
       "Perry",
       "Zuccarello"
     ],
-    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Fiala\", \"Laughton\", \"Zuccarello\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Helenius\", \"Perry\"]], [[\"Anderson\", \"Doughty\"], [\"Dumoulin\", \"Clarke\"], [\"Edmundson\", \"Gustafsson\"]], [\"Kuemper\"], [\"Fiala\", \"Laferriere\", \"Kempe\", \"Panarin\", \"Gustafsson\"]]",
-    "source": "https://x.com/DooleyLAK/status/2131941853297807424",
-    "updated_at": "2026-12-13T02:42:04.583Z"
+    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Fiala\", \"Byfield\", \"Zuccarello\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Laughton\", \"Perry\"]], [[\"Anderson\", \"Doughty\"], [\"Gustafsson\", \"Clarke\"], [\"Edmundson\", \"Dumoulin\"]], [\"Kuemper\"], [\"Byfield\", \"Laferriere\", \"Kempe\", \"Panarin\", \"Gustafsson\"]]",
+    "source": "https://lakingsinsider.com/2026/12/14/12-14-practice-report-byfield-skates-haula-maintenance-day-gustafsson-talks-return-to-kings-lineup/",
+    "updated_at": "2026-12-15T12:36:36.765Z"
   },
   "MIN": {
     "goalie": "Wallstedt",
