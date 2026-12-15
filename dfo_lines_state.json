@@ -425,18 +425,18 @@
       "Josi",
       "Kerfoot",
       "Marchessault",
+      "Niederreiter",
       "O'Reilly",
       "Perbix",
-      "Schaefer",
       "Skjei",
       "Stamkos",
       "Struble",
       "Wilsby",
       "Wright"
     ],
-    "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Bourque\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Schaefer\", \"Kerfoot\", \"Marchessault\"], [\"Colton\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Perbix\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
-    "source": "https://x.com/brooksbratten/status/2131941129025474984",
-    "updated_at": "2026-12-13T02:36:55.673Z"
+    "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Bourque\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Niederreiter\", \"Kerfoot\", \"Marchessault\"], [\"Colton\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Perbix\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
+    "source": "https://x.com/MaxHerzTalks/status/2132528180238164334?s=20",
+    "updated_at": "2026-12-15T13:10:19.833Z"
   },
   "NYI": {
     "goalie": "Sorokin",
@@ -780,10 +780,11 @@
     "goalie": "Skinner",
     "players": [
       "Barron",
-      "Bauer",
       "Bj\u00f6rck",
       "Connor",
       "Ferraro",
+      "Fleury",
+      "Iafallo",
       "Koepke",
       "Lowry",
       "Mercer",
@@ -791,16 +792,15 @@
       "Namestnikov",
       "Perfetti",
       "Pionk",
-      "Rosen",
       "Salomonsson",
       "Samberg",
       "Scheifele",
-      "Thrun",
-      "Vilardi"
+      "Vilardi",
+      "Yager"
     ],
-    "signature": "[[[\"Connor\", \"Scheifele\", \"Bj\\u00f6rck\"], [\"Perfetti\", \"Barron\", \"Mercer\"], [\"Rosen\", \"Lowry\", \"Vilardi\"], [\"Koepke\", \"Namestnikov\", \"Bauer\"]], [[\"Morrissey\", \"Salomonsson\"], [\"Samberg\", \"Pionk\"], [\"Ferraro\", \"Thrun\"]], [\"Skinner\"], [\"Vilardi\", \"Scheifele\", \"Perfetti\", \"Morrissey\", \"Connor\"]]",
-    "source": "https://x.com/MitchellClinton/status/2131430651471765913?s=20",
-    "updated_at": "2026-12-11T18:12:58.483Z"
+    "signature": "[[[\"Connor\", \"Scheifele\", \"Bj\\u00f6rck\"], [\"Perfetti\", \"Barron\", \"Vilardi\"], [\"Iafallo\", \"Lowry\", \"Mercer\"], [\"Koepke\", \"Yager\", \"Namestnikov\"]], [[\"Morrissey\", \"Salomonsson\"], [\"Samberg\", \"Pionk\"], [\"Fleury\", \"Ferraro\"]], [\"Skinner\"], [\"Vilardi\", \"Scheifele\", \"Perfetti\", \"Morrissey\", \"Connor\"]]",
+    "source": "https://x.com/MitchellClinton/status/2132524776677617912",
+    "updated_at": "2026-12-15T13:09:31.118Z"
   },
   "WSH": {
     "goalie": "Thompson",

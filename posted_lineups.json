@@ -3419,6 +3419,52 @@
     "via": "Zach Dooley"
    }
   },
+  "NSH": {
+   "dfo": {
+    "at": "2026-12-15T13:12:41+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Perbix"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Bourque"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Niederreiter",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-14T17:28:33+00:00",
+    "ref": "2132528180238164334",
+    "via": "Brooks Bratten"
+   }
+  },
   "PIT": {
    "dfo": {
     "at": "2026-12-15T12:27:44+00:00",
@@ -3513,47 +3559,47 @@
   },
   "WPG": {
    "dfo": {
-    "at": "2026-12-15T12:27:37+00:00",
+    "at": "2026-12-15T13:12:41+00:00",
     "defense": [
      [
-      "?Morrissey",
-      "?Salomonsson"
+      "Morrissey",
+      "Salomonsson"
      ],
      [
-      "?Samberg",
-      "?Pionk"
+      "Samberg",
+      "Pionk"
      ],
      [
-      "?Ferraro",
-      "?Thrun"
+      "Fleury",
+      "Ferraro"
      ]
     ],
     "extra": [],
     "forwards": [
      [
-      "?Connor",
-      "?Scheifele",
-      "?Björck"
+      "Connor",
+      "Scheifele",
+      "Björck"
      ],
      [
-      "?Perfetti",
-      "?Barron",
-      "?Mercer"
+      "Perfetti",
+      "Barron",
+      "Vilardi"
      ],
      [
-      "?Rosen",
-      "?Lowry",
-      "?Vilardi"
+      "Iafallo",
+      "Lowry",
+      "Mercer"
      ],
      [
-      "?Koepke",
-      "?Namestnikov",
-      "?Bauer"
+      "Koepke",
+      "Yager",
+      "Namestnikov"
      ]
     ],
-    "goalie": "?Skinner",
-    "info_at": "2026-12-11T16:47:22+00:00",
-    "ref": "2131430651471765913",
+    "goalie": "Skinner",
+    "info_at": "2026-12-14T17:15:01+00:00",
+    "ref": "2132524776677617912",
     "via": "Mitchell Clinton"
    }
   }
