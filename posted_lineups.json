@@ -4997,6 +4997,52 @@
     "goalie": "Woll",
     "info_at": "2026-12-16T16:47:12+00:00"
    }
+  },
+  "SEA": {
+   "gameday": {
+    "at": "2026-12-16T17:49:23+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Evans"
+     ],
+     [
+      "Mahura",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "McCann",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "McMann",
+      "Stephenson",
+      "Gaudreau"
+     ],
+     [
+      "Winterton",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "Douglas",
+      "?OFM",
+      "Melanson"
+     ]
+    ],
+    "goalie": "Grubauer",
+    "info_at": "2026-12-16T17:47:59+00:00",
+    "ref": "2133257845491868035",
+    "via": "@Benton_Mike"
+   }
   }
  }
 }
