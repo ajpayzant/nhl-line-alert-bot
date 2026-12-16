@@ -5352,6 +5352,50 @@
     "info_at": "2026-12-16T19:35:31+00:00",
     "ref": "2133284910991630746",
     "via": "SinBin Vegas"
+   },
+   "gameday": {
+    "at": "2026-12-16T19:43:21+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Stone"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Bowman",
+      "Hertl",
+      "Lavoie"
+     ],
+     [
+      "Rondbjerg",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-16T19:41:34+00:00",
+    "ref": "2133286433297236188",
+    "via": "@SinBinVegas"
    }
   }
  }
