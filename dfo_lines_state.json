@@ -153,7 +153,7 @@
     ],
     "signature": "[[[\"Farabee\", \"Frost\", \"Coronato\"], [\"Huberdeau\", \"Pospisil\", \"Gridin\"], [\"Sharangovich\", \"Backlund\", \"Strome\"], [\"Suniev\", \"Castagna\", \"Klapka\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Wolf\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"]]",
     "source": "https://www.nhl.com/gamecenter/2026020537",
-    "updated_at": "2026-12-16T16:19:33.997Z"
+    "updated_at": "2026-12-16T16:45:00.665Z"
   },
   "CHI": {
     "goalie": "Knight",
@@ -229,9 +229,9 @@
       "Seguin",
       "Steel"
     ],
-    "signature": "[[[\"Hryckowian\", \"Johnston\", \"Rantanen\"], [\"Robertson\", \"Hintz\", \"Hyry\"], [\"Seguin\", \"Steel\", \"Benn\"], [\"Kiviranta\", \"Back\", \"Perron\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Capobianco\", \"Burroughs\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Rantanen\", \"Heiskanen\", \"Robertson\"]]",
-    "source": "https://x.com/RobertTiffin/status/2132883435857264985",
-    "updated_at": "2026-12-15T17:17:44.959Z"
+    "signature": "[[[\"Hryckowian\", \"Johnston\", \"Rantanen\"], [\"Robertson\", \"Hintz\", \"Hyry\"], [\"Seguin\", \"Steel\", \"Benn\"], [\"Kiviranta\", \"Back\", \"Perron\"]], [[\"Harley\", \"Heiskanen\"], [\"Lindell\", \"Lundkvist\"], [\"Capobianco\", \"Burroughs\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Rantanen\", \"Heiskanen\", \"Robertson\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020546",
+    "updated_at": "2026-12-16T16:41:13.562Z"
   },
   "DET": {
     "goalie": "Postava",
