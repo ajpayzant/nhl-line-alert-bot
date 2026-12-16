@@ -4383,6 +4383,50 @@
     "info_at": "2026-12-15T18:47:53+00:00",
     "via": "Zach Dooley"
    },
+   "gameday": {
+    "at": "2026-12-16T00:09:31+00:00",
+    "defense": [
+     [
+      "Anderson",
+      "Doughty"
+     ],
+     [
+      "Gustafsson",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Dumoulin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Perry"
+     ]
+    ],
+    "goalie": "Kuemper",
+    "info_at": "2026-12-16T00:07:03+00:00",
+    "ref": "2132990855544025595",
+    "via": "@DooleyLAK"
+   },
    "nhlcom": {
     "at": "2026-12-15T17:50:32+00:00",
     "defense": [
