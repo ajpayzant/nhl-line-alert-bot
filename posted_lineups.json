@@ -5310,7 +5310,7 @@
   },
   "VGK": {
    "dfo": {
-    "at": "2026-12-16T19:30:51+00:00",
+    "at": "2026-12-16T19:41:37+00:00",
     "defense": [
      [
       "McNabb",
@@ -5340,18 +5340,18 @@
      [
       "Bowman",
       "Hertl",
-      "Olofsson"
+      "Lavoie"
      ],
      [
-      "Lavoie",
+      "Rondbjerg",
       "Dowd",
       "Gatcomb"
      ]
     ],
     "goalie": "Hill",
-    "info_at": "2026-12-14T19:04:47+00:00",
-    "ref": "2132552401102176688",
-    "via": "Danny Webster"
+    "info_at": "2026-12-16T19:35:31+00:00",
+    "ref": "2133284910991630746",
+    "via": "SinBin Vegas"
    }
   }
  }
