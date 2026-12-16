@@ -4561,6 +4561,52 @@
   }
  },
  "2026-12-16": {
+  "CHI": {
+   "gameday": {
+    "at": "2026-12-16T13:49:30+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Byram",
+      "Cole"
+     ],
+     [
+      "Kaiser",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Greene",
+      "Boucher"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-16T13:47:26+00:00",
+    "ref": "2133197311086035173",
+    "via": "@BenPopeCST"
+   }
+  },
   "NYI": {
    "dfo": {
     "at": "2026-12-16T12:30:50+00:00",
