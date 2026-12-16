@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-16T17:35:02.997Z",
+ "article_updated": "2026-12-16T19:04:12.597Z",
  "lineups": {
   "2026-12-13:ANA": {
    "article_updated": "2026-12-13T17:43:44.741Z",
@@ -1926,6 +1926,101 @@
     "Ivan Miroshnichenko"
    ]
   },
+  "2026-12-16:COL": {
+   "article_updated": "2026-12-16T19:04:12.597Z",
+   "defense": [
+    [
+     "Brett Kulak",
+     "Cale Makar"
+    ],
+    [
+     "Devon Toews",
+     "Sam Malinski"
+    ],
+    [
+     "Noah Juulsen",
+     "Brent Burns"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Artturi Lehkonen",
+     "Brock Nelson",
+     "T.J. Hughes"
+    ],
+    [
+     "Gabriel Landeskog",
+     "Nazem Kadri",
+     "Nicolas Roy"
+    ],
+    [
+     "Jaden Schwartz",
+     "Fedor Svechkov",
+     "Martin Necas"
+    ],
+    [
+     "Zachary L'Heureux",
+     "Parker Kelly",
+     "Matthew DiMarsico"
+    ]
+   ],
+   "goalies": [
+    "Ilya Nabokov",
+    "Scott Wedgewood"
+   ],
+   "scratched": [
+    "Mike Reilly"
+   ]
+  },
+  "2026-12-16:NYI": {
+   "article_updated": "2026-12-16T19:04:12.597Z",
+   "defense": [
+    [
+     "Logan Stanley",
+     "Matthew Schaefer"
+    ],
+    [
+     "Adam Pelech",
+     "Tony DeAngelo"
+    ],
+    [
+     "Ben Hutton",
+     "Scott Mayfield"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Simon Holmstrom",
+     "Bo Horvat",
+     "Mathew Barzal"
+    ],
+    [
+     "Emil Heineman",
+     "Brayden Schenn",
+     "Victor Eklund"
+    ],
+    [
+     "Ondrej Palat",
+     "Jean-Gabriel Pageau",
+     "Matias Maccelli"
+    ],
+    [
+     "Quinn Finley",
+     "Casey Cizikas",
+     "Mitchell Chaffee"
+    ]
+   ],
+   "goalies": [
+    "Semyon Varlamov",
+    "Ilya Sorokin"
+   ],
+   "scratched": [
+    "Pierre Engvall",
+    "Matthew Kessel"
+   ]
+  },
   "2026-12-16:NYR": {
    "article_updated": "2026-12-16T16:47:12.539Z",
    "defense": [
@@ -2530,6 +2625,108 @@
     ],
     [
      "Dustin Wolf",
+     "G"
+    ]
+   ],
+   "COL": [
+    [
+     "Matthew DiMarsico",
+     "C"
+    ],
+    [
+     "T.J. Hughes",
+     "R"
+    ],
+    [
+     "Nazem Kadri",
+     "C"
+    ],
+    [
+     "Parker Kelly",
+     "C"
+    ],
+    [
+     "Zachary L'Heureux",
+     "L"
+    ],
+    [
+     "Gabriel Landeskog",
+     "L"
+    ],
+    [
+     "Artturi Lehkonen",
+     "L"
+    ],
+    [
+     "Nathan MacKinnon",
+     "C"
+    ],
+    [
+     "Martin Necas",
+     "C"
+    ],
+    [
+     "Brock Nelson",
+     "C"
+    ],
+    [
+     "Logan O'Connor",
+     "R"
+    ],
+    [
+     "Nicolas Roy",
+     "C"
+    ],
+    [
+     "Jaden Schwartz",
+     "L"
+    ],
+    [
+     "Fedor Svechkov",
+     "C"
+    ],
+    [
+     "Brent Burns",
+     "D"
+    ],
+    [
+     "Noah Juulsen",
+     "D"
+    ],
+    [
+     "Brett Kulak",
+     "D"
+    ],
+    [
+     "Cale Makar",
+     "D"
+    ],
+    [
+     "Sam Malinski",
+     "D"
+    ],
+    [
+     "Josh Manson",
+     "D"
+    ],
+    [
+     "Mike Reilly",
+     "D"
+    ],
+    [
+     "Devon Toews",
+     "D"
+    ],
+    [
+     "Mackenzie Blackwood",
+     "G"
+    ],
+    [
+     "Ilya Nabokov",
+     "G"
+    ],
+    [
+     "Scott Wedgewood",
      "G"
     ]
    ],
