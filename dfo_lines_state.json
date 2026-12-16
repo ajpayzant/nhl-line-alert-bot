@@ -160,8 +160,8 @@
     "players": [
       "Bertuzzi",
       "Boucher",
+      "Byram",
       "Cole",
-      "Del Mastro",
       "Donato",
       "Frondell",
       "Glendening",
@@ -177,9 +177,9 @@
       "Smith",
       "Vlasic"
     ],
-    "signature": "[[[\"Frondell\", \"Kantserov\", \"Bertuzzi\"], [\"Moore\", \"Nazar\", \"Mangiapane\"], [\"Greenway\", \"Greene\", \"Donato\"], [\"Smith\", \"Glendening\", \"Boucher\"]], [[\"Vlasic\", \"Rinzel\"], [\"Kaiser\", \"Cole\"], [\"Del Mastro\", \"Levshunov\"]], [\"Knight\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Rinzel\", \"Frondell\"]]",
-    "source": "https://x.com/CHGO_Blackhawks/status/2132527701869387853",
-    "updated_at": "2026-12-14T18:58:43.425Z"
+    "signature": "[[[\"Frondell\", \"Kantserov\", \"Bertuzzi\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Greene\", \"Boucher\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Vlasic\", \"Rinzel\"], [\"Byram\", \"Cole\"], [\"Kaiser\", \"Levshunov\"]], [\"Knight\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Byram\", \"Frondell\"]]",
+    "source": "https://x.com/BenPopeCST/status/2133141793478779137",
+    "updated_at": "2026-12-16T15:41:15.128Z"
   },
   "COL": {
     "goalie": "Wedgewood",
@@ -520,10 +520,8 @@
   "PHI": {
     "goalie": "Woll",
     "players": [
-      "Acciari",
       "Barkey",
       "Benoit",
-      "Bonk",
       "Bunting",
       "Cates",
       "Couturier",
@@ -532,16 +530,18 @@
       "Foerster",
       "Knuble",
       "Konecny",
+      "Martone",
       "Michkov",
       "Ristolainen",
       "Sanheim",
+      "Seeler",
       "Tippett",
       "York",
       "Zegras"
     ],
-    "signature": "[[[\"Konecny\", \"Cates\", \"Michkov\"], [\"Zegras\", \"Dvorak\", \"Tippett\"], [\"Knuble\", \"Barkey\", \"Foerster\"], [\"Bunting\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"Benoit\", \"Drysdale\"], [\"York\", \"Bonk\"]], [\"Woll\"], [\"Konecny\", \"Barkey\", \"Michkov\", \"Zegras\", \"Drysdale\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020532",
-    "updated_at": "2026-12-15T15:08:03.282Z"
+    "signature": "[[[\"Konecny\", \"Cates\", \"Michkov\"], [\"Zegras\", \"Dvorak\", \"Tippett\"], [\"Knuble\", \"Barkey\", \"Foerster\"], [\"Bunting\", \"Couturier\", \"Martone\"]], [[\"Sanheim\", \"Ristolainen\"], [\"Benoit\", \"Drysdale\"], [\"York\", \"Seeler\"]], [\"Woll\"], [\"Konecny\", \"Barkey\", \"Michkov\", \"Zegras\", \"Drysdale\"]]",
+    "source": "https://x.com/jackiespiegel93/status/2133223959709573618",
+    "updated_at": "2026-12-16T15:40:00.498Z"
   },
   "PIT": {
     "goalie": "Silovs",

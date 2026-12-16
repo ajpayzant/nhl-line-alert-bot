@@ -4562,6 +4562,50 @@
  },
  "2026-12-16": {
   "CHI": {
+   "dfo": {
+    "at": "2026-12-16T15:45:43+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Byram",
+      "Cole"
+     ],
+     [
+      "Kaiser",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Greene",
+      "Boucher"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2026-12-16T10:06:50+00:00",
+    "ref": "2133141793478779137",
+    "via": "Ben Pope"
+   },
    "gameday": {
     "at": "2026-12-16T13:49:30+00:00",
     "defense": [
@@ -4700,6 +4744,50 @@
    }
   },
   "PHI": {
+   "dfo": {
+    "at": "2026-12-16T15:45:43+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "York",
+      "Seeler"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Zegras",
+      "Dvorak",
+      "Tippett"
+     ],
+     [
+      "Knuble",
+      "Barkey",
+      "Foerster"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Martone"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-12-16T15:33:20+00:00",
+    "ref": "2133223959709573618",
+    "via": "Jackie Spiegel"
+   },
    "gameday": {
     "at": "2026-12-16T15:33:26+00:00",
     "defense": [
