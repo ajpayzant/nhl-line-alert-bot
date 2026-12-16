@@ -5132,6 +5132,52 @@
     "info_at": "2026-12-16T18:07:40+00:00",
     "via": "Sheng Peng"
    }
+  },
+  "STL": {
+   "gameday": {
+    "at": "2026-12-16T18:23:46+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Holloway",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Kaskimaki",
+      "Buchnevich",
+      "Stenberg"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-16T18:22:29+00:00",
+    "ref": "2133266527935987776",
+    "via": "@lkorac10"
+   }
   }
  }
 }
