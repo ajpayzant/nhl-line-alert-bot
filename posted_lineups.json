@@ -3768,47 +3768,34 @@
     "via": "Mark Scheig"
    },
    "gameday": {
-    "at": "2026-12-15T23:47:22+00:00",
-    "defense": [
-     [
-      "Werenski",
-      "Severson"
-     ],
-     [
-      "Provorov",
-      "Mateychuk"
-     ],
-     [
-      "Christiansen",
-      "Gudbranson"
-     ]
-    ],
+    "at": "2026-12-16T02:13:28+00:00",
+    "defense": [],
     "extra": [],
     "forwards": [
      [
-      "Voronkov",
-      "Fantilli",
-      "Nichushkin"
+      "Sillinger",
+      "Coyle",
+      "Garland"
      ],
      [
       "Knies",
-      "Del Bel Belluz",
+      "Fantilli",
       "Johnson"
      ],
      [
+      "Voronkov",
       "Monahan",
-      "Coyle",
-      "Sillinger"
+      "Nichushkin"
      ],
      [
       "Lundeström",
-      "Williams",
-      "Garland"
+      "Del Bel Belluz",
+      "Williams"
      ]
     ],
-    "goalie": "Greaves",
-    "info_at": "2026-12-15T23:44:39+00:00",
-    "ref": "2132985217661153531",
+    "goalie": "",
+    "info_at": "2026-12-16T02:13:05+00:00",
+    "ref": "2133022570459111526",
     "via": "@mark_scheig"
    },
    "nhlcom": {
