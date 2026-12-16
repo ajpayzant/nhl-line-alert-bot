@@ -4561,6 +4561,50 @@
   }
  },
  "2026-12-16": {
+  "ANA": {
+   "nhlcom": {
+    "at": "2026-12-16T19:50:15+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Wahlberg",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Malott",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Nesterenko",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Husso",
+    "info_at": "2026-12-16T19:48:57+00:00"
+   }
+  },
   "CHI": {
    "dfo": {
     "at": "2026-12-16T15:45:43+00:00",
@@ -5306,6 +5350,50 @@
     "info_at": "2026-12-16T18:22:29+00:00",
     "ref": "2133266527935987776",
     "via": "@lkorac10"
+   }
+  },
+  "VAN": {
+   "nhlcom": {
+    "at": "2026-12-16T19:50:15+00:00",
+    "defense": [
+     [
+      "Pettersson",
+      "Hronek"
+     ],
+     [
+      "Oleksiak",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cotter",
+      "Pettersson",
+      "Boeser"
+     ],
+     [
+      "Ohgren",
+      "Rossi",
+      "Lekkerimäki"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Quillan",
+      "Wouters",
+      "Gallagher"
+     ]
+    ],
+    "goalie": "Meriläinen",
+    "info_at": "2026-12-16T19:48:57+00:00"
    }
   },
   "VGK": {
