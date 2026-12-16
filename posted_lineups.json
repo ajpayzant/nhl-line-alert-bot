@@ -5044,6 +5044,50 @@
    }
   },
   "SEA": {
+   "dfo": {
+    "at": "2026-12-16T00:56:41+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Evans"
+     ],
+     [
+      "Mahura",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "McMann",
+      "Stephenson",
+      "Gaudreau"
+     ],
+     [
+      "Winterton",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "Meyers",
+      "Fisker Molgaard",
+      "Melanson"
+     ]
+    ],
+    "goalie": "Grubauer",
+    "info_at": "2026-12-16T00:48:54+00:00",
+    "ref": "2133001388275958232",
+    "via": "Emerald City Hockey"
+   },
    "nhlcom": {
     "at": "2026-12-15T18:56:31+00:00",
     "defense": [
