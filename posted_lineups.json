@@ -4561,6 +4561,52 @@
   }
  },
  "2026-12-16": {
+  "NYI": {
+   "dfo": {
+    "at": "2026-12-16T12:30:50+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "DeAngelo"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Horvat",
+      "Barzal"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Palat",
+      "Pageau",
+      "Maccelli"
+     ],
+     [
+      "Finley",
+      "Cizikas",
+      "Chaffee"
+     ]
+    ],
+    "goalie": "Varlamov",
+    "info_at": "2026-12-13T16:25:45+00:00",
+    "ref": "2132149990373916870",
+    "via": "Stefen Rosner"
+   }
+  },
   "NYR": {
    "dfo": {
     "at": "2026-12-16T12:25:39+00:00",
