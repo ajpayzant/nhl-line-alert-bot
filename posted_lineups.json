@@ -5135,8 +5135,21 @@
     "via": "Matthew DeFranks"
    },
    "gameday": {
-    "at": "2026-12-15T17:27:37+00:00",
-    "defense": [],
+    "at": "2026-12-16T00:37:22+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
     "extra": [],
     "forwards": [
      [
@@ -5160,10 +5173,10 @@
       "Johnston"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-15T17:25:45+00:00",
-    "ref": "2132889865327091817",
-    "via": "@MDeFranks"
+    "goalie": "Hofer",
+    "info_at": "2026-12-16T00:36:01+00:00",
+    "ref": "2132998143331684392",
+    "via": "@lkorac10"
    },
    "nhlcom": {
     "at": "2026-12-15T18:06:39+00:00",
