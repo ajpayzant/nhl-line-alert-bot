@@ -78,7 +78,7 @@
     "updated_at": "2026-12-16T16:20:11.674Z"
   },
   "CAR": {
-    "goalie": "Kochetkov",
+    "goalie": "Bussi",
     "players": [
       "Aho",
       "Blake",
@@ -99,9 +99,9 @@
       "Svechnikov",
       "Walker"
     ],
-    "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Martinook\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Kochetkov\"], [\"Svechnikov\", \"Aho\", \"Blake\", \"Ehlers\", \"Gostisbehere\"]]",
-    "source": "https://x.com/WaltRuff/status/2132894628911186331",
-    "updated_at": "2026-12-15T18:46:25.319Z"
+    "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Martinook\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Bussi\"], [\"Svechnikov\", \"Aho\", \"Blake\", \"Ehlers\", \"Gostisbehere\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020541",
+    "updated_at": "2026-12-16T16:30:52.671Z"
   },
   "CBJ": {
     "goalie": "Greaves",
@@ -125,9 +125,9 @@
       "Werenski",
       "Williams"
     ],
-    "signature": "[[[\"Voronkov\", \"Fantilli\", \"Nichushkin\"], [\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Monahan\", \"Coyle\", \"Sillinger\"], [\"Lundestrom\", \"Williams\", \"Garland\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Christiansen\", \"Gudbranson\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
-    "source": "https://x.com/mark_scheig/status/2132983480489218344",
-    "updated_at": "2026-12-15T23:44:29.384Z"
+    "signature": "[[[\"Voronkov\", \"Fantilli\", \"Nichushkin\"], [\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Monahan\", \"Coyle\", \"Garland\"], [\"Lundestrom\", \"Williams\", \"Sillinger\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Christiansen\", \"Gudbranson\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020541",
+    "updated_at": "2026-12-16T16:31:46.389Z"
   },
   "CGY": {
     "goalie": "Wolf",
@@ -592,8 +592,8 @@
       "Wood"
     ],
     "signature": "[[[\"Kakko\", \"Beniers\", \"Eberle\"], [\"McMann\", \"Stephenson\", \"Gaudreau\"], [\"Winterton\", \"Wood\", \"Firkus\"], [\"Meyers\", \"Fisker M\\u00f8lgaard\", \"Melanson\"]], [[\"Dunn\", \"Evans\"], [\"Mahura\", \"Montour\"], [\"Lindgren\", \"Larsson\"]], [\"Grubauer\"], [\"Kakko\", \"Beniers\", \"Gaudreau\", \"Firkus\", \"Montour\"]]",
-    "source": "https://x.com/EmeraldCityHky/status/2133001388275958232",
-    "updated_at": "2026-12-16T00:52:17.217Z"
+    "source": "https://www.nhl.com/gamecenter/2026020543",
+    "updated_at": "2026-12-16T16:35:48.956Z"
   },
   "SJS": {
     "goalie": "Askarov",
@@ -643,9 +643,9 @@
       "Suter",
       "Toropchenko"
     ],
-    "signature": "[[[\"Neighbours\", \"Buchnevich\", \"Snuggerud\"], [\"McMichael\", \"McTavish\", \"Berggren\"], [\"Kaskimaki\", \"Holloway\", \"Stenberg\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Fowler\", \"Carlo\"], [\"Barron\", \"Mailloux\"]], [\"Hofer\"], [\"Neighbours\", \"Buchnevich\", \"McTavish\", \"Snuggerud\", \"Broberg\"]]",
-    "source": "https://x.com/MDeFranks/status/2132888999425703950",
-    "updated_at": "2026-12-15T17:25:15.699Z"
+    "signature": "[[[\"Neighbours\", \"Holloway\", \"Snuggerud\"], [\"McMichael\", \"McTavish\", \"Berggren\"], [\"Kaskimaki\", \"Buchnevich\", \"Stenberg\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Fowler\", \"Carlo\"], [\"Barron\", \"Mailloux\"]], [\"Hofer\"], [\"Neighbours\", \"Buchnevich\", \"Suter\", \"Snuggerud\", \"Broberg\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020542",
+    "updated_at": "2026-12-16T16:35:08.851Z"
   },
   "TBL": {
     "goalie": "Vasilevskiy",
@@ -800,8 +800,8 @@
       "Yager"
     ],
     "signature": "[[[\"Connor\", \"Scheifele\", \"Bj\\u00f6rck\"], [\"Perfetti\", \"Barron\", \"Vilardi\"], [\"Iafallo\", \"Lowry\", \"Mercer\"], [\"Koepke\", \"Yager\", \"Namestnikov\"]], [[\"Morrissey\", \"Salomonsson\"], [\"Samberg\", \"Pionk\"], [\"Fleury\", \"Ferraro\"]], [\"Skinner\"], [\"Vilardi\", \"Scheifele\", \"Perfetti\", \"Morrissey\", \"Connor\"]]",
-    "source": "https://x.com/mikemcintyrewpg/status/2132893525272404373",
-    "updated_at": "2026-12-15T18:40:05.420Z"
+    "source": "https://www.nhl.com/gamecenter/2026020542",
+    "updated_at": "2026-12-16T16:34:09.426Z"
   },
   "WSH": {
     "goalie": "Thompson",
