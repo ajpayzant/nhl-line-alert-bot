@@ -592,20 +592,19 @@
       "Wood"
     ],
     "signature": "[[[\"Kakko\", \"Beniers\", \"Eberle\"], [\"McMann\", \"Stephenson\", \"Gaudreau\"], [\"Winterton\", \"Wood\", \"Firkus\"], [\"Meyers\", \"Fisker M\\u00f8lgaard\", \"Melanson\"]], [[\"Dunn\", \"Evans\"], [\"Mahura\", \"Montour\"], [\"Lindgren\", \"Larsson\"]], [\"Grubauer\"], [\"Kakko\", \"Beniers\", \"Gaudreau\", \"Firkus\", \"Montour\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020543",
-    "updated_at": "2026-12-16T16:35:48.956Z"
+    "source": "https://x.com/Benton_Mike/status/2133257521590632603",
+    "updated_at": "2026-12-16T18:09:02.831Z"
   },
   "SJS": {
     "goalie": "Askarov",
     "players": [
       "Cagnoni",
       "Celebrini",
+      "Dellandrea",
       "Dickinson",
-      "Gaudette",
       "Goodrow",
       "Graf",
       "Kesselring",
-      "Lund",
       "Marchment",
       "Misa",
       "Nurse",
@@ -614,12 +613,13 @@
       "Sherwood",
       "Smith",
       "Stenberg",
+      "Toffoli",
       "Trouba",
       "Wennberg"
     ],
-    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Marchment\", \"Wennberg\", \"Graf\"], [\"Lund\", \"Misa\", \"Sherwood\"], [\"Goodrow\", \"Ostapchuk\", \"Gaudette\"]], [[\"Nurse\", \"Kesselring\"], [\"Dickinson\", \"Trouba\"], [\"Orlov\", \"Cagnoni\"]], [\"Askarov\"], [\"Stenberg\", \"Wennberg\", \"Smith\", \"Celebrini\", \"Cagnoni\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020535",
-    "updated_at": "2026-12-15T15:15:30.497Z"
+    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Graf\"], [\"Marchment\", \"Misa\", \"Sherwood\"], [\"Goodrow\", \"Ostapchuk\", \"Dellandrea\"]], [[\"Nurse\", \"Kesselring\"], [\"Dickinson\", \"Trouba\"], [\"Orlov\", \"Cagnoni\"]], [\"Askarov\"], [\"Stenberg\", \"Wennberg\", \"Toffoli\", \"Celebrini\", \"Cagnoni\"]]",
+    "source": "https://sanjosehockeynow.com/san-jose-sharks-toffoli-chernyshov-lund-dellandrea-practice/",
+    "updated_at": "2026-12-16T18:07:40.343Z"
   },
   "STL": {
     "goalie": "Hofer",
