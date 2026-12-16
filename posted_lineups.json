@@ -4698,6 +4698,47 @@
     "ref": "2132877168149442990",
     "via": "Peter Baugh"
    }
+  },
+  "PHI": {
+   "gameday": {
+    "at": "2026-12-16T15:33:26+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "York",
+      "Seeler"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Zegras",
+      "Dvorak",
+      "Tippett"
+     ],
+     [
+      "Foerster",
+      "Barkey",
+      "Knuble"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-16T15:31:42+00:00",
+    "ref": "2133223551641780640",
+    "via": "@wmjsports"
+   }
   }
  }
 }
