@@ -5349,6 +5349,50 @@
    }
   },
   "STL": {
+   "dfo": {
+    "at": "2026-12-16T21:21:46+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Holloway",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Kaskimaki",
+      "Buchnevich",
+      "Stenberg"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-16T18:17:07+00:00",
+    "ref": "2133265177982140905",
+    "via": "Lou Korac"
+   },
    "gameday": {
     "at": "2026-12-16T18:23:46+00:00",
     "defense": [
