@@ -5307,6 +5307,52 @@
     "ref": "2133266527935987776",
     "via": "@lkorac10"
    }
+  },
+  "VGK": {
+   "dfo": {
+    "at": "2026-12-16T19:30:51+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Stone"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Bowman",
+      "Hertl",
+      "Olofsson"
+     ],
+     [
+      "Lavoie",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hill",
+    "info_at": "2026-12-14T19:04:47+00:00",
+    "ref": "2132552401102176688",
+    "via": "Danny Webster"
+   }
   }
  }
 }

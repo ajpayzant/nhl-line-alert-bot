@@ -752,7 +752,7 @@
     "updated_at": "2026-12-15T15:14:43.967Z"
   },
   "VGK": {
-    "goalie": "Hart",
+    "goalie": "Hill",
     "players": [
       "Andersson",
       "Barbashev",
@@ -773,7 +773,7 @@
       "Theodore",
       "Wotherspoon"
     ],
-    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Bowman\", \"Hertl\", \"Olofsson\"], [\"Lavoie\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Wotherspoon\", \"Andersson\"], [\"Lauzon\", \"Hanifin\"]], [\"Hart\"], [\"Hertl\", \"Eichel\", \"Stone\", \"Marner\", \"Olofsson\"]]",
+    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Bowman\", \"Hertl\", \"Olofsson\"], [\"Lavoie\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Wotherspoon\", \"Andersson\"], [\"Lauzon\", \"Hanifin\"]], [\"Hill\"], [\"Hertl\", \"Eichel\", \"Stone\", \"Marner\", \"Olofsson\"]]",
     "source": "https://x.com/dannywebster21/status/2132552401102176688",
     "updated_at": "2026-12-15T02:39:47.962Z"
   },
