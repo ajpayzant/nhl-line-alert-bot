@@ -5596,47 +5596,47 @@
   },
   "UTA": {
    "dfo": {
-    "at": "2026-12-15T12:27:43+00:00",
+    "at": "2026-12-16T01:41:32+00:00",
     "defense": [
      [
-      "?Simashev",
-      "?Weegar"
+      "Simashev",
+      "Weegar"
      ],
      [
-      "?Schmidt",
-      "?Marino"
+      "Schmidt",
+      "Marino"
      ],
      [
-      "?Jones",
-      "?Peeke"
+      "Jones",
+      "Peeke"
      ]
     ],
     "extra": [],
     "forwards": [
      [
-      "?Keller",
-      "?Trocheck",
-      "?Schmaltz"
+      "Keller",
+      "Trocheck",
+      "Schmaltz"
      ],
      [
-      "?Lee",
-      "?Cooley",
-      "?Guenther"
+      "Lee",
+      "Cooley",
+      "Guenther"
      ],
      [
-      "?McBain",
-      "?Hayton",
-      "?Crouse"
+      "McBain",
+      "Hayton",
+      "Crouse"
      ],
      [
-      "?Borikov",
-      "?Stenlund",
-      "?Yamamoto"
+      "Borikov",
+      "Stenlund",
+      "Yamamoto"
      ]
     ],
-    "goalie": "?Cossa",
-    "info_at": "2026-12-12T23:36:09+00:00",
-    "ref": "2131895913329361123",
+    "goalie": "Cossa",
+    "info_at": "2026-12-16T01:34:07+00:00",
+    "ref": "2133012766042792253",
     "via": "Utah Mammoth"
    },
    "nhlcom": {
