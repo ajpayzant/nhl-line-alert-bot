@@ -5304,6 +5304,48 @@
     "goalie": "Askarov",
     "info_at": "2026-12-16T18:07:40+00:00",
     "via": "Sheng Peng"
+   },
+   "nhlcom": {
+    "at": "2026-12-16T20:02:26+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Graf"
+     ],
+     [
+      "Marchment",
+      "Misa",
+      "Sherwood"
+     ],
+     [
+      "Goodrow",
+      "Ostapchuk",
+      "Dellandrea"
+     ]
+    ],
+    "goalie": "Askarov",
+    "info_at": "2026-12-16T20:02:14+00:00"
    }
   },
   "STL": {
@@ -5484,6 +5526,48 @@
     "info_at": "2026-12-16T19:41:34+00:00",
     "ref": "2133286433297236188",
     "via": "@SinBinVegas"
+   },
+   "nhlcom": {
+    "at": "2026-12-16T20:02:26+00:00",
+    "defense": [
+     [
+      "Theodore",
+      "McNabb"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Bowman"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Bowman",
+      "Hertl",
+      "Lavoie"
+     ],
+     [
+      "Rondbjerg",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hart",
+    "info_at": "2026-12-16T20:02:14+00:00"
    }
   }
  }
