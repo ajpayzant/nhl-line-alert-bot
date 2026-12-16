@@ -4741,6 +4741,48 @@
     "info_at": "2026-12-15T16:35:18+00:00",
     "ref": "2132877168149442990",
     "via": "Peter Baugh"
+   },
+   "nhlcom": {
+    "at": "2026-12-16T16:47:45+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Robertson",
+      "Morrow"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tarasenko",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Cuylle",
+      "Miller",
+      "Kartye"
+     ],
+     [
+      "Sasson",
+      "McLeod",
+      "Chmelar"
+     ],
+     [
+      "Raddysh",
+      "Laba",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Garand",
+    "info_at": "2026-12-16T16:47:12+00:00"
    }
   },
   "PHI": {
@@ -4826,6 +4868,48 @@
     "info_at": "2026-12-16T15:31:42+00:00",
     "ref": "2133223551641780640",
     "via": "@wmjsports"
+   },
+   "nhlcom": {
+    "at": "2026-12-16T16:47:45+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "York",
+      "Seeler"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Konecny",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Foerster",
+      "Barkey",
+      "Knuble"
+     ],
+     [
+      "Zegras",
+      "Dvorak",
+      "Tippett"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-12-16T16:47:12+00:00"
    }
   }
  }
