@@ -445,13 +445,13 @@
       "Barzal",
       "Chaffee",
       "Cizikas",
-      "DeAngelo",
       "Eklund",
       "Finley",
       "Heineman",
       "Holmstrom",
       "Horvat",
       "Hutton",
+      "Kessel",
       "Maccelli",
       "Mayfield",
       "Pageau",
@@ -461,9 +461,9 @@
       "Schenn",
       "Stanley"
     ],
-    "signature": "[[[\"Holmstrom\", \"Horvat\", \"Barzal\"], [\"Heineman\", \"Schenn\", \"Eklund\"], [\"Palat\", \"Pageau\", \"Maccelli\"], [\"Finley\", \"Cizikas\", \"Chaffee\"]], [[\"Stanley\", \"Schaefer\"], [\"Pelech\", \"DeAngelo\"], [\"Hutton\", \"Mayfield\"]], [\"Varlamov\"], [\"Holmstrom\", \"Horvat\", \"Maccelli\", \"Barzal\", \"Schaefer\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020545",
-    "updated_at": "2026-12-16T16:39:00.675Z"
+    "signature": "[[[\"Holmstrom\", \"Horvat\", \"Barzal\"], [\"Heineman\", \"Schenn\", \"Eklund\"], [\"Palat\", \"Pageau\", \"Finley\"], [\"Maccelli\", \"Cizikas\", \"Chaffee\"]], [[\"Stanley\", \"Schaefer\"], [\"Pelech\", \"Kessel\"], [\"Hutton\", \"Mayfield\"]], [\"Varlamov\"], [\"Holmstrom\", \"Horvat\", \"Maccelli\", \"Barzal\", \"Schaefer\"]]",
+    "source": "https://x.com/AGrossNewsday/status/2133375848996868386",
+    "updated_at": "2026-12-17T01:44:02.676Z"
   },
   "NYR": {
     "goalie": "Garand",
