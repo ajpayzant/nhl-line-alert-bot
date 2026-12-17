@@ -3968,7 +3968,7 @@
     "via": "Scott McLaughlin"
    },
    "gameday": {
-    "at": "2026-12-17T16:10:32+00:00",
+    "at": "2026-12-17T23:39:35+00:00",
     "defense": [
      [
       "Aspirot",
@@ -4006,10 +4006,10 @@
       "Kastelic"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-17T16:07:58+00:00",
-    "ref": "2133595064458760481",
-    "via": "@globejimmcbride"
+    "goalie": "Swayman",
+    "info_at": "2026-12-17T23:37:41+00:00",
+    "ref": "2133708238822777339",
+    "via": "@smclaughlin9"
    },
    "nhlcom": {
     "at": "2026-12-17T17:24:00+00:00",
@@ -4277,6 +4277,50 @@
     "info_at": "2026-12-17T17:31:45+00:00",
     "ref": "2133616149761761356",
     "via": "Columbus Blue Jackets"
+   },
+   "gameday": {
+    "at": "2026-12-17T23:39:37+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Mateychuk"
+     ],
+     [
+      "Christiansen",
+      "Fabbro"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Fantilli",
+      "Coyle"
+     ],
+     [
+      "Voronkov",
+      "Monahan",
+      "Nichushkin"
+     ],
+     [
+      "Sillinger",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Pyyhtia",
+      "Lundeström",
+      "Williams"
+     ]
+    ],
+    "goalie": "Talbot",
+    "info_at": "2026-12-17T23:38:25+00:00",
+    "ref": "2133708422743024053",
+    "via": "@mark_scheig"
    },
    "nhlcom": {
     "at": "2026-12-17T17:25:48+00:00",
@@ -4716,6 +4760,50 @@
     "goalie": "Kuemper",
     "info_at": "2026-12-17T18:38:47+00:00",
     "via": "Zach Dooley"
+   },
+   "gameday": {
+    "at": "2026-12-17T23:39:36+00:00",
+    "defense": [
+     [
+      "Gustafsson",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Doughty"
+     ],
+     [
+      "Anderson",
+      "Dumoulin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Turcotte"
+     ]
+    ],
+    "goalie": "Kuemper",
+    "info_at": "2026-12-17T23:37:48+00:00",
+    "ref": "2133708268111577317",
+    "via": "@DooleyLAK"
    },
    "nhlcom": {
     "at": "2026-12-17T16:41:28+00:00",
@@ -5203,6 +5291,50 @@
    }
   },
   "STL": {
+   "gameday": {
+    "at": "2026-12-17T23:39:34+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Kaskimaki",
+      "Holloway",
+      "Buchnevich"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-17T23:37:33+00:00",
+    "ref": "2133708206593741174",
+    "via": "@jprutherford"
+   },
    "nhlcom": {
     "at": "2026-12-17T17:24:00+00:00",
     "defense": [
