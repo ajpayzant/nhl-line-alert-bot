@@ -3923,6 +3923,50 @@
  },
  "2026-12-17": {
   "BOS": {
+   "dfo": {
+    "at": "2026-12-17T16:18:36+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Lohrei",
+      "Borgen"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Peterka",
+      "Minten",
+      "Khusnutdinov"
+     ],
+     [
+      "Hagens",
+      "Poitras",
+      "Geekie"
+     ],
+     [
+      "Jeannot",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "Swayman",
+    "info_at": "2026-12-17T15:33:16+00:00",
+    "ref": "2133586332052017478",
+    "via": "Scott McLaughlin"
+   },
    "gameday": {
     "at": "2026-12-17T16:10:32+00:00",
     "defense": [
@@ -3969,6 +4013,50 @@
    }
   },
   "NJD": {
+   "dfo": {
+    "at": "2026-12-17T16:18:36+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Mantha",
+      "Rodrigues",
+      "Bratt"
+     ],
+     [
+      "Boqvist",
+      "Lombardi",
+      "Hameenaho"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-17T15:46:42+00:00",
+    "ref": "2133589714485837901",
+    "via": "Amanda Stein"
+   },
    "gameday": {
     "at": "2026-12-17T16:07:27+00:00",
     "defense": [
@@ -4012,6 +4100,52 @@
     "info_at": "2026-12-17T16:05:43+00:00",
     "ref": "2133594499662172672",
     "via": "@JessAmatoWrites"
+   }
+  },
+  "PIT": {
+   "dfo": {
+    "at": "2026-12-17T16:18:36+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Robertson",
+      "Dewar",
+      "Calvert"
+     ]
+    ],
+    "goalie": "Murashov",
+    "info_at": "2026-12-17T16:12:31+00:00",
+    "ref": "2133596211290784129",
+    "via": "Projected"
    }
   }
  }
