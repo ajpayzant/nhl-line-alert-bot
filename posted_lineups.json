@@ -5443,6 +5443,50 @@
     "info_at": "2026-12-16T18:07:40+00:00",
     "via": "Sheng Peng"
    },
+   "gameday": {
+    "at": "2026-12-17T02:56:27+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Graf"
+     ],
+     [
+      "Marchment",
+      "Misa",
+      "Sherwood"
+     ],
+     [
+      "Goodrow",
+      "Ostapchuk",
+      "Dellandrea"
+     ]
+    ],
+    "goalie": "Askarov",
+    "info_at": "2026-12-17T02:54:37+00:00",
+    "ref": "2133395412778107063",
+    "via": "@Sheng_Peng"
+   },
    "nhlcom": {
     "at": "2026-12-16T20:02:26+00:00",
     "defense": [
@@ -5740,7 +5784,7 @@
     "via": "SinBin Vegas"
    },
    "gameday": {
-    "at": "2026-12-16T19:43:21+00:00",
+    "at": "2026-12-17T02:56:26+00:00",
     "defense": [
      [
       "McNabb",
@@ -5778,10 +5822,10 @@
       "Gatcomb"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-16T19:41:34+00:00",
-    "ref": "2133286433297236188",
-    "via": "@SinBinVegas"
+    "goalie": "Hill",
+    "info_at": "2026-12-17T02:54:26+00:00",
+    "ref": "2133395365067981271",
+    "via": "@DannyWebster21"
    },
    "nhlcom": {
     "at": "2026-12-16T20:02:26+00:00",
