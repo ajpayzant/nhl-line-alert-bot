@@ -5674,6 +5674,50 @@
    }
   },
   "WSH": {
+   "dfo": {
+    "at": "2026-12-17T23:43:34+00:00",
+    "defense": [
+     [
+      "Sandin",
+      "Roy"
+     ],
+     [
+      "Fehérváry",
+      "Desharnais"
+     ],
+     [
+      "Hutson",
+      "Liljegren"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Kyrou"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Tuch"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Frank",
+      "Sourdif",
+      "Wilson"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-17T23:34:46+00:00",
+    "ref": "2133707508221165787",
+    "via": "Sammi Silber"
+   },
    "gameday": {
     "at": "2026-12-17T23:37:26+00:00",
     "defense": [
