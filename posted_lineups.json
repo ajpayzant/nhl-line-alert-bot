@@ -4103,6 +4103,50 @@
     "via": "@pham1717"
    }
   },
+  "CHI": {
+   "nhlcom": {
+    "at": "2026-12-17T16:50:26+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Byram",
+      "Cole"
+     ],
+     [
+      "Kaiser",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Greene",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2026-12-17T16:49:43+00:00"
+   }
+  },
   "LAK": {
    "nhlcom": {
     "at": "2026-12-17T16:41:28+00:00",
@@ -4235,6 +4279,50 @@
     "info_at": "2026-12-17T16:05:43+00:00",
     "ref": "2133594499662172672",
     "via": "@JessAmatoWrites"
+   }
+  },
+  "OTT": {
+   "nhlcom": {
+    "at": "2026-12-17T16:50:26+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Burakovsky",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Zetterlund",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Hodgson"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2026-12-17T16:49:43+00:00"
    }
   },
   "PIT": {
