@@ -4455,6 +4455,48 @@
     "info_at": "2026-12-17T16:05:43+00:00",
     "ref": "2133594499662172672",
     "via": "@JessAmatoWrites"
+   },
+   "nhlcom": {
+    "at": "2026-12-17T17:37:29+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Mantha",
+      "Rodrigues",
+      "Bratt"
+     ],
+     [
+      "Boqvist",
+      "Lombardi",
+      "Hameenaho"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-17T17:36:20+00:00"
    }
   },
   "OTT": {
@@ -4721,6 +4763,50 @@
     ],
     "goalie": "Binnington",
     "info_at": "2026-12-17T17:23:42+00:00"
+   }
+  },
+  "TOR": {
+   "nhlcom": {
+    "at": "2026-12-17T17:37:29+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Ekman-Larsson",
+      "Danford"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cowan",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Paul",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2026-12-17T17:36:20+00:00"
    }
   }
  }
