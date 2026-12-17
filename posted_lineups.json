@@ -4146,6 +4146,50 @@
    }
   },
   "CBJ": {
+   "dfo": {
+    "at": "2026-12-17T18:38:35+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Mateychuk"
+     ],
+     [
+      "Christiansen",
+      "Fabbro"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Sillinger",
+      "Fantilli",
+      "Voronkov"
+     ],
+     [
+      "Monahan",
+      "Coyle",
+      "Nichushkin"
+     ],
+     [
+      "Pyyhtia",
+      "Lundeström",
+      "Williams"
+     ]
+    ],
+    "goalie": "Talbot",
+    "info_at": "2026-12-17T17:31:45+00:00",
+    "ref": "2133616149761761356",
+    "via": "Columbus Blue Jackets"
+   },
    "nhlcom": {
     "at": "2026-12-17T17:25:48+00:00",
     "defense": [
@@ -4630,6 +4674,50 @@
    }
   },
   "PHI": {
+   "dfo": {
+    "at": "2026-12-17T18:38:34+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "York",
+      "Seeler"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Bunting",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Zegras",
+      "Dvorak",
+      "Tippett"
+     ],
+     [
+      "Foerster",
+      "Barkey",
+      "Knuble"
+     ],
+     [
+      "Konecny",
+      "Couturier",
+      "Martone"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-12-17T17:01:33+00:00",
+    "ref": "2133608548684771777",
+    "via": "Jordan Hall"
+   },
    "gameday": {
     "at": "2026-12-17T17:05:42+00:00",
     "defense": [
