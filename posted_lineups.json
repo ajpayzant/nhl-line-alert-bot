@@ -4808,6 +4808,39 @@
     "goalie": "Stolarz",
     "info_at": "2026-12-17T17:36:20+00:00"
    }
+  },
+  "UTA": {
+   "gameday": {
+    "at": "2026-12-17T17:44:30+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Trocheck",
+      "Schmaltz"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "Crouse"
+     ],
+     [
+      "Borikov",
+      "Stenlund",
+      "O'Brien"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-17T17:41:45+00:00",
+    "ref": "2133618668391035170",
+    "via": "@BagleyKSLsports"
+   }
   }
  }
 }
