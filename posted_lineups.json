@@ -4146,6 +4146,50 @@
    }
   },
   "CAR": {
+   "dfo": {
+    "at": "2026-12-17T21:08:44+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Bussi",
+    "info_at": "2026-12-17T19:45:06+00:00",
+    "ref": "2133649709340459143",
+    "via": "Walt Ruff"
+   },
    "nhlcom": {
     "at": "2026-12-17T19:43:36+00:00",
     "defense": [
