@@ -4233,6 +4233,50 @@
     "info_at": "2026-12-17T17:18:27+00:00",
     "ref": "2133612800958402706",
     "via": "Derek Wills"
+   },
+   "gameday": {
+    "at": "2026-12-17T17:35:32+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Englund",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Farabee",
+      "Frost",
+      "Coronato"
+     ],
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Strome"
+     ],
+     [
+      "Suniev",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Cooley",
+    "info_at": "2026-12-17T17:33:21+00:00",
+    "ref": "2133616553828708366",
+    "via": "@dwillsnhl"
    }
   },
   "CHI": {
