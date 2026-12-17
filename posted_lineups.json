@@ -4562,6 +4562,50 @@
  },
  "2026-12-16": {
   "ANA": {
+   "gameday": {
+    "at": "2026-12-17T01:45:40+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Wahlberg",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Malott",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Nesterenko",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-17T01:44:05+00:00",
+    "ref": "2133377663406616655",
+    "via": "@ZachCav"
+   },
    "nhlcom": {
     "at": "2026-12-16T19:50:15+00:00",
     "defense": [
@@ -5532,6 +5576,36 @@
    }
   },
   "VAN": {
+   "gameday": {
+    "at": "2026-12-17T01:45:40+00:00",
+    "defense": [
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ],
+     [
+      "Oleksiak",
+      "Crotty"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Quillan",
+      "Wouters",
+      "Gallagher"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-17T01:44:54+00:00",
+    "ref": "2133377865970528295",
+    "via": "@BatchHockey"
+   },
    "nhlcom": {
     "at": "2026-12-16T19:50:15+00:00",
     "defense": [
