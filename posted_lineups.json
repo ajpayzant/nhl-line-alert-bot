@@ -4741,7 +4741,7 @@
   },
   "COL": {
    "dfo": {
-    "at": "2026-12-16T19:20:46+00:00",
+    "at": "2026-12-17T01:56:40+00:00",
     "defense": [
      [
       "Kulak",
@@ -4752,7 +4752,7 @@
       "Malinski"
      ],
      [
-      "Reilly",
+      "Juulsen",
       "Burns"
      ]
     ],
@@ -4771,17 +4771,18 @@
      [
       "Schwartz",
       "Svechkov",
-      "Roy"
+      "Kelly"
      ],
      [
-      "L'Heureux",
-      "Kelly",
-      "?DiMarsico"
+      "?DiMarsico",
+      "Roy",
+      "L'Heureux"
      ]
     ],
     "goalie": "Nabokov",
-    "info_at": "2026-12-16T19:18:53+00:00",
-    "via": "Aarif Deen"
+    "info_at": "2026-12-17T01:50:10+00:00",
+    "ref": "2133379191462846855",
+    "via": "Colleen Flynn"
    },
    "nhlcom": {
     "at": "2026-12-16T19:06:24+00:00",

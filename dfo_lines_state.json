@@ -187,6 +187,7 @@
       "Burns",
       "DiMarsico",
       "Hughes",
+      "Juulsen",
       "Kadri",
       "Kelly",
       "Kulak",
@@ -197,15 +198,14 @@
       "Malinski",
       "Necas",
       "Nelson",
-      "Reilly",
       "Roy",
       "Schwartz",
       "Svechkov",
       "Toews"
     ],
-    "signature": "[[[\"Lehkonen\", \"Nelson\", \"Hughes\"], [\"Landeskog\", \"Kadri\", \"Necas\"], [\"Schwartz\", \"Svechkov\", \"Roy\"], [\"L'Heureux\", \"Kelly\", \"DiMarsico\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Reilly\", \"Burns\"]], [\"Nabokov\"], [\"Landeskog\", \"Kadri\", \"Roy\", \"Makar\", \"Necas\"]]",
-    "source": "https://coloradohockeynow.com/avalanche-game-34-vs-new-york-islanders-getting-back-on-track-lines-notes-how-to-watch/",
-    "updated_at": "2026-12-16T19:18:53.072Z"
+    "signature": "[[[\"Lehkonen\", \"Nelson\", \"Hughes\"], [\"Landeskog\", \"Kadri\", \"Necas\"], [\"Schwartz\", \"Svechkov\", \"Kelly\"], [\"DiMarsico\", \"Roy\", \"L'Heureux\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Juulsen\", \"Burns\"]], [\"Nabokov\"], [\"Landeskog\", \"Kadri\", \"Roy\", \"Makar\", \"Necas\"]]",
+    "source": "https://x.com/FerPucksSake/status/2133379191462846855/photo/1",
+    "updated_at": "2026-12-17T01:52:30.827Z"
   },
   "DAL": {
     "goalie": "Oettinger",
