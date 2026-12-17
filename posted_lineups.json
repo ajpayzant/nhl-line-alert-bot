@@ -5001,6 +5001,50 @@
     "ref": "2132877168149442990",
     "via": "Peter Baugh"
    },
+   "gameday": {
+    "at": "2026-12-17T00:08:35+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Robertson",
+      "Morrow"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tarasenko",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Cuylle"
+     ],
+     [
+      "Sasson",
+      "McLeod",
+      "Chmelar"
+     ],
+     [
+      "Blidh",
+      "Laba",
+      "Raddysh"
+     ]
+    ],
+    "goalie": "Garand",
+    "info_at": "2026-12-17T00:06:42+00:00",
+    "ref": "2133353154884595716",
+    "via": "@Peter_Baugh"
+   },
    "nhlcom": {
     "at": "2026-12-16T16:47:45+00:00",
     "defense": [
