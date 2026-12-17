@@ -4235,7 +4235,7 @@
   },
   "CBJ": {
    "dfo": {
-    "at": "2026-12-17T18:38:35+00:00",
+    "at": "2026-12-17T23:48:34+00:00",
     "defense": [
      [
       "Werenski",
@@ -4254,18 +4254,18 @@
     "forwards": [
      [
       "Knies",
-      "Del Bel Belluz",
-      "Johnson"
+      "Fantilli",
+      "Coyle"
+     ],
+     [
+      "Voronkov",
+      "Monahan",
+      "Nichushkin"
      ],
      [
       "Sillinger",
-      "Fantilli",
-      "Voronkov"
-     ],
-     [
-      "Monahan",
-      "Coyle",
-      "Nichushkin"
+      "Del Bel Belluz",
+      "Johnson"
      ],
      [
       "Pyyhtia",
@@ -4274,9 +4274,9 @@
      ]
     ],
     "goalie": "Talbot",
-    "info_at": "2026-12-17T17:31:45+00:00",
-    "ref": "2133616149761761356",
-    "via": "Columbus Blue Jackets"
+    "info_at": "2026-12-17T23:37:10+00:00",
+    "ref": "2133708108379701567",
+    "via": "Mark Scheig"
    },
    "gameday": {
     "at": "2026-12-17T23:39:37+00:00",
@@ -5247,6 +5247,50 @@
    }
   },
   "SEA": {
+   "dfo": {
+    "at": "2026-12-17T23:48:34+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Evans"
+     ],
+     [
+      "Mahura",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "McMann",
+      "Stephenson",
+      "Gaudreau"
+     ],
+     [
+      "Winterton",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "Meyers",
+      "Fisker Molgaard",
+      "Melanson"
+     ]
+    ],
+    "goalie": "Grubauer",
+    "info_at": "2026-12-17T23:37:27+00:00",
+    "ref": "2133708179544629446",
+    "via": "@sound_hockey"
+   },
    "nhlcom": {
     "at": "2026-12-17T17:25:48+00:00",
     "defense": [
