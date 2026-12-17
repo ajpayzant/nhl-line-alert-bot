@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-17T18:07:23.121Z",
+ "article_updated": "2026-12-17T18:42:43.271Z",
  "lineups": {
   "2026-12-14:BUF": {
    "article_updated": "2026-12-14T16:36:04.221Z",
@@ -2124,6 +2124,53 @@
     "Ethan Del Mastro"
    ]
   },
+  "2026-12-17:DAL": {
+   "article_updated": "2026-12-17T18:42:43.271Z",
+   "defense": [
+    [
+     "Esa Lindell",
+     "Miro Heiskanen"
+    ],
+    [
+     "Thomas Harley",
+     "Nils Lundkvist"
+    ],
+    [
+     "Kyle Capobianco",
+     "Kyle Burroughs"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Justin Hryckowian",
+     "Wyatt Johnston",
+     "Mikko Rantanen"
+    ],
+    [
+     "Jason Robertson",
+     "Roope Hintz",
+     "Arttu Hyry"
+    ],
+    [
+     "Tyler Seguin",
+     "Sam Steel",
+     "Jamie Benn"
+    ],
+    [
+     "Joel Kiviranta",
+     "Oskar Bäck",
+     "Colin Blackwell"
+    ]
+   ],
+   "goalies": [
+    "Casey DeSmith",
+    "Jake Oettinger"
+   ],
+   "scratched": [
+    "David Perron"
+   ]
+  },
   "2026-12-17:DET": {
    "article_updated": "2026-12-17T17:45:49.664Z",
    "defense": [
@@ -2169,6 +2216,54 @@
    ],
    "scratched": [
     "Anton Johansson"
+   ]
+  },
+  "2026-12-17:EDM": {
+   "article_updated": "2026-12-17T18:42:43.271Z",
+   "defense": [
+    [
+     "Mattias Ekholm",
+     "Evan Bouchard"
+    ],
+    [
+     "Ryan Shea",
+     "Connor Murphy"
+    ],
+    [
+     "Shakir Mukhamadullin",
+     "Jake Walman"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Vasily Podkolzin",
+     "Connor McDavid",
+     "Leon Draisaitl"
+    ],
+    [
+     "Colton Dach",
+     "Ryan Nugent-Hopkins",
+     "Kasperi Kapanen"
+    ],
+    [
+     "Alex Formenton",
+     "Jason Dickinson",
+     "Mathieu Joseph"
+    ],
+    [
+     "Max Jones",
+     "Owen Michaels",
+     "Matt Savoie"
+    ]
+   ],
+   "goalies": [
+    "Devon Levi",
+    "Tristan Jarry"
+   ],
+   "scratched": [
+    "Justin Brazeau",
+    "Ty Emberson"
    ]
   },
   "2026-12-17:LAK": {
@@ -3218,6 +3313,108 @@
      "G"
     ]
    ],
+   "DAL": [
+    [
+     "Jamie Benn",
+     "L"
+    ],
+    [
+     "Colin Blackwell",
+     "C"
+    ],
+    [
+     "Oskar Bäck",
+     "C"
+    ],
+    [
+     "Matt Duchene",
+     "C"
+    ],
+    [
+     "Radek Faksa",
+     "C"
+    ],
+    [
+     "Roope Hintz",
+     "C"
+    ],
+    [
+     "Justin Hryckowian",
+     "C"
+    ],
+    [
+     "Arttu Hyry",
+     "R"
+    ],
+    [
+     "Wyatt Johnston",
+     "C"
+    ],
+    [
+     "Joel Kiviranta",
+     "L"
+    ],
+    [
+     "David Perron",
+     "L"
+    ],
+    [
+     "Mikko Rantanen",
+     "R"
+    ],
+    [
+     "Jason Robertson",
+     "L"
+    ],
+    [
+     "Tyler Seguin",
+     "C"
+    ],
+    [
+     "Sam Steel",
+     "C"
+    ],
+    [
+     "Lian Bichsel",
+     "D"
+    ],
+    [
+     "Kyle Burroughs",
+     "D"
+    ],
+    [
+     "Kyle Capobianco",
+     "D"
+    ],
+    [
+     "Thomas Harley",
+     "D"
+    ],
+    [
+     "Miro Heiskanen",
+     "D"
+    ],
+    [
+     "Esa Lindell",
+     "D"
+    ],
+    [
+     "Nils Lundkvist",
+     "D"
+    ],
+    [
+     "Tyler Myers",
+     "D"
+    ],
+    [
+     "Casey DeSmith",
+     "G"
+    ],
+    [
+     "Jake Oettinger",
+     "G"
+    ]
+   ],
    "DET": [
     [
      "Mason Appleton",
@@ -3317,6 +3514,116 @@
     ],
     [
      "Daniil Tarasov",
+     "G"
+    ]
+   ],
+   "EDM": [
+    [
+     "Justin Brazeau",
+     "R"
+    ],
+    [
+     "Colton Dach",
+     "C"
+    ],
+    [
+     "Jason Dickinson",
+     "C"
+    ],
+    [
+     "Leon Draisaitl",
+     "C"
+    ],
+    [
+     "Alex Formenton",
+     "L"
+    ],
+    [
+     "Trent Frederic",
+     "C"
+    ],
+    [
+     "Filip Hallander",
+     "C"
+    ],
+    [
+     "Zach Hyman",
+     "L"
+    ],
+    [
+     "Mattias Janmark",
+     "C"
+    ],
+    [
+     "Max Jones",
+     "L"
+    ],
+    [
+     "Mathieu Joseph",
+     "R"
+    ],
+    [
+     "Kasperi Kapanen",
+     "R"
+    ],
+    [
+     "Connor McDavid",
+     "C"
+    ],
+    [
+     "Owen Michaels",
+     "R"
+    ],
+    [
+     "Ryan Nugent-Hopkins",
+     "C"
+    ],
+    [
+     "Vasily Podkolzin",
+     "R"
+    ],
+    [
+     "Matt Savoie",
+     "C"
+    ],
+    [
+     "Evan Bouchard",
+     "D"
+    ],
+    [
+     "Mattias Ekholm",
+     "D"
+    ],
+    [
+     "Ty Emberson",
+     "D"
+    ],
+    [
+     "Shakir Mukhamadullin",
+     "D"
+    ],
+    [
+     "Connor Murphy",
+     "D"
+    ],
+    [
+     "Ryan Shea",
+     "D"
+    ],
+    [
+     "Jake Walman",
+     "D"
+    ],
+    [
+     "Frederik Andersen",
+     "G"
+    ],
+    [
+     "Tristan Jarry",
+     "G"
+    ],
+    [
+     "Devon Levi",
      "G"
     ]
    ],

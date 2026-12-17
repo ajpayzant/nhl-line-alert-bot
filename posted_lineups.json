@@ -4409,6 +4409,50 @@
     "info_at": "2026-12-17T16:49:43+00:00"
    }
   },
+  "DAL": {
+   "nhlcom": {
+    "at": "2026-12-17T18:43:38+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Capobianco",
+      "Burroughs"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Hryckowian",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Seguin",
+      "Steel",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Bäck",
+      "Blackwell"
+     ]
+    ],
+    "goalie": "DeSmith",
+    "info_at": "2026-12-17T18:42:43+00:00"
+   }
+  },
   "DET": {
    "nhlcom": {
     "at": "2026-12-17T17:46:48+00:00",
@@ -4453,7 +4497,94 @@
     "info_at": "2026-12-17T17:45:49+00:00"
    }
   },
+  "EDM": {
+   "nhlcom": {
+    "at": "2026-12-17T18:43:38+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Mukhamadullin",
+      "Walman"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Jones",
+      "Michaels",
+      "Savoie"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-12-17T18:42:43+00:00"
+   }
+  },
   "LAK": {
+   "dfo": {
+    "at": "2026-12-17T18:43:37+00:00",
+    "defense": [
+     [
+      "Gustafsson",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Doughty"
+     ],
+     [
+      "Anderson",
+      "Dumoulin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Turcotte"
+     ]
+    ],
+    "goalie": "Kuemper",
+    "info_at": "2026-12-17T18:38:47+00:00",
+    "via": "Zach Dooley"
+   },
    "nhlcom": {
     "at": "2026-12-17T16:41:28+00:00",
     "defense": [
@@ -4630,6 +4761,50 @@
    }
   },
   "OTT": {
+   "dfo": {
+    "at": "2026-12-17T18:43:37+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Burakovsky",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Zetterlund",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Hodgson"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2026-12-17T10:51:15+00:00",
+    "ref": "2133515360897007728",
+    "via": "Jackson Starr"
+   },
    "nhlcom": {
     "at": "2026-12-17T16:50:26+00:00",
     "defense": [
