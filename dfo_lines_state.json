@@ -130,7 +130,7 @@
     "updated_at": "2026-12-16T16:31:46.389Z"
   },
   "CGY": {
-    "goalie": "Wolf",
+    "goalie": "Cooley",
     "players": [
       "Backlund",
       "Castagna",
@@ -151,9 +151,9 @@
       "Suniev",
       "Whitecloud"
     ],
-    "signature": "[[[\"Farabee\", \"Frost\", \"Coronato\"], [\"Huberdeau\", \"Pospisil\", \"Gridin\"], [\"Sharangovich\", \"Backlund\", \"Strome\"], [\"Suniev\", \"Castagna\", \"Klapka\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Wolf\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"]]",
+    "signature": "[[[\"Farabee\", \"Frost\", \"Coronato\"], [\"Huberdeau\", \"Pospisil\", \"Gridin\"], [\"Sharangovich\", \"Backlund\", \"Strome\"], [\"Suniev\", \"Castagna\", \"Klapka\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Cooley\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"]]",
     "source": "https://www.nhl.com/gamecenter/2026020537",
-    "updated_at": "2026-12-16T16:45:00.665Z"
+    "updated_at": "2026-12-17T17:05:06.062Z"
   },
   "CHI": {
     "goalie": "Knight",
