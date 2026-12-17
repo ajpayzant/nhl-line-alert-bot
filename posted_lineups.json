@@ -4277,6 +4277,48 @@
     "info_at": "2026-12-17T17:33:21+00:00",
     "ref": "2133616553828708366",
     "via": "@dwillsnhl"
+   },
+   "nhlcom": {
+    "at": "2026-12-17T18:07:35+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Englund",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Farabee",
+      "Frost",
+      "Coronato"
+     ],
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Strome"
+     ],
+     [
+      "Suniev",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-17T18:07:23+00:00"
    }
   },
   "CHI": {
@@ -4807,6 +4849,50 @@
     ],
     "goalie": "Binnington",
     "info_at": "2026-12-17T17:23:42+00:00"
+   }
+  },
+  "TBL": {
+   "nhlcom": {
+    "at": "2026-12-17T18:07:35+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "Crozier",
+      "Moser"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Guentzel",
+      "Point",
+      "Kucherov"
+     ],
+     [
+      "Cirelli",
+      "O'Reilly",
+      "Goncalves"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Hedman"
+     ],
+     [
+      "Viel",
+      "Gourde",
+      "Mercuri"
+     ]
+    ],
+    "goalie": "Hildeby",
+    "info_at": "2026-12-17T18:07:23+00:00"
    }
   },
   "TOR": {
