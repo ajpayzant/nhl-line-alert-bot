@@ -4145,6 +4145,50 @@
     "via": "@pham1717"
    }
   },
+  "CAR": {
+   "nhlcom": {
+    "at": "2026-12-17T19:43:36+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Bussi",
+    "info_at": "2026-12-17T19:42:11+00:00"
+   }
+  },
   "CBJ": {
    "dfo": {
     "at": "2026-12-17T18:38:35+00:00",
@@ -5321,6 +5365,48 @@
     "info_at": "2026-12-17T17:41:45+00:00",
     "ref": "2133618668391035170",
     "via": "@BagleyKSLsports"
+   },
+   "nhlcom": {
+    "at": "2026-12-17T19:43:36+00:00",
+    "defense": [
+     [
+      "Sergachev",
+      "Weegar"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ],
+     [
+      "Simashev",
+      "Peeke"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Trocheck",
+      "Schmaltz"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Crouse",
+      "Hayton",
+      "McBain"
+     ],
+     [
+      "Yamamoto",
+      "Stenlund",
+      "Borikov"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-17T19:42:11+00:00"
    }
   },
   "WSH": {
