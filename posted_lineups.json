@@ -4012,6 +4012,53 @@
     "via": "@globejimmcbride"
    }
   },
+  "BUF": {
+   "gameday": {
+    "at": "2026-12-17T16:28:27+00:00",
+    "defense": [
+     [
+      "Crevier",
+      "Metsa",
+      "Timmins"
+     ],
+     [
+      "Power",
+      "Schneider"
+     ],
+     [
+      "Zellweger",
+      "Dahlin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Malenstyn",
+      "Kozak",
+      "Carrick"
+     ],
+     [
+      "Zucker",
+      "Kulich",
+      "Quinn"
+     ],
+     [
+      "Danforth",
+      "Norris",
+      "Helenius"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-17T16:27:06+00:00",
+    "ref": "2133599880945750169",
+    "via": "@pham1717"
+   }
+  },
   "NJD": {
    "dfo": {
     "at": "2026-12-17T16:18:36+00:00",
