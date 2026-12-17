@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-17T17:23:42.957Z",
+ "article_updated": "2026-12-17T17:25:02.512Z",
  "lineups": {
   "2026-12-14:BUF": {
    "article_updated": "2026-12-14T16:36:04.221Z",
@@ -1976,6 +1976,55 @@
     "Jordan Harris"
    ]
   },
+  "2026-12-17:CBJ": {
+   "article_updated": "2026-12-17T17:25:02.512Z",
+   "defense": [
+    [
+     "Zach Werenski",
+     "Damon Severson"
+    ],
+    [
+     "Ivan Provorov",
+     "Denton Mateychuk"
+    ],
+    [
+     "Jake Christiansen",
+     "Dante Fabbro"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Matthew Knies",
+     "Adam Fantilli",
+     "Valeri Nichushkin"
+    ],
+    [
+     "Cole Sillinger",
+     "Luca Del Bel Belluz",
+     "Kent Johnson"
+    ],
+    [
+     "Dmitri Voronkov",
+     "Sean Monahan",
+     "Charlie Coyle"
+    ],
+    [
+     "Isac Lundeström",
+     "Jack Williams",
+     "Mikael Pyyhtia"
+    ]
+   ],
+   "goalies": [
+    "Cam Talbot",
+    "Jet Greaves"
+   ],
+   "scratched": [
+    "Ryan Lomberg",
+    "Erik Gudbranson",
+    "Conor Garland"
+   ]
+  },
   "2026-12-17:CHI": {
    "article_updated": "2026-12-17T16:49:43.552Z",
    "defense": [
@@ -2167,6 +2216,55 @@
    ],
    "scratched": [
     "Ilya Solovyov"
+   ]
+  },
+  "2026-12-17:SEA": {
+   "article_updated": "2026-12-17T17:25:02.512Z",
+   "defense": [
+    [
+     "Vince Dunn",
+     "Ryker Evans"
+    ],
+    [
+     "Josh Mahura",
+     "Brandon Montour"
+    ],
+    [
+     "Ryan Lindgren",
+     "Adam Larsson"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Jared McCann",
+     "Matty Beniers",
+     "Jordan Eberle"
+    ],
+    [
+     "Bobby McMann",
+     "Chandler Stephenson",
+     "Kaapo Kakko"
+    ],
+    [
+     "Ryan Winterton",
+     "Matthew Wood",
+     "Jagger Firkus"
+    ],
+    [
+     "Ben Meyers",
+     "Jacob Melanson",
+     "Frederick Gaudreau"
+    ]
+   ],
+   "goalies": [
+    "Philipp Grubauer",
+    "Joey Daccord"
+   ],
+   "scratched": [
+    "Curtis Douglas",
+    "Cale Fleury",
+    "Oscar Fisker Molgaard"
    ]
   },
   "2026-12-17:STL": {
@@ -2421,6 +2519,104 @@
     ],
     [
      "Jeremy Swayman",
+     "G"
+    ]
+   ],
+   "CBJ": [
+    [
+     "Charlie Coyle",
+     "C"
+    ],
+    [
+     "Luca Del Bel Belluz",
+     "C"
+    ],
+    [
+     "Adam Fantilli",
+     "C"
+    ],
+    [
+     "Conor Garland",
+     "R"
+    ],
+    [
+     "Kent Johnson",
+     "C"
+    ],
+    [
+     "Matthew Knies",
+     "L"
+    ],
+    [
+     "Ryan Lomberg",
+     "L"
+    ],
+    [
+     "Isac Lundeström",
+     "C"
+    ],
+    [
+     "Sean Monahan",
+     "C"
+    ],
+    [
+     "Valeri Nichushkin",
+     "R"
+    ],
+    [
+     "Mathieu Olivier",
+     "R"
+    ],
+    [
+     "Mikael Pyyhtia",
+     "L"
+    ],
+    [
+     "Cole Sillinger",
+     "C"
+    ],
+    [
+     "Dmitri Voronkov",
+     "L"
+    ],
+    [
+     "Jack Williams",
+     "C"
+    ],
+    [
+     "Jake Christiansen",
+     "D"
+    ],
+    [
+     "Dante Fabbro",
+     "D"
+    ],
+    [
+     "Erik Gudbranson",
+     "D"
+    ],
+    [
+     "Denton Mateychuk",
+     "D"
+    ],
+    [
+     "Ivan Provorov",
+     "D"
+    ],
+    [
+     "Damon Severson",
+     "D"
+    ],
+    [
+     "Zach Werenski",
+     "D"
+    ],
+    [
+     "Jet Greaves",
+     "G"
+    ],
+    [
+     "Cam Talbot",
      "G"
     ]
    ],
@@ -3261,6 +3457,108 @@
     ],
     [
      "Arturs Silovs",
+     "G"
+    ]
+   ],
+   "SEA": [
+    [
+     "Matty Beniers",
+     "C"
+    ],
+    [
+     "Berkly Catton",
+     "C"
+    ],
+    [
+     "Curtis Douglas",
+     "C"
+    ],
+    [
+     "Jordan Eberle",
+     "R"
+    ],
+    [
+     "Jagger Firkus",
+     "R"
+    ],
+    [
+     "Oscar Fisker Molgaard",
+     "C"
+    ],
+    [
+     "Frederick Gaudreau",
+     "C"
+    ],
+    [
+     "Kaapo Kakko",
+     "R"
+    ],
+    [
+     "Jared McCann",
+     "L"
+    ],
+    [
+     "Bobby McMann",
+     "C"
+    ],
+    [
+     "Jacob Melanson",
+     "R"
+    ],
+    [
+     "Ben Meyers",
+     "C"
+    ],
+    [
+     "Mackie Samoskevich",
+     "R"
+    ],
+    [
+     "Chandler Stephenson",
+     "C"
+    ],
+    [
+     "Ryan Winterton",
+     "C"
+    ],
+    [
+     "Matthew Wood",
+     "R"
+    ],
+    [
+     "Vince Dunn",
+     "D"
+    ],
+    [
+     "Ryker Evans",
+     "D"
+    ],
+    [
+     "Cale Fleury",
+     "D"
+    ],
+    [
+     "Adam Larsson",
+     "D"
+    ],
+    [
+     "Ryan Lindgren",
+     "D"
+    ],
+    [
+     "Josh Mahura",
+     "D"
+    ],
+    [
+     "Brandon Montour",
+     "D"
+    ],
+    [
+     "Joey Daccord",
+     "G"
+    ],
+    [
+     "Philipp Grubauer",
      "G"
     ]
    ],

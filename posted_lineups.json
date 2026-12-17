@@ -4145,6 +4145,50 @@
     "via": "@pham1717"
    }
   },
+  "CBJ": {
+   "nhlcom": {
+    "at": "2026-12-17T17:25:48+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Mateychuk"
+     ],
+     [
+      "Christiansen",
+      "Fabbro"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Fantilli",
+      "Nichushkin"
+     ],
+     [
+      "Sillinger",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Voronkov",
+      "Monahan",
+      "Coyle"
+     ],
+     [
+      "Lundeström",
+      "Williams",
+      "Pyyhtia"
+     ]
+    ],
+    "goalie": "Talbot",
+    "info_at": "2026-12-17T17:25:02+00:00"
+   }
+  },
   "CGY": {
    "dfo": {
     "at": "2026-12-17T17:23:59+00:00",
@@ -4545,6 +4589,50 @@
     ],
     "goalie": "Murashov",
     "info_at": "2026-12-17T16:40:35+00:00"
+   }
+  },
+  "SEA": {
+   "nhlcom": {
+    "at": "2026-12-17T17:25:48+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Evans"
+     ],
+     [
+      "Mahura",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "McCann",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "McMann",
+      "Stephenson",
+      "Kakko"
+     ],
+     [
+      "Winterton",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "Meyers",
+      "Melanson",
+      "Gaudreau"
+     ]
+    ],
+    "goalie": "Grubauer",
+    "info_at": "2026-12-17T17:25:02+00:00"
    }
   },
   "STL": {
