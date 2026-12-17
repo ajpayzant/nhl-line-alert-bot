@@ -5090,7 +5090,7 @@
   },
   "PHI": {
    "dfo": {
-    "at": "2026-12-16T15:45:43+00:00",
+    "at": "2026-12-17T00:16:37+00:00",
     "defense": [
      [
       "Sanheim",
@@ -5108,7 +5108,7 @@
     "extra": [],
     "forwards": [
      [
-      "Konecny",
+      "Bunting",
       "Cates",
       "Michkov"
      ],
@@ -5118,20 +5118,20 @@
       "Tippett"
      ],
      [
-      "Knuble",
+      "Foerster",
       "Barkey",
-      "Foerster"
+      "Knuble"
      ],
      [
-      "Bunting",
+      "Konecny",
       "Couturier",
       "Martone"
      ]
     ],
     "goalie": "Woll",
-    "info_at": "2026-12-16T15:33:20+00:00",
-    "ref": "2133223959709573618",
-    "via": "Jackie Spiegel"
+    "info_at": "2026-12-17T00:06:23+00:00",
+    "ref": "2133353073930273259",
+    "via": "Jordan Hall"
    },
    "gameday": {
     "at": "2026-12-17T00:09:33+00:00",
