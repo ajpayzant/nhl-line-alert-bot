@@ -4103,6 +4103,50 @@
     "via": "@pham1717"
    }
   },
+  "LAK": {
+   "nhlcom": {
+    "at": "2026-12-17T16:41:28+00:00",
+    "defense": [
+     [
+      "Gustafsson",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Doughty"
+     ],
+     [
+      "Anderson",
+      "Dumoulin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Turcotte"
+     ]
+    ],
+    "goalie": "Kuemper",
+    "info_at": "2026-12-17T16:40:35+00:00"
+   }
+  },
   "NJD": {
    "dfo": {
     "at": "2026-12-17T16:18:36+00:00",
@@ -4237,6 +4281,48 @@
     "info_at": "2026-12-17T16:12:31+00:00",
     "ref": "2133596211290784129",
     "via": "Projected"
+   },
+   "nhlcom": {
+    "at": "2026-12-17T16:41:28+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Rakell",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Calvert",
+      "Dewar",
+      "Robertson"
+     ]
+    ],
+    "goalie": "Murashov",
+    "info_at": "2026-12-17T16:40:35+00:00"
    }
   }
  }
