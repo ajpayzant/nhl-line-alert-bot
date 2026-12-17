@@ -662,16 +662,16 @@
       "Hedman",
       "Kucherov",
       "McDonagh",
-      "Mercuri",
       "Mikheyev",
       "Moser",
       "O'Reilly",
       "Point",
+      "Sabourin",
       "Viel"
     ],
-    "signature": "[[[\"Guentzel\", \"Point\", \"Kucherov\"], [\"Cirelli\", \"O'Reilly\", \"Goncalves\"], [\"Gourde\", \"Girgensons\", \"Mikheyev\"], [\"Viel\", \"Mercuri\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Cernak\"], [\"Moser\", \"Hedman\"]], [\"Hildeby\"], [\"Guentzel\", \"Cirelli\", \"Kucherov\", \"Point\", \"Carlson\"], [\"Crozier\"]]",
-    "source": "",
-    "updated_at": "2026-12-17T16:11:05.727Z"
+    "signature": "[[[\"Goncalves\", \"Point\", \"Kucherov\"], [\"Cirelli\", \"O'Reilly\", \"Guentzel\"], [\"Mikheyev\", \"Girgensons\", \"Hedman\"], [\"Viel\", \"Gourde\", \"Sabourin\"]], [[\"D'Astous\", \"Carlson\"], [\"McDonagh\", \"Cernak\"], [\"Moser\", \"Crozier\"]], [\"Hildeby\"], [\"Guentzel\", \"Cirelli\", \"Kucherov\", \"Point\", \"Carlson\"]]",
+    "source": "https://x.com/BenjaminJReport/status/2133707554824097817",
+    "updated_at": "2026-12-17T23:38:09.551Z"
   },
   "TOR": {
     "goalie": "Stolarz",

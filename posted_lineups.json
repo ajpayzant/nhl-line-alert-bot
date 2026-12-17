@@ -5247,6 +5247,50 @@
    }
   },
   "TBL": {
+   "dfo": {
+    "at": "2026-12-17T23:38:40+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "Moser",
+      "Crozier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Goncalves",
+      "Point",
+      "Kucherov"
+     ],
+     [
+      "Cirelli",
+      "O'Reilly",
+      "Guentzel"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Hedman"
+     ],
+     [
+      "Viel",
+      "Gourde",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Hildeby",
+    "info_at": "2026-12-17T23:34:58+00:00",
+    "ref": "2133707554824097817",
+    "via": "Benjamin Pierce"
+   },
    "gameday": {
     "at": "2026-12-17T23:37:25+00:00",
     "defense": [
