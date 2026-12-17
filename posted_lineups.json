@@ -4010,6 +4010,48 @@
     "info_at": "2026-12-17T16:07:58+00:00",
     "ref": "2133595064458760481",
     "via": "@globejimmcbride"
+   },
+   "nhlcom": {
+    "at": "2026-12-17T17:24:00+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Lohrei",
+      "Borgen"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Peterka",
+      "Minten",
+      "Khusnutdinov"
+     ],
+     [
+      "Hagens",
+      "Poitras",
+      "Geekie"
+     ],
+     [
+      "Jeannot",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "Swayman",
+    "info_at": "2026-12-17T17:23:42+00:00"
    }
   },
   "BUF": {
@@ -4101,6 +4143,52 @@
     "info_at": "2026-12-17T16:27:06+00:00",
     "ref": "2133599880945750169",
     "via": "@pham1717"
+   }
+  },
+  "CGY": {
+   "dfo": {
+    "at": "2026-12-17T17:23:59+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Englund",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Farabee",
+      "Frost",
+      "Coronato"
+     ],
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Strome"
+     ],
+     [
+      "Suniev",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Cooley",
+    "info_at": "2026-12-17T17:18:27+00:00",
+    "ref": "2133612800958402706",
+    "via": "Derek Wills"
    }
   },
   "CHI": {
@@ -4457,6 +4545,50 @@
     ],
     "goalie": "Murashov",
     "info_at": "2026-12-17T16:40:35+00:00"
+   }
+  },
+  "STL": {
+   "nhlcom": {
+    "at": "2026-12-17T17:24:00+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Buchnevich",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Kaskimaki",
+      "Holloway",
+      "Stenberg"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Binnington",
+    "info_at": "2026-12-17T17:23:42+00:00"
    }
   }
  }

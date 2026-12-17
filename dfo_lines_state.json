@@ -135,10 +135,10 @@
       "Backlund",
       "Castagna",
       "Coronato",
+      "Englund",
       "Farabee",
       "Frost",
       "Gridin",
-      "Hanley",
       "Huberdeau",
       "Klapka",
       "Kuznetsov",
@@ -151,9 +151,9 @@
       "Suniev",
       "Whitecloud"
     ],
-    "signature": "[[[\"Farabee\", \"Frost\", \"Coronato\"], [\"Huberdeau\", \"Pospisil\", \"Gridin\"], [\"Sharangovich\", \"Backlund\", \"Strome\"], [\"Suniev\", \"Castagna\", \"Klapka\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Cooley\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020537",
-    "updated_at": "2026-12-17T17:05:06.062Z"
+    "signature": "[[[\"Farabee\", \"Frost\", \"Coronato\"], [\"Huberdeau\", \"Pospisil\", \"Gridin\"], [\"Sharangovich\", \"Backlund\", \"Strome\"], [\"Suniev\", \"Castagna\", \"Klapka\"]], [[\"Middleton\", \"Whitecloud\"], [\"Englund\", \"Nemec\"], [\"Kuznetsov\", \"Parekh\"]], [\"Cooley\"], [\"Farabee\", \"Frost\", \"Coronato\", \"Gridin\", \"Parekh\"]]",
+    "source": "https://x.com/dwillsnhl/status/2133612800958402706",
+    "updated_at": "2026-12-17T17:21:30.025Z"
   },
   "CHI": {
     "goalie": "Knight",

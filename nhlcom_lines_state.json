@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-17T17:00:15.195Z",
+ "article_updated": "2026-12-17T17:23:42.957Z",
  "lineups": {
   "2026-12-14:BUF": {
    "article_updated": "2026-12-14T16:36:04.221Z",
@@ -1927,6 +1927,55 @@
     "Tanner Lazcynski"
    ]
   },
+  "2026-12-17:BOS": {
+   "article_updated": "2026-12-17T17:23:42.957Z",
+   "defense": [
+    [
+     "Jonathan Aspirot",
+     "Charlie McAvoy"
+    ],
+    [
+     "Mason Lohrei",
+     "Will Borgen"
+    ],
+    [
+     "Frederic Brunet",
+     "Connor Clifton"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Casey Mittelstadt",
+     "Pavel Zacha",
+     "David Pastrnak"
+    ],
+    [
+     "JJ Peterka",
+     "Fraser Minten",
+     "Marat Khusnutdinov"
+    ],
+    [
+     "James Hagens",
+     "Matthew Poitras",
+     "Morgan Geekie"
+    ],
+    [
+     "Tanner Jeannot",
+     "Sean Kuraly",
+     "Mark Kastelic"
+    ]
+   ],
+   "goalies": [
+    "Jeremy Swayman",
+    "Michael DiPietro"
+   ],
+   "scratched": [
+    "Ivan Ivan",
+    "Alex Steeves",
+    "Jordan Harris"
+   ]
+  },
   "2026-12-17:CHI": {
    "article_updated": "2026-12-17T16:49:43.552Z",
    "defense": [
@@ -2119,6 +2168,53 @@
    "scratched": [
     "Ilya Solovyov"
    ]
+  },
+  "2026-12-17:STL": {
+   "article_updated": "2026-12-17T17:23:42.957Z",
+   "defense": [
+    [
+     "Philip Broberg",
+     "Colton Parayko"
+    ],
+    [
+     "Justin Barron",
+     "Logan Mailloux"
+    ],
+    [
+     "Cam Fowler",
+     "Brandon Carlo"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Jake Neighbours",
+     "Pavel Buchnevich",
+     "Jimmy Snuggerud"
+    ],
+    [
+     "Connor McMichael",
+     "Mason McTavish",
+     "Jonatan Berggren"
+    ],
+    [
+     "Aleksanteri Kaskimaki",
+     "Dylan Holloway",
+     "Otto Stenberg"
+    ],
+    [
+     "Alexey Toropchenko",
+     "Pius Suter",
+     "Ross Johnston"
+    ]
+   ],
+   "goalies": [
+    "Jordan Binnington",
+    "Joel Hofer"
+   ],
+   "scratched": [
+    "Calle Rosen"
+   ]
   }
  },
  "rosters": {
@@ -2219,6 +2315,112 @@
     ],
     [
      "Ville Husso",
+     "G"
+    ]
+   ],
+   "BOS": [
+    [
+     "Morgan Geekie",
+     "C"
+    ],
+    [
+     "James Hagens",
+     "C"
+    ],
+    [
+     "Ivan Ivan",
+     "C"
+    ],
+    [
+     "Tanner Jeannot",
+     "L"
+    ],
+    [
+     "Mark Kastelic",
+     "C"
+    ],
+    [
+     "Marat Khusnutdinov",
+     "C"
+    ],
+    [
+     "Sean Kuraly",
+     "C"
+    ],
+    [
+     "Elias Lindholm",
+     "C"
+    ],
+    [
+     "Fraser Minten",
+     "C"
+    ],
+    [
+     "Casey Mittelstadt",
+     "C"
+    ],
+    [
+     "David Pastrnak",
+     "R"
+    ],
+    [
+     "JJ Peterka",
+     "R"
+    ],
+    [
+     "Matthew Poitras",
+     "C"
+    ],
+    [
+     "Alex Steeves",
+     "C"
+    ],
+    [
+     "Pavel Zacha",
+     "C"
+    ],
+    [
+     "Jonathan Aspirot",
+     "D"
+    ],
+    [
+     "Will Borgen",
+     "D"
+    ],
+    [
+     "Frederic Brunet",
+     "D"
+    ],
+    [
+     "Connor Clifton",
+     "D"
+    ],
+    [
+     "Jordan Harris",
+     "D"
+    ],
+    [
+     "Hampus Lindholm",
+     "D"
+    ],
+    [
+     "Mason Lohrei",
+     "D"
+    ],
+    [
+     "Charlie McAvoy",
+     "D"
+    ],
+    [
+     "Nikita Zadorov",
+     "D"
+    ],
+    [
+     "Michael DiPietro",
+     "G"
+    ],
+    [
+     "Jeremy Swayman",
      "G"
     ]
    ],
@@ -3157,6 +3359,104 @@
     ],
     [
      "Alex Nedeljkovic",
+     "G"
+    ]
+   ],
+   "STL": [
+    [
+     "Jonatan Berggren",
+     "R"
+    ],
+    [
+     "Pavel Buchnevich",
+     "L"
+    ],
+    [
+     "Dillon Dube",
+     "C"
+    ],
+    [
+     "Dylan Holloway",
+     "L"
+    ],
+    [
+     "Ross Johnston",
+     "L"
+    ],
+    [
+     "Aleksanteri Kaskimaki",
+     "C"
+    ],
+    [
+     "Connor McMichael",
+     "L"
+    ],
+    [
+     "Mason McTavish",
+     "C"
+    ],
+    [
+     "Jake Neighbours",
+     "L"
+    ],
+    [
+     "Jimmy Snuggerud",
+     "R"
+    ],
+    [
+     "Otto Stenberg",
+     "C"
+    ],
+    [
+     "Pius Suter",
+     "C"
+    ],
+    [
+     "Robert Thomas",
+     "C"
+    ],
+    [
+     "Alexey Toropchenko",
+     "R"
+    ],
+    [
+     "Justin Barron",
+     "D"
+    ],
+    [
+     "Philip Broberg",
+     "D"
+    ],
+    [
+     "Brandon Carlo",
+     "D"
+    ],
+    [
+     "Cam Fowler",
+     "D"
+    ],
+    [
+     "Logan Mailloux",
+     "D"
+    ],
+    [
+     "Colton Parayko",
+     "D"
+    ],
+    [
+     "Calle Rosen",
+     "D"
+    ],
+    [
+     "Tyler Tucker",
+     "D"
+    ],
+    [
+     "Jordan Binnington",
+     "G"
+    ],
+    [
+     "Joel Hofer",
      "G"
     ]
    ],
