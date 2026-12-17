@@ -4323,6 +4323,50 @@
     "info_at": "2026-12-17T16:49:43+00:00"
    }
   },
+  "DET": {
+   "nhlcom": {
+    "at": "2026-12-17T17:46:48+00:00",
+    "defense": [
+     [
+      "Johansson",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Faulk"
+     ],
+     [
+      "Chiarot",
+      "Wallinder"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Arvidsson",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "Kasper",
+      "Danielson",
+      "Mazur"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ]
+    ],
+    "goalie": "Postava",
+    "info_at": "2026-12-17T17:45:49+00:00"
+   }
+  },
   "LAK": {
    "nhlcom": {
     "at": "2026-12-17T16:41:28+00:00",
@@ -4840,6 +4884,50 @@
     "info_at": "2026-12-17T17:41:45+00:00",
     "ref": "2133618668391035170",
     "via": "@BagleyKSLsports"
+   }
+  },
+  "WSH": {
+   "nhlcom": {
+    "at": "2026-12-17T17:46:48+00:00",
+    "defense": [
+     [
+      "Sandin",
+      "Roy"
+     ],
+     [
+      "Fehérváry",
+      "Desharnais"
+     ],
+     [
+      "Hutson",
+      "Liljegren"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Tuch"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Wilson"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Frank",
+      "Sourdif",
+      "Kyrou"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-17T17:45:49+00:00"
    }
   }
  }
