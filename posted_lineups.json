@@ -5160,7 +5160,7 @@
   },
   "PIT": {
    "dfo": {
-    "at": "2026-12-17T16:18:36+00:00",
+    "at": "2026-12-17T23:53:57+00:00",
     "defense": [
      [
       "Stastney",
@@ -5199,9 +5199,9 @@
      ]
     ],
     "goalie": "Murashov",
-    "info_at": "2026-12-17T16:12:31+00:00",
-    "ref": "2133596211290784129",
-    "via": "Projected"
+    "info_at": "2026-12-17T23:36:30+00:00",
+    "ref": "2133707941156950252",
+    "via": "@penguins"
    },
    "nhlcom": {
     "at": "2026-12-17T16:41:28+00:00",
@@ -5335,6 +5335,50 @@
    }
   },
   "STL": {
+   "dfo": {
+    "at": "2026-12-17T23:53:58+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Kaskimaki",
+      "Holloway",
+      "Buchnevich"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-17T23:35:54+00:00",
+    "ref": "2133707791068237921",
+    "via": "Jeremy Rutherford"
+   },
    "gameday": {
     "at": "2026-12-17T23:39:34+00:00",
     "defense": [
