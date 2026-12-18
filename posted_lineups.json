@@ -3505,6 +3505,50 @@
    }
   },
   "BOS": {
+   "dfo": {
+    "at": "2026-12-18T19:04:42+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ],
+     [
+      "Harris",
+      "Lohrei"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Khusnutdinov",
+      "Minten",
+      "Pastrnak"
+     ],
+     [
+      "Geekie",
+      "Zacha",
+      "Hagens"
+     ],
+     [
+      "Mittelstadt",
+      "Ivan",
+      "Peterka"
+     ],
+     [
+      "Jeannot",
+      "Poitras",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "Swayman",
+    "info_at": "2026-12-18T16:28:09+00:00",
+    "ref": "2133962533296083215",
+    "via": "Jack Studley"
+   },
    "gameday": {
     "at": "2026-12-18T16:32:41+00:00",
     "defense": [
@@ -4012,9 +4056,55 @@
     "info_at": "2026-12-18T16:52:58+00:00"
    }
   },
+  "NYI": {
+   "dfo": {
+    "at": "2026-12-18T19:04:42+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Horvat",
+      "Barzal"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Palat",
+      "Pageau",
+      "Maccelli"
+     ],
+     [
+      "Finley",
+      "Cizikas",
+      "Chaffee"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-12-18T18:58:40+00:00",
+    "ref": "2134000411749343506",
+    "via": "Andrew Gross"
+   }
+  },
   "NYR": {
    "dfo": {
-    "at": "2026-12-18T17:39:37+00:00",
+    "at": "2026-12-18T19:04:42+00:00",
     "defense": [
      [
       "Gavrikov",
@@ -4437,6 +4527,50 @@
    }
   },
   "WPG": {
+   "dfo": {
+    "at": "2026-12-18T19:04:42+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Fleury",
+      "Ferraro"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Vilardi"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Mercer"
+     ],
+     [
+      "Koepke",
+      "Yager",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-12-18T16:14:39+00:00",
+    "ref": "2133959134081093763",
+    "via": "Mitchell Clinton"
+   },
    "gameday": {
     "at": "2026-12-18T16:21:25+00:00",
     "defense": [
