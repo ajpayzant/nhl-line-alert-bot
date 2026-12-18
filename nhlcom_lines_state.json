@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-18T16:16:59.509Z",
+ "article_updated": "2026-12-18T16:43:31.414Z",
  "lineups": {
   "2026-12-15:BOS": {
    "article_updated": "2026-12-15T17:14:52.049Z",
@@ -2506,6 +2506,101 @@
     "Oliver Bonk",
     "David Jiricek",
     "Noel Acciari"
+   ]
+  },
+  "2026-12-18:PIT": {
+   "article_updated": "2026-12-18T16:43:31.414Z",
+   "defense": [
+    [
+     "Spencer Stastney",
+     "Erik Karlsson"
+    ],
+    [
+     "Samuel Girard",
+     "Kaedan Korczak"
+    ],
+    [
+     "Declan Carlile",
+     "Kris Letang"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Rickard Rakell",
+     "Sidney Crosby",
+     "Bryan Rust"
+    ],
+    [
+     "Tommy Novak",
+     "Ben Kindel",
+     "Evgeni Malkin"
+    ],
+    [
+     "Rutger McGroarty",
+     "Hendrix Lapierre",
+     "Ville Koivunen"
+    ],
+    [
+     "Nick Robertson",
+     "Connor Dewar",
+     "Atley Calvert"
+    ]
+   ],
+   "goalies": [
+    "Arturs Silovs",
+    "Sergei Murashov"
+   ],
+   "scratched": [
+    "Ilya Solovyov"
+   ]
+  },
+  "2026-12-18:SEA": {
+   "article_updated": "2026-12-18T16:43:31.414Z",
+   "defense": [
+    [
+     "Vince Dunn",
+     "Ryker Evans"
+    ],
+    [
+     "Josh Mahura",
+     "Brandon Montour"
+    ],
+    [
+     "Ryan Lindgren",
+     "Adam Larsson"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Kaapo Kakko",
+     "Matty Beniers",
+     "Jordan Eberle"
+    ],
+    [
+     "Bobby McMann",
+     "Chandler Stephenson",
+     "Frederick Gaudreau"
+    ],
+    [
+     "Ryan Winterton",
+     "Matthew Wood",
+     "Jagger Firkus"
+    ],
+    [
+     "Ben Meyers",
+     "Oscar Fisker Molgaard",
+     "Jacob Melanson"
+    ]
+   ],
+   "goalies": [
+    "Joey Daccord",
+    "Philipp Grubauer"
+   ],
+   "scratched": [
+    "Curtis Douglas",
+    "Cale Fleury"
    ]
   }
  },
