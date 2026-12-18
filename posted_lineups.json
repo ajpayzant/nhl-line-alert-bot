@@ -4572,7 +4572,7 @@
   },
   "PIT": {
    "nhlcom": {
-    "at": "2026-12-18T16:44:39+00:00",
+    "at": "2026-12-18T23:22:33+00:00",
     "defense": [
      [
       "Stastney",
@@ -4590,28 +4590,28 @@
     "extra": [],
     "forwards": [
      [
-      "Rakell",
+      "Novak",
       "Crosby",
       "Rust"
      ],
      [
-      "Novak",
+      "McGroarty",
       "Kindel",
       "Malkin"
      ],
      [
-      "McGroarty",
+      "Soderblom",
       "Lapierre",
       "Koivunen"
      ],
      [
       "Robertson",
       "Dewar",
-      "Calvert"
+      "?Zonnon"
      ]
     ],
     "goalie": "Silovs",
-    "info_at": "2026-12-18T16:43:31+00:00"
+    "info_at": "2026-12-18T23:21:34+00:00"
    }
   },
   "SEA": {

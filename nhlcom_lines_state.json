@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-18T22:53:10.529Z",
+ "article_updated": "2026-12-18T23:21:34.858Z",
  "lineups": {
   "2026-12-15:BOS": {
    "article_updated": "2026-12-15T17:14:52.049Z",
@@ -2944,7 +2944,7 @@
    ]
   },
   "2026-12-18:PIT": {
-   "article_updated": "2026-12-18T16:43:31.414Z",
+   "article_updated": "2026-12-18T23:21:34.858Z",
    "defense": [
     [
      "Spencer Stastney",
@@ -2962,24 +2962,24 @@
    "extra": [],
    "forwards": [
     [
-     "Rickard Rakell",
+     "Tommy Novak",
      "Sidney Crosby",
      "Bryan Rust"
     ],
     [
-     "Tommy Novak",
+     "Rutger McGroarty",
      "Ben Kindel",
      "Evgeni Malkin"
     ],
     [
-     "Rutger McGroarty",
+     "Elmer Soderblom",
      "Hendrix Lapierre",
      "Ville Koivunen"
     ],
     [
      "Nick Robertson",
      "Connor Dewar",
-     "Atley Calvert"
+     "Bill Zonnon"
     ]
    ],
    "goalies": [
@@ -2987,7 +2987,8 @@
     "Sergei Murashov"
    ],
    "scratched": [
-    "Ilya Solovyov"
+    "Ilya Solovyov",
+    "Atley Calvert"
    ]
   },
   "2026-12-18:SEA": {
