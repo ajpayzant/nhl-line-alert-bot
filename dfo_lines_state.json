@@ -711,7 +711,6 @@
       "Lee",
       "Marino",
       "McBain",
-      "O'Brien",
       "Peeke",
       "Schmaltz",
       "Schmidt",
@@ -719,11 +718,12 @@
       "Simashev",
       "Stenlund",
       "Trocheck",
-      "Weegar"
+      "Weegar",
+      "Yamamoto"
     ],
-    "signature": "[[[\"Keller\", \"Trocheck\", \"Schmaltz\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"McBain\", \"Hayton\", \"Crouse\"], [\"Borikov\", \"Stenlund\", \"O'Brien\"]], [[\"Sergachev\", \"Weegar\"], [\"Simashev\", \"Peeke\"], [\"Schmidt\", \"Marino\"]], [\"Vejmelka\"], [\"Guenther\", \"Cooley\", \"Schmaltz\", \"Sergachev\", \"Keller\"]]",
-    "source": "https://x.com/BagleyKSLsports/status/2133616732275433782",
-    "updated_at": "2026-12-17T18:30:35.156Z"
+    "signature": "[[[\"Keller\", \"Trocheck\", \"Schmaltz\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"McBain\", \"Hayton\", \"Crouse\"], [\"Borikov\", \"Stenlund\", \"Yamamoto\"]], [[\"Sergachev\", \"Peeke\"], [\"Simashev\", \"Weegar\"], [\"Schmidt\", \"Marino\"]], [\"Vejmelka\"], [\"Guenther\", \"Cooley\", \"Schmaltz\", \"Sergachev\", \"Keller\"]]",
+    "source": "https://x.com/utahmammoth/status/2133736901303803978",
+    "updated_at": "2026-12-18T01:34:50.731Z"
   },
   "VAN": {
     "goalie": "Merilainen",

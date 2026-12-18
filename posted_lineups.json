@@ -5776,15 +5776,15 @@
   },
   "UTA": {
    "dfo": {
-    "at": "2026-12-17T18:33:36+00:00",
+    "at": "2026-12-18T01:38:38+00:00",
     "defense": [
      [
       "Sergachev",
-      "Weegar"
+      "Peeke"
      ],
      [
       "Simashev",
-      "Peeke"
+      "Weegar"
      ],
      [
       "Schmidt",
@@ -5811,13 +5811,13 @@
      [
       "Borikov",
       "Stenlund",
-      "O'Brien"
+      "Yamamoto"
      ]
     ],
     "goalie": "Vejmelka",
-    "info_at": "2026-12-17T17:34:04+00:00",
-    "ref": "2133616732275433782",
-    "via": "Cole Bagley"
+    "info_at": "2026-12-18T01:31:34+00:00",
+    "ref": "2133736901303803978",
+    "via": "Utah Mammoth"
    },
    "gameday": {
     "at": "2026-12-17T17:44:30+00:00",
