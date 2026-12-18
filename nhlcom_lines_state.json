@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-18T11:34:12.084Z",
+ "article_updated": "2026-12-18T16:12:55.964Z",
  "lineups": {
   "2026-12-15:BOS": {
    "article_updated": "2026-12-15T17:14:52.049Z",
@@ -2315,6 +2315,198 @@
     "Jack St. Ivany",
     "Ivan Miroshnichenko"
    ]
+  },
+  "2026-12-18:CHI": {
+   "article_updated": "2026-12-18T16:12:55.964Z",
+   "defense": [
+    [
+     "Alex Vlasic",
+     "Sam Rinzel"
+    ],
+    [
+     "Wyatt Kaiser",
+     "Ian Cole"
+    ],
+    [
+     "Ethan Del Mastro",
+     "Artyom Levshunov"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Anton Frondell",
+     "Roman Kantserov",
+     "Tyler Bertuzzi"
+    ],
+    [
+     "Oliver Moore",
+     "Frank Nazar",
+     "Ryan Donato"
+    ],
+    [
+     "Jordan Greenway",
+     "Ryan Greene",
+     "Teuvo Teravainen"
+    ],
+    [
+     "Cole Smith",
+     "Luke Glendening",
+     "Andrew Mangiapane"
+    ]
+   ],
+   "goalies": [
+    "Spencer Knight",
+    "Drew Commesso"
+   ],
+   "scratched": [
+    "Landon Slaggert",
+    "Dillon Boucher",
+    "Kevin Korchinski"
+   ]
+  },
+  "2026-12-18:DET": {
+   "article_updated": "2026-12-18T16:12:55.964Z",
+   "defense": [
+    [
+     "Albert Johansson",
+     "Moritz Seider"
+    ],
+    [
+     "Simon Edvinsson",
+     "Justin Faulk"
+    ],
+    [
+     "Ben Chiarot",
+     "William Wallinder"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Alex DeBrincat",
+     "Emmitt Finnie",
+     "Michael Brandsegg-Nygård"
+    ],
+    [
+     "Viktor Arvidsson",
+     "Andrew Copp",
+     "Lucas Raymond"
+    ],
+    [
+     "Marco Kasper",
+     "Nate Danielson",
+     "Carter Mazur"
+    ],
+    [
+     "J.T. Compher",
+     "Kirby Dach",
+     "Keegan Kolesar"
+    ]
+   ],
+   "goalies": [
+    "Daniil Tarasov",
+    "Michal Postava"
+   ],
+   "scratched": [
+    "Anton Johansson"
+   ]
+  },
+  "2026-12-18:OTT": {
+   "article_updated": "2026-12-18T16:12:55.964Z",
+   "defense": [
+    [
+     "Jake Sanderson",
+     "Artem Zub"
+    ],
+    [
+     "Thomas Chabot",
+     "Jordan Spence"
+    ],
+    [
+     "Tyler Kleven",
+     "Nikolas Matinpalo"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Andre Burakovsky",
+     "Tim Stützle",
+     "Dylan Cozens"
+    ],
+    [
+     "Fabian Zetterlund",
+     "Shane Pinto",
+     "Drake Batherson"
+    ],
+    [
+     "Michael Amadio",
+     "Ridly Greig",
+     "Claude Giroux"
+    ],
+    [
+     "Nick Cousins",
+     "Stephen Halliday",
+     "Hayden Hodgson"
+    ]
+   ],
+   "goalies": [
+    "Linus Ullmark",
+    "Samuel Ersson"
+   ],
+   "scratched": [
+    "Philip Tomasino"
+   ]
+  },
+  "2026-12-18:PHI": {
+   "article_updated": "2026-12-18T16:12:55.964Z",
+   "defense": [
+    [
+     "Travis Sanheim",
+     "Rasmus Ristolainen"
+    ],
+    [
+     "Simon Benoit",
+     "Jamie Drysdale"
+    ],
+    [
+     "Cam York",
+     "Nick Seeler"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Michael Bunting",
+     "Noah Cates",
+     "Matvei Michkov"
+    ],
+    [
+     "Tyson Foerster",
+     "Denver Barkey",
+     "Cole Knuble"
+    ],
+    [
+     "Trevor Zegras",
+     "Christian Dvorak",
+     "Owen Tippett"
+    ],
+    [
+     "Travis Konecny",
+     "Sean Couturier",
+     "Porter Martone"
+    ]
+   ],
+   "goalies": [
+    "Joseph Woll",
+    "Aleksei Kolosov"
+   ],
+   "scratched": [
+    "Oliver Bonk",
+    "David Jiricek",
+    "Noel Acciari"
+   ]
   }
  },
  "rosters": {
@@ -3431,6 +3623,108 @@
     ],
     [
      "Linus Ullmark",
+     "G"
+    ]
+   ],
+   "PHI": [
+    [
+     "Noel Acciari",
+     "C"
+    ],
+    [
+     "Denver Barkey",
+     "C"
+    ],
+    [
+     "Michael Bunting",
+     "L"
+    ],
+    [
+     "Noah Cates",
+     "L"
+    ],
+    [
+     "Sean Couturier",
+     "C"
+    ],
+    [
+     "Christian Dvorak",
+     "C"
+    ],
+    [
+     "Tyson Foerster",
+     "R"
+    ],
+    [
+     "Nikita Grebenkin",
+     "R"
+    ],
+    [
+     "Cole Knuble",
+     "R"
+    ],
+    [
+     "Travis Konecny",
+     "R"
+    ],
+    [
+     "Porter Martone",
+     "R"
+    ],
+    [
+     "Matvei Michkov",
+     "R"
+    ],
+    [
+     "Owen Tippett",
+     "R"
+    ],
+    [
+     "Trevor Zegras",
+     "C"
+    ],
+    [
+     "Simon Benoit",
+     "D"
+    ],
+    [
+     "Oliver Bonk",
+     "D"
+    ],
+    [
+     "Jamie Drysdale",
+     "D"
+    ],
+    [
+     "David Jiricek",
+     "D"
+    ],
+    [
+     "Rasmus Ristolainen",
+     "D"
+    ],
+    [
+     "Travis Sanheim",
+     "D"
+    ],
+    [
+     "Nick Seeler",
+     "D"
+    ],
+    [
+     "Cam York",
+     "D"
+    ],
+    [
+     "Aleksei Kolosov",
+     "G"
+    ],
+    [
+     "Dan Vladar",
+     "G"
+    ],
+    [
+     "Joseph Woll",
      "G"
     ]
    ],
