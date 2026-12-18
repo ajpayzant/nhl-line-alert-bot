@@ -185,7 +185,6 @@
     "goalie": "Wedgewood",
     "players": [
       "Burns",
-      "DiMarsico",
       "Hughes",
       "Juulsen",
       "Kadri",
@@ -194,6 +193,7 @@
       "L'Heureux",
       "Landeskog",
       "Lehkonen",
+      "Lysell",
       "Makar",
       "Malinski",
       "Necas",
@@ -203,9 +203,9 @@
       "Svechkov",
       "Toews"
     ],
-    "signature": "[[[\"Lehkonen\", \"Nelson\", \"Hughes\"], [\"Landeskog\", \"Kadri\", \"Necas\"], [\"Schwartz\", \"Svechkov\", \"Kelly\"], [\"DiMarsico\", \"Roy\", \"L'Heureux\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Juulsen\", \"Burns\"]], [\"Wedgewood\"], [\"Landeskog\", \"Kadri\", \"Roy\", \"Makar\", \"Necas\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020548",
-    "updated_at": "2026-12-17T15:07:54.615Z"
+    "signature": "[[[\"Lehkonen\", \"Nelson\", \"Hughes\"], [\"Landeskog\", \"Kadri\", \"Necas\"], [\"Schwartz\", \"Svechkov\", \"Lysell\"], [\"L'Heureux\", \"Roy\", \"Kelly\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Juulsen\", \"Burns\"]], [\"Wedgewood\"], [\"Landeskog\", \"Roy\", \"Kadri\", \"Necas\", \"Makar\"]]",
+    "source": "",
+    "updated_at": "2026-12-18T19:07:10.688Z"
   },
   "DAL": {
     "goalie": "Oettinger",
