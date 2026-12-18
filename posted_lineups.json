@@ -3460,6 +3460,39 @@
   }
  },
  "2026-12-18": {
+  "BUF": {
+   "gameday": {
+    "at": "2026-12-18T16:26:56+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Zucker",
+      "Kulich",
+      "Quinn"
+     ],
+     [
+      "Krebs",
+      "Norris",
+      "Helenius"
+     ],
+     [
+      "Malenstyn",
+      "Kozak",
+      "Carrick"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-18T16:22:53+00:00",
+    "ref": "2133961207929250003",
+    "via": "@rachelmlenzi"
+   }
+  },
   "CHI": {
    "dfo": {
     "at": "2026-12-18T12:49:45+00:00",
@@ -3634,6 +3667,39 @@
     ],
     "goalie": "Tarasov",
     "info_at": "2026-12-18T16:12:55+00:00"
+   }
+  },
+  "NYR": {
+   "gameday": {
+    "at": "2026-12-18T16:26:55+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Tarasenko",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Cuylle",
+      "Miller",
+      "Kartye"
+     ],
+     [
+      "Sasson",
+      "McLeod",
+      "Chmelar"
+     ],
+     [
+      "Raddysh",
+      "Laba",
+      "Rempe"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-18T16:21:56+00:00",
+    "ref": "2133960969894203514",
+    "via": "@CraneAndrew"
    }
   },
   "OTT": {
