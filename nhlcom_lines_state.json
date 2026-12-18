@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-18T18:58:02.467Z",
+ "article_updated": "2026-12-18T20:17:25.901Z",
  "lineups": {
   "2026-12-15:BOS": {
    "article_updated": "2026-12-15T17:14:52.049Z",
@@ -2750,6 +2750,54 @@
     "Daemon Hunt"
    ]
   },
+  "2026-12-18:NYI": {
+   "article_updated": "2026-12-18T20:17:25.901Z",
+   "defense": [
+    [
+     "Logan Stanley",
+     "Matthew Schaefer"
+    ],
+    [
+     "Adam Pelech",
+     "Matthew Kessel"
+    ],
+    [
+     "Ben Hutton",
+     "Scott Mayfield"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Simon Holmstrom",
+     "Bo Horvat",
+     "Mathew Barzal"
+    ],
+    [
+     "Emil Heineman",
+     "Brayden Schenn",
+     "Victor Eklund"
+    ],
+    [
+     "Ondrej Palat",
+     "Jean-Gabriel Pageau",
+     "Quinn Finley"
+    ],
+    [
+     "Matias Maccelli",
+     "Casey Cizikas",
+     "Mitchell Chaffee"
+    ]
+   ],
+   "goalies": [
+    "Ilya Sorokin",
+    "Semyon Varlamov"
+   ],
+   "scratched": [
+    "Pierre Engvall",
+    "Tony DeAngelo"
+   ]
+  },
   "2026-12-18:NYR": {
    "article_updated": "2026-12-18T16:52:58.137Z",
    "defense": [
@@ -2987,6 +3035,54 @@
    "scratched": [
     "Curtis Douglas",
     "Cale Fleury"
+   ]
+  },
+  "2026-12-18:VGK": {
+   "article_updated": "2026-12-18T20:17:25.901Z",
+   "defense": [
+    [
+     "Shea Theodore",
+     "Brayden McNabb"
+    ],
+    [
+     "Parker Wotherspoon",
+     "Rasmus Andersson"
+    ],
+    [
+     "Jeremy Lauzon",
+     "Noah Hanifin"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Ivan Barbashev",
+     "Jack Eichel",
+     "Braeden Bowman"
+    ],
+    [
+     "Trevor Connelly",
+     "William Karlsson",
+     "Mitch Marner"
+    ],
+    [
+     "Raphael Lavoie",
+     "Tomas Hertl",
+     "Braeden Bowman"
+    ],
+    [
+     "Jonas Rondbjerg",
+     "Nic Dowd",
+     "Marc Gatcomb"
+    ]
+   ],
+   "goalies": [
+    "Carter Hart",
+    "Adin Hill"
+   ],
+   "scratched": [
+    "Dylan Coghlan",
+    "Tanner Lazcynski"
    ]
   }
  },
@@ -4703,6 +4799,112 @@
      "G"
     ]
    ],
+   "NYI": [
+    [
+     "Mathew Barzal",
+     "C"
+    ],
+    [
+     "Mitchell Chaffee",
+     "R"
+    ],
+    [
+     "Casey Cizikas",
+     "C"
+    ],
+    [
+     "Anthony Duclair",
+     "L"
+    ],
+    [
+     "Victor Eklund",
+     "R"
+    ],
+    [
+     "Pierre Engvall",
+     "L"
+    ],
+    [
+     "Quinn Finley",
+     "L"
+    ],
+    [
+     "Emil Heineman",
+     "L"
+    ],
+    [
+     "Simon Holmstrom",
+     "R"
+    ],
+    [
+     "Bo Horvat",
+     "C"
+    ],
+    [
+     "Matias Maccelli",
+     "L"
+    ],
+    [
+     "Jean-Gabriel Pageau",
+     "C"
+    ],
+    [
+     "Ondrej Palat",
+     "L"
+    ],
+    [
+     "Kyle Palmieri",
+     "C"
+    ],
+    [
+     "Brayden Schenn",
+     "C"
+    ],
+    [
+     "Tony DeAngelo",
+     "D"
+    ],
+    [
+     "Ben Hutton",
+     "D"
+    ],
+    [
+     "Matthew Kessel",
+     "D"
+    ],
+    [
+     "Scott Mayfield",
+     "D"
+    ],
+    [
+     "Adam Pelech",
+     "D"
+    ],
+    [
+     "Ryan Pulock",
+     "D"
+    ],
+    [
+     "Alexander Romanov",
+     "D"
+    ],
+    [
+     "Matthew Schaefer",
+     "D"
+    ],
+    [
+     "Logan Stanley",
+     "D"
+    ],
+    [
+     "Ilya Sorokin",
+     "G"
+    ],
+    [
+     "Semyon Varlamov",
+     "G"
+    ]
+   ],
    "NYR": [
     [
      "Oliver Bjorkstrand",
@@ -5646,6 +5848,100 @@
     ],
     [
      "Karel Vejmelka",
+     "G"
+    ]
+   ],
+   "VGK": [
+    [
+     "Ivan Barbashev",
+     "L"
+    ],
+    [
+     "Braeden Bowman",
+     "R"
+    ],
+    [
+     "Trevor Connelly",
+     "L"
+    ],
+    [
+     "Nic Dowd",
+     "C"
+    ],
+    [
+     "Jack Eichel",
+     "C"
+    ],
+    [
+     "Marc Gatcomb",
+     "C"
+    ],
+    [
+     "Tomas Hertl",
+     "C"
+    ],
+    [
+     "Brett Howden",
+     "C"
+    ],
+    [
+     "William Karlsson",
+     "C"
+    ],
+    [
+     "Raphael Lavoie",
+     "C"
+    ],
+    [
+     "Mitch Marner",
+     "R"
+    ],
+    [
+     "Victor Olofsson",
+     "L"
+    ],
+    [
+     "Jonas Rondbjerg",
+     "R"
+    ],
+    [
+     "Mark Stone",
+     "R"
+    ],
+    [
+     "Rasmus Andersson",
+     "D"
+    ],
+    [
+     "Dylan Coghlan",
+     "D"
+    ],
+    [
+     "Noah Hanifin",
+     "D"
+    ],
+    [
+     "Jeremy Lauzon",
+     "D"
+    ],
+    [
+     "Brayden McNabb",
+     "D"
+    ],
+    [
+     "Shea Theodore",
+     "D"
+    ],
+    [
+     "Parker Wotherspoon",
+     "D"
+    ],
+    [
+     "Carter Hart",
+     "G"
+    ],
+    [
+     "Adin Hill",
      "G"
     ]
    ],

@@ -4231,6 +4231,48 @@
     "info_at": "2026-12-18T19:25:22+00:00",
     "ref": "2134007128700641535",
     "via": "@stefen_rosner"
+   },
+   "nhlcom": {
+    "at": "2026-12-18T20:18:33+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Horvat",
+      "Barzal"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Palat",
+      "Pageau",
+      "Finley"
+     ],
+     [
+      "Maccelli",
+      "Cizikas",
+      "Chaffee"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-12-18T20:17:25+00:00"
    }
   },
   "NYR": {
@@ -4701,6 +4743,48 @@
     "info_at": "2026-12-18T19:06:07+00:00",
     "ref": "2134002287614083274",
     "via": "@SinBinVegas"
+   },
+   "nhlcom": {
+    "at": "2026-12-18T20:18:33+00:00",
+    "defense": [
+     [
+      "Theodore",
+      "McNabb"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Bowman"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Lavoie",
+      "Hertl",
+      "Bowman"
+     ],
+     [
+      "Rondbjerg",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hart",
+    "info_at": "2026-12-18T20:17:25+00:00"
    }
   },
   "WPG": {
