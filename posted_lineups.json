@@ -3528,6 +3528,48 @@
     "info_at": "2026-12-18T16:22:53+00:00",
     "ref": "2133961207929250003",
     "via": "@rachelmlenzi"
+   },
+   "nhlcom": {
+    "at": "2026-12-18T17:21:31+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Schneider"
+     ],
+     [
+      "Metsa",
+      "Timmins"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Zucker",
+      "Kulich",
+      "Quinn"
+     ],
+     [
+      "Krebs",
+      "Norris",
+      "Helenius"
+     ],
+     [
+      "Malenstyn",
+      "Kozak",
+      "Carrick"
+     ]
+    ],
+    "goalie": "Ellis",
+    "info_at": "2026-12-18T17:20:45+00:00"
    }
   },
   "CHI": {
@@ -3704,6 +3746,50 @@
     ],
     "goalie": "Tarasov",
     "info_at": "2026-12-18T16:12:55+00:00"
+   }
+  },
+  "MTL": {
+   "nhlcom": {
+    "at": "2026-12-18T17:21:31+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Dobson"
+     ],
+     [
+      "Matheson",
+      "Carrier"
+     ],
+     [
+      "Xhekaj",
+      "Reinbacher"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Kapanen"
+     ],
+     [
+      "Evans",
+      "Danault",
+      "Anderson"
+     ],
+     [
+      "Bolduc",
+      "Kapanen",
+      "Texier"
+     ]
+    ],
+    "goalie": "Dobes",
+    "info_at": "2026-12-18T17:20:45+00:00"
    }
   },
   "NSH": {
