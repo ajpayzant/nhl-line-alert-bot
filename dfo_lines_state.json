@@ -159,9 +159,8 @@
     "goalie": "Knight",
     "players": [
       "Bertuzzi",
-      "Boucher",
-      "Byram",
       "Cole",
+      "Del Mastro",
       "Donato",
       "Frondell",
       "Glendening",
@@ -175,11 +174,12 @@
       "Nazar",
       "Rinzel",
       "Smith",
+      "Teravainen",
       "Vlasic"
     ],
-    "signature": "[[[\"Frondell\", \"Kantserov\", \"Bertuzzi\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Greene\", \"Boucher\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Vlasic\", \"Rinzel\"], [\"Byram\", \"Cole\"], [\"Kaiser\", \"Levshunov\"]], [\"Knight\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Byram\", \"Frondell\"]]",
-    "source": "https://x.com/BenPopeCST/status/2133141793478779137",
-    "updated_at": "2026-12-16T15:41:15.128Z"
+    "signature": "[[[\"Frondell\", \"Kantserov\", \"Bertuzzi\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Greene\", \"Teravainen\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Vlasic\", \"Rinzel\"], [\"Kaiser\", \"Cole\"], [\"Del Mastro\", \"Levshunov\"]], [\"Knight\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Rinzel\", \"Frondell\"]]",
+    "source": "https://x.com/BenPopeCST/status/2133872325124870380",
+    "updated_at": "2026-12-18T12:49:04.974Z"
   },
   "COL": {
     "goalie": "Wedgewood",
@@ -514,8 +514,8 @@
       "Zub"
     ],
     "signature": "[[[\"Burakovsky\", \"St\\u00fctzle\", \"Cozens\"], [\"Zetterlund\", \"Pinto\", \"Batherson\"], [\"Amadio\", \"Greig\", \"Giroux\"], [\"Cousins\", \"Halliday\", \"Hodgson\"]], [[\"Sanderson\", \"Zub\"], [\"Chabot\", \"Spence\"], [\"Kleven\", \"Matinpalo\"]], [\"Ullmark\"], [\"Greig\", \"St\\u00fctzle\", \"Batherson\", \"Burakovsky\", \"Sanderson\"]]",
-    "source": "https://x.com/jackson_starr_/status/2133515360897007728?s=46",
-    "updated_at": "2026-12-17T18:39:12.592Z"
+    "source": "https://x.com/GraemeNichols/status/2133857621363032497",
+    "updated_at": "2026-12-18T12:48:12.586Z"
   },
   "PHI": {
     "goalie": "Woll",
