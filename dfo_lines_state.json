@@ -234,7 +234,7 @@
     "updated_at": "2026-12-17T19:20:28.125Z"
   },
   "DET": {
-    "goalie": "Postava",
+    "goalie": "Tarasov",
     "players": [
       "Arvidsson",
       "Brandsegg-Nyg\u00e5rd",
@@ -255,9 +255,9 @@
       "Seider",
       "Wallinder"
     ],
-    "signature": "[[[\"DeBrincat\", \"Finnie\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Arvidsson\", \"Copp\", \"Raymond\"], [\"Kasper\", \"Danielson\", \"Mazur\"], [\"Compher\", \"Dach\", \"Kolesar\"]], [[\"Johansson\", \"Seider\"], [\"Edvinsson\", \"Faulk\"], [\"Chiarot\", \"Wallinder\"]], [\"Postava\"], [\"Arvidsson\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020538",
-    "updated_at": "2026-12-16T16:22:28.242Z"
+    "signature": "[[[\"DeBrincat\", \"Finnie\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Arvidsson\", \"Copp\", \"Raymond\"], [\"Kasper\", \"Danielson\", \"Mazur\"], [\"Compher\", \"Dach\", \"Kolesar\"]], [[\"Johansson\", \"Seider\"], [\"Edvinsson\", \"Faulk\"], [\"Chiarot\", \"Wallinder\"]], [\"Tarasov\"], [\"Arvidsson\", \"Copp\", \"Raymond\", \"DeBrincat\", \"Seider\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020555",
+    "updated_at": "2026-12-18T17:17:07.933Z"
   },
   "EDM": {
     "goalie": "Levi",
@@ -825,7 +825,7 @@
       "Wilson"
     ],
     "signature": "[[[\"Protas\", \"Dubois\", \"Kyrou\"], [\"Leonard\", \"Protas\", \"Tuch\"], [\"Ovechkin\", \"Strome\", \"Beauvillier\"], [\"Frank\", \"Sourdif\", \"Wilson\"]], [[\"Sandin\", \"Roy\"], [\"Fehervary\", \"Desharnais\"], [\"Hutson\", \"Liljegren\"]], [\"Thompson\"], [\"Protas\", \"Dubois\", \"Tuch\", \"Leonard\", \"Hutson\"]]",
-    "source": "https://x.com/sammisilber/status/2133707508221165787",
-    "updated_at": "2026-12-17T23:41:23.620Z"
+    "source": "https://www.nhl.com/gamecenter/2026020555",
+    "updated_at": "2026-12-18T17:17:54.821Z"
   }
 }
