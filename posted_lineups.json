@@ -3460,6 +3460,50 @@
   }
  },
  "2026-12-18": {
+  "ANA": {
+   "nhlcom": {
+    "at": "2026-12-18T18:06:34+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Wahlberg",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Myatovic",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Nesterenko",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Husso",
+    "info_at": "2026-12-18T18:05:44+00:00"
+   }
+  },
   "BOS": {
    "gameday": {
     "at": "2026-12-18T16:32:41+00:00",
@@ -3748,9 +3792,53 @@
     "info_at": "2026-12-18T16:12:55+00:00"
    }
   },
+  "MIN": {
+   "nhlcom": {
+    "at": "2026-12-18T18:06:34+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Faber"
+     ],
+     [
+      "Brodin",
+      "Spurgeon"
+     ],
+     [
+      "Maatta",
+      "Bogosian"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Coleman",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Shabanov",
+      "Hartman",
+      "Brink"
+     ],
+     [
+      "Foligno",
+      "Yurov",
+      "McCarron"
+     ],
+     [
+      "Sturm",
+      "Gambrell",
+      "Foligno"
+     ]
+    ],
+    "goalie": "Gustavsson",
+    "info_at": "2026-12-18T18:05:44+00:00"
+   }
+  },
   "MTL": {
    "nhlcom": {
-    "at": "2026-12-18T17:21:31+00:00",
+    "at": "2026-12-18T18:06:34+00:00",
     "defense": [
      [
       "Hutson",
@@ -3778,18 +3866,18 @@
       "Kapanen"
      ],
      [
+      "Beck",
       "Evans",
-      "Danault",
       "Anderson"
      ],
      [
       "Bolduc",
-      "Kapanen",
+      "Danault",
       "Texier"
      ]
     ],
     "goalie": "Dobes",
-    "info_at": "2026-12-18T17:20:45+00:00"
+    "info_at": "2026-12-18T18:05:44+00:00"
    }
   },
   "NSH": {

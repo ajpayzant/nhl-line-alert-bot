@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-18T17:29:51.602Z",
+ "article_updated": "2026-12-18T18:05:44.922Z",
  "lineups": {
   "2026-12-15:BOS": {
    "article_updated": "2026-12-15T17:14:52.049Z",
@@ -2316,6 +2316,54 @@
     "Ivan Miroshnichenko"
    ]
   },
+  "2026-12-18:ANA": {
+   "article_updated": "2026-12-18T18:05:44.922Z",
+   "defense": [
+    [
+     "Jackson LaCombe",
+     "Ian Moore"
+    ],
+    [
+     "Stian Solberg",
+     "Tristan Luneau"
+    ],
+    [
+     "Pavel Mintyukov",
+     "Drew Helleson"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Anton Wahlberg",
+     "Leo Carlsson",
+     "Cutter Gauthier"
+    ],
+    [
+     "Alex Killorn",
+     "Mikael Granlund",
+     "Beckett Sennecke"
+    ],
+    [
+     "Nico Myatovic",
+     "Ryan Poehling",
+     "Judd Caulfield"
+    ],
+    [
+     "A.J. Greer",
+     "Nikita Nesterenko",
+     "Sam Colangelo"
+    ]
+   ],
+   "goalies": [
+    "Ville Husso",
+    "Lukas Dostal"
+   ],
+   "scratched": [
+    "Tyson Hinds",
+    "Frank Vatrano"
+   ]
+  },
   "2026-12-18:BUF": {
    "article_updated": "2026-12-18T17:20:45.644Z",
    "defense": [
@@ -2461,8 +2509,56 @@
     "Anton Johansson"
    ]
   },
+  "2026-12-18:MIN": {
+   "article_updated": "2026-12-18T18:05:44.922Z",
+   "defense": [
+    [
+     "Quinn Hughes",
+     "Brock Faber"
+    ],
+    [
+     "Jonas Brodin",
+     "Jared Spurgeon"
+    ],
+    [
+     "Olli Maatta",
+     "Zach Bogosian"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Blake Coleman",
+     "Joel Eriksson Ek",
+     "Matt Boldy"
+    ],
+    [
+     "Maxim Shabanov",
+     "Ryan Hartman",
+     "Bobby Brink"
+    ],
+    [
+     "Marcus Foligno",
+     "Danila Yurov",
+     "Michael McCarron"
+    ],
+    [
+     "Nico Sturm",
+     "Dylan Gambrell",
+     "Nick Foligno"
+    ]
+   ],
+   "goalies": [
+    "Filip Gustavsson",
+    "Jesper Wallstedt"
+   ],
+   "scratched": [
+    "Matt Kiersted",
+    "David Spacek"
+   ]
+  },
   "2026-12-18:MTL": {
-   "article_updated": "2026-12-18T17:20:45.644Z",
+   "article_updated": "2026-12-18T18:05:44.922Z",
    "defense": [
     [
      "Lane Hutson",
@@ -2490,13 +2586,13 @@
      "Oliver Kapanen"
     ],
     [
+     "Owen Beck",
      "Jake Evans",
-     "Phillip Danault",
      "Josh Anderson"
     ],
     [
      "Zachary Bolduc",
-     "Oliver Kapanen",
+     "Phillip Danault",
      "Alexandre Texier"
     ]
    ],
@@ -2801,6 +2897,108 @@
  "rosters": {
   "date": "2026-12-18",
   "teams": {
+   "ANA": [
+    [
+     "Leo Carlsson",
+     "C"
+    ],
+    [
+     "Judd Caulfield",
+     "R"
+    ],
+    [
+     "Sam Colangelo",
+     "R"
+    ],
+    [
+     "Cutter Gauthier",
+     "L"
+    ],
+    [
+     "Mikael Granlund",
+     "C"
+    ],
+    [
+     "A.J. Greer",
+     "L"
+    ],
+    [
+     "Alex Killorn",
+     "L"
+    ],
+    [
+     "Jeff Malott",
+     "L"
+    ],
+    [
+     "Nico Myatovic",
+     "L"
+    ],
+    [
+     "Nikita Nesterenko",
+     "C"
+    ],
+    [
+     "Ryan Poehling",
+     "C"
+    ],
+    [
+     "Beckett Sennecke",
+     "R"
+    ],
+    [
+     "Troy Terry",
+     "R"
+    ],
+    [
+     "Frank Vatrano",
+     "R"
+    ],
+    [
+     "Anton Wahlberg",
+     "C"
+    ],
+    [
+     "Tim Washe",
+     "C"
+    ],
+    [
+     "Drew Helleson",
+     "D"
+    ],
+    [
+     "Tyson Hinds",
+     "D"
+    ],
+    [
+     "Jackson LaCombe",
+     "D"
+    ],
+    [
+     "Tristan Luneau",
+     "D"
+    ],
+    [
+     "Pavel Mintyukov",
+     "D"
+    ],
+    [
+     "Ian Moore",
+     "D"
+    ],
+    [
+     "Stian Solberg",
+     "D"
+    ],
+    [
+     "Lukas Dostal",
+     "G"
+    ],
+    [
+     "Ville Husso",
+     "G"
+    ]
+   ],
    "BOS": [
     [
      "Morgan Geekie",
@@ -3818,6 +4016,104 @@
     ],
     [
      "Darcy Kuemper",
+     "G"
+    ]
+   ],
+   "MIN": [
+    [
+     "Matt Boldy",
+     "L"
+    ],
+    [
+     "Bobby Brink",
+     "R"
+    ],
+    [
+     "Blake Coleman",
+     "L"
+    ],
+    [
+     "Joel Eriksson Ek",
+     "C"
+    ],
+    [
+     "Marcus Foligno",
+     "L"
+    ],
+    [
+     "Nick Foligno",
+     "L"
+    ],
+    [
+     "Dylan Gambrell",
+     "C"
+    ],
+    [
+     "Ryan Hartman",
+     "R"
+    ],
+    [
+     "Kirill Kaprizov",
+     "L"
+    ],
+    [
+     "Michael McCarron",
+     "C"
+    ],
+    [
+     "Maxim Shabanov",
+     "R"
+    ],
+    [
+     "Nico Sturm",
+     "C"
+    ],
+    [
+     "Yakov Trenin",
+     "C"
+    ],
+    [
+     "Danila Yurov",
+     "R"
+    ],
+    [
+     "Zach Bogosian",
+     "D"
+    ],
+    [
+     "Jonas Brodin",
+     "D"
+    ],
+    [
+     "Brock Faber",
+     "D"
+    ],
+    [
+     "Quinn Hughes",
+     "D"
+    ],
+    [
+     "Matt Kiersted",
+     "D"
+    ],
+    [
+     "Olli Maatta",
+     "D"
+    ],
+    [
+     "David Spacek",
+     "D"
+    ],
+    [
+     "Jared Spurgeon",
+     "D"
+    ],
+    [
+     "Filip Gustavsson",
+     "G"
+    ],
+    [
+     "Jesper Wallstedt",
      "G"
     ]
    ],
