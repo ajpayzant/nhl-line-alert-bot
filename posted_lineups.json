@@ -4586,6 +4586,50 @@
     "ref": "2133630665669452209",
     "via": "Mike Heika"
    },
+   "gameday": {
+    "at": "2026-12-18T00:44:20+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Capobianco",
+      "Burroughs"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Seguin",
+      "Steel",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Bäck",
+      "Blackwell"
+     ]
+    ],
+    "goalie": "DeSmith",
+    "info_at": "2026-12-18T00:42:45+00:00",
+    "ref": "2133724615705084005",
+    "via": "@MikeHeika"
+   },
    "nhlcom": {
     "at": "2026-12-17T18:43:38+00:00",
     "defense": [
