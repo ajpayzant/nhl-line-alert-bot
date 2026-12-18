@@ -178,8 +178,8 @@
       "Vlasic"
     ],
     "signature": "[[[\"Frondell\", \"Kantserov\", \"Bertuzzi\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Greene\", \"Teravainen\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Vlasic\", \"Rinzel\"], [\"Kaiser\", \"Cole\"], [\"Del Mastro\", \"Levshunov\"]], [\"Knight\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Rinzel\", \"Frondell\"]]",
-    "source": "https://x.com/BenPopeCST/status/2133872325124870380",
-    "updated_at": "2026-12-18T12:49:04.974Z"
+    "source": "https://x.com/ByScottPowers/status/2133979947618173035?s=20",
+    "updated_at": "2026-12-18T17:39:07.412Z"
   },
   "COL": {
     "goalie": "Wedgewood",
@@ -466,9 +466,8 @@
     "updated_at": "2026-12-17T15:06:36.707Z"
   },
   "NYR": {
-    "goalie": "Garand",
+    "goalie": "Korpisalo",
     "players": [
-      "Blidh",
       "Chmelar",
       "Cuylle",
       "Durzi",
@@ -482,14 +481,15 @@
       "Morrow",
       "Pettersson",
       "Raddysh",
+      "Rempe",
       "Robertson",
       "Sasson",
       "Tarasenko",
       "Zibanejad"
     ],
-    "signature": "[[[\"Tarasenko\", \"Zibanejad\", \"Lafreni\\u00e8re\"], [\"Kartye\", \"Miller\", \"Cuylle\"], [\"Sasson\", \"McLeod\", \"Chmelar\"], [\"Raddysh\", \"Laba\", \"Blidh\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Robertson\", \"Morrow\"]], [\"Garand\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Tarasenko\", \"Zibanejad\", \"Fox\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020547",
-    "updated_at": "2026-12-17T15:03:34.420Z"
+    "signature": "[[[\"Tarasenko\", \"Zibanejad\", \"Lafreni\\u00e8re\"], [\"Kartye\", \"Miller\", \"Cuylle\"], [\"Sasson\", \"McLeod\", \"Chmelar\"], [\"Raddysh\", \"Laba\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Robertson\", \"Morrow\"]], [\"Korpisalo\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Tarasenko\", \"Zibanejad\", \"Fox\"]]",
+    "source": "https://x.com/vzmercogliano/status/2133949376800391674?a=vJZK2P7C24Ees8IyJeg&s=20",
+    "updated_at": "2026-12-18T17:35:19.203Z"
   },
   "OTT": {
     "goalie": "Ullmark",
