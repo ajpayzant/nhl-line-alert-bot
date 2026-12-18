@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-18T20:37:50.824Z",
+ "article_updated": "2026-12-18T22:53:10.529Z",
  "lineups": {
   "2026-12-15:BOS": {
    "article_updated": "2026-12-15T17:14:52.049Z",
@@ -2559,7 +2559,7 @@
    ]
   },
   "2026-12-18:DET": {
-   "article_updated": "2026-12-18T16:12:55.964Z",
+   "article_updated": "2026-12-18T22:53:10.529Z",
    "defense": [
     [
      "Albert Johansson",
@@ -2598,11 +2598,12 @@
     ]
    ],
    "goalies": [
-    "Daniil Tarasov",
-    "Michal Postava"
+    "John Gibson",
+    "Daniil Tarasov"
    ],
    "scratched": [
-    "Anton Johansson"
+    "Anton Johansson",
+    "Michal Postava"
    ]
   },
   "2026-12-18:MIN": {
