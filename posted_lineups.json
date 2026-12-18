@@ -3616,6 +3616,50 @@
     "info_at": "2026-12-18T17:20:45+00:00"
    }
   },
+  "CAR": {
+   "nhlcom": {
+    "at": "2026-12-18T18:58:29+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-18T18:58:02+00:00"
+   }
+  },
   "CHI": {
    "dfo": {
     "at": "2026-12-18T17:39:38+00:00",
@@ -3746,6 +3790,50 @@
     ],
     "goalie": "Knight",
     "info_at": "2026-12-18T16:12:55+00:00"
+   }
+  },
+  "COL": {
+   "nhlcom": {
+    "at": "2026-12-18T18:58:29+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Juulsen",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Necas"
+     ],
+     [
+      "Schwartz",
+      "Svechkov",
+      "Roy"
+     ],
+     [
+      "L'Heureux",
+      "Kelly",
+      "?Lysell"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-12-18T18:58:02+00:00"
    }
   },
   "DET": {

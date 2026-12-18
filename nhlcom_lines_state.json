@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-18T18:32:06.195Z",
+ "article_updated": "2026-12-18T18:58:02.467Z",
  "lineups": {
   "2026-12-15:BOS": {
    "article_updated": "2026-12-15T17:14:52.049Z",
@@ -2413,6 +2413,55 @@
     "Justin Danforth"
    ]
   },
+  "2026-12-18:CAR": {
+   "article_updated": "2026-12-18T18:58:02.467Z",
+   "defense": [
+    [
+     "Jaccob Slavin",
+     "Jalen Chatfield"
+    ],
+    [
+     "K'Andre Miller",
+     "Sean Walker"
+    ],
+    [
+     "Shayne Gostisbehere",
+     "Alexander Nikishin"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "William Carrier",
+     "Sebastian Aho",
+     "Andrei Svechnikov"
+    ],
+    [
+     "Taylor Hall",
+     "Logan Stankoven",
+     "Jackson Blake"
+    ],
+    [
+     "Nikolaj Ehlers",
+     "Jordan Staal",
+     "Seth Jarvis"
+    ],
+    [
+     "Eric Robinson",
+     "Mark Jankowski",
+     "Jordan Martinook"
+    ]
+   ],
+   "goalies": [
+    "Pyotr Kochetkov",
+    "Brandon Bussi"
+   ],
+   "scratched": [
+    "Juuso Välimäki",
+    "Jesperi Kotkaniemi",
+    "Nicolas Deslauriers"
+   ]
+  },
   "2026-12-18:CHI": {
    "article_updated": "2026-12-18T16:12:55.964Z",
    "defense": [
@@ -2460,6 +2509,53 @@
     "Landon Slaggert",
     "Dillon Boucher",
     "Kevin Korchinski"
+   ]
+  },
+  "2026-12-18:COL": {
+   "article_updated": "2026-12-18T18:58:02.467Z",
+   "defense": [
+    [
+     "Brett Kulak",
+     "Cale Makar"
+    ],
+    [
+     "Devon Toews",
+     "Sam Malinski"
+    ],
+    [
+     "Noah Juulsen",
+     "Brent Burns"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Artturi Lehkonen",
+     "Brock Nelson",
+     "T.J. Hughes"
+    ],
+    [
+     "Gabriel Landeskog",
+     "Nazem Kadri",
+     "Martin Necas"
+    ],
+    [
+     "Jaden Schwartz",
+     "Fedor Svechkov",
+     "Nicolas Roy"
+    ],
+    [
+     "Zachary L'Heureux",
+     "Parker Kelly",
+     "Fabian Lysell"
+    ]
+   ],
+   "goalies": [
+    "Scott Wedgewood",
+    "Ilya Nabokov"
+   ],
+   "scratched": [
+    "Mike Reilly"
    ]
   },
   "2026-12-18:DET": {
@@ -3608,6 +3704,108 @@
     ],
     [
      "Spencer Knight",
+     "G"
+    ]
+   ],
+   "COL": [
+    [
+     "T.J. Hughes",
+     "R"
+    ],
+    [
+     "Nazem Kadri",
+     "C"
+    ],
+    [
+     "Parker Kelly",
+     "C"
+    ],
+    [
+     "Zachary L'Heureux",
+     "L"
+    ],
+    [
+     "Gabriel Landeskog",
+     "L"
+    ],
+    [
+     "Artturi Lehkonen",
+     "L"
+    ],
+    [
+     "Fabian Lysell",
+     "R"
+    ],
+    [
+     "Nathan MacKinnon",
+     "C"
+    ],
+    [
+     "Martin Necas",
+     "C"
+    ],
+    [
+     "Brock Nelson",
+     "C"
+    ],
+    [
+     "Logan O'Connor",
+     "R"
+    ],
+    [
+     "Nicolas Roy",
+     "C"
+    ],
+    [
+     "Jaden Schwartz",
+     "L"
+    ],
+    [
+     "Fedor Svechkov",
+     "C"
+    ],
+    [
+     "Brent Burns",
+     "D"
+    ],
+    [
+     "Noah Juulsen",
+     "D"
+    ],
+    [
+     "Brett Kulak",
+     "D"
+    ],
+    [
+     "Cale Makar",
+     "D"
+    ],
+    [
+     "Sam Malinski",
+     "D"
+    ],
+    [
+     "Josh Manson",
+     "D"
+    ],
+    [
+     "Mike Reilly",
+     "D"
+    ],
+    [
+     "Devon Toews",
+     "D"
+    ],
+    [
+     "Mackenzie Blackwood",
+     "G"
+    ],
+    [
+     "Ilya Nabokov",
+     "G"
+    ],
+    [
+     "Scott Wedgewood",
      "G"
     ]
    ],
