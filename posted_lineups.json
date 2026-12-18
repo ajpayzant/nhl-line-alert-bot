@@ -3837,6 +3837,49 @@
    }
   },
   "COL": {
+   "dfo": {
+    "at": "2026-12-18T19:44:43+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Reilly",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Landeskog",
+      "Kadri",
+      "Necas"
+     ],
+     [
+      "Schwartz",
+      "Svechkov",
+      "Roy"
+     ],
+     [
+      "L'Heureux",
+      "Kelly",
+      "?Lysell"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-12-18T19:43:11+00:00",
+    "via": "Aarif Deen"
+   },
    "nhlcom": {
     "at": "2026-12-18T18:58:29+00:00",
     "defense": [

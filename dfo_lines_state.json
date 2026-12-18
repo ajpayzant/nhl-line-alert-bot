@@ -186,7 +186,6 @@
     "players": [
       "Burns",
       "Hughes",
-      "Juulsen",
       "Kadri",
       "Kelly",
       "Kulak",
@@ -198,14 +197,15 @@
       "Malinski",
       "Necas",
       "Nelson",
+      "Reilly",
       "Roy",
       "Schwartz",
       "Svechkov",
       "Toews"
     ],
-    "signature": "[[[\"Lehkonen\", \"Nelson\", \"Hughes\"], [\"Landeskog\", \"Kadri\", \"Necas\"], [\"Schwartz\", \"Svechkov\", \"Lysell\"], [\"L'Heureux\", \"Roy\", \"Kelly\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Juulsen\", \"Burns\"]], [\"Wedgewood\"], [\"Landeskog\", \"Roy\", \"Kadri\", \"Necas\", \"Makar\"]]",
-    "source": "",
-    "updated_at": "2026-12-18T19:07:10.688Z"
+    "signature": "[[[\"Lehkonen\", \"Nelson\", \"Hughes\"], [\"Landeskog\", \"Kadri\", \"Necas\"], [\"Schwartz\", \"Svechkov\", \"Roy\"], [\"L'Heureux\", \"Kelly\", \"Lysell\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Reilly\", \"Burns\"]], [\"Wedgewood\"], [\"Landeskog\", \"Roy\", \"Kadri\", \"Necas\", \"Makar\"]]",
+    "source": "https://coloradohockeynow.com/avalanche-game-35-vs-carolina-hurricanes-champions-in-town-lines-notes-how-to-watch/",
+    "updated_at": "2026-12-18T19:43:11.971Z"
   },
   "DAL": {
     "goalie": "Oettinger",
