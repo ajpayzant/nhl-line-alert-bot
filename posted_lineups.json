@@ -3460,6 +3460,43 @@
   }
  },
  "2026-12-18": {
+  "BOS": {
+   "gameday": {
+    "at": "2026-12-18T16:32:41+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "Lohrei"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Khusnutdinov",
+      "Minten",
+      "Pastrnak"
+     ],
+     [
+      "Hagens",
+      "Zacha",
+      "Geekie"
+     ],
+     [
+      "Mittelstadt",
+      "Ivan",
+      "Peterka"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-18T16:31:19+00:00",
+    "ref": "2133963330348089582",
+    "via": "@A_Fantucchio"
+   }
+  },
   "BUF": {
    "gameday": {
     "at": "2026-12-18T16:26:56+00:00",
