@@ -4526,6 +4526,52 @@
     "via": "@patersonjeff"
    }
   },
+  "VGK": {
+   "gameday": {
+    "at": "2026-12-18T19:06:30+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Stone"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Lavoie",
+      "Hertl",
+      "Bowman"
+     ],
+     [
+      "Rondbjerg",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-18T19:06:07+00:00",
+    "ref": "2134002287614083274",
+    "via": "@SinBinVegas"
+   }
+  },
   "WPG": {
    "dfo": {
     "at": "2026-12-18T19:04:42+00:00",
