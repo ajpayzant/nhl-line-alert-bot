@@ -4187,6 +4187,50 @@
     "info_at": "2026-12-18T18:58:40+00:00",
     "ref": "2134000411749343506",
     "via": "Andrew Gross"
+   },
+   "gameday": {
+    "at": "2026-12-18T20:11:14+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Horvat",
+      "Barzal"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Palat",
+      "Pageau",
+      "Finley"
+     ],
+     [
+      "Maccelli",
+      "Cizikas",
+      "Chaffee"
+     ]
+    ],
+    "goalie": "Varlamov",
+    "info_at": "2026-12-18T19:25:22+00:00",
+    "ref": "2134007128700641535",
+    "via": "@stefen_rosner"
    }
   },
   "NYR": {
