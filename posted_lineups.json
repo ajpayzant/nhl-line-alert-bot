@@ -3811,6 +3811,42 @@
     "goalie": "Woll",
     "info_at": "2026-12-18T16:12:55+00:00"
    }
+  },
+  "WPG": {
+   "gameday": {
+    "at": "2026-12-18T16:21:25+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Fleury",
+      "Ferraro"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Iafallo",
+      "Lowry",
+      "Mercer"
+     ],
+     [
+      "Koepke",
+      "Yager",
+      "Bauer"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-18T16:19:27+00:00",
+    "ref": "2133960344900874433",
+    "via": "@MitchellClinton"
+   }
   }
  }
 }
