@@ -4100,6 +4100,50 @@
    }
   },
   "NSH": {
+   "gameday": {
+    "at": "2026-12-18T23:48:35+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Hunt"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Bourque"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Niederreiter",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-18T23:37:19+00:00",
+    "ref": "2134070537307693240",
+    "via": "@brooksbratten"
+   },
    "nhlcom": {
     "at": "2026-12-18T16:53:45+00:00",
     "defense": [
@@ -4321,8 +4365,21 @@
     "via": "Vince Mercogliano"
    },
    "gameday": {
-    "at": "2026-12-18T16:26:55+00:00",
-    "defense": [],
+    "at": "2026-12-18T23:48:33+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Robertson",
+      "Morrow"
+     ]
+    ],
     "extra": [],
     "forwards": [
      [
@@ -4331,9 +4388,9 @@
       "Lafrenière"
      ],
      [
-      "Cuylle",
+      "Kartye",
       "Miller",
-      "Kartye"
+      "Cuylle"
      ],
      [
       "Sasson",
@@ -4346,10 +4403,10 @@
       "Rempe"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-18T16:21:56+00:00",
-    "ref": "2133960969894203514",
-    "via": "@CraneAndrew"
+    "goalie": "Korpisalo",
+    "info_at": "2026-12-18T23:36:01+00:00",
+    "ref": "2134070208637923488",
+    "via": "@vzmercogliano"
    },
    "nhlcom": {
     "at": "2026-12-18T16:53:45+00:00",
@@ -4527,6 +4584,50 @@
    }
   },
   "PHI": {
+   "gameday": {
+    "at": "2026-12-18T23:48:34+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "York",
+      "Seeler"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Bunting",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Zegras",
+      "Dvorak",
+      "Tippett"
+     ],
+     [
+      "Foerster",
+      "Barkey",
+      "Knuble"
+     ],
+     [
+      "Konecny",
+      "Couturier",
+      "Martone"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-18T23:37:13+00:00",
+    "ref": "2134070511554711674",
+    "via": "@SGNolan"
+   },
    "nhlcom": {
     "at": "2026-12-18T16:13:37+00:00",
     "defense": [
