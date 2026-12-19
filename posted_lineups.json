@@ -3981,6 +3981,50 @@
  },
  "2026-12-19": {
   "BOS": {
+   "dfo": {
+    "at": "2026-12-19T15:53:45+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ],
+     [
+      "Lohrei",
+      "Jokiharju"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Khusnutdinov",
+      "Minten",
+      "Pastrnak"
+     ],
+     [
+      "Geekie",
+      "Zacha",
+      "Hagens"
+     ],
+     [
+      "Mittelstadt",
+      "Ivan",
+      "Peterka"
+     ],
+     [
+      "Jeannot",
+      "Poitras",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "Swayman",
+    "info_at": "2026-12-18T16:28:09+00:00",
+    "ref": "2133962533296083215",
+    "via": "Jack Studley"
+   },
    "nhlcom": {
     "at": "2026-12-19T15:01:30+00:00",
     "defense": [
