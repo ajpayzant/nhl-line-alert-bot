@@ -5521,8 +5521,21 @@
     "via": "Gabby Shirley"
    },
    "gameday": {
-    "at": "2026-12-19T23:43:31+00:00",
-    "defense": [],
+    "at": "2026-12-19T23:52:34+00:00",
+    "defense": [
+     [
+      "Moser",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "D'Astous",
+      "Crozier"
+     ]
+    ],
     "extra": [],
     "forwards": [
      [
@@ -5534,12 +5547,22 @@
       "Goncalves",
       "O'Reilly",
       "Point"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Hedman"
+     ],
+     [
+      "Viel",
+      "Mercuri",
+      "Sabourin"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-19T23:42:46+00:00",
-    "ref": "2134434297016963347",
-    "via": "@Gabby_Shirley_"
+    "goalie": "Sogaard",
+    "info_at": "2026-12-19T23:51:23+00:00",
+    "ref": "2134436463593050389",
+    "via": "@Diandra_loux"
    },
    "nhlcom": {
     "at": "2026-12-19T17:30:31+00:00",
