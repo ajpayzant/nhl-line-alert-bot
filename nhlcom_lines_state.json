@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-19T18:01:49.939Z",
+ "article_updated": "2026-12-19T18:07:42.727Z",
  "lineups": {
   "2026-12-16:ANA": {
    "article_updated": "2026-12-16T19:48:57.7Z",
@@ -2361,7 +2361,7 @@
    ]
   },
   "2026-12-19:MIN": {
-   "article_updated": "2026-12-19T17:40:59.897Z",
+   "article_updated": "2026-12-19T18:07:42.727Z",
    "defense": [
     [
      "Quinn Hughes",
@@ -2379,24 +2379,24 @@
    "extra": [],
    "forwards": [
     [
-     "Blake Coleman",
+     "Kirill Kaprizov",
      "Joel Eriksson Ek",
      "Matt Boldy"
     ],
     [
-     "Maxim Shabanov",
+     "Blake Coleman",
      "Ryan Hartman",
-     "Bobby Brink"
+     "Maxim Shabanov"
     ],
     [
      "Marcus Foligno",
      "Danila Yurov",
-     "Michael McCarron"
+     "Bobby Brink"
     ],
     [
+     "Nick Foligno",
      "Nico Sturm",
-     "Dylan Gambrell",
-     "Nick Foligno"
+     "Michael McCarron"
     ]
    ],
    "goalies": [
@@ -2405,7 +2405,8 @@
    ],
    "scratched": [
     "Matt Kiersted",
-    "David Spacek"
+    "David Spacek",
+    "Dylan Gambrell"
    ]
   },
   "2026-12-19:MTL": {

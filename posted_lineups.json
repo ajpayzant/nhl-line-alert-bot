@@ -4624,7 +4624,7 @@
   },
   "MIN": {
    "nhlcom": {
-    "at": "2026-12-19T17:41:30+00:00",
+    "at": "2026-12-19T18:08:57+00:00",
     "defense": [
      [
       "Hughes",
@@ -4642,28 +4642,28 @@
     "extra": [],
     "forwards": [
      [
-      "Coleman",
+      "Kaprizov",
       "Eriksson Ek",
       "Boldy"
      ],
      [
-      "Shabanov",
+      "Coleman",
       "Hartman",
-      "Brink"
+      "Shabanov"
      ],
      [
       "Foligno",
       "Yurov",
-      "McCarron"
+      "Brink"
      ],
      [
+      "Foligno",
       "Sturm",
-      "Gambrell",
-      "Foligno"
+      "McCarron"
      ]
     ],
     "goalie": "Wallstedt",
-    "info_at": "2026-12-19T17:40:59+00:00"
+    "info_at": "2026-12-19T18:07:42+00:00"
    }
   },
   "MTL": {
