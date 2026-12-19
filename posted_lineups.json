@@ -3980,6 +3980,226 @@
   }
  },
  "2026-12-19": {
+  "BOS": {
+   "nhlcom": {
+    "at": "2026-12-19T15:01:30+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Lohrei",
+      "Jokiharju"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Khusnutdinov",
+      "Minten",
+      "Pastrnak"
+     ],
+     [
+      "Hagens",
+      "Zacha",
+      "Geekie"
+     ],
+     [
+      "Mittelstadt",
+      "Ivan",
+      "Peterka"
+     ],
+     [
+      "Jeannot",
+      "Poitras",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "DiPietro",
+    "info_at": "2026-12-19T15:01:00+00:00"
+   }
+  },
+  "CGY": {
+   "nhlcom": {
+    "at": "2026-12-19T15:01:30+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Englund",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Suniev"
+     ],
+     [
+      "Farabee",
+      "Frost",
+      "Coronato"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Strome"
+     ],
+     [
+      "Suniev",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-19T15:01:00+00:00"
+   }
+  },
+  "EDM": {
+   "nhlcom": {
+    "at": "2026-12-19T15:01:30+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Walman",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Brazeau",
+      "Michaels",
+      "Savoie"
+     ]
+    ],
+    "goalie": "Jarry",
+    "info_at": "2026-12-19T15:01:00+00:00"
+   }
+  },
+  "FLA": {
+   "nhlcom": {
+    "at": "2026-12-19T15:01:30+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Vilmanis"
+     ],
+     [
+      "Imama",
+      "Eller",
+      "Hathaway"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2026-12-19T15:01:00+00:00"
+   }
+  },
+  "NJD": {
+   "nhlcom": {
+    "at": "2026-12-19T15:01:30+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Mantha",
+      "Rodrigues",
+      "Bratt"
+     ],
+     [
+      "Boqvist",
+      "Glass",
+      "Hameenaho"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-19T15:01:00+00:00"
+   }
+  },
   "SJS": {
    "dfo": {
     "at": "2026-12-19T13:03:53+00:00",
@@ -4024,6 +4244,50 @@
     "info_at": "2026-12-18T22:22:52+00:00",
     "ref": "2134051800970146033",
     "via": "Sheng Peng"
+   }
+  },
+  "UTA": {
+   "nhlcom": {
+    "at": "2026-12-19T15:01:30+00:00",
+    "defense": [
+     [
+      "Sergachev",
+      "Peeke"
+     ],
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Trocheck",
+      "Schmaltz"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "Crouse"
+     ],
+     [
+      "Borikov",
+      "Stenlund",
+      "Yamamoto"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-19T15:01:00+00:00"
    }
   },
   "VAN": {
