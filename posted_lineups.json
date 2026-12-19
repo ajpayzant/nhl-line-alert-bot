@@ -4025,6 +4025,50 @@
     "ref": "2133962533296083215",
     "via": "Jack Studley"
    },
+   "gameday": {
+    "at": "2026-12-19T16:42:29+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Lohrei",
+      "Jokiharju"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Khusnutdinov",
+      "Minten",
+      "Pastrnak"
+     ],
+     [
+      "Hagens",
+      "Zacha",
+      "Geekie"
+     ],
+     [
+      "Mittelstadt",
+      "Ivan",
+      "Peterka"
+     ],
+     [
+      "Jeannot",
+      "Poitras",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-19T16:42:10+00:00",
+    "ref": "2134328447937782180",
+    "via": "@globejimmcbride"
+   },
    "nhlcom": {
     "at": "2026-12-19T15:01:30+00:00",
     "defense": [
