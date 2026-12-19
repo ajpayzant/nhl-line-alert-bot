@@ -4378,7 +4378,7 @@
   },
   "NYI": {
    "dfo": {
-    "at": "2026-12-18T19:04:42+00:00",
+    "at": "2026-12-19T02:43:20+00:00",
     "defense": [
      [
       "Stanley",
@@ -4408,18 +4408,18 @@
      [
       "Palat",
       "Pageau",
-      "Maccelli"
+      "Finley"
      ],
      [
-      "Finley",
+      "Maccelli",
       "Cizikas",
       "Chaffee"
      ]
     ],
     "goalie": "Sorokin",
-    "info_at": "2026-12-18T18:58:40+00:00",
-    "ref": "2134000411749343506",
-    "via": "Andrew Gross"
+    "info_at": "2026-12-19T02:36:01+00:00",
+    "ref": "2134115505132728354",
+    "via": "Stefen Rosner"
    },
    "gameday": {
     "at": "2026-12-18T20:11:14+00:00",
@@ -5078,6 +5078,50 @@
    }
   },
   "VGK": {
+   "dfo": {
+    "at": "2026-12-19T02:43:20+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Stone"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Lavoie",
+      "Hertl",
+      "Bowman"
+     ],
+     [
+      "Rondbjerg",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hart",
+    "info_at": "2026-12-19T02:35:48+00:00",
+    "ref": "2134115453803151432",
+    "via": "@SinBinVegas"
+   },
    "gameday": {
     "at": "2026-12-18T19:06:30+00:00",
     "defense": [
