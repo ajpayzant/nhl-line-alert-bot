@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-19T19:59:40.678Z",
+ "article_updated": "2026-12-19T20:19:40.661Z",
  "lineups": {
   "2026-12-16:ANA": {
    "article_updated": "2026-12-16T19:48:57.7Z",
@@ -2700,7 +2700,7 @@
    ]
   },
   "2026-12-19:UTA": {
-   "article_updated": "2026-12-19T15:01:00.549Z",
+   "article_updated": "2026-12-19T20:19:40.661Z",
    "defense": [
     [
      "Mikhail Sergachev",
@@ -2718,13 +2718,13 @@
    "extra": [],
    "forwards": [
     [
-     "Clayton Keller",
-     "Vincent Trocheck",
-     "Nick Schmaltz"
+     "Yegor Borikov",
+     "Nick Schmaltz",
+     "Clayton Keller"
     ],
     [
      "Anders Lee",
-     "Logan Cooley",
+     "Vincent Trocheck",
      "Dylan Guenther"
     ],
     [
@@ -2733,7 +2733,7 @@
      "Lawson Crouse"
     ],
     [
-     "Yegor Borikov",
+     "Liam O'Brien",
      "Kevin Stenlund",
      "Kailer Yamamoto"
     ]
@@ -2744,8 +2744,7 @@
    ],
    "scratched": [
     "Nick DeSimone",
-    "Zac Jones",
-    "Liam O'Brien"
+    "Zac Jones"
    ]
   },
   "2026-12-19:VAN": {

@@ -5417,7 +5417,7 @@
     "via": "Utah Mammoth"
    },
    "nhlcom": {
-    "at": "2026-12-19T15:01:30+00:00",
+    "at": "2026-12-19T20:19:54+00:00",
     "defense": [
      [
       "Sergachev",
@@ -5435,13 +5435,13 @@
     "extra": [],
     "forwards": [
      [
-      "Keller",
-      "Trocheck",
-      "Schmaltz"
+      "Borikov",
+      "Schmaltz",
+      "Keller"
      ],
      [
       "Lee",
-      "Cooley",
+      "Trocheck",
       "Guenther"
      ],
      [
@@ -5450,13 +5450,13 @@
       "Crouse"
      ],
      [
-      "Borikov",
+      "O'Brien",
       "Stenlund",
       "Yamamoto"
      ]
     ],
     "goalie": "Vejmelka",
-    "info_at": "2026-12-19T15:01:00+00:00"
+    "info_at": "2026-12-19T20:19:40+00:00"
    }
   },
   "VAN": {
