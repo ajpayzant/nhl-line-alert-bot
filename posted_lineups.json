@@ -5196,6 +5196,49 @@
    }
   },
   "STL": {
+   "dfo": {
+    "at": "2026-12-19T22:53:54+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Kaskimaki",
+      "Holloway",
+      "Stenberg"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-19T22:50:07+00:00",
+    "via": "Chris Pinkert"
+   },
    "gameday": {
     "at": "2026-12-19T22:49:23+00:00",
     "defense": [

@@ -625,7 +625,6 @@
       "Barron",
       "Berggren",
       "Broberg",
-      "Buchnevich",
       "Carlo",
       "Fowler",
       "Holloway",
@@ -637,13 +636,14 @@
       "Neighbours",
       "Parayko",
       "Snuggerud",
+      "Stenberg",
       "Suter",
       "Thomas",
       "Toropchenko"
     ],
-    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"McMichael\", \"McTavish\", \"Berggren\"], [\"Kaskimaki\", \"Holloway\", \"Buchnevich\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Fowler\", \"Carlo\"], [\"Barron\", \"Mailloux\"]], [\"Hofer\"], [\"Neighbours\", \"Thomas\", \"Buchnevich\", \"Snuggerud\", \"Broberg\"]]",
-    "source": "https://x.com/jprutherford/status/2133707791068237921",
-    "updated_at": "2026-12-18T22:29:50.049Z"
+    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"McMichael\", \"McTavish\", \"Berggren\"], [\"Kaskimaki\", \"Holloway\", \"Stenberg\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Fowler\", \"Carlo\"], [\"Barron\", \"Mailloux\"]], [\"Hofer\"], [\"Neighbours\", \"Thomas\", \"McTavish\", \"Snuggerud\", \"Broberg\"]]",
+    "source": "https://www.nhl.com/blues/news/projected-lineup-dec-19-at-washington",
+    "updated_at": "2026-12-19T22:50:07.252Z"
   },
   "TBL": {
     "goalie": "Hildeby",
