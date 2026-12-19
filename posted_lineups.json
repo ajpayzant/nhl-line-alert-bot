@@ -4317,6 +4317,50 @@
    }
   },
   "NJD": {
+   "gameday": {
+    "at": "2026-12-19T16:46:29+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Mantha",
+      "Rodrigues",
+      "Bratt"
+     ],
+     [
+      "Boqvist",
+      "Lombardi",
+      "Noesen"
+     ]
+    ],
+    "goalie": "Allen",
+    "info_at": "2026-12-19T16:45:52+00:00",
+    "ref": "2134329378414674049",
+    "via": "@mikemorrealeNHL"
+   },
    "nhlcom": {
     "at": "2026-12-19T15:01:30+00:00",
     "defense": [
