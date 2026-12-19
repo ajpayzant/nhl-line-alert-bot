@@ -4436,6 +4436,50 @@
    }
   },
   "EDM": {
+   "dfo": {
+    "at": "2026-12-19T20:08:57+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Emberson",
+      "Walman"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Brazeau",
+      "Michaels",
+      "Savoie"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-12-19T20:05:58+00:00",
+    "ref": "2134379733995700567",
+    "via": "Bob Stauffer"
+   },
    "gameday": {
     "at": "2026-12-19T20:06:39+00:00",
     "defense": [
@@ -5328,6 +5372,50 @@
    }
   },
   "UTA": {
+   "dfo": {
+    "at": "2026-12-19T20:08:57+00:00",
+    "defense": [
+     [
+      "Sergachev",
+      "Peeke"
+     ],
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Borikov",
+      "Schmaltz",
+      "Keller"
+     ],
+     [
+      "Lee",
+      "Trocheck",
+      "Guenther"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "Crouse"
+     ],
+     [
+      "O'Brien",
+      "Stenlund",
+      "Yamamoto"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-19T20:01:44+00:00",
+    "ref": "2134378670689272022",
+    "via": "Utah Mammoth"
+   },
    "nhlcom": {
     "at": "2026-12-19T15:01:30+00:00",
     "defense": [

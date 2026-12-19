@@ -267,12 +267,12 @@
       "Dickinson",
       "Draisaitl",
       "Ekholm",
+      "Emberson",
       "Formenton",
       "Joseph",
       "Kapanen",
       "McDavid",
       "Michaels",
-      "Mukhamadullin",
       "Murphy",
       "Nugent-Hopkins",
       "Podkolzin",
@@ -280,9 +280,9 @@
       "Shea",
       "Walman"
     ],
-    "signature": "[[[\"Podkolzin\", \"McDavid\", \"Draisaitl\"], [\"Dach\", \"Nugent-Hopkins\", \"Kapanen\"], [\"Formenton\", \"Dickinson\", \"Joseph\"], [\"Brazeau\", \"Michaels\", \"Savoie\"]], [[\"Ekholm\", \"Bouchard\"], [\"Shea\", \"Murphy\"], [\"Mukhamadullin\", \"Walman\"]], [\"Levi\"], [\"Brazeau\", \"Nugent-Hopkins\", \"Draisaitl\", \"McDavid\", \"Bouchard\"]]",
-    "source": "",
-    "updated_at": "2026-12-18T18:30:31.134Z"
+    "signature": "[[[\"Podkolzin\", \"McDavid\", \"Draisaitl\"], [\"Dach\", \"Nugent-Hopkins\", \"Kapanen\"], [\"Formenton\", \"Dickinson\", \"Joseph\"], [\"Brazeau\", \"Michaels\", \"Savoie\"]], [[\"Ekholm\", \"Bouchard\"], [\"Shea\", \"Murphy\"], [\"Emberson\", \"Walman\"]], [\"Levi\"], [\"Brazeau\", \"Nugent-Hopkins\", \"Draisaitl\", \"McDavid\", \"Bouchard\"]]",
+    "source": "https://x.com/Bob_Stauffer/status/2134379733995700567",
+    "updated_at": "2026-12-19T20:07:24.753Z"
   },
   "FLA": {
     "goalie": "Markstrom",
@@ -701,7 +701,6 @@
     "goalie": "Vejmelka",
     "players": [
       "Borikov",
-      "Cooley",
       "Crouse",
       "Guenther",
       "Hayton",
@@ -709,6 +708,7 @@
       "Lee",
       "Marino",
       "McBain",
+      "O'Brien",
       "Peeke",
       "Schmaltz",
       "Schmidt",
@@ -719,9 +719,9 @@
       "Weegar",
       "Yamamoto"
     ],
-    "signature": "[[[\"Keller\", \"Trocheck\", \"Schmaltz\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"McBain\", \"Hayton\", \"Crouse\"], [\"Borikov\", \"Stenlund\", \"Yamamoto\"]], [[\"Sergachev\", \"Peeke\"], [\"Simashev\", \"Weegar\"], [\"Schmidt\", \"Marino\"]], [\"Vejmelka\"], [\"Guenther\", \"Cooley\", \"Schmaltz\", \"Sergachev\", \"Keller\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020558",
-    "updated_at": "2026-12-18T21:11:39.151Z"
+    "signature": "[[[\"Borikov\", \"Schmaltz\", \"Keller\"], [\"Lee\", \"Trocheck\", \"Guenther\"], [\"McBain\", \"Hayton\", \"Crouse\"], [\"O'Brien\", \"Stenlund\", \"Yamamoto\"]], [[\"Sergachev\", \"Peeke\"], [\"Simashev\", \"Weegar\"], [\"Schmidt\", \"Marino\"]], [\"Vejmelka\"], [\"Guenther\", \"Trocheck\", \"Schmaltz\", \"Sergachev\", \"Keller\"]]",
+    "source": "https://x.com/utahmammoth/status/2134378670689272022",
+    "updated_at": "2026-12-19T20:04:26.467Z"
   },
   "VAN": {
     "goalie": "Merilainen",
