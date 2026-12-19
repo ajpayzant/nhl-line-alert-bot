@@ -3939,7 +3939,7 @@
   },
   "COL": {
    "dfo": {
-    "at": "2026-12-18T19:44:43+00:00",
+    "at": "2026-12-19T01:52:33+00:00",
     "defense": [
      [
       "Kulak",
@@ -3969,17 +3969,18 @@
      [
       "Schwartz",
       "Svechkov",
-      "Roy"
+      "?Lysell"
      ],
      [
       "L'Heureux",
-      "Kelly",
-      "?Lysell"
+      "Roy",
+      "Kelly"
      ]
     ],
     "goalie": "Wedgewood",
-    "info_at": "2026-12-18T19:43:11+00:00",
-    "via": "Aarif Deen"
+    "info_at": "2026-12-19T01:35:33+00:00",
+    "ref": "2134100290513363044",
+    "via": "Evan Rawal"
    },
    "gameday": {
     "at": "2026-12-19T01:40:33+00:00",
