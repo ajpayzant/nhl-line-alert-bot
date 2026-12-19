@@ -4314,6 +4314,39 @@
     "info_at": "2026-12-19T15:01:00+00:00"
    }
   },
+  "COL": {
+   "gameday": {
+    "at": "2026-12-19T19:08:50+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "MacKinnon",
+      "Necas"
+     ],
+     [
+      "Landeskog",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Svechkov",
+      "Kadri",
+      "Juulsen"
+     ],
+     [
+      "L'Heureux",
+      "Roy",
+      "Kelly"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-19T19:07:33+00:00",
+    "ref": "2134365033836798395",
+    "via": "@evanrawal"
+   }
+  },
   "DAL": {
    "dfo": {
     "at": "2026-12-19T17:28:43+00:00",
