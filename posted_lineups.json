@@ -4227,6 +4227,50 @@
    }
   },
   "CGY": {
+   "gameday": {
+    "at": "2026-12-19T17:54:31+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Englund",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Pachal"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Farabee",
+      "Frost",
+      "Coronato"
+     ],
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Strome"
+     ],
+     [
+      "Suniev",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-19T17:54:03+00:00",
+    "ref": "2134346537480175826",
+    "via": "@dwillsnhl"
+   },
    "nhlcom": {
     "at": "2026-12-19T15:01:30+00:00",
     "defense": [
