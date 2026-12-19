@@ -4230,7 +4230,7 @@
   },
   "DAL": {
    "dfo": {
-    "at": "2026-12-19T17:23:37+00:00",
+    "at": "2026-12-19T17:28:43+00:00",
     "defense": [
      [
       "Harley",
@@ -4260,17 +4260,18 @@
      [
       "Benn",
       "Steel",
-      "Perron"
+      "Kiviranta"
      ],
      [
-      "Kiviranta",
+      "Perron",
       "Bäck",
       "Blackwell"
      ]
     ],
     "goalie": "Oettinger",
-    "info_at": "2026-12-19T17:19:29+00:00",
-    "via": "Projected"
+    "info_at": "2026-12-19T17:22:57+00:00",
+    "ref": "2134338709218865268",
+    "via": "Owen Newkirk"
    }
   },
   "EDM": {
