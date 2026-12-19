@@ -229,9 +229,9 @@
       "Robertson",
       "Steel"
     ],
-    "signature": "[[[\"Hryckowian\", \"Johnston\", \"Rantanen\"], [\"Robertson\", \"Hintz\", \"Hyry\"], [\"Benn\", \"Steel\", \"Kiviranta\"], [\"Perron\", \"Back\", \"Blackwell\"]], [[\"Harley\", \"Heiskanen\"], [\"Lindell\", \"Lundkvist\"], [\"Capobianco\", \"Burroughs\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Rantanen\", \"Heiskanen\", \"Robertson\"]]",
-    "source": "https://x.com/OwenNewkirk/status/2134338709218865268",
-    "updated_at": "2026-12-19T17:24:59.316Z"
+    "signature": "[[[\"Hryckowian\", \"Johnston\", \"Rantanen\"], [\"Robertson\", \"Hintz\", \"Hyry\"], [\"Kiviranta\", \"Steel\", \"Benn\"], [\"Blackwell\", \"Back\", \"Perron\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Capobianco\", \"Burroughs\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Rantanen\", \"Heiskanen\", \"Robertson\"]]",
+    "source": "https://x.com/MikeHeika/status/2134434662630211859",
+    "updated_at": "2026-12-19T23:46:58.586Z"
   },
   "DET": {
     "goalie": "Gibson",
@@ -694,8 +694,8 @@
       "Tavares"
     ],
     "signature": "[[[\"Roslovic\", \"Matthews\", \"Marchenko\"], [\"Paul\", \"Tavares\", \"Cowan\"], [\"McKenna\", \"Sissons\", \"Nylander\"], [\"Duhaime\", \"Blueger\", \"MacEwen\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Ekman-Larsson\", \"Danford\"]], [\"Stolarz\"], [\"Marchenko\", \"Nylander\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
-    "source": "https://x.com/davidalter/status/2134311987006058816",
-    "updated_at": "2026-12-19T15:46:47.133Z"
+    "source": "https://x.com/daveamccarthy/status/2134434477481050224",
+    "updated_at": "2026-12-19T23:46:26.554Z"
   },
   "UTA": {
     "goalie": "Vejmelka",
@@ -779,7 +779,6 @@
     "goalie": "Skinner",
     "players": [
       "Barron",
-      "Bauer",
       "Bj\u00f6rck",
       "Connor",
       "Ferraro",
@@ -789,6 +788,7 @@
       "Lowry",
       "Mercer",
       "Morrissey",
+      "Namestnikov",
       "Perfetti",
       "Pionk",
       "Salomonsson",
@@ -797,9 +797,9 @@
       "Vilardi",
       "Yager"
     ],
-    "signature": "[[[\"Connor\", \"Scheifele\", \"Bj\\u00f6rck\"], [\"Perfetti\", \"Barron\", \"Vilardi\"], [\"Iafallo\", \"Lowry\", \"Mercer\"], [\"Koepke\", \"Yager\", \"Bauer\"]], [[\"Morrissey\", \"Salomonsson\"], [\"Samberg\", \"Pionk\"], [\"Fleury\", \"Ferraro\"]], [\"Skinner\"], [\"Vilardi\", \"Scheifele\", \"Perfetti\", \"Morrissey\", \"Connor\"]]",
-    "source": "https://x.com/MitchellClinton/status/2133959134081093763?s=20",
-    "updated_at": "2026-12-18T19:04:30.949Z"
+    "signature": "[[[\"Connor\", \"Scheifele\", \"Bj\\u00f6rck\"], [\"Perfetti\", \"Barron\", \"Vilardi\"], [\"Iafallo\", \"Lowry\", \"Mercer\"], [\"Koepke\", \"Namestnikov\", \"Yager\"]], [[\"Morrissey\", \"Salomonsson\"], [\"Samberg\", \"Pionk\"], [\"Ferraro\", \"Fleury\"]], [\"Skinner\"], [\"Vilardi\", \"Scheifele\", \"Perfetti\", \"Morrissey\", \"Connor\"]]",
+    "source": "https://x.com/ConnorHrabchak1/status/2134434331032715754",
+    "updated_at": "2026-12-19T23:47:36.018Z"
   },
   "WSH": {
     "goalie": "Thompson",

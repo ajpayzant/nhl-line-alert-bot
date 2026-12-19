@@ -4367,14 +4367,14 @@
   },
   "DAL": {
    "dfo": {
-    "at": "2026-12-19T17:28:43+00:00",
+    "at": "2026-12-19T23:48:38+00:00",
     "defense": [
      [
-      "Harley",
+      "Lindell",
       "Heiskanen"
      ],
      [
-      "Lindell",
+      "Harley",
       "Lundkvist"
      ],
      [
@@ -4395,20 +4395,20 @@
       "Hyry"
      ],
      [
-      "Benn",
+      "Kiviranta",
       "Steel",
-      "Kiviranta"
+      "Benn"
      ],
      [
-      "Perron",
+      "Blackwell",
       "Bäck",
-      "Blackwell"
+      "Perron"
      ]
     ],
     "goalie": "Oettinger",
-    "info_at": "2026-12-19T17:22:57+00:00",
-    "ref": "2134338709218865268",
-    "via": "Owen Newkirk"
+    "info_at": "2026-12-19T23:44:14+00:00",
+    "ref": "2134434662630211859",
+    "via": "Mike Heika"
    },
    "gameday": {
     "at": "2026-12-19T23:45:29+00:00",
@@ -5586,7 +5586,7 @@
   },
   "TOR": {
    "dfo": {
-    "at": "2026-12-19T15:58:44+00:00",
+    "at": "2026-12-19T23:48:37+00:00",
     "defense": [
      [
       "McCabe",
@@ -5625,9 +5625,9 @@
      ]
     ],
     "goalie": "Stolarz",
-    "info_at": "2026-12-19T15:36:45+00:00",
-    "ref": "2134311987006058816",
-    "via": "David Alter"
+    "info_at": "2026-12-19T23:43:29+00:00",
+    "ref": "2134434477481050224",
+    "via": "Dave McCarthy"
    },
    "gameday": {
     "at": "2026-12-19T23:46:32+00:00",
@@ -5893,6 +5893,50 @@
    }
   },
   "WPG": {
+   "dfo": {
+    "at": "2026-12-19T23:48:38+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Fleury"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Vilardi"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Mercer"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Yager"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-12-19T23:42:55+00:00",
+    "ref": "2134434331032715754",
+    "via": "Connor Hrabchak"
+   },
    "gameday": {
     "at": "2026-12-19T23:44:41+00:00",
     "defense": [
