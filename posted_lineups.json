@@ -3968,6 +3968,50 @@
    }
   },
   "DET": {
+   "dfo": {
+    "at": "2026-12-19T00:01:06+00:00",
+    "defense": [
+     [
+      "Johansson",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Faulk"
+     ],
+     [
+      "Chiarot",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Arvidsson",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ],
+     [
+      "Rasmussen",
+      "Kasper",
+      "Mazur"
+     ]
+    ],
+    "goalie": "Gibson",
+    "info_at": "2026-12-18T23:54:28+00:00",
+    "ref": "2134074850645848476",
+    "via": "@DetroitRedWings"
+   },
    "nhlcom": {
     "at": "2026-12-18T22:53:26+00:00",
     "defense": [
