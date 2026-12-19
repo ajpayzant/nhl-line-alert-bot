@@ -464,10 +464,11 @@
     "updated_at": "2026-12-19T16:28:54.629Z"
   },
   "NYR": {
-    "goalie": "Korpisalo",
+    "goalie": "Garand",
     "players": [
       "Chmelar",
       "Cuylle",
+      "Dorofeyev",
       "Durzi",
       "Fox",
       "Gavrikov",
@@ -477,17 +478,16 @@
       "McLeod",
       "Miller",
       "Morrow",
+      "Perreault",
       "Pettersson",
-      "Raddysh",
-      "Rempe",
       "Robertson",
       "Sasson",
       "Tarasenko",
       "Zibanejad"
     ],
-    "signature": "[[[\"Tarasenko\", \"Zibanejad\", \"Lafreni\\u00e8re\"], [\"Kartye\", \"Miller\", \"Cuylle\"], [\"Sasson\", \"McLeod\", \"Chmelar\"], [\"Raddysh\", \"Laba\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Robertson\", \"Morrow\"]], [\"Korpisalo\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Tarasenko\", \"Zibanejad\", \"Fox\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020561",
-    "updated_at": "2026-12-19T16:18:34.346Z"
+    "signature": "[[[\"Perreault\", \"Zibanejad\", \"Lafreni\\u00e8re\"], [\"Kartye\", \"Miller\", \"Dorofeyev\"], [\"Cuylle\", \"McLeod\", \"Tarasenko\"], [\"Sasson\", \"Laba\", \"Chmelar\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Robertson\", \"Morrow\"]], [\"Garand\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Perreault\", \"Zibanejad\", \"Fox\"]]",
+    "source": "https://x.com/CraneAndrew/status/2134336295904403742",
+    "updated_at": "2026-12-19T18:17:34.080Z"
   },
   "OTT": {
     "goalie": "Ullmark",
