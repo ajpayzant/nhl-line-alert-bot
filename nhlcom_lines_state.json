@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-19T17:30:25.147Z",
+ "article_updated": "2026-12-19T17:40:59.897Z",
  "lineups": {
   "2026-12-16:ANA": {
    "article_updated": "2026-12-16T19:48:57.7Z",
@@ -2217,6 +2217,102 @@
     "Radko Gudas"
    ]
   },
+  "2026-12-19:MIN": {
+   "article_updated": "2026-12-19T17:40:59.897Z",
+   "defense": [
+    [
+     "Quinn Hughes",
+     "Brock Faber"
+    ],
+    [
+     "Jonas Brodin",
+     "Jared Spurgeon"
+    ],
+    [
+     "Olli Maatta",
+     "Zach Bogosian"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Blake Coleman",
+     "Joel Eriksson Ek",
+     "Matt Boldy"
+    ],
+    [
+     "Maxim Shabanov",
+     "Ryan Hartman",
+     "Bobby Brink"
+    ],
+    [
+     "Marcus Foligno",
+     "Danila Yurov",
+     "Michael McCarron"
+    ],
+    [
+     "Nico Sturm",
+     "Dylan Gambrell",
+     "Nick Foligno"
+    ]
+   ],
+   "goalies": [
+    "Jesper Wallstedt",
+    "Filip Gustavsson"
+   ],
+   "scratched": [
+    "Matt Kiersted",
+    "David Spacek"
+   ]
+  },
+  "2026-12-19:MTL": {
+   "article_updated": "2026-12-19T17:40:59.897Z",
+   "defense": [
+    [
+     "Lane Hutson",
+     "Noah Dobson"
+    ],
+    [
+     "Mike Matheson",
+     "Alexandre Carrier"
+    ],
+    [
+     "Arber Xhekaj",
+     "David Reinbacher"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Cole Caufield",
+     "Nick Suzuki",
+     "Juraj Slafkovský"
+    ],
+    [
+     "Alex Newhook",
+     "Dylan Larkin",
+     "Oliver Kapanen"
+    ],
+    [
+     "Owen Beck",
+     "Jake Evans",
+     "Josh Anderson"
+    ],
+    [
+     "Zachary Bolduc",
+     "Phillip Danault",
+     "Alexandre Texier"
+    ]
+   ],
+   "goalies": [
+    "Jacob Fowler",
+    "Jakub Dobes"
+   ],
+   "scratched": [
+    "Adam Engstrom",
+    "Florian Xhekaj"
+   ]
+  },
   "2026-12-19:NJD": {
    "article_updated": "2026-12-19T15:01:00.549Z",
    "defense": [
@@ -3026,6 +3122,202 @@
     ],
     [
      "Akira Schmid",
+     "G"
+    ]
+   ],
+   "MIN": [
+    [
+     "Matt Boldy",
+     "L"
+    ],
+    [
+     "Bobby Brink",
+     "R"
+    ],
+    [
+     "Blake Coleman",
+     "L"
+    ],
+    [
+     "Joel Eriksson Ek",
+     "C"
+    ],
+    [
+     "Marcus Foligno",
+     "L"
+    ],
+    [
+     "Nick Foligno",
+     "L"
+    ],
+    [
+     "Dylan Gambrell",
+     "C"
+    ],
+    [
+     "Ryan Hartman",
+     "R"
+    ],
+    [
+     "Kirill Kaprizov",
+     "L"
+    ],
+    [
+     "Michael McCarron",
+     "C"
+    ],
+    [
+     "Maxim Shabanov",
+     "R"
+    ],
+    [
+     "Nico Sturm",
+     "C"
+    ],
+    [
+     "Yakov Trenin",
+     "C"
+    ],
+    [
+     "Danila Yurov",
+     "R"
+    ],
+    [
+     "Zach Bogosian",
+     "D"
+    ],
+    [
+     "Jonas Brodin",
+     "D"
+    ],
+    [
+     "Brock Faber",
+     "D"
+    ],
+    [
+     "Quinn Hughes",
+     "D"
+    ],
+    [
+     "Matt Kiersted",
+     "D"
+    ],
+    [
+     "Olli Maatta",
+     "D"
+    ],
+    [
+     "David Spacek",
+     "D"
+    ],
+    [
+     "Jared Spurgeon",
+     "D"
+    ],
+    [
+     "Filip Gustavsson",
+     "G"
+    ],
+    [
+     "Jesper Wallstedt",
+     "G"
+    ]
+   ],
+   "MTL": [
+    [
+     "Josh Anderson",
+     "R"
+    ],
+    [
+     "Owen Beck",
+     "C"
+    ],
+    [
+     "Zachary Bolduc",
+     "R"
+    ],
+    [
+     "Cole Caufield",
+     "R"
+    ],
+    [
+     "Phillip Danault",
+     "C"
+    ],
+    [
+     "Ivan Demidov",
+     "R"
+    ],
+    [
+     "Jake Evans",
+     "C"
+    ],
+    [
+     "Oliver Kapanen",
+     "C"
+    ],
+    [
+     "Chris Kreider",
+     "L"
+    ],
+    [
+     "Dylan Larkin",
+     "C"
+    ],
+    [
+     "Alex Newhook",
+     "C"
+    ],
+    [
+     "Juraj Slafkovský",
+     "L"
+    ],
+    [
+     "Nick Suzuki",
+     "C"
+    ],
+    [
+     "Alexandre Texier",
+     "L"
+    ],
+    [
+     "Alexandre Carrier",
+     "D"
+    ],
+    [
+     "Noah Dobson",
+     "D"
+    ],
+    [
+     "Adam Engstrom",
+     "D"
+    ],
+    [
+     "Kaiden Guhle",
+     "D"
+    ],
+    [
+     "Lane Hutson",
+     "D"
+    ],
+    [
+     "Mike Matheson",
+     "D"
+    ],
+    [
+     "David Reinbacher",
+     "D"
+    ],
+    [
+     "Arber Xhekaj",
+     "D"
+    ],
+    [
+     "Jakub Dobes",
+     "G"
+    ],
+    [
+     "Jacob Fowler",
      "G"
     ]
    ],
