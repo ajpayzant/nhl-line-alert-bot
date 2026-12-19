@@ -3718,6 +3718,50 @@
    }
   },
   "CAR": {
+   "gameday": {
+    "at": "2026-12-19T01:45:38+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-19T01:42:21+00:00",
+    "ref": "2134102002317877384",
+    "via": "@WaltRuff"
+   },
    "nhlcom": {
     "at": "2026-12-18T18:58:29+00:00",
     "defense": [
