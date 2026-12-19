@@ -56,7 +56,6 @@
     "players": [
       "Benson",
       "Carrick",
-      "Crevier",
       "Dahlin",
       "Doan",
       "Helenius",
@@ -64,6 +63,7 @@
       "Krebs",
       "Kulich",
       "Malenstyn",
+      "Metsa",
       "Norris",
       "Power",
       "Quinn",
@@ -73,9 +73,9 @@
       "Zellweger",
       "Zucker"
     ],
-    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Zucker\", \"Kulich\", \"Quinn\"], [\"Krebs\", \"Norris\", \"Helenius\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Crevier\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
-    "source": "https://x.com/pham1717/status/2133599531388305613",
-    "updated_at": "2026-12-19T04:55:53.355Z"
+    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Zucker\", \"Kulich\", \"Quinn\"], [\"Krebs\", \"Norris\", \"Helenius\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Metsa\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020559",
+    "updated_at": "2026-12-19T16:13:14.225Z"
   },
   "CAR": {
     "goalie": "Kochetkov",
@@ -370,21 +370,21 @@
       "Caufield",
       "Danault",
       "Dobson",
-      "Engstrom",
       "Evans",
       "Hutson",
       "Kapanen",
       "Larkin",
       "Matheson",
       "Newhook",
+      "Reinbacher",
       "Slafkovsky",
       "Suzuki",
       "Texier",
       "Xhekaj"
     ],
-    "signature": "[[[\"Caufield\", \"Suzuki\", \"Slafkovsky\"], [\"Newhook\", \"Larkin\", \"Kapanen\"], [\"Beck\", \"Evans\", \"Anderson\"], [\"Bolduc\", \"Danault\", \"Texier\"]], [[\"Hutson\", \"Dobson\"], [\"Matheson\", \"Carrier\"], [\"Xhekaj\", \"Engstrom\"]], [\"Fowler\"], [\"Larkin\", \"Suzuki\", \"Slafkovsky\", \"Caufield\", \"Hutson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020533",
-    "updated_at": "2026-12-15T15:09:34.960Z"
+    "signature": "[[[\"Caufield\", \"Suzuki\", \"Slafkovsky\"], [\"Newhook\", \"Larkin\", \"Kapanen\"], [\"Beck\", \"Evans\", \"Anderson\"], [\"Bolduc\", \"Danault\", \"Texier\"]], [[\"Matheson\", \"Dobson\"], [\"Hutson\", \"Reinbacher\"], [\"Xhekaj\", \"Carrier\"]], [\"Fowler\"], [\"Larkin\", \"Suzuki\", \"Slafkovsky\", \"Caufield\", \"Hutson\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020559",
+    "updated_at": "2026-12-19T16:11:53.890Z"
   },
   "NJD": {
     "goalie": "Hellebuyck",
