@@ -4319,6 +4319,50 @@
    }
   },
   "FLA": {
+   "dfo": {
+    "at": "2026-12-19T17:43:39+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Verhaeghe",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Tkachuk",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Vilmanis",
+      "Eller",
+      "Hathaway"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2026-12-19T17:37:51+00:00",
+    "ref": "2134342459878469917",
+    "via": "Jameson Coop"
+   },
    "gameday": {
     "at": "2026-12-19T17:39:38+00:00",
     "defense": [
