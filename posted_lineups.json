@@ -5849,6 +5849,50 @@
    }
   },
   "WPG": {
+   "gameday": {
+    "at": "2026-12-19T23:44:41+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Fleury"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Vilardi"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Mercer"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Yager"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-12-19T23:44:01+00:00",
+    "ref": "2134434608347484557",
+    "via": "@ConnorHrabchak1"
+   },
    "nhlcom": {
     "at": "2026-12-19T18:02:28+00:00",
     "defense": [
