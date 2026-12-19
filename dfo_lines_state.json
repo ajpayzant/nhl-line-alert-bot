@@ -224,14 +224,14 @@
       "Kiviranta",
       "Lindell",
       "Lundkvist",
+      "Perron",
       "Rantanen",
       "Robertson",
-      "Seguin",
       "Steel"
     ],
-    "signature": "[[[\"Hryckowian\", \"Johnston\", \"Rantanen\"], [\"Robertson\", \"Hintz\", \"Hyry\"], [\"Seguin\", \"Steel\", \"Benn\"], [\"Kiviranta\", \"Back\", \"Blackwell\"]], [[\"Harley\", \"Heiskanen\"], [\"Lindell\", \"Lundkvist\"], [\"Capobianco\", \"Burroughs\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Rantanen\", \"Heiskanen\", \"Robertson\"]]",
+    "signature": "[[[\"Hryckowian\", \"Johnston\", \"Rantanen\"], [\"Robertson\", \"Hintz\", \"Hyry\"], [\"Benn\", \"Steel\", \"Perron\"], [\"Kiviranta\", \"Back\", \"Blackwell\"]], [[\"Harley\", \"Heiskanen\"], [\"Lindell\", \"Lundkvist\"], [\"Capobianco\", \"Burroughs\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Rantanen\", \"Heiskanen\", \"Robertson\"]]",
     "source": "https://www.nhl.com/gamecenter/2026020557",
-    "updated_at": "2026-12-18T21:10:49.914Z"
+    "updated_at": "2026-12-19T17:19:29.679Z"
   },
   "DET": {
     "goalie": "Gibson",
