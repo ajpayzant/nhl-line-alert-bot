@@ -729,7 +729,6 @@
     "players": [
       "Boeser",
       "Cotter",
-      "Crotty",
       "Gallagher",
       "Hronek",
       "Karlsson",
@@ -740,15 +739,16 @@
       "O'Connor",
       "Ohgren",
       "Oleksiak",
-      "Pettersson",
       "Quillan",
+      "Reinhardt",
       "Rossi",
       "Schenn",
+      "Willander",
       "Wouters"
     ],
-    "signature": "[[[\"Cotter\", \"Pettersson\", \"Boeser\"], [\"Ohgren\", \"Rossi\", \"Lekkerimaki\"], [\"O'Connor\", \"Mueller\", \"Karlsson\"], [\"Quillan\", \"Wouters\", \"Gallagher\"]], [[\"Nils Pettersson\", \"Hronek\"], [\"Oleksiak\", \"Crotty\"], [\"Kudryavtsev\", \"Schenn\"]], [\"Merilainen\"], [\"Lekkerimaki\", \"Rossi\", \"Boeser\", \"Hronek\", \"Pettersson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020549",
-    "updated_at": "2026-12-17T15:10:33.709Z"
+    "signature": "[[[\"Ohgren\", \"Rossi\", \"Boeser\"], [\"O'Connor\", \"Mueller\", \"Lekkerimaki\"], [\"Karlsson\", \"Quillan\", \"Gallagher\"], [\"Cotter\", \"Wouters\", \"Reinhardt\"]], [[\"Nils Pettersson\", \"Hronek\"], [\"Kudryavtsev\", \"Schenn\"], [\"Oleksiak\", \"Willander\"]], [\"Merilainen\"], [\"Lekkerimaki\", \"Rossi\", \"Boeser\", \"Hronek\", \"Ohgren\"]]",
+    "source": "https://x.com/patersonjeff/status/2133995441750753746?s=20",
+    "updated_at": "2026-12-19T12:58:24.958Z"
   },
   "VGK": {
     "goalie": "Hart",
