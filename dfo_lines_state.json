@@ -346,9 +346,9 @@
       "Eriksson Ek",
       "Faber",
       "Foligno",
-      "Gambrell",
       "Hartman",
       "Hughes",
+      "Kaprizov",
       "Maatta",
       "McCarron",
       "Shabanov",
@@ -356,9 +356,9 @@
       "Sturm",
       "Yurov"
     ],
-    "signature": "[[[\"Coleman\", \"Eriksson Ek\", \"Boldy\"], [\"Shabanov\", \"Hartman\", \"Brink\"], [\"Foligno\", \"Yurov\", \"McCarron\"], [\"Sturm\", \"Gambrell\", \"Foligno\"]], [[\"Hughes\", \"Faber\"], [\"Brodin\", \"Spurgeon\"], [\"Maatta\", \"Bogosian\"]], [\"Wallstedt\"], [\"Hartman\", \"Eriksson Ek\", \"Shabanov\", \"Hughes\", \"Boldy\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020564",
-    "updated_at": "2026-12-19T16:26:49.855Z"
+    "signature": "[[[\"Kaprizov\", \"Eriksson Ek\", \"Boldy\"], [\"Coleman\", \"Hartman\", \"Brink\"], [\"Shabanov\", \"Yurov\", \"McCarron\"], [\"Foligno\", \"Sturm\", \"Foligno\"]], [[\"Hughes\", \"Faber\"], [\"Brodin\", \"Spurgeon\"], [\"Maatta\", \"Bogosian\"]], [\"Wallstedt\"], [\"Boldy\", \"Eriksson Ek\", \"Shabanov\", \"Hughes\", \"Kaprizov\"]]",
+    "source": "",
+    "updated_at": "2026-12-19T23:24:54.685Z"
   },
   "MTL": {
     "goalie": "Fowler",
