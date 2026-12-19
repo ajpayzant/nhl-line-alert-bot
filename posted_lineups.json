@@ -4617,6 +4617,50 @@
     "info_at": "2026-12-19T17:02:50+00:00"
    }
   },
+  "TBL": {
+   "nhlcom": {
+    "at": "2026-12-19T17:30:31+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "Crozier",
+      "Moser"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Guentzel",
+      "Point",
+      "Kucherov"
+     ],
+     [
+      "Cirelli",
+      "O'Reilly",
+      "Goncalves"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Hedman"
+     ],
+     [
+      "Viel",
+      "?Pelletier",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Hildeby",
+    "info_at": "2026-12-19T17:30:25+00:00"
+   }
+  },
   "TOR": {
    "dfo": {
     "at": "2026-12-19T15:58:44+00:00",
@@ -4705,6 +4749,48 @@
     "info_at": "2026-12-19T15:44:36+00:00",
     "ref": "2134313961260548289",
     "via": "@davidalter"
+   },
+   "nhlcom": {
+    "at": "2026-12-19T17:30:31+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Ekman-Larsson",
+      "Danford"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cowan",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Paul",
+      "Tavares",
+      "Nylander"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Marchenko"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "MacEwen"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2026-12-19T17:30:25+00:00"
    }
   },
   "UTA": {
