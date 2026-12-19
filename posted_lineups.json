@@ -5196,6 +5196,49 @@
    }
   },
   "STL": {
+   "gameday": {
+    "at": "2026-12-19T22:49:23+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Kaskimaki",
+      "Holloway",
+      "Stenberg"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-19T22:48:27+00:00",
+    "ref": "2134420625532023241"
+   },
    "nhlcom": {
     "at": "2026-12-19T17:03:39+00:00",
     "defense": [
