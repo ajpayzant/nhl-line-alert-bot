@@ -4358,6 +4358,48 @@
     "info_at": "2026-12-19T17:22:57+00:00",
     "ref": "2134338709218865268",
     "via": "Owen Newkirk"
+   },
+   "nhlcom": {
+    "at": "2026-12-19T18:02:28+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Capobianco",
+      "Burroughs"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Hryckowian",
+      "Johnston",
+      "Rantanen"
+     ],
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Kiviranta",
+      "Steel",
+      "Benn"
+     ],
+     [
+      "Perron",
+      "Bäck",
+      "Blackwell"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-19T18:01:49+00:00"
    }
   },
   "EDM": {
@@ -5187,6 +5229,50 @@
     "info_at": "2026-12-18T18:38:55+00:00",
     "ref": "2133995441750753746",
     "via": "Jeff Paterson"
+   }
+  },
+  "WPG": {
+   "nhlcom": {
+    "at": "2026-12-19T18:02:28+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Fleury",
+      "Ferraro"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Vilardi"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Mercer"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Yager"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-12-19T18:01:49+00:00"
    }
   },
   "WSH": {
