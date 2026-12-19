@@ -4182,6 +4182,48 @@
     "info_at": "2026-12-19T15:46:02+00:00",
     "ref": "2134314319798030445",
     "via": "@mark_scheig"
+   },
+   "nhlcom": {
+    "at": "2026-12-19T17:49:30+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Mateychuk"
+     ],
+     [
+      "Christiansen",
+      "Fabbro"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Fantilli",
+      "Nichushkin"
+     ],
+     [
+      "Sillinger",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Voronkov",
+      "Monahan",
+      "Coyle"
+     ],
+     [
+      "Lundeström",
+      "Williams",
+      "Pyyhtia"
+     ]
+    ],
+    "goalie": "Greaves",
+    "info_at": "2026-12-19T17:49:08+00:00"
    }
   },
   "CGY": {
@@ -4448,6 +4490,50 @@
     ],
     "goalie": "Markstrom",
     "info_at": "2026-12-19T15:01:00+00:00"
+   }
+  },
+  "LAK": {
+   "nhlcom": {
+    "at": "2026-12-19T17:49:30+00:00",
+    "defense": [
+     [
+      "Gustafsson",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Doughty"
+     ],
+     [
+      "Anderson",
+      "Dumoulin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Turcotte"
+     ]
+    ],
+    "goalie": "Forsberg",
+    "info_at": "2026-12-19T17:49:08+00:00"
    }
   },
   "MIN": {

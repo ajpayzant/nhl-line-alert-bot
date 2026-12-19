@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-19T17:40:59.897Z",
+ "article_updated": "2026-12-19T17:49:08.704Z",
  "lineups": {
   "2026-12-16:ANA": {
    "article_updated": "2026-12-16T19:48:57.7Z",
@@ -2074,6 +2074,55 @@
     "Sean Kuraly"
    ]
   },
+  "2026-12-19:CBJ": {
+   "article_updated": "2026-12-19T17:49:08.704Z",
+   "defense": [
+    [
+     "Zach Werenski",
+     "Damon Severson"
+    ],
+    [
+     "Ivan Provorov",
+     "Denton Mateychuk"
+    ],
+    [
+     "Jake Christiansen",
+     "Dante Fabbro"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Matthew Knies",
+     "Adam Fantilli",
+     "Valeri Nichushkin"
+    ],
+    [
+     "Cole Sillinger",
+     "Luca Del Bel Belluz",
+     "Kent Johnson"
+    ],
+    [
+     "Dmitri Voronkov",
+     "Sean Monahan",
+     "Charlie Coyle"
+    ],
+    [
+     "Isac Lundeström",
+     "Jack Williams",
+     "Mikael Pyyhtia"
+    ]
+   ],
+   "goalies": [
+    "Jet Greaves",
+    "Cam Talbot"
+   ],
+   "scratched": [
+    "Ryan Lomberg",
+    "Erik Gudbranson",
+    "Conor Garland"
+   ]
+  },
   "2026-12-19:CGY": {
    "article_updated": "2026-12-19T15:01:00.549Z",
    "defense": [
@@ -2215,6 +2264,55 @@
    ],
    "scratched": [
     "Radko Gudas"
+   ]
+  },
+  "2026-12-19:LAK": {
+   "article_updated": "2026-12-19T17:49:08.704Z",
+   "defense": [
+    [
+     "Erik Gustafsson",
+     "Brandt Clarke"
+    ],
+    [
+     "Joel Edmundson",
+     "Drew Doughty"
+    ],
+    [
+     "Mikey Anderson",
+     "Brian Dumoulin"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Artemi Panarin",
+     "Alex Laferriere",
+     "Adrian Kempe"
+    ],
+    [
+     "Kevin Fiala",
+     "Quinton Byfield",
+     "Mats Zuccarello"
+    ],
+    [
+     "Trevor Moore",
+     "Erik Haula",
+     "Joel Armia"
+    ],
+    [
+     "Andre Lee",
+     "Scott Laughton",
+     "Alex Turcotte"
+    ]
+   ],
+   "goalies": [
+    "Anton Forsberg",
+    "Carter George"
+   ],
+   "scratched": [
+    "Cody Ceci",
+    "Corey Perry",
+    "Samuel Helenius"
    ]
   },
   "2026-12-19:MIN": {
@@ -2713,6 +2811,104 @@
      "G"
     ]
    ],
+   "CBJ": [
+    [
+     "Charlie Coyle",
+     "C"
+    ],
+    [
+     "Luca Del Bel Belluz",
+     "C"
+    ],
+    [
+     "Adam Fantilli",
+     "C"
+    ],
+    [
+     "Conor Garland",
+     "R"
+    ],
+    [
+     "Kent Johnson",
+     "C"
+    ],
+    [
+     "Matthew Knies",
+     "L"
+    ],
+    [
+     "Ryan Lomberg",
+     "L"
+    ],
+    [
+     "Isac Lundeström",
+     "C"
+    ],
+    [
+     "Sean Monahan",
+     "C"
+    ],
+    [
+     "Valeri Nichushkin",
+     "R"
+    ],
+    [
+     "Mathieu Olivier",
+     "R"
+    ],
+    [
+     "Mikael Pyyhtia",
+     "L"
+    ],
+    [
+     "Cole Sillinger",
+     "C"
+    ],
+    [
+     "Dmitri Voronkov",
+     "L"
+    ],
+    [
+     "Jack Williams",
+     "C"
+    ],
+    [
+     "Jake Christiansen",
+     "D"
+    ],
+    [
+     "Dante Fabbro",
+     "D"
+    ],
+    [
+     "Erik Gudbranson",
+     "D"
+    ],
+    [
+     "Denton Mateychuk",
+     "D"
+    ],
+    [
+     "Ivan Provorov",
+     "D"
+    ],
+    [
+     "Damon Severson",
+     "D"
+    ],
+    [
+     "Zach Werenski",
+     "D"
+    ],
+    [
+     "Jet Greaves",
+     "G"
+    ],
+    [
+     "Cam Talbot",
+     "G"
+    ]
+   ],
    "CGY": [
     [
      "Mikael Backlund",
@@ -3122,6 +3318,104 @@
     ],
     [
      "Akira Schmid",
+     "G"
+    ]
+   ],
+   "LAK": [
+    [
+     "Joel Armia",
+     "R"
+    ],
+    [
+     "Quinton Byfield",
+     "R"
+    ],
+    [
+     "Kevin Fiala",
+     "L"
+    ],
+    [
+     "Erik Haula",
+     "L"
+    ],
+    [
+     "Samuel Helenius",
+     "C"
+    ],
+    [
+     "Adrian Kempe",
+     "R"
+    ],
+    [
+     "Alex Laferriere",
+     "R"
+    ],
+    [
+     "Scott Laughton",
+     "C"
+    ],
+    [
+     "Andre Lee",
+     "L"
+    ],
+    [
+     "Trevor Moore",
+     "L"
+    ],
+    [
+     "Artemi Panarin",
+     "L"
+    ],
+    [
+     "Corey Perry",
+     "R"
+    ],
+    [
+     "Alex Turcotte",
+     "C"
+    ],
+    [
+     "Mats Zuccarello",
+     "R"
+    ],
+    [
+     "Mikey Anderson",
+     "D"
+    ],
+    [
+     "Cody Ceci",
+     "D"
+    ],
+    [
+     "Brandt Clarke",
+     "D"
+    ],
+    [
+     "Drew Doughty",
+     "D"
+    ],
+    [
+     "Brian Dumoulin",
+     "D"
+    ],
+    [
+     "Joel Edmundson",
+     "D"
+    ],
+    [
+     "Erik Gustafsson",
+     "D"
+    ],
+    [
+     "Anton Forsberg",
+     "G"
+    ],
+    [
+     "Carter George",
+     "G"
+    ],
+    [
+     "Darcy Kuemper",
      "G"
     ]
    ],
