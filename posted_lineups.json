@@ -5722,6 +5722,50 @@
    }
   },
   "WSH": {
+   "gameday": {
+    "at": "2026-12-19T23:36:23+00:00",
+    "defense": [
+     [
+      "Sandin",
+      "Roy"
+     ],
+     [
+      "Fehérváry",
+      "Desharnais"
+     ],
+     [
+      "Hutson",
+      "St. Ivany"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Protas",
+      "Dubois",
+      "Kyrou"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Tuch"
+     ],
+     [
+      "Miroshnichenko",
+      "Sourdif",
+      "Wilson"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-19T23:35:39+00:00",
+    "ref": "2134432505482891466",
+    "via": "@sammisilber"
+   },
    "nhlcom": {
     "at": "2026-12-19T17:03:39+00:00",
     "defense": [
