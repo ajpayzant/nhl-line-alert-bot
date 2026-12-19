@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-19T16:35:59.923Z",
+ "article_updated": "2026-12-19T17:02:50.182Z",
  "lineups": {
   "2026-12-16:ANA": {
    "article_updated": "2026-12-16T19:48:57.7Z",
@@ -2266,6 +2266,54 @@
     "Amadeus Lombardi"
    ]
   },
+  "2026-12-19:STL": {
+   "article_updated": "2026-12-19T17:02:50.182Z",
+   "defense": [
+    [
+     "Philip Broberg",
+     "Colton Parayko"
+    ],
+    [
+     "Justin Barron",
+     "Logan Mailloux"
+    ],
+    [
+     "Cam Fowler",
+     "Brandon Carlo"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Jake Neighbours",
+     "Robert Thomas",
+     "Jimmy Snuggerud"
+    ],
+    [
+     "Connor McMichael",
+     "Mason McTavish",
+     "Jonatan Berggren"
+    ],
+    [
+     "Aleksanteri Kaskimaki",
+     "Dylan Holloway",
+     "Otto Stenberg"
+    ],
+    [
+     "Alexey Toropchenko",
+     "Pius Suter",
+     "Ross Johnston"
+    ]
+   ],
+   "goalies": [
+    "Joel Hofer",
+    "Jordan Binnington"
+   ],
+   "scratched": [
+    "Calle Rosen",
+    "Nathan Walker"
+   ]
+  },
   "2026-12-19:UTA": {
    "article_updated": "2026-12-19T15:01:00.549Z",
    "defense": [
@@ -2313,6 +2361,54 @@
     "Nick DeSimone",
     "Zac Jones",
     "Liam O'Brien"
+   ]
+  },
+  "2026-12-19:WSH": {
+   "article_updated": "2026-12-19T17:02:50.182Z",
+   "defense": [
+    [
+     "Rasmus Sandin",
+     "Matt Roy"
+    ],
+    [
+     "Martin Fehérváry",
+     "Vincent Desharnais"
+    ],
+    [
+     "Cole Hutson",
+     "Jack St. Ivany"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Aliaksei Protas",
+     "Pierre-Luc Dubois",
+     "Alex Tuch"
+    ],
+    [
+     "Ryan Leonard",
+     "Ilya Protas",
+     "Tom Wilson"
+    ],
+    [
+     "Alex Ovechkin",
+     "Dylan Strome",
+     "Anthony Beauvillier"
+    ],
+    [
+     "Ivan Miroshnichenko",
+     "Justin Sourdif",
+     "Jordan Kyrou"
+    ]
+   ],
+   "goalies": [
+    "Logan Thompson",
+    "Charlie Lindgren"
+   ],
+   "scratched": [
+    "Timothy Liljegren",
+    "Ethen Frank"
    ]
   }
  },
@@ -3037,6 +3133,108 @@
      "G"
     ]
    ],
+   "STL": [
+    [
+     "Jonatan Berggren",
+     "R"
+    ],
+    [
+     "Pavel Buchnevich",
+     "L"
+    ],
+    [
+     "Dillon Dube",
+     "C"
+    ],
+    [
+     "Dylan Holloway",
+     "L"
+    ],
+    [
+     "Ross Johnston",
+     "L"
+    ],
+    [
+     "Aleksanteri Kaskimaki",
+     "C"
+    ],
+    [
+     "Connor McMichael",
+     "L"
+    ],
+    [
+     "Mason McTavish",
+     "C"
+    ],
+    [
+     "Jake Neighbours",
+     "L"
+    ],
+    [
+     "Jimmy Snuggerud",
+     "R"
+    ],
+    [
+     "Otto Stenberg",
+     "C"
+    ],
+    [
+     "Pius Suter",
+     "C"
+    ],
+    [
+     "Robert Thomas",
+     "C"
+    ],
+    [
+     "Alexey Toropchenko",
+     "R"
+    ],
+    [
+     "Nathan Walker",
+     "L"
+    ],
+    [
+     "Justin Barron",
+     "D"
+    ],
+    [
+     "Philip Broberg",
+     "D"
+    ],
+    [
+     "Brandon Carlo",
+     "D"
+    ],
+    [
+     "Cam Fowler",
+     "D"
+    ],
+    [
+     "Logan Mailloux",
+     "D"
+    ],
+    [
+     "Colton Parayko",
+     "D"
+    ],
+    [
+     "Calle Rosen",
+     "D"
+    ],
+    [
+     "Tyler Tucker",
+     "D"
+    ],
+    [
+     "Jordan Binnington",
+     "G"
+    ],
+    [
+     "Joel Hofer",
+     "G"
+    ]
+   ],
    "UTA": [
     [
      "Yegor Borikov",
@@ -3136,6 +3334,112 @@
     ],
     [
      "Karel Vejmelka",
+     "G"
+    ]
+   ],
+   "WSH": [
+    [
+     "Anthony Beauvillier",
+     "R"
+    ],
+    [
+     "Pierre-Luc Dubois",
+     "C"
+    ],
+    [
+     "Ethen Frank",
+     "R"
+    ],
+    [
+     "Boone Jenner",
+     "C"
+    ],
+    [
+     "Jordan Kyrou",
+     "R"
+    ],
+    [
+     "Ryan Leonard",
+     "R"
+    ],
+    [
+     "Ivan Miroshnichenko",
+     "L"
+    ],
+    [
+     "Alex Ovechkin",
+     "L"
+    ],
+    [
+     "Aliaksei Protas",
+     "L"
+    ],
+    [
+     "Ilya Protas",
+     "L"
+    ],
+    [
+     "Justin Sourdif",
+     "C"
+    ],
+    [
+     "Dylan Strome",
+     "C"
+    ],
+    [
+     "Alex Tuch",
+     "R"
+    ],
+    [
+     "Tom Wilson",
+     "R"
+    ],
+    [
+     "Ryan Chesley",
+     "D"
+    ],
+    [
+     "Jakob Chychrun",
+     "D"
+    ],
+    [
+     "Vincent Desharnais",
+     "D"
+    ],
+    [
+     "Martin Fehérváry",
+     "D"
+    ],
+    [
+     "Cole Hutson",
+     "D"
+    ],
+    [
+     "Timothy Liljegren",
+     "D"
+    ],
+    [
+     "Matt Roy",
+     "D"
+    ],
+    [
+     "Rasmus Sandin",
+     "D"
+    ],
+    [
+     "Jack St. Ivany",
+     "D"
+    ],
+    [
+     "Charlie Lindgren",
+     "G"
+    ],
+    [
+     "Clay Stevenson",
+     "G"
+    ],
+    [
+     "Logan Thompson",
      "G"
     ]
    ]

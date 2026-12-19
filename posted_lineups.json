@@ -4317,6 +4317,50 @@
    }
   },
   "NJD": {
+   "dfo": {
+    "at": "2026-12-19T17:03:38+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Mantha",
+      "Rodrigues",
+      "Bratt"
+     ],
+     [
+      "Boqvist",
+      "Lombardi",
+      "Noesen"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-19T16:43:41+00:00",
+    "ref": "2134328829367718004",
+    "via": "New Jersey Devils"
+   },
    "gameday": {
     "at": "2026-12-19T16:46:29+00:00",
     "defense": [
@@ -4448,6 +4492,50 @@
     "info_at": "2026-12-18T22:22:52+00:00",
     "ref": "2134051800970146033",
     "via": "Sheng Peng"
+   }
+  },
+  "STL": {
+   "nhlcom": {
+    "at": "2026-12-19T17:03:39+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Kaskimaki",
+      "Holloway",
+      "Stenberg"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-19T17:02:50+00:00"
    }
   },
   "TOR": {
@@ -4628,6 +4716,50 @@
     "info_at": "2026-12-18T18:38:55+00:00",
     "ref": "2133995441750753746",
     "via": "Jeff Paterson"
+   }
+  },
+  "WSH": {
+   "nhlcom": {
+    "at": "2026-12-19T17:03:39+00:00",
+    "defense": [
+     [
+      "Sandin",
+      "Roy"
+     ],
+     [
+      "Fehérváry",
+      "Desharnais"
+     ],
+     [
+      "Hutson",
+      "St. Ivany"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Tuch"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Wilson"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Miroshnichenko",
+      "Sourdif",
+      "Kyrou"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-19T17:02:50+00:00"
    }
   }
  }
