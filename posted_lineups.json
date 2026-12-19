@@ -3631,8 +3631,21 @@
   },
   "BUF": {
    "gameday": {
-    "at": "2026-12-18T16:26:56+00:00",
-    "defense": [],
+    "at": "2026-12-19T00:09:37+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Schneider"
+     ],
+     [
+      "Timmins",
+      "Metsa"
+     ]
+    ],
     "extra": [],
     "forwards": [
      [
@@ -3656,10 +3669,10 @@
       "Carrick"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-18T16:22:53+00:00",
-    "ref": "2133961207929250003",
-    "via": "@rachelmlenzi"
+    "goalie": "Ellis",
+    "info_at": "2026-12-19T00:07:00+00:00",
+    "ref": "2134078006222258511",
+    "via": "@engelheather"
    },
    "nhlcom": {
     "at": "2026-12-18T17:21:31+00:00",
@@ -4100,6 +4113,49 @@
    }
   },
   "MTL": {
+   "gameday": {
+    "at": "2026-12-19T00:09:38+00:00",
+    "defense": [
+     [
+      "Matheson",
+      "Dobson"
+     ],
+     [
+      "Hutson",
+      "Reinbacher"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Kapanen"
+     ],
+     [
+      "Beck",
+      "Evans",
+      "Anderson"
+     ],
+     [
+      "Bolduc",
+      "Danault",
+      "Texier"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-19T00:08:09+00:00",
+    "ref": "2134078293846675456"
+   },
    "nhlcom": {
     "at": "2026-12-18T18:06:34+00:00",
     "defense": [
