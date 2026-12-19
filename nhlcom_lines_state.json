@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-19T20:19:40.661Z",
+ "article_updated": "2026-12-19T20:53:48.47Z",
  "lineups": {
   "2026-12-16:ANA": {
    "article_updated": "2026-12-16T19:48:57.7Z",
@@ -2027,7 +2027,7 @@
    ]
   },
   "2026-12-19:BOS": {
-   "article_updated": "2026-12-19T15:01:00.549Z",
+   "article_updated": "2026-12-19T20:53:48.47Z",
    "defense": [
     [
      "Jonathan Aspirot",
@@ -2066,8 +2066,8 @@
     ]
    ],
    "goalies": [
-    "Michael DiPietro",
-    "Jeremy Swayman"
+    "Jeremy Swayman",
+    "Michael DiPietro"
    ],
    "scratched": [
     "Jordan Harris",
@@ -2504,6 +2504,55 @@
     "Stefan Noesen",
     "Topias Vilen",
     "Amadeus Lombardi"
+   ]
+  },
+  "2026-12-19:PHI": {
+   "article_updated": "2026-12-19T20:53:48.47Z",
+   "defense": [
+    [
+     "Travis Sanheim",
+     "Rasmus Ristolainen"
+    ],
+    [
+     "Simon Benoit",
+     "Jamie Drysdale"
+    ],
+    [
+     "Cam York",
+     "Nick Seeler"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Michael Bunting",
+     "Noah Cates",
+     "Matvei Michkov"
+    ],
+    [
+     "Tyson Foerster",
+     "Denver Barkey",
+     "Cole Knuble"
+    ],
+    [
+     "Trevor Zegras",
+     "Christian Dvorak",
+     "Owen Tippett"
+    ],
+    [
+     "Travis Konecny",
+     "Sean Couturier",
+     "Porter Martone"
+    ]
+   ],
+   "goalies": [
+    "Joseph Woll",
+    "Aleksei Kolosov"
+   ],
+   "scratched": [
+    "Oliver Bonk",
+    "David Jiricek",
+    "Noel Acciari"
    ]
   },
   "2026-12-19:SJS": {
@@ -4105,6 +4154,108 @@
     ],
     [
      "Linus Ullmark",
+     "G"
+    ]
+   ],
+   "PHI": [
+    [
+     "Noel Acciari",
+     "C"
+    ],
+    [
+     "Denver Barkey",
+     "C"
+    ],
+    [
+     "Michael Bunting",
+     "L"
+    ],
+    [
+     "Noah Cates",
+     "L"
+    ],
+    [
+     "Sean Couturier",
+     "C"
+    ],
+    [
+     "Christian Dvorak",
+     "C"
+    ],
+    [
+     "Tyson Foerster",
+     "R"
+    ],
+    [
+     "Nikita Grebenkin",
+     "R"
+    ],
+    [
+     "Cole Knuble",
+     "R"
+    ],
+    [
+     "Travis Konecny",
+     "R"
+    ],
+    [
+     "Porter Martone",
+     "R"
+    ],
+    [
+     "Matvei Michkov",
+     "R"
+    ],
+    [
+     "Owen Tippett",
+     "R"
+    ],
+    [
+     "Trevor Zegras",
+     "C"
+    ],
+    [
+     "Simon Benoit",
+     "D"
+    ],
+    [
+     "Oliver Bonk",
+     "D"
+    ],
+    [
+     "Jamie Drysdale",
+     "D"
+    ],
+    [
+     "David Jiricek",
+     "D"
+    ],
+    [
+     "Rasmus Ristolainen",
+     "D"
+    ],
+    [
+     "Travis Sanheim",
+     "D"
+    ],
+    [
+     "Nick Seeler",
+     "D"
+    ],
+    [
+     "Cam York",
+     "D"
+    ],
+    [
+     "Aleksei Kolosov",
+     "G"
+    ],
+    [
+     "Dan Vladar",
+     "G"
+    ],
+    [
+     "Joseph Woll",
      "G"
     ]
    ],

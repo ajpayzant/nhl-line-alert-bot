@@ -4070,7 +4070,7 @@
     "via": "@globejimmcbride"
    },
    "nhlcom": {
-    "at": "2026-12-19T15:01:30+00:00",
+    "at": "2026-12-19T20:54:32+00:00",
     "defense": [
      [
       "Aspirot",
@@ -4108,8 +4108,8 @@
       "Kastelic"
      ]
     ],
-    "goalie": "DiPietro",
-    "info_at": "2026-12-19T15:01:00+00:00"
+    "goalie": "Swayman",
+    "info_at": "2026-12-19T20:53:48+00:00"
    }
   },
   "CBJ": {
@@ -5038,6 +5038,50 @@
     "info_at": "2026-12-19T17:20:25+00:00",
     "ref": "2134338074888884264",
     "via": "@vzmercogliano"
+   }
+  },
+  "PHI": {
+   "nhlcom": {
+    "at": "2026-12-19T20:54:32+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "York",
+      "Seeler"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Bunting",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Foerster",
+      "Barkey",
+      "Knuble"
+     ],
+     [
+      "Zegras",
+      "Dvorak",
+      "Tippett"
+     ],
+     [
+      "Konecny",
+      "Couturier",
+      "Martone"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-12-19T20:53:48+00:00"
    }
   },
   "SJS": {
