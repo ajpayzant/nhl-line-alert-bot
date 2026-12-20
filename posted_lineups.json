@@ -4176,6 +4176,52 @@
   }
  },
  "2026-12-20": {
+  "CHI": {
+   "dfo": {
+    "at": "2026-12-20T12:58:57+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Greene",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Commesso",
+    "info_at": "2026-12-20T12:44:47+00:00",
+    "ref": "2134631095798776128",
+    "via": "@CHGO_Blackhawks"
+   }
+  },
   "DAL": {
    "dfo": {
     "at": "2026-12-20T12:18:48+00:00",
