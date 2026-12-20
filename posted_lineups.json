@@ -4826,6 +4826,94 @@
     "info_at": "2026-12-20T17:25:40+00:00"
    }
   },
+  "NYI": {
+   "nhlcom": {
+    "at": "2026-12-20T17:33:40+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Horvat",
+      "Barzal"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Palat",
+      "Pageau",
+      "Finley"
+     ],
+     [
+      "Maccelli",
+      "Cizikas",
+      "?MacLean"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-12-20T17:32:59+00:00"
+   }
+  },
+  "NYR": {
+   "nhlcom": {
+    "at": "2026-12-20T17:33:40+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Robertson",
+      "Morrow"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tarasenko",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Cuylle",
+      "Miller",
+      "Kartye"
+     ],
+     [
+      "Sasson",
+      "McLeod",
+      "Chmelar"
+     ],
+     [
+      "Raddysh",
+      "Laba",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Garand",
+    "info_at": "2026-12-20T17:32:59+00:00"
+   }
+  },
   "OTT": {
    "dfo": {
     "at": "2026-12-20T12:48:37+00:00",
