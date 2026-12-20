@@ -5006,6 +5006,50 @@
     "ref": "2134432645446611235",
     "via": "Zach Dooley"
    },
+   "gameday": {
+    "at": "2026-12-20T22:46:42+00:00",
+    "defense": [
+     [
+      "Gustafsson",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Doughty"
+     ],
+     [
+      "Anderson",
+      "Dumoulin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Turcotte"
+     ]
+    ],
+    "goalie": "George",
+    "info_at": "2026-12-20T22:45:41+00:00",
+    "ref": "2134782318825115945",
+    "via": "@DooleyLAK"
+   },
    "nhlcom": {
     "at": "2026-12-20T16:07:48+00:00",
     "defense": [
