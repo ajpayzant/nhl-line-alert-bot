@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-20T09:58:54.159Z",
+ "article_updated": "2026-12-20T16:06:44.917Z",
  "lineups": {
   "2026-12-17:BOS": {
    "article_updated": "2026-12-17T17:23:42.957Z",
@@ -2554,6 +2554,200 @@
     "Timothy Liljegren",
     "Ethen Frank"
    ]
+  },
+  "2026-12-20:BOS": {
+   "article_updated": "2026-12-20T16:06:44.917Z",
+   "defense": [
+    [
+     "Jonathan Aspirot",
+     "Charlie McAvoy"
+    ],
+    [
+     "Mason Lohrei",
+     "Henri Jokiharju"
+    ],
+    [
+     "Frederic Brunet",
+     "Connor Clifton"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Marat Khusnutdinov",
+     "Fraser Minten",
+     "David Pastrnak"
+    ],
+    [
+     "James Hagens",
+     "Pavel Zacha",
+     "Morgan Geekie"
+    ],
+    [
+     "Casey Mittelstadt",
+     "Ivan Ivan",
+     "JJ Peterka"
+    ],
+    [
+     "Tanner Jeannot",
+     "Matthew Poitras",
+     "Mark Kastelic"
+    ]
+   ],
+   "goalies": [
+    "Jeremy Swayman",
+    "Michael DiPietro"
+   ],
+   "scratched": [
+    "Jordan Harris",
+    "Sean Kuraly"
+   ]
+  },
+  "2026-12-20:BUF": {
+   "article_updated": "2026-12-20T16:06:44.917Z",
+   "defense": [
+    [
+     "Olen Zellweger",
+     "Rasmus Dahlin"
+    ],
+    [
+     "Owen Power",
+     "Braden Schneider"
+    ],
+    [
+     "Conor Timmins",
+     "Zach Metsa"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Zach Benson",
+     "Tage Thompson",
+     "Josh Doan"
+    ],
+    [
+     "Peyton Krebs",
+     "Jiri Kulich",
+     "Jack Quinn"
+    ],
+    [
+     "Tyson Kozak",
+     "Josh Norris",
+     "Konsta Helenius"
+    ],
+    [
+     "Beck Malenstyn",
+     "Justin Danforth",
+     "Sam Carrick"
+    ]
+   ],
+   "goalies": [
+    "Ukko-Pekka Luukkonen",
+    "Alex Lyon"
+   ],
+   "scratched": [
+    "Colten Ellis",
+    "Louis Crevier"
+   ]
+  },
+  "2026-12-20:LAK": {
+   "article_updated": "2026-12-20T16:06:44.917Z",
+   "defense": [
+    [
+     "Erik Gustafsson",
+     "Brandt Clarke"
+    ],
+    [
+     "Joel Edmundson",
+     "Drew Doughty"
+    ],
+    [
+     "Mikey Anderson",
+     "Brian Dumoulin"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Artemi Panarin",
+     "Alex Laferriere",
+     "Adrian Kempe"
+    ],
+    [
+     "Kevin Fiala",
+     "Quinton Byfield",
+     "Mats Zuccarello"
+    ],
+    [
+     "Trevor Moore",
+     "Erik Haula",
+     "Joel Armia"
+    ],
+    [
+     "Andre Lee",
+     "Scott Laughton",
+     "Alex Turcotte"
+    ]
+   ],
+   "goalies": [
+    "Carter George",
+    "Anton Forsberg"
+   ],
+   "scratched": [
+    "Cody Ceci",
+    "Corey Perry",
+    "Samuel Helenius"
+   ]
+  },
+  "2026-12-20:PHI": {
+   "article_updated": "2026-12-20T16:06:44.917Z",
+   "defense": [
+    [
+     "Travis Sanheim",
+     "Rasmus Ristolainen"
+    ],
+    [
+     "Simon Benoit",
+     "Jamie Drysdale"
+    ],
+    [
+     "Cam York",
+     "Nick Seeler"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Michael Bunting",
+     "Noah Cates",
+     "Matvei Michkov"
+    ],
+    [
+     "Tyson Foerster",
+     "Denver Barkey",
+     "Cole Knuble"
+    ],
+    [
+     "Trevor Zegras",
+     "Christian Dvorak",
+     "Owen Tippett"
+    ],
+    [
+     "Travis Konecny",
+     "Sean Couturier",
+     "Porter Martone"
+    ]
+   ],
+   "goalies": [
+    "Joseph Woll",
+    "Aleksei Kolosov"
+   ],
+   "scratched": [
+    "Oliver Bonk",
+    "David Jiricek",
+    "Noel Acciari"
+   ]
   }
  },
  "rosters": {
@@ -2665,6 +2859,112 @@
      "G"
     ]
    ],
+   "BUF": [
+    [
+     "Zach Benson",
+     "L"
+    ],
+    [
+     "Sam Carrick",
+     "C"
+    ],
+    [
+     "Justin Danforth",
+     "R"
+    ],
+    [
+     "Josh Doan",
+     "R"
+    ],
+    [
+     "Konsta Helenius",
+     "C"
+    ],
+    [
+     "Tyson Kozak",
+     "C"
+    ],
+    [
+     "Peyton Krebs",
+     "C"
+    ],
+    [
+     "Jiri Kulich",
+     "C"
+    ],
+    [
+     "Beck Malenstyn",
+     "L"
+    ],
+    [
+     "Josh Norris",
+     "C"
+    ],
+    [
+     "Noah Ostlund",
+     "C"
+    ],
+    [
+     "Jack Quinn",
+     "R"
+    ],
+    [
+     "Tage Thompson",
+     "C"
+    ],
+    [
+     "Jason Zucker",
+     "L"
+    ],
+    [
+     "Louis Crevier",
+     "D"
+    ],
+    [
+     "Rasmus Dahlin",
+     "D"
+    ],
+    [
+     "Matt Grzelcyk",
+     "D"
+    ],
+    [
+     "Zach Metsa",
+     "D"
+    ],
+    [
+     "Owen Power",
+     "D"
+    ],
+    [
+     "Mattias Samuelsson",
+     "D"
+    ],
+    [
+     "Braden Schneider",
+     "D"
+    ],
+    [
+     "Conor Timmins",
+     "D"
+    ],
+    [
+     "Olen Zellweger",
+     "D"
+    ],
+    [
+     "Colten Ellis",
+     "G"
+    ],
+    [
+     "Ukko-Pekka Luukkonen",
+     "G"
+    ],
+    [
+     "Alex Lyon",
+     "G"
+    ]
+   ],
    "CHI": [
     [
      "Connor Bedard",
@@ -2764,6 +3064,104 @@
     ],
     [
      "Spencer Knight",
+     "G"
+    ]
+   ],
+   "LAK": [
+    [
+     "Joel Armia",
+     "R"
+    ],
+    [
+     "Quinton Byfield",
+     "R"
+    ],
+    [
+     "Kevin Fiala",
+     "L"
+    ],
+    [
+     "Erik Haula",
+     "L"
+    ],
+    [
+     "Samuel Helenius",
+     "C"
+    ],
+    [
+     "Adrian Kempe",
+     "R"
+    ],
+    [
+     "Alex Laferriere",
+     "R"
+    ],
+    [
+     "Scott Laughton",
+     "C"
+    ],
+    [
+     "Andre Lee",
+     "L"
+    ],
+    [
+     "Trevor Moore",
+     "L"
+    ],
+    [
+     "Artemi Panarin",
+     "L"
+    ],
+    [
+     "Corey Perry",
+     "R"
+    ],
+    [
+     "Alex Turcotte",
+     "C"
+    ],
+    [
+     "Mats Zuccarello",
+     "R"
+    ],
+    [
+     "Mikey Anderson",
+     "D"
+    ],
+    [
+     "Cody Ceci",
+     "D"
+    ],
+    [
+     "Brandt Clarke",
+     "D"
+    ],
+    [
+     "Drew Doughty",
+     "D"
+    ],
+    [
+     "Brian Dumoulin",
+     "D"
+    ],
+    [
+     "Joel Edmundson",
+     "D"
+    ],
+    [
+     "Erik Gustafsson",
+     "D"
+    ],
+    [
+     "Anton Forsberg",
+     "G"
+    ],
+    [
+     "Carter George",
+     "G"
+    ],
+    [
+     "Darcy Kuemper",
      "G"
     ]
    ],
