@@ -5138,6 +5138,50 @@
     "ref": "2134796265741242528",
     "via": "New Jersey Devils"
    },
+   "gameday": {
+    "at": "2026-12-20T23:50:36+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Mantha",
+      "Rodrigues",
+      "Bratt"
+     ],
+     [
+      "Boqvist",
+      "Glass",
+      "Lombardi"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-20T23:50:00+00:00",
+    "ref": "2134798501561384982",
+    "via": "@mikemorrealeNHL"
+   },
    "nhlcom": {
     "at": "2026-12-20T22:27:58+00:00",
     "defense": [
