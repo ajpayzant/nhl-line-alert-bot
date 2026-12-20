@@ -4692,6 +4692,51 @@
     "info_at": "2026-12-20T17:13:52+00:00",
     "via": "DFO Projections"
    },
+   "gameday": {
+    "at": "2026-12-20T22:17:45+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Bichsel",
+      "Burroughs"
+     ]
+    ],
+    "extra": [
+     "Capobianco"
+    ],
+    "forwards": [
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Steel",
+      "Perron"
+     ],
+     [
+      "Bäck",
+      "Blackwell"
+     ]
+    ],
+    "goalie": "DeSmith",
+    "info_at": "2026-12-20T22:17:03+00:00",
+    "ref": "2134775113321161164",
+    "via": "@RobertTiffin"
+   },
    "nhlcom": {
     "at": "2026-12-20T17:53:30+00:00",
     "defense": [
