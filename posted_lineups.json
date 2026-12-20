@@ -4604,6 +4604,48 @@
     "goalie": "DeSmith",
     "info_at": "2026-12-20T17:13:52+00:00",
     "via": "DFO Projections"
+   },
+   "nhlcom": {
+    "at": "2026-12-20T17:53:30+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Capobianco",
+      "Burroughs"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Hryckowian",
+      "Johnston",
+      "?Hryckowian"
+     ],
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Kiviranta",
+      "Steel",
+      "Benn"
+     ],
+     [
+      "Perron",
+      "Bäck",
+      "Blackwell"
+     ]
+    ],
+    "goalie": "DeSmith",
+    "info_at": "2026-12-20T17:53:14+00:00"
    }
   },
   "DET": {
@@ -5360,6 +5402,48 @@
     "info_at": "2026-12-19T23:42:55+00:00",
     "ref": "2134434331032715754",
     "via": "Connor Hrabchak"
+   },
+   "nhlcom": {
+    "at": "2026-12-20T17:53:30+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Fleury",
+      "Ferraro"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Vilardi"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Mercer"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Yager"
+     ]
+    ],
+    "goalie": "Daws",
+    "info_at": "2026-12-20T17:53:14+00:00"
    }
   }
  }

@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-20T17:34:59.895Z",
+ "article_updated": "2026-12-20T17:53:14.587Z",
  "lineups": {
   "2026-12-17:BOS": {
    "article_updated": "2026-12-17T17:23:42.957Z",
@@ -2699,6 +2699,53 @@
     "Louis Crevier"
    ]
   },
+  "2026-12-20:DAL": {
+   "article_updated": "2026-12-20T17:53:14.587Z",
+   "defense": [
+    [
+     "Esa Lindell",
+     "Miro Heiskanen"
+    ],
+    [
+     "Thomas Harley",
+     "Nils Lundkvist"
+    ],
+    [
+     "Kyle Capobianco",
+     "Kyle Burroughs"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Justin Hryckowian",
+     "Wyatt Johnston",
+     "Dylan Hryckowian"
+    ],
+    [
+     "Jason Robertson",
+     "Roope Hintz",
+     "Arttu Hyry"
+    ],
+    [
+     "Joel Kiviranta",
+     "Sam Steel",
+     "Jamie Benn"
+    ],
+    [
+     "David Perron",
+     "Oskar Bäck",
+     "Colin Blackwell"
+    ]
+   ],
+   "goalies": [
+    "Casey DeSmith",
+    "Jake Oettinger"
+   ],
+   "scratched": [
+    "Matthew Seminoff"
+   ]
+  },
   "2026-12-20:DET": {
    "article_updated": "2026-12-20T16:52:18.504Z",
    "defense": [
@@ -3132,6 +3179,55 @@
    "scratched": [
     "Lucas Mercuri"
    ]
+  },
+  "2026-12-20:WPG": {
+   "article_updated": "2026-12-20T17:53:14.587Z",
+   "defense": [
+    [
+     "Josh Morrissey",
+     "Elias Salomonsson"
+    ],
+    [
+     "Dylan Samberg",
+     "Neal Pionk"
+    ],
+    [
+     "Haydn Fleury",
+     "Mario Ferraro"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Kyle Connor",
+     "Mark Scheifele",
+     "Viggo Björck"
+    ],
+    [
+     "Cole Perfetti",
+     "Morgan Barron",
+     "Gabriel Vilardi"
+    ],
+    [
+     "Alex Iafallo",
+     "Adam Lowry",
+     "Dawson Mercer"
+    ],
+    [
+     "Cole Koepke",
+     "Vladislav Namestnikov",
+     "Brayden Yager"
+    ]
+   ],
+   "goalies": [
+    "Nico Daws",
+    "Stuart Skinner"
+   ],
+   "scratched": [
+    "Henry Thrun",
+    "Tyrel Bauer",
+    "Isak Rosen"
+   ]
   }
  },
  "rosters": {
@@ -3550,6 +3646,116 @@
     ],
     [
      "Spencer Knight",
+     "G"
+    ]
+   ],
+   "DAL": [
+    [
+     "Jamie Benn",
+     "L"
+    ],
+    [
+     "Colin Blackwell",
+     "C"
+    ],
+    [
+     "Oskar Bäck",
+     "C"
+    ],
+    [
+     "Matt Duchene",
+     "C"
+    ],
+    [
+     "Radek Faksa",
+     "C"
+    ],
+    [
+     "Roope Hintz",
+     "C"
+    ],
+    [
+     "Dylan Hryckowian",
+     "R"
+    ],
+    [
+     "Justin Hryckowian",
+     "C"
+    ],
+    [
+     "Arttu Hyry",
+     "R"
+    ],
+    [
+     "Wyatt Johnston",
+     "C"
+    ],
+    [
+     "Joel Kiviranta",
+     "L"
+    ],
+    [
+     "David Perron",
+     "L"
+    ],
+    [
+     "Mikko Rantanen",
+     "R"
+    ],
+    [
+     "Jason Robertson",
+     "L"
+    ],
+    [
+     "Tyler Seguin",
+     "C"
+    ],
+    [
+     "Matthew Seminoff",
+     "R"
+    ],
+    [
+     "Sam Steel",
+     "C"
+    ],
+    [
+     "Lian Bichsel",
+     "D"
+    ],
+    [
+     "Kyle Burroughs",
+     "D"
+    ],
+    [
+     "Kyle Capobianco",
+     "D"
+    ],
+    [
+     "Thomas Harley",
+     "D"
+    ],
+    [
+     "Miro Heiskanen",
+     "D"
+    ],
+    [
+     "Esa Lindell",
+     "D"
+    ],
+    [
+     "Nils Lundkvist",
+     "D"
+    ],
+    [
+     "Tyler Myers",
+     "D"
+    ],
+    [
+     "Casey DeSmith",
+     "G"
+    ],
+    [
+     "Jake Oettinger",
      "G"
     ]
    ],
@@ -4590,6 +4796,104 @@
     ],
     [
      "Andrei Vasilevskiy",
+     "G"
+    ]
+   ],
+   "WPG": [
+    [
+     "Morgan Barron",
+     "C"
+    ],
+    [
+     "Viggo Björck",
+     "C"
+    ],
+    [
+     "Kyle Connor",
+     "L"
+    ],
+    [
+     "Alex Iafallo",
+     "L"
+    ],
+    [
+     "Cole Koepke",
+     "L"
+    ],
+    [
+     "Adam Lowry",
+     "C"
+    ],
+    [
+     "Dawson Mercer",
+     "C"
+    ],
+    [
+     "Vladislav Namestnikov",
+     "C"
+    ],
+    [
+     "Cole Perfetti",
+     "C"
+    ],
+    [
+     "Isak Rosen",
+     "R"
+    ],
+    [
+     "Mark Scheifele",
+     "C"
+    ],
+    [
+     "Gabriel Vilardi",
+     "C"
+    ],
+    [
+     "Tyrel Bauer",
+     "D"
+    ],
+    [
+     "Dylan DeMelo",
+     "D"
+    ],
+    [
+     "Mario Ferraro",
+     "D"
+    ],
+    [
+     "Haydn Fleury",
+     "D"
+    ],
+    [
+     "Josh Morrissey",
+     "D"
+    ],
+    [
+     "Neal Pionk",
+     "D"
+    ],
+    [
+     "Elias Salomonsson",
+     "D"
+    ],
+    [
+     "Dylan Samberg",
+     "D"
+    ],
+    [
+     "Henry Thrun",
+     "D"
+    ],
+    [
+     "Nico Daws",
+     "G"
+    ],
+    [
+     "Isaac Poulter",
+     "G"
+    ],
+    [
+     "Stuart Skinner",
      "G"
     ]
    ]
