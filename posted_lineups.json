@@ -4176,6 +4176,48 @@
   }
  },
  "2026-12-20": {
+  "BUF": {
+   "gameday": {
+    "at": "2026-12-20T14:56:35+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Schneider"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Krebs",
+      "Kulich",
+      "Quinn"
+     ],
+     [
+      "Kozak",
+      "Norris",
+      "Helenius"
+     ],
+     [
+      "Malenstyn",
+      "Danforth",
+      "Carrick"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-20T14:55:28+00:00",
+    "ref": "2134663982170492943",
+    "via": "@rachelmlenzi"
+   }
+  },
   "CHI": {
    "dfo": {
     "at": "2026-12-20T12:58:57+00:00",
