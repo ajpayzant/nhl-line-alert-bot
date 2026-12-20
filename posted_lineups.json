@@ -5095,7 +5095,7 @@
   },
   "NJD": {
    "dfo": {
-    "at": "2026-12-20T21:58:45+00:00",
+    "at": "2026-12-20T23:44:42+00:00",
     "defense": [
      [
       "Siegenthaler",
@@ -5134,8 +5134,8 @@
      ]
     ],
     "goalie": "Hellebuyck",
-    "info_at": "2026-12-19T16:43:41+00:00",
-    "ref": "2134328829367718004",
+    "info_at": "2026-12-20T23:41:07+00:00",
+    "ref": "2134796265741242528",
     "via": "New Jersey Devils"
    },
    "nhlcom": {
@@ -5314,6 +5314,50 @@
    }
   },
   "NYI": {
+   "dfo": {
+    "at": "2026-12-20T23:44:42+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Barzal",
+      "Palat"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Finley",
+      "Pageau",
+      "Maccelli"
+     ],
+     [
+      "?MacLean",
+      "Cizikas",
+      "Engvall"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-12-20T23:37:21+00:00",
+    "ref": "2134795320408088809",
+    "via": "Stefen Rosner"
+   },
    "gameday": {
     "at": "2026-12-20T23:39:35+00:00",
     "defense": [
