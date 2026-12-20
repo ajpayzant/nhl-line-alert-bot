@@ -5368,7 +5368,7 @@
     "via": "Sheng Peng"
    },
    "gameday": {
-    "at": "2026-12-19T19:13:29+00:00",
+    "at": "2026-12-20T02:40:34+00:00",
     "defense": [
      [
       "Nurse",
@@ -5384,11 +5384,32 @@
      ]
     ],
     "extra": [],
-    "forwards": [],
-    "goalie": "",
-    "info_at": "2026-12-19T19:13:03+00:00",
-    "ref": "2134366418678468958",
-    "via": "@CurtisPashelka"
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Graf"
+     ],
+     [
+      "Marchment",
+      "Misa",
+      "Sherwood"
+     ],
+     [
+      "Goodrow",
+      "Ostapchuk",
+      "Lund"
+     ]
+    ],
+    "goalie": "Askarov",
+    "info_at": "2026-12-20T02:39:49+00:00",
+    "ref": "2134478850268745825",
+    "via": "@Sheng_Peng"
    },
    "nhlcom": {
     "at": "2026-12-19T20:00:41+00:00",
@@ -5959,6 +5980,41 @@
     "info_at": "2026-12-18T18:38:55+00:00",
     "ref": "2133995441750753746",
     "via": "Jeff Paterson"
+   },
+   "gameday": {
+    "at": "2026-12-20T02:40:35+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "O'Connor",
+      "Mueller",
+      "Lekkerimäki"
+     ],
+     [
+      "Karlsson",
+      "Quillan",
+      "Gallagher"
+     ],
+     [
+      "Reinhardt",
+      "Wouters",
+      "Cotter"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-20T02:40:14+00:00",
+    "ref": "2134478955222806666",
+    "via": "@BatchHockey"
    },
    "nhlcom": {
     "at": "2026-12-19T20:00:41+00:00",
