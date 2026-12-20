@@ -4649,7 +4649,7 @@
   },
   "DAL": {
    "dfo": {
-    "at": "2026-12-20T17:15:40+00:00",
+    "at": "2026-12-20T21:58:45+00:00",
     "defense": [
      [
       "Lindell",
@@ -4664,7 +4664,9 @@
       "Burroughs"
      ]
     ],
-    "extra": [],
+    "extra": [
+     "Bichsel"
+    ],
     "forwards": [
      [
       "Hryckowian",
@@ -4683,8 +4685,7 @@
      ],
      [
       "Blackwell",
-      "Bäck",
-      "Hryckowian"
+      "Bäck"
      ]
     ],
     "goalie": "DeSmith",
@@ -4999,6 +5000,50 @@
    }
   },
   "NJD": {
+   "dfo": {
+    "at": "2026-12-20T21:58:45+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Mantha",
+      "Rodrigues",
+      "Bratt"
+     ],
+     [
+      "Boqvist",
+      "Glass",
+      "Lombardi"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-19T16:43:41+00:00",
+    "ref": "2134328829367718004",
+    "via": "New Jersey Devils"
+   },
    "nhlcom": {
     "at": "2026-12-20T17:25:52+00:00",
     "defense": [

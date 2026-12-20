@@ -212,6 +212,7 @@
     "players": [
       "Back",
       "Benn",
+      "Bichsel",
       "Blackwell",
       "Burroughs",
       "Capobianco",
@@ -228,7 +229,7 @@
       "Robertson",
       "Steel"
     ],
-    "signature": "[[[\"Hryckowian\", \"Johnston\", \"Benn\"], [\"Robertson\", \"Hintz\", \"Hyry\"], [\"Kiviranta\", \"Steel\", \"Perron\"], [\"Blackwell\", \"Back\", \"Hryckowian\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Capobianco\", \"Burroughs\"]], [\"DeSmith\"], [\"Johnston\", \"Hintz\", \"Benn\", \"Heiskanen\", \"Robertson\"]]",
+    "signature": "[[[\"Hryckowian\", \"Johnston\", \"Benn\"], [\"Robertson\", \"Hintz\", \"Hyry\"], [\"Kiviranta\", \"Steel\", \"Perron\"], [\"Blackwell\", \"Back\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Capobianco\", \"Burroughs\"]], [\"DeSmith\"], [\"Johnston\", \"Hintz\", \"Benn\", \"Heiskanen\", \"Robertson\"], [\"Bichsel\"]]",
     "source": "DFO Projections",
     "updated_at": "2026-12-20T17:13:52.226Z"
   },
@@ -394,6 +395,7 @@
       "Chisholm",
       "Dillon",
       "Evangelista",
+      "Glass",
       "Gritsyuk",
       "Hamilton",
       "Hischier",
@@ -401,12 +403,11 @@
       "Lombardi",
       "Mantha",
       "Meier",
-      "Noesen",
       "Rodrigues",
       "Siegenthaler",
       "Silaev"
     ],
-    "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Evangelista\"], [\"Mantha\", \"Rodrigues\", \"Bratt\"], [\"Boqvist\", \"Lombardi\", \"Noesen\"]], [[\"Siegenthaler\", \"Hughes\"], [\"Silaev\", \"Hamilton\"], [\"Chisholm\", \"Dillon\"]], [\"Hellebuyck\"], [\"Meier\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
+    "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Evangelista\"], [\"Mantha\", \"Rodrigues\", \"Bratt\"], [\"Boqvist\", \"Glass\", \"Lombardi\"]], [[\"Siegenthaler\", \"Hughes\"], [\"Silaev\", \"Hamilton\"], [\"Chisholm\", \"Dillon\"]], [\"Hellebuyck\"], [\"Meier\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
     "source": "https://x.com/DFOFantasy/status/2134328829367718004",
     "updated_at": "2026-12-19T16:58:22.429Z"
   },
