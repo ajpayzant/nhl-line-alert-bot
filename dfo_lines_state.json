@@ -57,6 +57,7 @@
       "Benson",
       "Carrick",
       "Dahlin",
+      "Danforth",
       "Doan",
       "Helenius",
       "Kozak",
@@ -70,12 +71,11 @@
       "Schneider",
       "Thompson",
       "Timmins",
-      "Zellweger",
-      "Zucker"
+      "Zellweger"
     ],
-    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Zucker\", \"Kulich\", \"Quinn\"], [\"Krebs\", \"Norris\", \"Helenius\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Metsa\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020559",
-    "updated_at": "2026-12-19T16:13:14.225Z"
+    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Kozak\", \"Kulich\", \"Quinn\"], [\"Krebs\", \"Norris\", \"Helenius\"], [\"Malenstyn\", \"Danforth\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Metsa\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "source": "https://x.com/rachelmlenzi/status/2134661542016938133?a=cpMGZnkw3e9Fkl6CVzk&s=20",
+    "updated_at": "2026-12-20T15:13:59.935Z"
   },
   "CAR": {
     "goalie": "Kochetkov",
