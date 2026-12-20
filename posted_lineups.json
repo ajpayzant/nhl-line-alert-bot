@@ -4392,6 +4392,39 @@
     "info_at": "2026-12-20T16:06:44+00:00"
    }
   },
+  "CBJ": {
+   "gameday": {
+    "at": "2026-12-20T17:12:30+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Coyle",
+      "Nichushkin"
+     ],
+     [
+      "Voronkov",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Sillinger",
+      "Lundeström",
+      "Garland"
+     ],
+     [
+      "Pyyhtia",
+      "Williams",
+      "Lomberg"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-20T17:10:25+00:00",
+    "ref": "2134697945173725594",
+    "via": "@mark_scheig"
+   }
+  },
   "CHI": {
    "dfo": {
     "at": "2026-12-20T12:58:57+00:00",
