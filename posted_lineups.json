@@ -5182,6 +5182,50 @@
    }
   },
   "NSH": {
+   "dfo": {
+    "at": "2026-12-20T23:39:48+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Hunt"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Bourque"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Niederreiter",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-20T23:35:47+00:00",
+    "ref": "2134794925510099347",
+    "via": "Brooks Bratten"
+   },
    "gameday": {
     "at": "2026-12-20T23:38:31+00:00",
     "defense": [
@@ -5270,6 +5314,50 @@
    }
   },
   "NYI": {
+   "gameday": {
+    "at": "2026-12-20T23:39:35+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Barzal",
+      "Palat"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Finley",
+      "Pageau",
+      "Maccelli"
+     ],
+     [
+      "?MacLean",
+      "Cizikas",
+      "Engvall"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-12-20T23:39:04+00:00",
+    "ref": "2134795750248996964",
+    "via": "@stefen_rosner"
+   },
    "nhlcom": {
     "at": "2026-12-20T17:33:40+00:00",
     "defense": [
@@ -5314,6 +5402,50 @@
    }
   },
   "NYR": {
+   "dfo": {
+    "at": "2026-12-20T23:39:48+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Robertson",
+      "Morrow"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Perreault",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Dorofeyev"
+     ],
+     [
+      "Cuylle",
+      "McLeod",
+      "Tarasenko"
+     ],
+     [
+      "Sasson",
+      "Laba",
+      "Chmelar"
+     ]
+    ],
+    "goalie": "Garand",
+    "info_at": "2026-12-20T23:35:25+00:00",
+    "ref": "2134794831402611023",
+    "via": "Jonny Lazarus"
+   },
    "gameday": {
     "at": "2026-12-20T23:38:30+00:00",
     "defense": [

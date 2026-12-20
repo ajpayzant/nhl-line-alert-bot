@@ -412,7 +412,7 @@
     "updated_at": "2026-12-19T16:58:22.429Z"
   },
   "NSH": {
-    "goalie": "Annunen",
+    "goalie": "Saros",
     "players": [
       "Bourque",
       "Colton",
@@ -433,9 +433,9 @@
       "Wilsby",
       "Wright"
     ],
-    "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Bourque\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Niederreiter\", \"Kerfoot\", \"Marchessault\"], [\"Colton\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Hunt\"], [\"Hague\", \"Struble\"]], [\"Annunen\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020561",
-    "updated_at": "2026-12-19T16:17:08.016Z"
+    "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Bourque\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Niederreiter\", \"Kerfoot\", \"Marchessault\"], [\"Colton\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Hunt\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
+    "source": "https://x.com/brooksbratten/status/2134794925510099347?a=lRSzg-5m3YaTDvC_4rk&s=20",
+    "updated_at": "2026-12-20T23:37:55.394Z"
   },
   "NYI": {
     "goalie": "Sorokin",
@@ -486,8 +486,8 @@
       "Zibanejad"
     ],
     "signature": "[[[\"Perreault\", \"Zibanejad\", \"Lafreni\\u00e8re\"], [\"Kartye\", \"Miller\", \"Dorofeyev\"], [\"Cuylle\", \"McLeod\", \"Tarasenko\"], [\"Sasson\", \"Laba\", \"Chmelar\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Robertson\", \"Morrow\"]], [\"Garand\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Perreault\", \"Zibanejad\", \"Fox\"]]",
-    "source": "https://x.com/CraneAndrew/status/2134336295904403742",
-    "updated_at": "2026-12-19T18:17:34.080Z"
+    "source": "https://x.com/JLazzy23/status/2134794831402611023?a=EHm5xxsAdBQwxz36sqo&s=20",
+    "updated_at": "2026-12-20T23:38:50.264Z"
   },
   "OTT": {
     "goalie": "Ullmark",
