@@ -5182,6 +5182,50 @@
    }
   },
   "NSH": {
+   "gameday": {
+    "at": "2026-12-20T23:38:31+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Hunt"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Bourque"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Niederreiter",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Annunen",
+    "info_at": "2026-12-20T23:38:05+00:00",
+    "ref": "2134795502399185125",
+    "via": "@brooksbratten"
+   },
    "nhlcom": {
     "at": "2026-12-20T17:35:48+00:00",
     "defense": [
@@ -5270,6 +5314,50 @@
    }
   },
   "NYR": {
+   "gameday": {
+    "at": "2026-12-20T23:38:30+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Robertson",
+      "Morrow"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Perreault",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Dorofeyev"
+     ],
+     [
+      "Cuylle",
+      "McLeod",
+      "Tarasenko"
+     ],
+     [
+      "Sasson",
+      "Laba",
+      "Chmelar"
+     ]
+    ],
+    "goalie": "Garand",
+    "info_at": "2026-12-20T23:37:44+00:00",
+    "ref": "2134795417489744025",
+    "via": "@CraneAndrew"
+   },
    "nhlcom": {
     "at": "2026-12-20T17:33:40+00:00",
     "defense": [
