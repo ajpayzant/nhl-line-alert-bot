@@ -4916,6 +4916,52 @@
     "info_at": "2026-12-20T16:52:18+00:00"
    }
   },
+  "TOR": {
+   "dfo": {
+    "at": "2026-12-20T17:20:43+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Ekman-Larsson",
+      "Danford"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Roslovic",
+      "Matthews",
+      "Marchenko"
+     ],
+     [
+      "Paul",
+      "Tavares",
+      "Cowan"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Nylander"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2026-12-20T17:10:23+00:00",
+    "ref": "2134697938328965186",
+    "via": "Andre Leal"
+   }
+  },
   "WPG": {
    "dfo": {
     "at": "2026-12-20T12:18:49+00:00",
