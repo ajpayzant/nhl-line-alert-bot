@@ -4221,6 +4221,50 @@
    }
   },
   "BOS": {
+   "dfo": {
+    "at": "2026-12-20T17:40:42+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ],
+     [
+      "Lohrei",
+      "Jokiharju"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mittelstadt",
+      "Minten",
+      "Pastrnak"
+     ],
+     [
+      "Geekie",
+      "Zacha",
+      "Hagens"
+     ],
+     [
+      "Khusnutdinov",
+      "Poitras",
+      "Peterka"
+     ],
+     [
+      "Jeannot",
+      "Ivan",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "Swayman",
+    "info_at": "2026-12-20T17:35:39+00:00",
+    "ref": "2134704296969318857",
+    "via": "Jack Studley"
+   },
    "nhlcom": {
     "at": "2026-12-20T16:07:48+00:00",
     "defense": [
@@ -4961,6 +5005,50 @@
    }
   },
   "PHI": {
+   "dfo": {
+    "at": "2026-12-20T17:40:42+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "York",
+      "Seeler"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zegras",
+      "Dvorak",
+      "Konecny"
+     ],
+     [
+      "Martone",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Foerster",
+      "Barkey",
+      "Knuble"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-12-20T17:36:31+00:00",
+    "ref": "2134704513751904540",
+    "via": "Gabriela Carroll"
+   },
    "nhlcom": {
     "at": "2026-12-20T16:07:48+00:00",
     "defense": [

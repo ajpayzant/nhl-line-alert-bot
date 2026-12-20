@@ -47,9 +47,9 @@
       "Poitras",
       "Zacha"
     ],
-    "signature": "[[[\"Khusnutdinov\", \"Minten\", \"Pastrnak\"], [\"Geekie\", \"Zacha\", \"Hagens\"], [\"Mittelstadt\", \"Ivan\", \"Peterka\"], [\"Jeannot\", \"Poitras\", \"Kastelic\"]], [[\"Aspirot\", \"McAvoy\"], [\"Brunet\", \"Clifton\"], [\"Lohrei\", \"Jokiharju\"]], [\"Swayman\"], [\"Peterka\", \"Zacha\", \"Geekie\", \"Pastrnak\", \"McAvoy\"]]",
-    "source": "https://x.com/jackstudley13/status/2133962533296083215?s=20",
-    "updated_at": "2026-12-18T19:03:28.266Z"
+    "signature": "[[[\"Mittelstadt\", \"Minten\", \"Pastrnak\"], [\"Geekie\", \"Zacha\", \"Hagens\"], [\"Khusnutdinov\", \"Poitras\", \"Peterka\"], [\"Jeannot\", \"Ivan\", \"Kastelic\"]], [[\"Aspirot\", \"McAvoy\"], [\"Brunet\", \"Clifton\"], [\"Lohrei\", \"Jokiharju\"]], [\"Swayman\"], [\"Peterka\", \"Zacha\", \"Geekie\", \"Pastrnak\", \"McAvoy\"]]",
+    "source": "https://x.com/jackstudley13/status/2134704296969318857?a=IxgKkIzDtzCUfdraNH0&s=20",
+    "updated_at": "2026-12-20T17:37:07.142Z"
   },
   "BUF": {
     "goalie": "Ellis",
@@ -517,6 +517,7 @@
   "PHI": {
     "goalie": "Woll",
     "players": [
+      "Acciari",
       "Barkey",
       "Benoit",
       "Bunting",
@@ -532,13 +533,12 @@
       "Ristolainen",
       "Sanheim",
       "Seeler",
-      "Tippett",
       "York",
       "Zegras"
     ],
-    "signature": "[[[\"Bunting\", \"Cates\", \"Michkov\"], [\"Zegras\", \"Dvorak\", \"Tippett\"], [\"Foerster\", \"Barkey\", \"Knuble\"], [\"Konecny\", \"Couturier\", \"Martone\"]], [[\"Sanheim\", \"Ristolainen\"], [\"Benoit\", \"Drysdale\"], [\"York\", \"Seeler\"]], [\"Woll\"], [\"Martone\", \"Barkey\", \"Michkov\", \"Zegras\", \"Drysdale\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020562",
-    "updated_at": "2026-12-19T16:20:54.898Z"
+    "signature": "[[[\"Zegras\", \"Dvorak\", \"Konecny\"], [\"Martone\", \"Cates\", \"Michkov\"], [\"Foerster\", \"Barkey\", \"Knuble\"], [\"Bunting\", \"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"Benoit\", \"Drysdale\"], [\"York\", \"Seeler\"]], [\"Woll\"], [\"Martone\", \"Barkey\", \"Michkov\", \"Zegras\", \"Drysdale\"]]",
+    "source": "https://x.com/gablcarroll/status/2134704513751904540?a=CfGMOgJf_i-5ZkWscQQ&s=20",
+    "updated_at": "2026-12-20T17:39:17.653Z"
   },
   "PIT": {
     "goalie": "Silovs",
