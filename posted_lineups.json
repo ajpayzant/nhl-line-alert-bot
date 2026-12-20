@@ -5048,6 +5048,50 @@
     "info_at": "2026-12-20T17:10:23+00:00",
     "ref": "2134697938328965186",
     "via": "Andre Leal"
+   },
+   "gameday": {
+    "at": "2026-12-20T17:30:31+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Ekman-Larsson",
+      "Danford"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Marchenko",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Paul",
+      "Tavares",
+      "Cowan"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "McKenna"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Bobrovsky",
+    "info_at": "2026-12-20T17:30:02+00:00",
+    "ref": "2134702883299889409",
+    "via": "@Tony_Ambrogio"
    }
   },
   "WPG": {
