@@ -225,13 +225,12 @@
       "Lindell",
       "Lundkvist",
       "Perron",
-      "Rantanen",
       "Robertson",
       "Steel"
     ],
-    "signature": "[[[\"Hryckowian\", \"Johnston\", \"Rantanen\"], [\"Robertson\", \"Hintz\", \"Hyry\"], [\"Kiviranta\", \"Steel\", \"Benn\"], [\"Blackwell\", \"Back\", \"Perron\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Capobianco\", \"Burroughs\"]], [\"DeSmith\"], [\"Johnston\", \"Hintz\", \"Rantanen\", \"Heiskanen\", \"Robertson\"]]",
-    "source": "https://x.com/MikeHeika/status/2134434662630211859",
-    "updated_at": "2026-12-19T23:46:58.586Z"
+    "signature": "[[[\"Hryckowian\", \"Johnston\", \"Benn\"], [\"Robertson\", \"Hintz\", \"Hyry\"], [\"Kiviranta\", \"Steel\", \"Perron\"], [\"Blackwell\", \"Back\", \"Hryckowian\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Capobianco\", \"Burroughs\"]], [\"DeSmith\"], [\"Johnston\", \"Hintz\", \"Benn\", \"Heiskanen\", \"Robertson\"]]",
+    "source": "DFO Projections",
+    "updated_at": "2026-12-20T17:13:52.226Z"
   },
   "DET": {
     "goalie": "Gibson",

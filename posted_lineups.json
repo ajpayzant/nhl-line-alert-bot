@@ -4519,7 +4519,7 @@
   },
   "DAL": {
    "dfo": {
-    "at": "2026-12-20T12:18:48+00:00",
+    "at": "2026-12-20T17:15:40+00:00",
     "defense": [
      [
       "Lindell",
@@ -4539,7 +4539,7 @@
      [
       "Hryckowian",
       "Johnston",
-      "Rantanen"
+      "Benn"
      ],
      [
       "Robertson",
@@ -4549,18 +4549,17 @@
      [
       "Kiviranta",
       "Steel",
-      "Benn"
+      "Perron"
      ],
      [
       "Blackwell",
       "Bäck",
-      "Perron"
+      "Hryckowian"
      ]
     ],
     "goalie": "DeSmith",
-    "info_at": "2026-12-19T23:44:14+00:00",
-    "ref": "2134434662630211859",
-    "via": "Mike Heika"
+    "info_at": "2026-12-20T17:13:52+00:00",
+    "via": "DFO Projections"
    }
   },
   "DET": {
