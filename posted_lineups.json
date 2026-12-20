@@ -4603,6 +4603,48 @@
     "info_at": "2026-12-19T19:29:10+00:00",
     "ref": "2134370474918637769",
     "via": "Colleen Flynn"
+   },
+   "nhlcom": {
+    "at": "2026-12-20T18:36:40+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Juulsen",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "MacKinnon",
+      "Necas"
+     ],
+     [
+      "Landeskog",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Schwartz",
+      "Kadri",
+      "Svechkov"
+     ],
+     [
+      "L'Heureux",
+      "Roy",
+      "Kelly"
+     ]
+    ],
+    "goalie": "Nabokov",
+    "info_at": "2026-12-20T18:35:38+00:00"
    }
   },
   "DAL": {
@@ -5220,6 +5262,50 @@
     ],
     "goalie": "Woll",
     "info_at": "2026-12-20T16:06:44+00:00"
+   }
+  },
+  "SEA": {
+   "nhlcom": {
+    "at": "2026-12-20T18:36:40+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Evans"
+     ],
+     [
+      "Mahura",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "McCann",
+      "Stephenson",
+      "Gaudreau"
+     ],
+     [
+      "Winterton",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "McMann",
+      "Meyers",
+      "Melanson"
+     ]
+    ],
+    "goalie": "Grubauer",
+    "info_at": "2026-12-20T18:35:38+00:00"
    }
   },
   "SJS": {
