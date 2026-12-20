@@ -192,7 +192,7 @@
       "L'Heureux",
       "Landeskog",
       "Lehkonen",
-      "Lysell",
+      "MacKinnon",
       "Makar",
       "Malinski",
       "Necas",
@@ -203,9 +203,9 @@
       "Svechkov",
       "Toews"
     ],
-    "signature": "[[[\"Lehkonen\", \"Nelson\", \"Hughes\"], [\"Landeskog\", \"Kadri\", \"Necas\"], [\"Schwartz\", \"Svechkov\", \"Kelly\"], [\"L'Heureux\", \"Roy\", \"Lysell\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Reilly\", \"Burns\"]], [\"Wedgewood\"], [\"Landeskog\", \"Roy\", \"Kadri\", \"Necas\", \"Makar\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020565",
-    "updated_at": "2026-12-19T16:08:27.109Z"
+    "signature": "[[[\"Lehkonen\", \"MacKinnon\", \"Necas\"], [\"Landeskog\", \"Nelson\", \"Hughes\"], [\"Svechkov\", \"Kadri\", \"Schwartz\"], [\"Kelly\", \"Roy\", \"L'Heureux\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Reilly\", \"Burns\"]], [\"Wedgewood\"], [\"Necas\", \"Kadri\", \"Landeskog\", \"MacKinnon\", \"Makar\"]]",
+    "source": "https://x.com/FerPucksSake/status/2134370474918637769",
+    "updated_at": "2026-12-20T14:12:51.546Z"
   },
   "DAL": {
     "goalie": "DeSmith",
