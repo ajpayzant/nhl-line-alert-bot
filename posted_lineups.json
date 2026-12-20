@@ -4894,6 +4894,50 @@
    }
   },
   "MIN": {
+   "dfo": {
+    "at": "2026-12-20T00:03:54+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Faber"
+     ],
+     [
+      "Brodin",
+      "Spurgeon"
+     ],
+     [
+      "Maatta",
+      "Bogosian"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Shabanov",
+      "Hartman",
+      "Brink"
+     ],
+     [
+      "Coleman",
+      "Yurov",
+      "McCarron"
+     ],
+     [
+      "Foligno",
+      "Sturm",
+      "Foligno"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2026-12-20T00:00:31+00:00",
+    "ref": "2134438761694101567",
+    "via": "@mnwildPR"
+   },
    "nhlcom": {
     "at": "2026-12-19T18:08:57+00:00",
     "defense": [
@@ -4938,6 +4982,50 @@
    }
   },
   "MTL": {
+   "dfo": {
+    "at": "2026-12-20T00:03:54+00:00",
+    "defense": [
+     [
+      "Matheson",
+      "Carrier"
+     ],
+     [
+      "Hutson",
+      "Dobson"
+     ],
+     [
+      "Xhekaj",
+      "Engstrom"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Kapanen"
+     ],
+     [
+      "Beck",
+      "Evans",
+      "Anderson"
+     ],
+     [
+      "Bolduc",
+      "Danault",
+      "Texier"
+     ]
+    ],
+    "goalie": "Fowler",
+    "info_at": "2026-12-19T23:58:34+00:00",
+    "ref": "2134438271161692269",
+    "via": "Montreal Canadiens"
+   },
    "nhlcom": {
     "at": "2026-12-19T17:41:30+00:00",
     "defense": [
