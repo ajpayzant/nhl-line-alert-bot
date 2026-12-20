@@ -73,9 +73,9 @@
       "Timmins",
       "Zellweger"
     ],
-    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Kozak\", \"Kulich\", \"Quinn\"], [\"Krebs\", \"Norris\", \"Helenius\"], [\"Malenstyn\", \"Danforth\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Metsa\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
-    "source": "https://x.com/rachelmlenzi/status/2134661542016938133?a=cpMGZnkw3e9Fkl6CVzk&s=20",
-    "updated_at": "2026-12-20T15:13:59.935Z"
+    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Krebs\", \"Kulich\", \"Quinn\"], [\"Kozak\", \"Norris\", \"Helenius\"], [\"Malenstyn\", \"Danforth\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Metsa\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "source": "https://x.com/rachelmlenzi/status/2134780344041685501?a=FBUUkqXl816rk3llLOU&s=20",
+    "updated_at": "2026-12-20T22:39:44.341Z"
   },
   "CAR": {
     "goalie": "Kochetkov",
@@ -441,15 +441,15 @@
     "goalie": "Sorokin",
     "players": [
       "Barzal",
-      "Chaffee",
       "Cizikas",
       "Eklund",
+      "Engvall",
       "Finley",
       "Heineman",
       "Holmstrom",
-      "Horvat",
       "Hutton",
       "Kessel",
+      "MacLean",
       "Maccelli",
       "Mayfield",
       "Pageau",
@@ -459,9 +459,9 @@
       "Schenn",
       "Stanley"
     ],
-    "signature": "[[[\"Holmstrom\", \"Horvat\", \"Barzal\"], [\"Heineman\", \"Schenn\", \"Eklund\"], [\"Palat\", \"Pageau\", \"Finley\"], [\"Maccelli\", \"Cizikas\", \"Chaffee\"]], [[\"Stanley\", \"Schaefer\"], [\"Pelech\", \"Kessel\"], [\"Hutton\", \"Mayfield\"]], [\"Sorokin\"], [\"Holmstrom\", \"Horvat\", \"Maccelli\", \"Barzal\", \"Schaefer\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020566",
-    "updated_at": "2026-12-19T16:28:54.629Z"
+    "signature": "[[[\"Holmstrom\", \"Schenn\", \"Barzal\"], [\"Heineman\", \"Pageau\", \"Eklund\"], [\"Palat\", \"Cizikas\", \"Finley\"], [\"Maccelli\", \"MacLean\", \"Engvall\"]], [[\"Stanley\", \"Schaefer\"], [\"Pelech\", \"Kessel\"], [\"Hutton\", \"Mayfield\"]], [\"Sorokin\"], [\"Holmstrom\", \"Schenn\", \"Maccelli\", \"Barzal\", \"Schaefer\"]]",
+    "source": "",
+    "updated_at": "2026-12-20T22:43:48.886Z"
   },
   "NYR": {
     "goalie": "Garand",
