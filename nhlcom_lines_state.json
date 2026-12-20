@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-20T16:39:59.214Z",
+ "article_updated": "2026-12-20T16:52:18.504Z",
  "lineups": {
   "2026-12-17:BOS": {
    "article_updated": "2026-12-17T17:23:42.957Z",
@@ -2699,6 +2699,55 @@
     "Louis Crevier"
    ]
   },
+  "2026-12-20:DET": {
+   "article_updated": "2026-12-20T16:52:18.504Z",
+   "defense": [
+    [
+     "Albert Johansson",
+     "Moritz Seider"
+    ],
+    [
+     "Simon Edvinsson",
+     "Justin Faulk"
+    ],
+    [
+     "Ben Chiarot",
+     "Anton Johansson"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Alex DeBrincat",
+     "Emmitt Finnie",
+     "Michael Brandsegg-Nygård"
+    ],
+    [
+     "Viktor Arvidsson",
+     "Andrew Copp",
+     "Lucas Raymond"
+    ],
+    [
+     "Marco Kasper",
+     "Michael Rasmussen",
+     "Carter Mazur"
+    ],
+    [
+     "J.T. Compher",
+     "Kirby Dach",
+     "Keegan Kolesar"
+    ]
+   ],
+   "goalies": [
+    "Daniil Tarasov",
+    "John Gibson"
+   ],
+   "scratched": [
+    "William Wallinder",
+    "Michal Postava",
+    "Nate Danielson"
+   ]
+  },
   "2026-12-20:EDM": {
    "article_updated": "2026-12-20T16:39:59.214Z",
    "defense": [
@@ -2843,6 +2892,53 @@
     "Oliver Bonk",
     "David Jiricek",
     "Noel Acciari"
+   ]
+  },
+  "2026-12-20:TBL": {
+   "article_updated": "2026-12-20T16:52:18.504Z",
+   "defense": [
+    [
+     "Charle-Edouard D'Astous",
+     "John Carlson"
+    ],
+    [
+     "Ryan McDonagh",
+     "Erik Cernak"
+    ],
+    [
+     "Max Crozier",
+     "J.J. Moser"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Jake Guentzel",
+     "Brayden Point",
+     "Nikita Kucherov"
+    ],
+    [
+     "Anthony Cirelli",
+     "Sam O'Reilly",
+     "Gage Goncalves"
+    ],
+    [
+     "Ilya Mikheyev",
+     "Zemgus Girgensons",
+     "Victor Hedman"
+    ],
+    [
+     "Jeffrey Viel",
+     "Jakob Pelletier",
+     "Scott Sabourin"
+    ]
+   ],
+   "goalies": [
+    "Dennis Hildeby",
+    "Mads Sogaard"
+   ],
+   "scratched": [
+    "Lucas Mercuri"
    ]
   }
  },
@@ -3265,6 +3361,108 @@
      "G"
     ]
    ],
+   "DET": [
+    [
+     "Mason Appleton",
+     "C"
+    ],
+    [
+     "Viktor Arvidsson",
+     "L"
+    ],
+    [
+     "Michael Brandsegg-Nygård",
+     "R"
+    ],
+    [
+     "J.T. Compher",
+     "L"
+    ],
+    [
+     "Andrew Copp",
+     "C"
+    ],
+    [
+     "Kirby Dach",
+     "C"
+    ],
+    [
+     "Nate Danielson",
+     "C"
+    ],
+    [
+     "Alex DeBrincat",
+     "R"
+    ],
+    [
+     "Emmitt Finnie",
+     "C"
+    ],
+    [
+     "Marco Kasper",
+     "C"
+    ],
+    [
+     "Keegan Kolesar",
+     "R"
+    ],
+    [
+     "Carter Mazur",
+     "L"
+    ],
+    [
+     "Michael Rasmussen",
+     "C"
+    ],
+    [
+     "Lucas Raymond",
+     "L"
+    ],
+    [
+     "Ben Chiarot",
+     "D"
+    ],
+    [
+     "Simon Edvinsson",
+     "D"
+    ],
+    [
+     "Justin Faulk",
+     "D"
+    ],
+    [
+     "Albert Johansson",
+     "D"
+    ],
+    [
+     "Anton Johansson",
+     "D"
+    ],
+    [
+     "Moritz Seider",
+     "D"
+    ],
+    [
+     "William Wallinder",
+     "D"
+    ],
+    [
+     "John Gibson",
+     "G"
+    ],
+    [
+     "Samuel Montembeault",
+     "G"
+    ],
+    [
+     "Michal Postava",
+     "G"
+    ],
+    [
+     "Daniil Tarasov",
+     "G"
+    ]
+   ],
    "EDM": [
     [
      "Justin Brazeau",
@@ -3674,6 +3872,116 @@
     ],
     [
      "Joseph Woll",
+     "G"
+    ]
+   ],
+   "TBL": [
+    [
+     "Anthony Cirelli",
+     "C"
+    ],
+    [
+     "Conor Geekie",
+     "C"
+    ],
+    [
+     "Zemgus Girgensons",
+     "C"
+    ],
+    [
+     "Gage Goncalves",
+     "C"
+    ],
+    [
+     "Yanni Gourde",
+     "C"
+    ],
+    [
+     "Jake Guentzel",
+     "C"
+    ],
+    [
+     "Brandon Hagel",
+     "L"
+    ],
+    [
+     "Pontus Holmberg",
+     "R"
+    ],
+    [
+     "Nikita Kucherov",
+     "R"
+    ],
+    [
+     "Lucas Mercuri",
+     "C"
+    ],
+    [
+     "Ilya Mikheyev",
+     "R"
+    ],
+    [
+     "Sam O'Reilly",
+     "R"
+    ],
+    [
+     "Jakob Pelletier",
+     "L"
+    ],
+    [
+     "Brayden Point",
+     "C"
+    ],
+    [
+     "Scott Sabourin",
+     "R"
+    ],
+    [
+     "Jeffrey Viel",
+     "L"
+    ],
+    [
+     "John Carlson",
+     "D"
+    ],
+    [
+     "Erik Cernak",
+     "D"
+    ],
+    [
+     "Max Crozier",
+     "D"
+    ],
+    [
+     "Charle-Edouard D'Astous",
+     "D"
+    ],
+    [
+     "Victor Hedman",
+     "D"
+    ],
+    [
+     "Emil Lilleberg",
+     "D"
+    ],
+    [
+     "Ryan McDonagh",
+     "D"
+    ],
+    [
+     "J.J. Moser",
+     "D"
+    ],
+    [
+     "Dennis Hildeby",
+     "G"
+    ],
+    [
+     "Mads Sogaard",
+     "G"
+    ],
+    [
+     "Andrei Vasilevskiy",
      "G"
     ]
    ]

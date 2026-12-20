@@ -4530,6 +4530,50 @@
     "via": "Mike Heika"
    }
   },
+  "DET": {
+   "nhlcom": {
+    "at": "2026-12-20T16:52:30+00:00",
+    "defense": [
+     [
+      "Johansson",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Faulk"
+     ],
+     [
+      "Chiarot",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Arvidsson",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "Kasper",
+      "Rasmussen",
+      "Mazur"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ]
+    ],
+    "goalie": "Tarasov",
+    "info_at": "2026-12-20T16:52:18+00:00"
+   }
+  },
   "EDM": {
    "nhlcom": {
     "at": "2026-12-20T16:40:45+00:00",
@@ -4796,6 +4840,48 @@
     "info_at": "2026-12-19T23:41:38+00:00",
     "ref": "2134434007932653607",
     "via": "Gabby Shirley"
+   },
+   "nhlcom": {
+    "at": "2026-12-20T16:52:30+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "Crozier",
+      "Moser"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Guentzel",
+      "Point",
+      "Kucherov"
+     ],
+     [
+      "Cirelli",
+      "O'Reilly",
+      "Goncalves"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Hedman"
+     ],
+     [
+      "Viel",
+      "Pelletier",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Hildeby",
+    "info_at": "2026-12-20T16:52:18+00:00"
    }
   },
   "WPG": {
