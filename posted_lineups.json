@@ -5532,6 +5532,47 @@
     "via": "@Tony_Ambrogio"
    }
   },
+  "VAN": {
+   "gameday": {
+    "at": "2026-12-20T20:29:31+00:00",
+    "defense": [
+     [
+      "?DPetey",
+      "Willander"
+     ],
+     [
+      "Oleksiak",
+      "Schenn"
+     ],
+     [
+      "Kudryavtsev",
+      "Crotty"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "O'Connor",
+      "Mueller",
+      "Lekkerimäki"
+     ],
+     [
+      "Karlsson",
+      "Quillan",
+      "Gallagher"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Reinhardt"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-20T20:28:42+00:00",
+    "ref": "2134747846335427033",
+    "via": "@patersonjeff"
+   }
+  },
   "WPG": {
    "dfo": {
     "at": "2026-12-20T12:18:49+00:00",
