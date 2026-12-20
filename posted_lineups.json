@@ -5443,6 +5443,44 @@
     "ref": "2134434007932653607",
     "via": "Gabby Shirley"
    },
+   "gameday": {
+    "at": "2026-12-20T21:44:27+00:00",
+    "defense": [
+     [
+      "Moser",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "D'Astous",
+      "Crozier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Guentzel",
+      "Cirelli",
+      "Pelletier"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Hedman"
+     ],
+     [
+      "Viel",
+      "O'Reilly",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-20T21:44:00+00:00",
+    "ref": "2134766796192493758"
+   },
    "nhlcom": {
     "at": "2026-12-20T16:52:30+00:00",
     "defense": [
