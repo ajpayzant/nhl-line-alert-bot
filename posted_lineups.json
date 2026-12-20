@@ -4398,7 +4398,7 @@
     "via": "Rachel Lenzi"
    },
    "gameday": {
-    "at": "2026-12-20T14:56:35+00:00",
+    "at": "2026-12-20T22:38:29+00:00",
     "defense": [
      [
       "Zellweger",
@@ -4407,6 +4407,10 @@
      [
       "Power",
       "Schneider"
+     ],
+     [
+      "Timmins",
+      "Metsa"
      ]
     ],
     "extra": [],
@@ -4428,14 +4432,14 @@
      ],
      [
       "Malenstyn",
-      "Danforth",
-      "Carrick"
+      "Carrick",
+      "Danforth"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-20T14:55:28+00:00",
-    "ref": "2134663982170492943",
-    "via": "@rachelmlenzi"
+    "goalie": "Luukkonen",
+    "info_at": "2026-12-20T22:38:04+00:00",
+    "ref": "2134780400480538708",
+    "via": "@engelheather"
    },
    "nhlcom": {
     "at": "2026-12-20T16:07:48+00:00",
