@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-20T20:29:23.337Z",
+ "article_updated": "2026-12-20T21:42:45.238Z",
  "lineups": {
   "2026-12-17:BOS": {
    "article_updated": "2026-12-17T17:23:42.957Z",
@@ -3276,7 +3276,7 @@
    ]
   },
   "2026-12-20:WPG": {
-   "article_updated": "2026-12-20T17:53:14.587Z",
+   "article_updated": "2026-12-20T21:42:45.238Z",
    "defense": [
     [
      "Josh Morrissey",
@@ -3315,13 +3315,14 @@
     ]
    ],
    "goalies": [
-    "Nico Daws",
-    "Stuart Skinner"
+    "Stuart Skinner",
+    "Isaac Poulter"
    ],
    "scratched": [
     "Henry Thrun",
     "Tyrel Bauer",
-    "Isak Rosen"
+    "Isak Rosen",
+    "Nico Daws"
    ]
   }
  },
