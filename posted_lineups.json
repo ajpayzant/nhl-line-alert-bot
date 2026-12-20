@@ -5575,48 +5575,48 @@
   },
   "WPG": {
    "dfo": {
-    "at": "2026-12-20T12:18:49+00:00",
+    "at": "2026-12-20T21:42:43+00:00",
     "defense": [
      [
-      "?Morrissey",
-      "?Salomonsson"
+      "Morrissey",
+      "Salomonsson"
      ],
      [
-      "?Samberg",
-      "?Pionk"
+      "Samberg",
+      "Pionk"
      ],
      [
-      "?Ferraro",
-      "?Fleury"
+      "Ferraro",
+      "Thrun"
      ]
     ],
     "extra": [],
     "forwards": [
      [
-      "?Connor",
-      "?Scheifele",
-      "?Björck"
+      "Connor",
+      "Scheifele",
+      "Björck"
      ],
      [
-      "?Perfetti",
-      "?Barron",
-      "?Vilardi"
+      "Perfetti",
+      "Barron",
+      "Vilardi"
      ],
      [
-      "?Iafallo",
-      "?Lowry",
-      "?Mercer"
+      "Iafallo",
+      "Lowry",
+      "Mercer"
      ],
      [
-      "?Koepke",
-      "?Namestnikov",
-      "?Yager"
+      "Koepke",
+      "Namestnikov",
+      "Rosen"
      ]
     ],
-    "goalie": "?Daws",
-    "info_at": "2026-12-19T23:42:55+00:00",
-    "ref": "2134434331032715754",
-    "via": "Connor Hrabchak"
+    "goalie": "Daws",
+    "info_at": "2026-12-20T21:36:20+00:00",
+    "ref": "2134764864501657932",
+    "via": "Mitchell Clinton"
    },
    "gameday": {
     "at": "2026-12-20T21:37:31+00:00",

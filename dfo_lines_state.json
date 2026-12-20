@@ -781,7 +781,6 @@
       "Bj\u00f6rck",
       "Connor",
       "Ferraro",
-      "Fleury",
       "Iafallo",
       "Koepke",
       "Lowry",
@@ -790,15 +789,16 @@
       "Namestnikov",
       "Perfetti",
       "Pionk",
+      "Rosen",
       "Salomonsson",
       "Samberg",
       "Scheifele",
-      "Vilardi",
-      "Yager"
+      "Thrun",
+      "Vilardi"
     ],
-    "signature": "[[[\"Connor\", \"Scheifele\", \"Bj\\u00f6rck\"], [\"Perfetti\", \"Barron\", \"Vilardi\"], [\"Iafallo\", \"Lowry\", \"Mercer\"], [\"Koepke\", \"Namestnikov\", \"Yager\"]], [[\"Morrissey\", \"Salomonsson\"], [\"Samberg\", \"Pionk\"], [\"Ferraro\", \"Fleury\"]], [\"Daws\"], [\"Vilardi\", \"Scheifele\", \"Perfetti\", \"Morrissey\", \"Connor\"]]",
-    "source": "https://x.com/ConnorHrabchak1/status/2134434331032715754",
-    "updated_at": "2026-12-19T23:47:36.018Z"
+    "signature": "[[[\"Connor\", \"Scheifele\", \"Bj\\u00f6rck\"], [\"Perfetti\", \"Barron\", \"Vilardi\"], [\"Iafallo\", \"Lowry\", \"Mercer\"], [\"Koepke\", \"Namestnikov\", \"Rosen\"]], [[\"Morrissey\", \"Salomonsson\"], [\"Samberg\", \"Pionk\"], [\"Ferraro\", \"Thrun\"]], [\"Daws\"], [\"Vilardi\", \"Scheifele\", \"Perfetti\", \"Morrissey\", \"Connor\"]]",
+    "source": "https://x.com/MitchellClinton/status/2134764864501657932?a=H8qNVWzT4UoBSFz6fbU&s=20",
+    "updated_at": "2026-12-20T21:38:01.224Z"
   },
   "WSH": {
     "goalie": "Thompson",
