@@ -229,9 +229,9 @@
       "Robertson",
       "Steel"
     ],
-    "signature": "[[[\"Hryckowian\", \"Johnston\", \"Benn\"], [\"Robertson\", \"Hintz\", \"Hyry\"], [\"Kiviranta\", \"Steel\", \"Perron\"], [\"Blackwell\", \"Back\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Capobianco\", \"Burroughs\"]], [\"DeSmith\"], [\"Johnston\", \"Hintz\", \"Benn\", \"Heiskanen\", \"Robertson\"], [\"Bichsel\"]]",
-    "source": "DFO Projections",
-    "updated_at": "2026-12-20T17:13:52.226Z"
+    "signature": "[[[\"Hryckowian\", \"Johnston\", \"Benn\"], [\"Robertson\", \"Hintz\", \"Hyry\"], [\"Kiviranta\", \"Steel\", \"Perron\"], [\"Blackwell\", \"Back\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Bichsel\", \"Burroughs\"]], [\"DeSmith\"], [\"Johnston\", \"Hintz\", \"Benn\", \"Heiskanen\", \"Robertson\"], [\"Capobianco\"]]",
+    "source": "https://x.com/RobertTiffin/status/2134774932743573540?a=3IaIGJr6hT2EW8rRvQk&s=20",
+    "updated_at": "2026-12-20T22:17:14.703Z"
   },
   "DET": {
     "goalie": "Postava",
@@ -700,7 +700,7 @@
   "UTA": {
     "goalie": "Vejmelka",
     "players": [
-      "Borikov",
+      "Cooley",
       "Crouse",
       "Guenther",
       "Hayton",
@@ -719,9 +719,9 @@
       "Weegar",
       "Yamamoto"
     ],
-    "signature": "[[[\"Borikov\", \"Schmaltz\", \"Keller\"], [\"Lee\", \"Trocheck\", \"Guenther\"], [\"McBain\", \"Hayton\", \"Crouse\"], [\"O'Brien\", \"Stenlund\", \"Yamamoto\"]], [[\"Sergachev\", \"Peeke\"], [\"Simashev\", \"Weegar\"], [\"Schmidt\", \"Marino\"]], [\"Vejmelka\"], [\"Guenther\", \"Trocheck\", \"Schmaltz\", \"Sergachev\", \"Keller\"]]",
-    "source": "https://x.com/utahmammoth/status/2134381311112691934",
-    "updated_at": "2026-12-19T20:13:54.209Z"
+    "signature": "[[[\"Schmaltz\", \"Cooley\", \"Keller\"], [\"Lee\", \"Trocheck\", \"Guenther\"], [\"McBain\", \"Hayton\", \"Crouse\"], [\"O'Brien\", \"Stenlund\", \"Yamamoto\"]], [[\"Sergachev\", \"Peeke\"], [\"Simashev\", \"Weegar\"], [\"Schmidt\", \"Marino\"]], [\"Vejmelka\"], [\"Guenther\", \"Cooley\", \"Schmaltz\", \"Sergachev\", \"Keller\"]]",
+    "source": "DFO Projections",
+    "updated_at": "2026-12-20T22:14:03.382Z"
   },
   "VAN": {
     "goalie": "Merilainen",
