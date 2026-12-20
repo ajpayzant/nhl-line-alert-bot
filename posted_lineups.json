@@ -4738,6 +4738,94 @@
     "info_at": "2026-12-20T16:06:44+00:00"
    }
   },
+  "NJD": {
+   "nhlcom": {
+    "at": "2026-12-20T17:25:52+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Mantha",
+      "Rodrigues",
+      "Bratt"
+     ],
+     [
+      "Boqvist",
+      "Glass",
+      "Noesen"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-20T17:25:40+00:00"
+   }
+  },
+  "NSH": {
+   "nhlcom": {
+    "at": "2026-12-20T17:25:52+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Hunt"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Bourque"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Niederreiter",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-20T17:25:40+00:00"
+   }
+  },
   "OTT": {
    "dfo": {
     "at": "2026-12-20T12:48:37+00:00",
