@@ -5135,6 +5135,50 @@
     "ref": "2134704513751904540",
     "via": "Gabriela Carroll"
    },
+   "gameday": {
+    "at": "2026-12-20T18:14:32+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "York",
+      "Seeler"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zegras",
+      "Dvorak",
+      "Konecny"
+     ],
+     [
+      "Martone",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Foerster",
+      "Barkey",
+      "Knuble"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "Kolosov",
+    "info_at": "2026-12-20T18:13:47+00:00",
+    "ref": "2134713891565482437",
+    "via": "@gablcarroll"
+   },
    "nhlcom": {
     "at": "2026-12-20T16:07:48+00:00",
     "defense": [
