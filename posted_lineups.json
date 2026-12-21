@@ -5309,6 +5309,94 @@
     "info_at": "2026-12-21T17:21:47+00:00"
    }
   },
+  "UTA": {
+   "nhlcom": {
+    "at": "2026-12-21T19:08:51+00:00",
+    "defense": [
+     [
+      "Sergachev",
+      "Peeke"
+     ],
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Trocheck",
+      "Schmaltz"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Crouse",
+      "Hayton",
+      "McBain"
+     ],
+     [
+      "Yamamoto",
+      "Stenlund",
+      "Borikov"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-21T19:07:41+00:00"
+   }
+  },
+  "VAN": {
+   "nhlcom": {
+    "at": "2026-12-21T19:08:51+00:00",
+    "defense": [
+     [
+      "Pettersson",
+      "Hronek"
+     ],
+     [
+      "Oleksiak",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Ohgren",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Lekkerimäki"
+     ],
+     [
+      "Karlsson",
+      "Quillan",
+      "Gallagher"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Reinhardt"
+     ]
+    ],
+    "goalie": "Meriläinen",
+    "info_at": "2026-12-21T19:07:41+00:00"
+   }
+  },
   "WSH": {
    "dfo": {
     "at": "2026-12-21T18:43:41+00:00",
