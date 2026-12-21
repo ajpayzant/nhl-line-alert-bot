@@ -4759,6 +4759,48 @@
     "goalie": "",
     "info_at": "2026-12-21T19:48:10+00:00",
     "ref": "2135100032345161974"
+   },
+   "nhlcom": {
+    "at": "2026-12-21T20:33:41+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Bussi",
+    "info_at": "2026-12-21T20:33:37+00:00"
    }
   },
   "CBJ": {
@@ -5575,6 +5617,50 @@
     ],
     "goalie": "Meriläinen",
     "info_at": "2026-12-21T19:07:41+00:00"
+   }
+  },
+  "VGK": {
+   "nhlcom": {
+    "at": "2026-12-21T20:33:41+00:00",
+    "defense": [
+     [
+      "Theodore",
+      "McNabb"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Bowman"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Lavoie",
+      "Hertl",
+      "Bowman"
+     ],
+     [
+      "Rondbjerg",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hill",
+    "info_at": "2026-12-21T20:33:37+00:00"
    }
   },
   "WSH": {
