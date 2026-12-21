@@ -4670,6 +4670,94 @@
     "ref": "2134432663515849044",
     "via": "Mark Scheig"
    }
+  },
+  "TOR": {
+   "nhlcom": {
+    "at": "2026-12-21T14:27:27+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Ekman-Larsson",
+      "Danford"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Roslovic",
+      "Matthews",
+      "Marchenko"
+     ],
+     [
+      "Paul",
+      "Tavares",
+      "Cowan"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Nylander"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2026-12-21T14:27:11+00:00"
+   }
+  },
+  "WSH": {
+   "nhlcom": {
+    "at": "2026-12-21T14:27:27+00:00",
+    "defense": [
+     [
+      "Sandin",
+      "Roy"
+     ],
+     [
+      "Fehérváry",
+      "Desharnais"
+     ],
+     [
+      "Hutson",
+      "St. Ivany"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Kyrou"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Tuch"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Miroshnichenko",
+      "Sourdif",
+      "Wilson"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-21T14:27:11+00:00"
+   }
   }
  }
 }
