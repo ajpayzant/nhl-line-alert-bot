@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-21T17:21:47.117Z",
+ "article_updated": "2026-12-21T17:45:10.826Z",
  "lineups": {
   "2026-12-18:ANA": {
    "article_updated": "2026-12-18T18:05:44.922Z",
@@ -2506,7 +2506,7 @@
    ]
   },
   "2026-12-21:STL": {
-   "article_updated": "2026-12-21T17:14:35.141Z",
+   "article_updated": "2026-12-21T17:45:10.826Z",
    "defense": [
     [
      "Philip Broberg",
@@ -2525,7 +2525,7 @@
    "forwards": [
     [
      "Jake Neighbours",
-     "Pavel Buchnevich",
+     "Robert Thomas",
      "Jimmy Snuggerud"
     ],
     [
@@ -2534,14 +2534,14 @@
      "Jonatan Berggren"
     ],
     [
-     "Robert Thomas",
+     "Aleksanteri Kaskimaki",
      "Dylan Holloway",
-     "Otto Stenberg"
+     "Pavel Buchnevich"
     ],
     [
-     "Alexey Toropchenko",
+     "Otto Stenberg",
      "Pius Suter",
-     "Ross Johnston"
+     "Alexey Toropchenko"
     ]
    ],
    "goalies": [
@@ -2551,7 +2551,7 @@
    "scratched": [
     "Nathan Walker",
     "Tyler Tucker",
-    "Aleksanteri Kaskimaki"
+    "Ross Johnston"
    ]
   },
   "2026-12-21:TOR": {
