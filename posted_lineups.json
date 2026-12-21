@@ -4625,6 +4625,52 @@
   }
  },
  "2026-12-21": {
+  "BOS": {
+   "gameday": {
+    "at": "2026-12-21T16:34:52+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "?Harris"
+     ],
+     [
+      "Lohrei",
+      "Jokiharju"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Mittelstadt",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Hagens",
+      "Minten",
+      "Geekie"
+     ],
+     [
+      "Khusnutdinov",
+      "Poitras",
+      "Peterka"
+     ],
+     [
+      "Jeannot",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-21T16:33:24+00:00",
+    "ref": "2135051017678901659",
+    "via": "@bellefraser1"
+   }
+  },
   "CBJ": {
    "dfo": {
     "at": "2026-12-21T12:32:49+00:00",
@@ -4669,6 +4715,84 @@
     "info_at": "2026-12-19T23:36:17+00:00",
     "ref": "2134432663515849044",
     "via": "Mark Scheig"
+   }
+  },
+  "DET": {
+   "gameday": {
+    "at": "2026-12-21T16:34:53+00:00",
+    "defense": [
+     [
+      "Johansson",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Faulk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ],
+     [
+      "Kasper",
+      "Danielson",
+      "Mazur"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-21T16:33:36+00:00",
+    "ref": "2135051066588778911",
+    "via": "@AnsarKhanMLive"
+   }
+  },
+  "PIT": {
+   "gameday": {
+    "at": "2026-12-21T16:34:54+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Novak",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Koivunen",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "Soderblom",
+      "Lapierre",
+      "McGroarty"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-21T16:33:47+00:00",
+    "ref": "2135051113325805657",
+    "via": "@PensInsideScoop"
    }
   },
   "TOR": {
