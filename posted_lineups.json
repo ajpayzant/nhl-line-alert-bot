@@ -4671,6 +4671,52 @@
     "via": "@bellefraser1"
    }
   },
+  "CAR": {
+   "gameday": {
+    "at": "2026-12-21T19:51:45+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [
+     "Välimäki"
+    ],
+    "forwards": [
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ],
+     [
+      "Deslauriers",
+      "Kotkaniemi"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-21T19:48:10+00:00",
+    "ref": "2135100032345161974"
+   }
+  },
   "CBJ": {
    "dfo": {
     "at": "2026-12-21T12:32:49+00:00",
