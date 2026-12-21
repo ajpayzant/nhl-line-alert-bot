@@ -701,6 +701,7 @@
   "UTA": {
     "goalie": "Vejmelka",
     "players": [
+      "Borikov",
       "Cooley",
       "Crouse",
       "Guenther",
@@ -709,7 +710,6 @@
       "Lee",
       "Marino",
       "McBain",
-      "O'Brien",
       "Peeke",
       "Schmaltz",
       "Schmidt",
@@ -720,9 +720,9 @@
       "Weegar",
       "Yamamoto"
     ],
-    "signature": "[[[\"Schmaltz\", \"Cooley\", \"Keller\"], [\"Lee\", \"Trocheck\", \"Guenther\"], [\"McBain\", \"Hayton\", \"Crouse\"], [\"O'Brien\", \"Stenlund\", \"Yamamoto\"]], [[\"Sergachev\", \"Peeke\"], [\"Simashev\", \"Weegar\"], [\"Schmidt\", \"Marino\"]], [\"Vejmelka\"], [\"Guenther\", \"Cooley\", \"Schmaltz\", \"Sergachev\", \"Keller\"]]",
-    "source": "DFO Projections",
-    "updated_at": "2026-12-20T22:14:03.382Z"
+    "signature": "[[[\"Schmaltz\", \"Trocheck\", \"Keller\"], [\"Lee\", \"Cooley\", \"Guenther\"], [\"McBain\", \"Hayton\", \"Crouse\"], [\"Borikov\", \"Stenlund\", \"Yamamoto\"]], [[\"Sergachev\", \"Peeke\"], [\"Simashev\", \"Weegar\"], [\"Schmidt\", \"Marino\"]], [\"Vejmelka\"], [\"Guenther\", \"Cooley\", \"Schmaltz\", \"Sergachev\", \"Keller\"]]",
+    "source": "",
+    "updated_at": "2026-12-21T22:56:04.437Z"
   },
   "VAN": {
     "goalie": "Merilainen",
