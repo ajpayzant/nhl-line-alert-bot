@@ -238,6 +238,7 @@
     "players": [
       "Arvidsson",
       "Brandsegg-Nyg\u00e5rd",
+      "Chiarot",
       "Compher",
       "Copp",
       "Dach",
@@ -254,9 +255,9 @@
       "Seider",
       "Wallinder"
     ],
-    "signature": "[[[\"DeBrincat\", \"Finnie\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Arvidsson\", \"Copp\", \"Raymond\"], [\"Compher\", \"Dach\", \"Kolesar\"], [\"Danielson\", \"Kasper\", \"Mazur\"]], [[\"Johansson\", \"Seider\"], [\"Edvinsson\", \"Faulk\"], [\"Wallinder\", \"Johansson\"]], [\"Postava\"], [\"Arvidsson\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020578",
-    "updated_at": "2026-12-21T15:26:35.224Z"
+    "signature": "[[[\"DeBrincat\", \"Finnie\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Arvidsson\", \"Copp\", \"Raymond\"], [\"Compher\", \"Dach\", \"Kolesar\"], [\"Kasper\", \"Danielson\", \"Mazur\"]], [[\"Johansson\", \"Seider\"], [\"Edvinsson\", \"Faulk\"], [\"Wallinder\", \"Chiarot\"]], [\"Postava\"], [\"Arvidsson\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"]]",
+    "source": "https://x.com/AnsarKhanMLive/status/2135048454221210079?s=20",
+    "updated_at": "2026-12-21T18:11:12.537Z"
   },
   "EDM": {
     "goalie": "Levi",
@@ -357,8 +358,8 @@
       "Yurov"
     ],
     "signature": "[[[\"Kaprizov\", \"Eriksson Ek\", \"Boldy\"], [\"Shabanov\", \"Hartman\", \"Brink\"], [\"Coleman\", \"Yurov\", \"McCarron\"], [\"Foligno\", \"Sturm\", \"Foligno\"]], [[\"Hughes\", \"Faber\"], [\"Brodin\", \"Spurgeon\"], [\"Maatta\", \"Bogosian\"]], [\"Wallstedt\"], [\"Boldy\", \"Eriksson Ek\", \"Shabanov\", \"Hughes\", \"Kaprizov\"]]",
-    "source": "https://x.com/mnwildPR/status/2134438761694101567",
-    "updated_at": "2026-12-20T00:02:31.380Z"
+    "source": "https://x.com/RussoHockey/status/2135062850247041120",
+    "updated_at": "2026-12-21T18:10:28.978Z"
   },
   "MTL": {
     "goalie": "Fowler",
@@ -555,17 +556,17 @@
       "Korczak",
       "Lapierre",
       "Letang",
+      "Malkin",
       "McGroarty",
       "Novak",
       "Robertson",
       "Rust",
       "Soderblom",
-      "Stastney",
-      "Zonnon"
+      "Stastney"
     ],
-    "signature": "[[[\"Novak\", \"Crosby\", \"Rust\"], [\"McGroarty\", \"Kindel\", \"Koivunen\"], [\"Soderblom\", \"Lapierre\", \"Robertson\"], [\"Dewar\", \"Zonnon\", \"Calvert\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"Carlile\", \"Letang\"]], [\"Silovs\"], [\"Kindel\", \"Crosby\", \"Rust\", \"Karlsson\", \"Novak\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020563",
-    "updated_at": "2026-12-19T16:23:13.341Z"
+    "signature": "[[[\"Novak\", \"Crosby\", \"Rust\"], [\"Koivunen\", \"Kindel\", \"Malkin\"], [\"Soderblom\", \"Lapierre\", \"McGroarty\"], [\"Dewar\", \"Calvert\", \"Robertson\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"Carlile\", \"Letang\"]], [\"Silovs\"], [\"Kindel\", \"Crosby\", \"Rust\", \"Karlsson\", \"Novak\"]]",
+    "source": "https://x.com/PensInsideScoop/status/2135047645496279126",
+    "updated_at": "2026-12-21T18:12:12.604Z"
   },
   "SEA": {
     "goalie": "Grubauer",
@@ -620,15 +621,15 @@
     "updated_at": "2026-12-20T02:43:30.355Z"
   },
   "STL": {
-    "goalie": "Hofer",
+    "goalie": "Binnington",
     "players": [
       "Barron",
       "Berggren",
       "Broberg",
+      "Buchnevich",
       "Carlo",
       "Fowler",
       "Holloway",
-      "Johnston",
       "Kaskimaki",
       "Mailloux",
       "McMichael",
@@ -641,9 +642,9 @@
       "Thomas",
       "Toropchenko"
     ],
-    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"McMichael\", \"McTavish\", \"Berggren\"], [\"Kaskimaki\", \"Holloway\", \"Stenberg\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Fowler\", \"Carlo\"], [\"Barron\", \"Mailloux\"]], [\"Hofer\"], [\"Neighbours\", \"Thomas\", \"McTavish\", \"Snuggerud\", \"Broberg\"]]",
-    "source": "https://www.nhl.com/blues/news/projected-lineup-dec-19-at-washington",
-    "updated_at": "2026-12-19T22:50:07.252Z"
+    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"McMichael\", \"McTavish\", \"Berggren\"], [\"Kaskimaki\", \"Holloway\", \"Buchnevich\"], [\"Stenberg\", \"Suter\", \"Toropchenko\"]], [[\"Broberg\", \"Parayko\"], [\"Barron\", \"Mailloux\"], [\"Fowler\", \"Carlo\"]], [\"Binnington\"], [\"Neighbours\", \"Thomas\", \"McTavish\", \"Snuggerud\", \"Broberg\"]]",
+    "source": "https://www.nhl.com/blues/news/projected-lineup-dec-21-at-florida-x2888",
+    "updated_at": "2026-12-21T18:09:37.548Z"
   },
   "TBL": {
     "goalie": "Hildeby",
@@ -811,19 +812,19 @@
       "Hutson",
       "Kyrou",
       "Leonard",
+      "Liljegren",
       "Miroshnichenko",
       "Ovechkin",
       "Protas",
       "Roy",
       "Sandin",
       "Sourdif",
-      "St. Ivany",
       "Strome",
       "Tuch",
       "Wilson"
     ],
-    "signature": "[[[\"Protas\", \"Dubois\", \"Kyrou\"], [\"Leonard\", \"Protas\", \"Tuch\"], [\"Ovechkin\", \"Strome\", \"Beauvillier\"], [\"Miroshnichenko\", \"Sourdif\", \"Wilson\"]], [[\"Sandin\", \"Roy\"], [\"Fehervary\", \"Desharnais\"], [\"Hutson\", \"St. Ivany\"]], [\"Thompson\"], [\"Protas\", \"Dubois\", \"Tuch\", \"Leonard\", \"Hutson\"]]",
-    "source": "https://x.com/sammisilber/status/2134432232920203311",
-    "updated_at": "2026-12-19T23:38:07.650Z"
+    "signature": "[[[\"Protas\", \"Dubois\", \"Tuch\"], [\"Leonard\", \"Protas\", \"Kyrou\"], [\"Ovechkin\", \"Strome\", \"Beauvillier\"], [\"Miroshnichenko\", \"Sourdif\", \"Wilson\"]], [[\"Sandin\", \"Roy\"], [\"Fehervary\", \"Desharnais\"], [\"Hutson\", \"Liljegren\"]], [\"Thompson\"], [\"Protas\", \"Dubois\", \"Tuch\", \"Leonard\", \"Hutson\"]]",
+    "source": "https://www.nhl.com/capitals/news/caps-look-to-fall-in-line-ahead-of-holiday-break",
+    "updated_at": "2026-12-21T18:12:55.822Z"
   }
 }
