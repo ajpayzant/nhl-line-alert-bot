@@ -5192,7 +5192,7 @@
   },
   "TOR": {
    "dfo": {
-    "at": "2026-12-21T18:08:42+00:00",
+    "at": "2026-12-21T18:43:41+00:00",
     "defense": [
      [
       "McCabe",
@@ -5225,15 +5225,15 @@
       "Nylander"
      ],
      [
-      "Duhaime",
+      "Joshua",
       "Blueger",
-      "Joshua"
+      "Duhaime"
      ]
     ],
     "goalie": "Bobrovsky",
-    "info_at": "2026-12-20T17:10:23+00:00",
-    "ref": "2134697938328965186",
-    "via": "Andre Leal"
+    "info_at": "2026-12-21T18:38:56+00:00",
+    "ref": "2135082608363008228",
+    "via": "David Alter"
    },
    "gameday": {
     "at": "2026-12-21T18:41:49+00:00",
@@ -5311,7 +5311,7 @@
   },
   "WSH": {
    "dfo": {
-    "at": "2026-12-21T18:13:44+00:00",
+    "at": "2026-12-21T18:43:41+00:00",
     "defense": [
      [
       "Sandin",
@@ -5331,26 +5331,27 @@
      [
       "Protas",
       "Dubois",
-      "Tuch"
+      "Wilson"
      ],
      [
       "Leonard",
       "Protas",
+      "Tuch"
+     ],
+     [
+      "Beauvillier",
+      "Strome",
       "Kyrou"
      ],
      [
       "Ovechkin",
-      "Strome",
-      "Beauvillier"
-     ],
-     [
-      "Miroshnichenko",
       "Sourdif",
-      "Wilson"
+      "Miroshnichenko"
      ]
     ],
     "goalie": "Thompson",
-    "info_at": "2026-12-21T18:12:55+00:00",
+    "info_at": "2026-12-21T18:39:53+00:00",
+    "ref": "2135082846448386213",
     "via": "Mike Vogel"
    },
    "nhlcom": {
