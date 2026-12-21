@@ -306,9 +306,9 @@
       "Verhaeghe",
       "Vilmanis"
     ],
-    "signature": "[[[\"Tkachuk\", \"Barkov\", \"Reinhart\"], [\"Verhaeghe\", \"Bennett\", \"Tkachuk\"], [\"Luostarinen\", \"Lundell\", \"Marchand\"], [\"Vilmanis\", \"Eller\", \"Hathaway\"]], [[\"Forsling\", \"Ekblad\"], [\"Mikkola\", \"Jones\"], [\"Balinskis\", \"Kulikov\"]], [\"Markstrom\"], [\"Tkachuk\", \"Barkov\", \"Reinhart\", \"Jones\", \"Tkachuk\"]]",
-    "source": "https://www.nhl.com/panthers/news/preview-panthers-host-blues-in-final-game-before-holiday-break",
-    "updated_at": "2026-12-21T22:27:37.815Z"
+    "signature": "[[[\"Verhaeghe\", \"Barkov\", \"Reinhart\"], [\"Tkachuk\", \"Bennett\", \"Tkachuk\"], [\"Luostarinen\", \"Lundell\", \"Marchand\"], [\"Hathaway\", \"Eller\", \"Vilmanis\"]], [[\"Forsling\", \"Ekblad\"], [\"Mikkola\", \"Jones\"], [\"Balinskis\", \"Kulikov\"]], [\"Markstrom\"], [\"Tkachuk\", \"Barkov\", \"Reinhart\", \"Jones\", \"Tkachuk\"]]",
+    "source": "https://x.com/JamesonCoop/status/2135157549120811141",
+    "updated_at": "2026-12-21T23:40:09.571Z"
   },
   "LAK": {
     "goalie": "Forsberg",
@@ -529,18 +529,18 @@
       "Drysdale",
       "Dvorak",
       "Foerster",
+      "Jiricek",
       "Knuble",
       "Konecny",
       "Martone",
       "Ristolainen",
       "Sanheim",
-      "Seeler",
       "York",
       "Zegras"
     ],
-    "signature": "[[[\"Zegras\", \"Dvorak\", \"Konecny\"], [\"Bunting\", \"Cates\", \"Martone\"], [\"Foerster\", \"Barkey\", \"Knuble\"], [\"Couturier\", \"Acciari\"]], [[\"Sanheim\", \"Ristolainen\"], [\"Benoit\", \"Drysdale\"], [\"York\", \"Seeler\"]], [\"Woll\"], [\"Bunting\", \"Barkey\", \"Martone\", \"Zegras\", \"Drysdale\"], [\"Bonk\"]]",
-    "source": "",
-    "updated_at": "2026-12-21T21:27:54.346Z"
+    "signature": "[[[\"Zegras\", \"Dvorak\", \"Konecny\"], [\"Foerster\", \"Barkey\", \"Knuble\"], [\"Bunting\", \"Couturier\", \"Acciari\"], [\"Cates\", \"Martone\"]], [[\"Sanheim\", \"Ristolainen\"], [\"Benoit\", \"Drysdale\"], [\"York\", \"Bonk\"]], [\"Woll\"], [\"Bunting\", \"Barkey\", \"Martone\", \"Zegras\", \"Drysdale\"], [\"Jiricek\"]]",
+    "source": "https://x.com/JHallNBCS/status/2135157738158407807",
+    "updated_at": "2026-12-21T23:38:51.611Z"
   },
   "PIT": {
     "goalie": "Silovs",
