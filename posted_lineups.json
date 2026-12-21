@@ -4759,6 +4759,52 @@
     "info_at": "2026-12-21T18:01:26+00:00"
    }
   },
+  "CGY": {
+   "gameday": {
+    "at": "2026-12-21T19:41:31+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Pachal"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Farabee",
+      "Frost",
+      "Suniev"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Strome",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-21T19:40:30+00:00",
+    "ref": "2135098101027537299",
+    "via": "@dwillsnhl"
+   }
+  },
   "DET": {
    "dfo": {
     "at": "2026-12-21T18:13:44+00:00",
