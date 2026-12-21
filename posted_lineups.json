@@ -5887,6 +5887,50 @@
    }
   },
   "SEA": {
+   "dfo": {
+    "at": "2026-12-21T00:55:46+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Evans"
+     ],
+     [
+      "Mahura",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "McCann",
+      "Stephenson",
+      "Gaudreau"
+     ],
+     [
+      "Winterton",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "McMann",
+      "Meyers",
+      "Melanson"
+     ]
+    ],
+    "goalie": "Grubauer",
+    "info_at": "2026-12-21T00:50:18+00:00",
+    "ref": "2134813678528540933",
+    "via": "Seattle Kraken"
+   },
    "nhlcom": {
     "at": "2026-12-20T18:36:40+00:00",
     "defense": [
