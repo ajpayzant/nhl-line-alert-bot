@@ -5016,6 +5016,50 @@
    }
   },
   "TOR": {
+   "dfo": {
+    "at": "2026-12-21T18:08:42+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Ekman-Larsson",
+      "Danford"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Marchenko",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Paul",
+      "Tavares",
+      "Cowan"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Nylander"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Bobrovsky",
+    "info_at": "2026-12-20T17:10:23+00:00",
+    "ref": "2134697938328965186",
+    "via": "Andre Leal"
+   },
    "nhlcom": {
     "at": "2026-12-21T17:22:30+00:00",
     "defense": [
