@@ -5240,6 +5240,51 @@
    }
   },
   "PHI": {
+   "gameday": {
+    "at": "2026-12-21T23:38:27+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "York",
+      "Bonk"
+     ]
+    ],
+    "extra": [
+     "Jiricek"
+    ],
+    "forwards": [
+     [
+      "Zegras",
+      "Dvorak",
+      "Konecny"
+     ],
+     [
+      "Foerster",
+      "Barkey",
+      "Knuble"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Acciari"
+     ],
+     [
+      "Cates",
+      "Martone"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-21T23:38:13+00:00",
+    "ref": "2135157924918092213",
+    "via": "@SGNolan"
+   },
    "nhlcom": {
     "at": "2026-12-21T21:54:29+00:00",
     "defense": [
