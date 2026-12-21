@@ -4850,6 +4850,50 @@
    }
   },
   "CGY": {
+   "dfo": {
+    "at": "2026-12-21T20:23:37+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Pachal"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Farabee",
+      "Frost",
+      "Suniev"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Strome",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Cooley",
+    "info_at": "2026-12-21T19:31:01+00:00",
+    "ref": "2135095716905152951",
+    "via": "Derek Wills"
+   },
    "gameday": {
     "at": "2026-12-21T19:41:31+00:00",
     "defense": [
