@@ -4754,6 +4754,50 @@
     "via": "@AnsarKhanMLive"
    }
   },
+  "FLA": {
+   "nhlcom": {
+    "at": "2026-12-21T17:15:36+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Hathaway",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2026-12-21T17:14:35+00:00"
+   }
+  },
   "PIT": {
    "gameday": {
     "at": "2026-12-21T16:34:54+00:00",
@@ -4793,6 +4837,50 @@
     "info_at": "2026-12-21T16:33:47+00:00",
     "ref": "2135051113325805657",
     "via": "@PensInsideScoop"
+   }
+  },
+  "STL": {
+   "nhlcom": {
+    "at": "2026-12-21T17:15:36+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Buchnevich",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Thomas",
+      "Holloway",
+      "Stenberg"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-21T17:14:35+00:00"
    }
   },
   "TOR": {
