@@ -4,7 +4,6 @@
     "players": [
       "Carlsson",
       "Caulfield",
-      "Colangelo",
       "Gauthier",
       "Granlund",
       "Greer",
@@ -19,11 +18,12 @@
       "Poehling",
       "Sennecke",
       "Solberg",
+      "Vatrano",
       "Wahlberg"
     ],
-    "signature": "[[[\"Wahlberg\", \"Carlsson\", \"Gauthier\"], [\"Killorn\", \"Granlund\", \"Sennecke\"], [\"Myatovic\", \"Poehling\", \"Caulfield\"], [\"Greer\", \"Nesterenko\", \"Colangelo\"]], [[\"Lacombe\", \"Moore\"], [\"Solberg\", \"Luneau\"], [\"Mintyukov\", \"Helleson\"]], [\"Husso\"], [\"Sennecke\", \"Carlsson\", \"Granlund\", \"Lacombe\", \"Gauthier\"]]",
+    "signature": "[[[\"Wahlberg\", \"Carlsson\", \"Gauthier\"], [\"Killorn\", \"Granlund\", \"Sennecke\"], [\"Myatovic\", \"Poehling\", \"Caulfield\"], [\"Greer\", \"Nesterenko\", \"Vatrano\"]], [[\"Lacombe\", \"Moore\"], [\"Solberg\", \"Luneau\"], [\"Mintyukov\", \"Helleson\"]], [\"Husso\"], [\"Sennecke\", \"Carlsson\", \"Granlund\", \"Lacombe\", \"Gauthier\"]]",
     "source": "https://www.nhl.com/gamecenter/2026020564",
-    "updated_at": "2026-12-19T16:25:18.853Z"
+    "updated_at": "2026-12-20T23:56:52.469Z"
   },
   "BOS": {
     "goalie": "Swayman",

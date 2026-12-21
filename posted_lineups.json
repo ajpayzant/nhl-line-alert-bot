@@ -4177,6 +4177,49 @@
  },
  "2026-12-20": {
   "ANA": {
+   "dfo": {
+    "at": "2026-12-21T00:00:45+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Wahlberg",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Myatovic",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Nesterenko",
+      "Vatrano"
+     ]
+    ],
+    "goalie": "Husso",
+    "info_at": "2026-12-20T23:56:52+00:00",
+    "via": "NHL.com"
+   },
    "nhlcom": {
     "at": "2026-12-20T16:40:45+00:00",
     "defense": [
