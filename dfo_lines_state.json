@@ -214,6 +214,7 @@
       "Benn",
       "Bichsel",
       "Blackwell",
+      "Capobianco",
       "Harley",
       "Heiskanen",
       "Hintz",
@@ -226,10 +227,9 @@
       "Myers",
       "Perron",
       "Robertson",
-      "Seminoff",
       "Steel"
     ],
-    "signature": "[[[\"Robertson\", \"Hintz\", \"Hyry\"], [\"Hryckowian\", \"Johnston\", \"Benn\"], [\"Kiviranta\", \"Steel\", \"Perron\"], [\"Back\", \"Seminoff\", \"Blackwell\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Bichsel\", \"Myers\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Benn\", \"Heiskanen\", \"Robertson\"]]",
+    "signature": "[[[\"Robertson\", \"Hintz\", \"Hyry\"], [\"Hryckowian\", \"Johnston\", \"Benn\"], [\"Kiviranta\", \"Steel\", \"Perron\"], [\"Back\", \"Blackwell\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Bichsel\", \"Myers\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Benn\", \"Heiskanen\", \"Robertson\"], [\"Capobianco\"]]",
     "source": "https://x.com/RobertTiffin/status/2135415248312004928",
     "updated_at": "2026-12-22T17:44:36.555Z"
   },
