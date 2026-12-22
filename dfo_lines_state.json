@@ -130,7 +130,7 @@
     "updated_at": "2026-12-21T19:33:47.389Z"
   },
   "CGY": {
-    "goalie": "Cooley",
+    "goalie": "Wolf",
     "players": [
       "Backlund",
       "Castagna",
@@ -151,7 +151,7 @@
       "Suniev",
       "Whitecloud"
     ],
-    "signature": "[[[\"Huberdeau\", \"Pospisil\", \"Gridin\"], [\"Farabee\", \"Frost\", \"Suniev\"], [\"Sharangovich\", \"Backlund\", \"Coronato\"], [\"Strome\", \"Castagna\", \"Klapka\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Pachal\"]], [\"Cooley\"], [\"Coronato\", \"Frost\", \"Farabee\", \"Gridin\", \"Nemec\"]]",
+    "signature": "[[[\"Huberdeau\", \"Pospisil\", \"Gridin\"], [\"Farabee\", \"Frost\", \"Suniev\"], [\"Sharangovich\", \"Backlund\", \"Coronato\"], [\"Strome\", \"Castagna\", \"Klapka\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Pachal\"]], [\"Wolf\"], [\"Coronato\", \"Frost\", \"Farabee\", \"Gridin\", \"Nemec\"]]",
     "source": "https://x.com/dwillsnhl/status/2135095716905152951?s=20",
     "updated_at": "2026-12-21T20:23:16.198Z"
   },
@@ -751,7 +751,7 @@
     "updated_at": "2026-12-22T01:41:33.776Z"
   },
   "VGK": {
-    "goalie": "Hill",
+    "goalie": "Hart",
     "players": [
       "Andersson",
       "Barbashev",
@@ -772,7 +772,7 @@
       "Theodore",
       "Wotherspoon"
     ],
-    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Lavoie\", \"Hertl\", \"Bowman\"], [\"Rondbjerg\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Wotherspoon\", \"Andersson\"], [\"Lauzon\", \"Hanifin\"]], [\"Hill\"], [\"Stone\", \"Hertl\", \"Connelly\", \"Eichel\", \"Marner\"]]",
+    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Lavoie\", \"Hertl\", \"Bowman\"], [\"Rondbjerg\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Wotherspoon\", \"Andersson\"], [\"Lauzon\", \"Hanifin\"]], [\"Hart\"], [\"Stone\", \"Hertl\", \"Connelly\", \"Eichel\", \"Marner\"]]",
     "source": "https://x.com/h_kirk6/status/2135202548772717010?a=6VKLF_omLkHFl57zECA&s=20",
     "updated_at": "2026-12-22T02:36:48.416Z"
   },

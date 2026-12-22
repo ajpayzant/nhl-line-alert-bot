@@ -3795,6 +3795,52 @@
   }
  },
  "2026-12-22": {
+  "CGY": {
+   "dfo": {
+    "at": "2026-12-22T06:18:43+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Pachal"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Farabee",
+      "Frost",
+      "Suniev"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Strome",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-21T19:31:01+00:00",
+    "ref": "2135095716905152951",
+    "via": "Derek Wills"
+   }
+  },
   "MTL": {
    "dfo": {
     "at": "2026-12-22T06:13:36+00:00",
@@ -3885,6 +3931,52 @@
     "info_at": "2026-12-21T16:20:00+00:00",
     "ref": "2135047645496279126",
     "via": "@PensInsideScoop"
+   }
+  },
+  "VGK": {
+   "dfo": {
+    "at": "2026-12-22T06:18:43+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Stone"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Lavoie",
+      "Hertl",
+      "Bowman"
+     ],
+     [
+      "Rondbjerg",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hart",
+    "info_at": "2026-12-22T02:35:32+00:00",
+    "ref": "2135202548772717010",
+    "via": "Hannah Kirkell"
    }
   }
  }
