@@ -4945,6 +4945,52 @@
     "ref": "2135202548772717010",
     "via": "Hannah Kirkell"
    }
+  },
+  "WPG": {
+   "dfo": {
+    "at": "2026-12-22T18:04:45+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Ferraro"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Fleury",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Vilardi"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Mercer"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Rosen"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-12-22T17:37:57+00:00",
+    "ref": "2135429650793025843",
+    "via": "Mitchell Clinton"
+   }
   }
  }
 }
