@@ -3971,6 +3971,52 @@
     "via": "Derek Wills"
    }
   },
+  "DAL": {
+   "gameday": {
+    "at": "2026-12-22T16:54:29+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Bichsel",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Steel",
+      "Perron"
+     ],
+     [
+      "Bäck",
+      "Seminoff",
+      "Blackwell"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-22T16:53:51+00:00",
+    "ref": "2135418553243402550",
+    "via": "@RobertTiffin"
+   }
+  },
   "DET": {
    "nhlcom": {
     "at": "2026-12-22T16:48:30+00:00",
