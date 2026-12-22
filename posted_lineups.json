@@ -4412,7 +4412,7 @@
   },
   "LAK": {
    "dfo": {
-    "at": "2026-12-22T18:14:43+00:00",
+    "at": "2026-12-22T18:24:41+00:00",
     "defense": [
      [
       "Gustafsson",
@@ -4451,9 +4451,94 @@
      ]
     ],
     "goalie": "Forsberg",
-    "info_at": "2026-12-22T18:05:27+00:00",
-    "ref": "2135436568202731913",
-    "via": "Heather Rule"
+    "info_at": "2026-12-22T18:20:55+00:00",
+    "via": "Zach Dooley"
+   },
+   "nhlcom": {
+    "at": "2026-12-22T18:24:42+00:00",
+    "defense": [
+     [
+      "Gustafsson",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Doughty"
+     ],
+     [
+      "Anderson",
+      "Dumoulin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Perry",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Turcotte"
+     ]
+    ],
+    "goalie": "Forsberg",
+    "info_at": "2026-12-22T18:24:18+00:00"
+   }
+  },
+  "MIN": {
+   "nhlcom": {
+    "at": "2026-12-22T18:24:42+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Faber"
+     ],
+     [
+      "Brodin",
+      "Spurgeon"
+     ],
+     [
+      "Maatta",
+      "Bogosian"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Shabanov",
+      "Hartman",
+      "Brink"
+     ],
+     [
+      "Coleman",
+      "Yurov",
+      "McCarron"
+     ],
+     [
+      "Foligno",
+      "Sturm",
+      "Foligno"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2026-12-22T18:24:18+00:00"
    }
   },
   "MTL": {
