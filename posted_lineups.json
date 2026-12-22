@@ -5919,6 +5919,50 @@
    }
   },
   "VGK": {
+   "dfo": {
+    "at": "2026-12-22T02:38:46+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Wotherspoon",
+      "Andersson"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Stone"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Lavoie",
+      "Hertl",
+      "Bowman"
+     ],
+     [
+      "Rondbjerg",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hill",
+    "info_at": "2026-12-22T02:35:32+00:00",
+    "ref": "2135202548772717010",
+    "via": "Hannah Kirkell"
+   },
    "gameday": {
     "at": "2026-12-22T02:36:26+00:00",
     "defense": [
