@@ -4059,6 +4059,48 @@
     "info_at": "2026-12-22T15:56:53+00:00",
     "ref": "2135404217217221116",
     "via": "Amanda Stein"
+   },
+   "nhlcom": {
+    "at": "2026-12-22T16:34:42+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Mantha",
+      "Rodrigues",
+      "Bratt"
+     ],
+     [
+      "Lombardi",
+      "Glass",
+      "Boqvist"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-22T16:34:17+00:00"
    }
   },
   "NYI": {
@@ -4149,6 +4191,50 @@
     "info_at": "2026-12-22T15:35:07+00:00",
     "ref": "2135398736801272291",
     "via": "@stefen_rosner"
+   }
+  },
+  "NYR": {
+   "nhlcom": {
+    "at": "2026-12-22T16:34:42+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Durzi"
+     ],
+     [
+      "Robertson",
+      "Morrow"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Perreault",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Dorofeyev"
+     ],
+     [
+      "Cuylle",
+      "McLeod",
+      "Tarasenko"
+     ],
+     [
+      "Sasson",
+      "Laba",
+      "Chmelar"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2026-12-22T16:34:17+00:00"
    }
   },
   "PIT": {
