@@ -110,7 +110,6 @@
       "Coyle",
       "Del Bel Belluz",
       "Fabbro",
-      "Fantilli",
       "Garland",
       "Johnson",
       "Knies",
@@ -122,12 +121,13 @@
       "Pyyhtia",
       "Severson",
       "Sillinger",
+      "Voronkov",
       "Werenski",
       "Williams"
     ],
-    "signature": "[[[\"Knies\", \"Fantilli\", \"Garland\"], [\"Sillinger\", \"Del Bel Belluz\", \"Johnson\"], [\"Nichushkin\", \"Monahan\", \"Coyle\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Christiansen\", \"Fabbro\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020587",
-    "updated_at": "2026-12-22T15:15:21.030Z"
+    "signature": "[[[\"Nichushkin\", \"Monahan\", \"Coyle\"], [\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Sillinger\", \"Lundestrom\", \"Garland\"], [\"Pyyhtia\", \"Williams\", \"Voronkov\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Christiansen\", \"Fabbro\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
+    "source": "",
+    "updated_at": "2026-12-22T21:30:17.847Z"
   },
   "CGY": {
     "goalie": "Wolf",
