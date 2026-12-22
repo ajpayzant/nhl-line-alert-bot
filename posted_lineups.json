@@ -4104,6 +4104,50 @@
    }
   },
   "DAL": {
+   "dfo": {
+    "at": "2026-12-22T17:45:00+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Bichsel",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Steel",
+      "Perron"
+     ],
+     [
+      "Bäck",
+      "Seminoff",
+      "Blackwell"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-22T16:40:43+00:00",
+    "ref": "2135415248312004928",
+    "via": "Robert Tiffin"
+   },
    "gameday": {
     "at": "2026-12-22T16:54:29+00:00",
     "defense": [
@@ -4191,6 +4235,51 @@
     ],
     "goalie": "Postava",
     "info_at": "2026-12-22T16:47:59+00:00"
+   }
+  },
+  "LAK": {
+   "dfo": {
+    "at": "2026-12-22T17:44:59+00:00",
+    "defense": [
+     [
+      "Gustafsson",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Doughty"
+     ],
+     [
+      "Anderson",
+      "Dumoulin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Turcotte"
+     ]
+    ],
+    "goalie": "Forsberg",
+    "info_at": "2026-12-22T17:43:04+00:00",
+    "via": "Zach Dooley"
    }
   },
   "MTL": {
