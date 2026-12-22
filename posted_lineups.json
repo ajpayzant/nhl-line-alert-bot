@@ -3931,6 +3931,50 @@
     "info_at": "2026-12-22T15:31:37+00:00",
     "ref": "2135397856269725729",
     "via": "Stefen Rosner"
+   },
+   "gameday": {
+    "at": "2026-12-22T15:35:27+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Barzal",
+      "Palat"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Finley",
+      "Pageau",
+      "Maccelli"
+     ],
+     [
+      "MacLean",
+      "Cizikas",
+      "Engvall"
+     ]
+    ],
+    "goalie": "Varlamov",
+    "info_at": "2026-12-22T15:35:07+00:00",
+    "ref": "2135398736801272291",
+    "via": "@stefen_rosner"
    }
   },
   "PIT": {
