@@ -3796,6 +3796,50 @@
  },
  "2026-12-22": {
   "ANA": {
+   "dfo": {
+    "at": "2026-12-22T17:49:39+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Nesterenko",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Myatovic",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Wahlberg",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Husso",
+    "info_at": "2026-12-22T17:35:59+00:00",
+    "ref": "2135429153830900132",
+    "via": "Zach Cavanagh"
+   },
    "gameday": {
     "at": "2026-12-22T17:40:31+00:00",
     "defense": [
@@ -4284,7 +4328,7 @@
   },
   "MTL": {
    "dfo": {
-    "at": "2026-12-22T06:13:36+00:00",
+    "at": "2026-12-22T17:49:39+00:00",
     "defense": [
      [
       "Matheson",
@@ -4312,20 +4356,20 @@
       "Kapanen"
      ],
      [
-      "Beck",
+      "Kreider",
       "Evans",
       "Anderson"
      ],
      [
       "Bolduc",
       "Danault",
-      "Texier"
+      "Beck"
      ]
     ],
     "goalie": "Dobes",
-    "info_at": "2026-12-19T23:58:34+00:00",
-    "ref": "2134438271161692269",
-    "via": "Montreal Canadiens"
+    "info_at": "2026-12-22T16:59:45+00:00",
+    "ref": "2135420035443392817",
+    "via": "Eric Engels"
    },
    "nhlcom": {
     "at": "2026-12-22T17:41:24+00:00",
