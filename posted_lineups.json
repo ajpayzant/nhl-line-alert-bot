@@ -4412,7 +4412,7 @@
   },
   "LAK": {
    "dfo": {
-    "at": "2026-12-22T17:44:59+00:00",
+    "at": "2026-12-22T18:14:43+00:00",
     "defense": [
      [
       "Gustafsson",
@@ -4435,9 +4435,9 @@
       "Kempe"
      ],
      [
-      "Fiala",
+      "Zuccarello",
       "Byfield",
-      "Zuccarello"
+      "Perry"
      ],
      [
       "Moore",
@@ -4451,8 +4451,9 @@
      ]
     ],
     "goalie": "Forsberg",
-    "info_at": "2026-12-22T17:43:04+00:00",
-    "via": "Zach Dooley"
+    "info_at": "2026-12-22T18:05:27+00:00",
+    "ref": "2135436568202731913",
+    "via": "Heather Rule"
    }
   },
   "MTL": {

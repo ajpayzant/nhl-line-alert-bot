@@ -320,7 +320,6 @@
       "Doughty",
       "Dumoulin",
       "Edmundson",
-      "Fiala",
       "Gustafsson",
       "Haula",
       "Kempe",
@@ -329,12 +328,13 @@
       "Lee",
       "Moore",
       "Panarin",
+      "Perry",
       "Turcotte",
       "Zuccarello"
     ],
-    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Fiala\", \"Byfield\", \"Zuccarello\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Laughton\", \"Turcotte\"]], [[\"Gustafsson\", \"Clarke\"], [\"Edmundson\", \"Doughty\"], [\"Anderson\", \"Dumoulin\"]], [\"Forsberg\"], [\"Byfield\", \"Laferriere\", \"Kempe\", \"Panarin\", \"Clarke\"]]",
-    "source": "https://www.nhl.com/news/tune-in-kings-versus-wild-december-22",
-    "updated_at": "2026-12-22T17:43:04.344Z"
+    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Zuccarello\", \"Byfield\", \"Perry\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Laughton\", \"Turcotte\"]], [[\"Gustafsson\", \"Clarke\"], [\"Edmundson\", \"Doughty\"], [\"Anderson\", \"Dumoulin\"]], [\"Forsberg\"], [\"Byfield\", \"Laferriere\", \"Kempe\", \"Panarin\", \"Clarke\"]]",
+    "source": "https://x.com/hlrule/status/2135436568202731913",
+    "updated_at": "2026-12-22T18:10:31.672Z"
   },
   "MIN": {
     "goalie": "Wallstedt",
