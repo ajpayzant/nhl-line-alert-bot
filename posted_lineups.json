@@ -4717,7 +4717,7 @@
     "via": "Walt Ruff"
    },
    "gameday": {
-    "at": "2026-12-21T19:51:45+00:00",
+    "at": "2026-12-22T02:40:52+00:00",
     "defense": [
      [
       "Slavin",
@@ -4732,10 +4732,13 @@
       "Nikishin"
      ]
     ],
-    "extra": [
-     "Välimäki"
-    ],
+    "extra": [],
     "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
      [
       "Hall",
       "Stankoven",
@@ -4750,15 +4753,12 @@
       "Robinson",
       "Jankowski",
       "Martinook"
-     ],
-     [
-      "Deslauriers",
-      "Kotkaniemi"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-21T19:48:10+00:00",
-    "ref": "2135100032345161974"
+    "goalie": "Bussi",
+    "info_at": "2026-12-22T02:40:36+00:00",
+    "ref": "2135203823799149027",
+    "via": "@WaltRuff"
    },
    "nhlcom": {
     "at": "2026-12-21T20:33:41+00:00",
