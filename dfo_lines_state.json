@@ -362,7 +362,7 @@
     "updated_at": "2026-12-21T18:10:28.978Z"
   },
   "MTL": {
-    "goalie": "Fowler",
+    "goalie": "Dobes",
     "players": [
       "Anderson",
       "Beck",
@@ -383,7 +383,7 @@
       "Texier",
       "Xhekaj"
     ],
-    "signature": "[[[\"Caufield\", \"Suzuki\", \"Slafkovsky\"], [\"Newhook\", \"Larkin\", \"Kapanen\"], [\"Beck\", \"Evans\", \"Anderson\"], [\"Bolduc\", \"Danault\", \"Texier\"]], [[\"Matheson\", \"Carrier\"], [\"Hutson\", \"Dobson\"], [\"Xhekaj\", \"Engstrom\"]], [\"Fowler\"], [\"Larkin\", \"Suzuki\", \"Slafkovsky\", \"Caufield\", \"Hutson\"]]",
+    "signature": "[[[\"Caufield\", \"Suzuki\", \"Slafkovsky\"], [\"Newhook\", \"Larkin\", \"Kapanen\"], [\"Beck\", \"Evans\", \"Anderson\"], [\"Bolduc\", \"Danault\", \"Texier\"]], [[\"Matheson\", \"Carrier\"], [\"Hutson\", \"Dobson\"], [\"Xhekaj\", \"Engstrom\"]], [\"Dobes\"], [\"Larkin\", \"Suzuki\", \"Slafkovsky\", \"Caufield\", \"Hutson\"]]",
     "source": "https://x.com/CanadiensMTL/status/2134438271161692269",
     "updated_at": "2026-12-20T00:01:31.110Z"
   },
@@ -543,7 +543,7 @@
     "updated_at": "2026-12-21T23:38:51.611Z"
   },
   "PIT": {
-    "goalie": "Silovs",
+    "goalie": "Murashov",
     "players": [
       "Calvert",
       "Carlile",
@@ -564,7 +564,7 @@
       "Soderblom",
       "Stastney"
     ],
-    "signature": "[[[\"Novak\", \"Crosby\", \"Rust\"], [\"Koivunen\", \"Kindel\", \"Malkin\"], [\"Soderblom\", \"Lapierre\", \"McGroarty\"], [\"Dewar\", \"Calvert\", \"Robertson\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"Carlile\", \"Letang\"]], [\"Silovs\"], [\"Kindel\", \"Crosby\", \"Rust\", \"Karlsson\", \"Novak\"]]",
+    "signature": "[[[\"Novak\", \"Crosby\", \"Rust\"], [\"Koivunen\", \"Kindel\", \"Malkin\"], [\"Soderblom\", \"Lapierre\", \"McGroarty\"], [\"Dewar\", \"Calvert\", \"Robertson\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"Carlile\", \"Letang\"]], [\"Murashov\"], [\"Kindel\", \"Crosby\", \"Rust\", \"Karlsson\", \"Novak\"]]",
     "source": "https://x.com/PensInsideScoop/status/2135047645496279126",
     "updated_at": "2026-12-21T18:12:12.604Z"
   },
