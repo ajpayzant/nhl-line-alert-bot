@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-22T16:47:59.654Z",
+ "article_updated": "2026-12-22T16:56:54.676Z",
  "lineups": {
   "2026-12-19:BOS": {
    "article_updated": "2026-12-19T20:53:48.47Z",
@@ -2170,6 +2170,53 @@
     "Ethen Frank"
    ]
   },
+  "2026-12-22:BUF": {
+   "article_updated": "2026-12-22T16:56:54.676Z",
+   "defense": [
+    [
+     "Olen Zellweger",
+     "Rasmus Dahlin"
+    ],
+    [
+     "Owen Power",
+     "Braden Schneider"
+    ],
+    [
+     "Conor Timmins",
+     "Zach Metsa"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Zach Benson",
+     "Tage Thompson",
+     "Josh Doan"
+    ],
+    [
+     "Peyton Krebs",
+     "Konsta Helenius",
+     "Jack Quinn"
+    ],
+    [
+     "Tyson Kozak",
+     "Josh Norris",
+     "Justin Danforth"
+    ],
+    [
+     "Beck Malenstyn",
+     "Sam Carrick",
+     "Jason Polin"
+    ]
+   ],
+   "goalies": [
+    "Colten Ellis",
+    "Alex Lyon"
+   ],
+   "scratched": [
+    "Louis Crevier"
+   ]
+  },
   "2026-12-22:CBJ": {
    "article_updated": "2026-12-22T15:52:49.077Z",
    "defense": [
@@ -2409,6 +2456,51 @@
     "Marc Del Gaizo"
    ]
   },
+  "2026-12-22:PIT": {
+   "article_updated": "2026-12-22T16:56:54.676Z",
+   "defense": [
+    [
+     "Spencer Stastney",
+     "Erik Karlsson"
+    ],
+    [
+     "Nick Blankenburg",
+     "Kaedan Korczak"
+    ],
+    [
+     "Declan Carlile",
+     "Kris Letang"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Tommy Novak",
+     "Sidney Crosby",
+     "Bryan Rust"
+    ],
+    [
+     "Rutger McGroarty",
+     "Ben Kindel",
+     "Ville Koivunen"
+    ],
+    [
+     "Elmer Soderblom",
+     "Hendrix Lapierre",
+     "Nick Robertson"
+    ],
+    [
+     "Connor Dewar",
+     "Bill Zonnon",
+     "Atley Calvert"
+    ]
+   ],
+   "goalies": [
+    "Sergei Murashov",
+    "Arturs Silovs"
+   ],
+   "scratched": []
+  },
   "2026-12-22:TOR": {
    "article_updated": "2026-12-22T16:47:59.654Z",
    "defense": [
@@ -2461,6 +2553,116 @@
  "rosters": {
   "date": "2026-12-22",
   "teams": {
+   "BUF": [
+    [
+     "Zach Benson",
+     "L"
+    ],
+    [
+     "Sam Carrick",
+     "C"
+    ],
+    [
+     "Justin Danforth",
+     "R"
+    ],
+    [
+     "Josh Doan",
+     "R"
+    ],
+    [
+     "Konsta Helenius",
+     "C"
+    ],
+    [
+     "Tyson Kozak",
+     "C"
+    ],
+    [
+     "Peyton Krebs",
+     "C"
+    ],
+    [
+     "Jiri Kulich",
+     "C"
+    ],
+    [
+     "Beck Malenstyn",
+     "L"
+    ],
+    [
+     "Josh Norris",
+     "C"
+    ],
+    [
+     "Noah Ostlund",
+     "C"
+    ],
+    [
+     "Jason Polin",
+     "R"
+    ],
+    [
+     "Jack Quinn",
+     "R"
+    ],
+    [
+     "Tage Thompson",
+     "C"
+    ],
+    [
+     "Jason Zucker",
+     "L"
+    ],
+    [
+     "Louis Crevier",
+     "D"
+    ],
+    [
+     "Rasmus Dahlin",
+     "D"
+    ],
+    [
+     "Matt Grzelcyk",
+     "D"
+    ],
+    [
+     "Zach Metsa",
+     "D"
+    ],
+    [
+     "Owen Power",
+     "D"
+    ],
+    [
+     "Mattias Samuelsson",
+     "D"
+    ],
+    [
+     "Braden Schneider",
+     "D"
+    ],
+    [
+     "Conor Timmins",
+     "D"
+    ],
+    [
+     "Olen Zellweger",
+     "D"
+    ],
+    [
+     "Colten Ellis",
+     "G"
+    ],
+    [
+     "Ukko-Pekka Luukkonen",
+     "G"
+    ],
+    [
+     "Alex Lyon",
+     "G"
+    ]
+   ],
    "CBJ": [
     [
      "Charlie Coyle",
@@ -2964,6 +3166,116 @@
     ],
     [
      "Igor Shesterkin",
+     "G"
+    ]
+   ],
+   "PIT": [
+    [
+     "Atley Calvert",
+     "C"
+    ],
+    [
+     "Egor Chinakhov",
+     "R"
+    ],
+    [
+     "Sidney Crosby",
+     "C"
+    ],
+    [
+     "Connor Dewar",
+     "C"
+    ],
+    [
+     "Ben Kindel",
+     "C"
+    ],
+    [
+     "Ville Koivunen",
+     "R"
+    ],
+    [
+     "Hendrix Lapierre",
+     "C"
+    ],
+    [
+     "Blake Lizotte",
+     "C"
+    ],
+    [
+     "Evgeni Malkin",
+     "C"
+    ],
+    [
+     "Rutger McGroarty",
+     "R"
+    ],
+    [
+     "Tommy Novak",
+     "C"
+    ],
+    [
+     "Rickard Rakell",
+     "R"
+    ],
+    [
+     "Nick Robertson",
+     "L"
+    ],
+    [
+     "Bryan Rust",
+     "R"
+    ],
+    [
+     "Elmer Soderblom",
+     "L"
+    ],
+    [
+     "Bill Zonnon",
+     "R"
+    ],
+    [
+     "Nick Blankenburg",
+     "D"
+    ],
+    [
+     "Declan Carlile",
+     "D"
+    ],
+    [
+     "Samuel Girard",
+     "D"
+    ],
+    [
+     "Erik Karlsson",
+     "D"
+    ],
+    [
+     "Kaedan Korczak",
+     "D"
+    ],
+    [
+     "Kris Letang",
+     "D"
+    ],
+    [
+     "Chase Pietila",
+     "D"
+    ],
+    [
+     "Spencer Stastney",
+     "D"
+    ],
+    [
+     "Trevor van Riemsdyk",
+     "D"
+    ],
+    [
+     "Sergei Murashov",
+     "G"
+    ],
+    [
+     "Arturs Silovs",
      "G"
     ]
    ],
