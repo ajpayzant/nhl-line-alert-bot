@@ -4937,19 +4937,19 @@
   },
   "PIT": {
    "dfo": {
-    "at": "2026-12-22T06:13:48+00:00",
+    "at": "2026-12-22T18:59:50+00:00",
     "defense": [
      [
       "Stastney",
       "Karlsson"
      ],
      [
-      "Girard",
-      "Korczak"
-     ],
-     [
       "Carlile",
       "Letang"
+     ],
+     [
+      "Blankenburg",
+      "Korczak"
      ]
     ],
     "extra": [],
@@ -4960,25 +4960,25 @@
       "Rust"
      ],
      [
-      "Koivunen",
+      "McGroarty",
       "Kindel",
-      "Malkin"
+      "Koivunen"
      ],
      [
       "Soderblom",
       "Lapierre",
-      "McGroarty"
+      "Robertson"
      ],
      [
       "Dewar",
-      "Calvert",
-      "Robertson"
+      "Zonnon",
+      "Calvert"
      ]
     ],
     "goalie": "Murashov",
     "info_at": "2026-12-21T16:20:00+00:00",
     "ref": "2135047645496279126",
-    "via": "@PensInsideScoop"
+    "via": "Projected"
    },
    "nhlcom": {
     "at": "2026-12-22T16:57:34+00:00",
