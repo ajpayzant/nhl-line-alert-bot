@@ -3973,6 +3973,52 @@
     "info_at": "2026-12-22T15:52:49+00:00"
    }
   },
+  "NJD": {
+   "dfo": {
+    "at": "2026-12-22T16:09:57+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Mantha",
+      "Rodrigues",
+      "Bratt"
+     ],
+     [
+      "Lombardi",
+      "Glass",
+      "Boqvist"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-22T15:56:53+00:00",
+    "ref": "2135404217217221116",
+    "via": "Amanda Stein"
+   }
+  },
   "NYI": {
    "dfo": {
     "at": "2026-12-22T15:34:44+00:00",
