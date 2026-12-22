@@ -5601,6 +5601,50 @@
    }
   },
   "TOR": {
+   "gameday": {
+    "at": "2026-12-22T23:40:40+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Mermis",
+      "Danford"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Marchenko",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Paul",
+      "Tavares",
+      "Cowan"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Nylander"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2026-12-22T23:39:56+00:00",
+    "ref": "2135520746005045301",
+    "via": "@davidalter"
+   },
    "nhlcom": {
     "at": "2026-12-22T16:48:30+00:00",
     "defense": [
