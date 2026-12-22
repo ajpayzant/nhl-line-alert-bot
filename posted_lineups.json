@@ -4766,6 +4766,52 @@
     "info_at": "2026-12-22T16:56:54+00:00"
    }
   },
+  "SEA": {
+   "gameday": {
+    "at": "2026-12-22T17:54:35+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Evans"
+     ],
+     [
+      "Mahura",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "McCann",
+      "Stephenson",
+      "Gaudreau"
+     ],
+     [
+      "McMann",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "Winterton",
+      "Meyers",
+      "Melanson"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-22T17:54:09+00:00",
+    "ref": "2135433728503734635",
+    "via": "@Benton_Mike"
+   }
+  },
   "TOR": {
    "nhlcom": {
     "at": "2026-12-22T16:48:30+00:00",
