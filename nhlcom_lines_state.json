@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-22T16:56:54.676Z",
+ "article_updated": "2026-12-22T17:05:58.224Z",
  "lineups": {
   "2026-12-19:BOS": {
    "article_updated": "2026-12-19T20:53:48.47Z",
@@ -2170,6 +2170,54 @@
     "Ethen Frank"
    ]
   },
+  "2026-12-22:BOS": {
+   "article_updated": "2026-12-22T17:05:58.224Z",
+   "defense": [
+    [
+     "Jonathan Aspirot",
+     "Charlie McAvoy"
+    ],
+    [
+     "Mason Lohrei",
+     "Henri Jokiharju"
+    ],
+    [
+     "Frederic Brunet",
+     "Connor Clifton"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Marat Khusnutdinov",
+     "Fraser Minten",
+     "David Pastrnak"
+    ],
+    [
+     "James Hagens",
+     "Pavel Zacha",
+     "Morgan Geekie"
+    ],
+    [
+     "Casey Mittelstadt",
+     "Ivan Ivan",
+     "JJ Peterka"
+    ],
+    [
+     "Tanner Jeannot",
+     "Matthew Poitras",
+     "Mark Kastelic"
+    ]
+   ],
+   "goalies": [
+    "Jeremy Swayman",
+    "Michael DiPietro"
+   ],
+   "scratched": [
+    "Jordan Harris",
+    "Sean Kuraly"
+   ]
+  },
   "2026-12-22:BUF": {
    "article_updated": "2026-12-22T16:56:54.676Z",
    "defense": [
@@ -2407,6 +2455,53 @@
     "Stefan Noesen"
    ]
   },
+  "2026-12-22:NYI": {
+   "article_updated": "2026-12-22T17:05:58.224Z",
+   "defense": [
+    [
+     "Logan Stanley",
+     "Matthew Schaefer"
+    ],
+    [
+     "Adam Pelech",
+     "Matthew Kessel"
+    ],
+    [
+     "Ben Hutton",
+     "Scott Mayfield"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Simon Holmstrom",
+     "Mathew Barzal",
+     "Ondrej Palat"
+    ],
+    [
+     "Emil Heineman",
+     "Brayden Schenn",
+     "Victor Eklund"
+    ],
+    [
+     "Quinn Finley",
+     "Jean-Gabriel Pageau",
+     "Matias Maccelli"
+    ],
+    [
+     "Kyle MacLean",
+     "Casey Cizikas",
+     "Pierre Engvall"
+    ]
+   ],
+   "goalies": [
+    "Semyon Varlamov",
+    "Joshua Kotai"
+   ],
+   "scratched": [
+    "Tony DeAngelo"
+   ]
+  },
   "2026-12-22:NYR": {
    "article_updated": "2026-12-22T16:34:17.089Z",
    "defense": [
@@ -2553,6 +2648,112 @@
  "rosters": {
   "date": "2026-12-22",
   "teams": {
+   "BOS": [
+    [
+     "Morgan Geekie",
+     "C"
+    ],
+    [
+     "James Hagens",
+     "C"
+    ],
+    [
+     "Ivan Ivan",
+     "C"
+    ],
+    [
+     "Tanner Jeannot",
+     "L"
+    ],
+    [
+     "Mark Kastelic",
+     "C"
+    ],
+    [
+     "Marat Khusnutdinov",
+     "C"
+    ],
+    [
+     "Sean Kuraly",
+     "C"
+    ],
+    [
+     "Elias Lindholm",
+     "C"
+    ],
+    [
+     "Fraser Minten",
+     "C"
+    ],
+    [
+     "Casey Mittelstadt",
+     "C"
+    ],
+    [
+     "David Pastrnak",
+     "R"
+    ],
+    [
+     "JJ Peterka",
+     "R"
+    ],
+    [
+     "Matthew Poitras",
+     "C"
+    ],
+    [
+     "Pavel Zacha",
+     "C"
+    ],
+    [
+     "Jonathan Aspirot",
+     "D"
+    ],
+    [
+     "Will Borgen",
+     "D"
+    ],
+    [
+     "Frederic Brunet",
+     "D"
+    ],
+    [
+     "Connor Clifton",
+     "D"
+    ],
+    [
+     "Jordan Harris",
+     "D"
+    ],
+    [
+     "Henri Jokiharju",
+     "D"
+    ],
+    [
+     "Hampus Lindholm",
+     "D"
+    ],
+    [
+     "Mason Lohrei",
+     "D"
+    ],
+    [
+     "Charlie McAvoy",
+     "D"
+    ],
+    [
+     "Nikita Zadorov",
+     "D"
+    ],
+    [
+     "Michael DiPietro",
+     "G"
+    ],
+    [
+     "Jeremy Swayman",
+     "G"
+    ]
+   ],
    "BUF": [
     [
      "Zach Benson",
@@ -3048,6 +3249,120 @@
     ],
     [
      "Connor Hellebuyck",
+     "G"
+    ]
+   ],
+   "NYI": [
+    [
+     "Mathew Barzal",
+     "C"
+    ],
+    [
+     "Mitchell Chaffee",
+     "R"
+    ],
+    [
+     "Casey Cizikas",
+     "C"
+    ],
+    [
+     "Anthony Duclair",
+     "L"
+    ],
+    [
+     "Victor Eklund",
+     "R"
+    ],
+    [
+     "Pierre Engvall",
+     "L"
+    ],
+    [
+     "Quinn Finley",
+     "L"
+    ],
+    [
+     "Emil Heineman",
+     "L"
+    ],
+    [
+     "Simon Holmstrom",
+     "R"
+    ],
+    [
+     "Bo Horvat",
+     "C"
+    ],
+    [
+     "Matias Maccelli",
+     "L"
+    ],
+    [
+     "Kyle MacLean",
+     "C"
+    ],
+    [
+     "Jean-Gabriel Pageau",
+     "C"
+    ],
+    [
+     "Ondrej Palat",
+     "L"
+    ],
+    [
+     "Kyle Palmieri",
+     "C"
+    ],
+    [
+     "Brayden Schenn",
+     "C"
+    ],
+    [
+     "Tony DeAngelo",
+     "D"
+    ],
+    [
+     "Ben Hutton",
+     "D"
+    ],
+    [
+     "Matthew Kessel",
+     "D"
+    ],
+    [
+     "Scott Mayfield",
+     "D"
+    ],
+    [
+     "Adam Pelech",
+     "D"
+    ],
+    [
+     "Ryan Pulock",
+     "D"
+    ],
+    [
+     "Alexander Romanov",
+     "D"
+    ],
+    [
+     "Matthew Schaefer",
+     "D"
+    ],
+    [
+     "Logan Stanley",
+     "D"
+    ],
+    [
+     "Joshua Kotai",
+     "G"
+    ],
+    [
+     "Ilya Sorokin",
+     "G"
+    ],
+    [
+     "Semyon Varlamov",
      "G"
     ]
    ],
