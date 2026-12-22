@@ -3795,6 +3795,48 @@
   }
  },
  "2026-12-22": {
+  "BUF": {
+   "gameday": {
+    "at": "2026-12-22T16:17:30+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Schneider"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Krebs",
+      "Helenius",
+      "Quinn"
+     ],
+     [
+      "Kozak",
+      "Norris",
+      "Danforth"
+     ],
+     [
+      "Malenstyn",
+      "Carrick",
+      "Polin"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-22T16:16:56+00:00",
+    "ref": "2135409261769601303",
+    "via": "@engelheather"
+   }
+  },
   "CBJ": {
    "nhlcom": {
     "at": "2026-12-22T15:52:52+00:00",
