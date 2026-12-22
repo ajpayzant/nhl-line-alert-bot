@@ -4942,6 +4942,94 @@
     "via": "@Benton_Mike"
    }
   },
+  "STL": {
+   "nhlcom": {
+    "at": "2026-12-22T18:17:48+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Kaskimaki",
+      "Holloway",
+      "Buchnevich"
+     ],
+     [
+      "Stenberg",
+      "Suter",
+      "Toropchenko"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-22T18:17:35+00:00"
+   }
+  },
+  "TBL": {
+   "nhlcom": {
+    "at": "2026-12-22T18:17:48+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "Crozier",
+      "Moser"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Guentzel",
+      "Point",
+      "Kucherov"
+     ],
+     [
+      "Cirelli",
+      "O'Reilly",
+      "Goncalves"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Hedman"
+     ],
+     [
+      "Viel",
+      "Pelletier",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Vasilevskiy",
+    "info_at": "2026-12-22T18:17:35+00:00"
+   }
+  },
   "TOR": {
    "nhlcom": {
     "at": "2026-12-22T16:48:30+00:00",
