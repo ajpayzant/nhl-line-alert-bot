@@ -4759,6 +4759,50 @@
     "info_at": "2026-12-22T16:34:17+00:00"
    }
   },
+  "NSH": {
+   "nhlcom": {
+    "at": "2026-12-22T19:25:38+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Hunt"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Bourque"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Niederreiter",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-22T19:25:18+00:00"
+   }
+  },
   "NYI": {
    "dfo": {
     "at": "2026-12-22T15:34:44+00:00",
@@ -5419,6 +5463,48 @@
     "info_at": "2026-12-22T17:37:57+00:00",
     "ref": "2135429650793025843",
     "via": "Mitchell Clinton"
+   },
+   "nhlcom": {
+    "at": "2026-12-22T19:25:38+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Ferraro"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Fleury",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Vilardi"
+     ],
+     [
+      "Iafallo",
+      "Lowry",
+      "Mercer"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Rosen"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-12-22T19:25:18+00:00"
    }
   }
  }
