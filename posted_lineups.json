@@ -4105,7 +4105,7 @@
     "via": "Heather Engel"
    },
    "gameday": {
-    "at": "2026-12-22T16:17:30+00:00",
+    "at": "2026-12-22T23:38:32+00:00",
     "defense": [
      [
       "Zellweger",
@@ -4114,6 +4114,10 @@
      [
       "Power",
       "Schneider"
+     ],
+     [
+      "Timmins",
+      "Metsa"
      ]
     ],
     "extra": [],
@@ -4139,9 +4143,9 @@
       "Polin"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-22T16:16:56+00:00",
-    "ref": "2135409261769601303",
+    "goalie": "Ellis",
+    "info_at": "2026-12-22T23:37:48+00:00",
+    "ref": "2135520206852431975",
     "via": "@engelheather"
    },
    "nhlcom": {
@@ -4188,6 +4192,50 @@
    }
   },
   "CBJ": {
+   "gameday": {
+    "at": "2026-12-22T23:38:33+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Mateychuk"
+     ],
+     [
+      "Christiansen",
+      "Fabbro"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Sillinger",
+      "Coyle",
+      "Nichushkin"
+     ],
+     [
+      "Voronkov",
+      "Monahan",
+      "Garland"
+     ],
+     [
+      "Pyyhtia",
+      "Lundeström",
+      "Williams"
+     ]
+    ],
+    "goalie": "Greaves",
+    "info_at": "2026-12-22T23:38:16+00:00",
+    "ref": "2135520325811294424",
+    "via": "@mark_scheig"
+   },
    "nhlcom": {
     "at": "2026-12-22T15:52:52+00:00",
     "defense": [
