@@ -4189,6 +4189,48 @@
     "info_at": "2026-12-22T18:00:58+00:00",
     "ref": "2135435442338345200",
     "via": "@dwillsnhl"
+   },
+   "nhlcom": {
+    "at": "2026-12-22T18:09:40+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Whitecloud"
+     ],
+     [
+      "Hanley",
+      "Nemec"
+     ],
+     [
+      "Kuznetsov",
+      "Pachal"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Farabee",
+      "Frost",
+      "Suniev"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Strome",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-22T18:09:39+00:00"
    }
   },
   "DAL": {
@@ -4279,6 +4321,49 @@
     "info_at": "2026-12-22T16:53:51+00:00",
     "ref": "2135418553243402550",
     "via": "@RobertTiffin"
+   },
+   "nhlcom": {
+    "at": "2026-12-22T18:09:40+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Bichsel",
+      "Myers"
+     ]
+    ],
+    "extra": [
+     "Capobianco"
+    ],
+    "forwards": [
+     [
+      "Robertson",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Steel",
+      "Perron"
+     ],
+     [
+      "Bäck",
+      "Blackwell"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-22T18:09:39+00:00"
    }
   },
   "DET": {
