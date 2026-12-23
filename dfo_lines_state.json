@@ -629,6 +629,7 @@
       "Carlo",
       "Fowler",
       "Holloway",
+      "Johnston",
       "Kaskimaki",
       "Mailloux",
       "McMichael",
@@ -636,14 +637,13 @@
       "Neighbours",
       "Parayko",
       "Snuggerud",
-      "Stenberg",
       "Suter",
       "Thomas",
       "Toropchenko"
     ],
-    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"McMichael\", \"McTavish\", \"Berggren\"], [\"Kaskimaki\", \"Holloway\", \"Buchnevich\"], [\"Stenberg\", \"Suter\", \"Toropchenko\"]], [[\"Broberg\", \"Parayko\"], [\"Barron\", \"Mailloux\"], [\"Fowler\", \"Carlo\"]], [\"Hofer\"], [\"Neighbours\", \"Thomas\", \"Buchnevich\", \"Snuggerud\", \"Broberg\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020586",
-    "updated_at": "2026-12-22T15:11:53.941Z"
+    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"Kaskimaki\", \"Holloway\", \"Buchnevich\"], [\"McMichael\", \"McTavish\", \"Berggren\"], [\"Johnston\", \"Suter\", \"Toropchenko\"]], [[\"Broberg\", \"Parayko\"], [\"Barron\", \"Mailloux\"], [\"Fowler\", \"Carlo\"]], [\"Hofer\"], [\"Neighbours\", \"Thomas\", \"Buchnevich\", \"Snuggerud\", \"Broberg\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020590",
+    "updated_at": "2026-12-23T18:25:33.919Z"
   },
   "TBL": {
     "goalie": "Vasilevskiy",
