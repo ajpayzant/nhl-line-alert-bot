@@ -73,9 +73,9 @@
       "Timmins",
       "Zellweger"
     ],
-    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Krebs\", \"Helenius\", \"Quinn\"], [\"Kozak\", \"Norris\", \"Danforth\"], [\"Malenstyn\", \"Carrick\", \"Polin\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Metsa\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
-    "source": "https://x.com/engelheather/status/2135408701817126928",
-    "updated_at": "2026-12-22T16:36:02.959Z"
+    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Krebs\", \"Norris\", \"Quinn\"], [\"Kozak\", \"Helenius\", \"Danforth\"], [\"Malenstyn\", \"Carrick\", \"Polin\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Metsa\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020593",
+    "updated_at": "2026-12-23T18:34:16.787Z"
   },
   "CAR": {
     "goalie": "Kochetkov",
@@ -408,8 +408,8 @@
       "Silaev"
     ],
     "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Evangelista\"], [\"Mantha\", \"Rodrigues\", \"Bratt\"], [\"Lombardi\", \"Glass\", \"Boqvist\"]], [[\"Siegenthaler\", \"Hughes\"], [\"Silaev\", \"Hamilton\"], [\"Chisholm\", \"Dillon\"]], [\"Hellebuyck\"], [\"Bratt\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
-    "source": "https://x.com/InStilettos_NHL/status/2135522882956481008",
-    "updated_at": "2026-12-22T23:51:21.028Z"
+    "source": "https://www.nhl.com/gamecenter/2026020592",
+    "updated_at": "2026-12-23T18:30:58.751Z"
   },
   "NSH": {
     "goalie": "Saros",
@@ -485,9 +485,9 @@
       "Tarasenko",
       "Zibanejad"
     ],
-    "signature": "[[[\"Perreault\", \"Zibanejad\", \"Lafreni\\u00e8re\"], [\"Kartye\", \"Miller\", \"Dorofeyev\"], [\"Cuylle\", \"McLeod\", \"Tarasenko\"], [\"Sasson\", \"Laba\", \"Chmelar\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Durzi\"], [\"Robertson\", \"Morrow\"]], [\"Korpisalo\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Perreault\", \"Zibanejad\", \"Fox\"]]",
-    "source": "https://x.com/vzmercogliano/status/2135519643792261425",
-    "updated_at": "2026-12-22T23:37:20.024Z"
+    "signature": "[[[\"Perreault\", \"Zibanejad\", \"Lafreni\\u00e8re\"], [\"Kartye\", \"Miller\", \"Dorofeyev\"], [\"Cuylle\", \"McLeod\", \"Tarasenko\"], [\"Sasson\", \"Laba\", \"Chmelar\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Morrow\"], [\"Robertson\", \"Durzi\"]], [\"Korpisalo\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Perreault\", \"Zibanejad\", \"Fox\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020592",
+    "updated_at": "2026-12-23T18:32:04.217Z"
   },
   "OTT": {
     "goalie": "Ullmark",
@@ -564,8 +564,8 @@
       "Zonnon"
     ],
     "signature": "[[[\"Novak\", \"Crosby\", \"Rust\"], [\"McGroarty\", \"Kindel\", \"Koivunen\"], [\"Soderblom\", \"Lapierre\", \"Robertson\"], [\"Dewar\", \"Zonnon\", \"Calvert\"]], [[\"Stastney\", \"Karlsson\"], [\"Carlile\", \"Letang\"], [\"Blankenburg\", \"Korczak\"]], [\"Murashov\"], [\"Kindel\", \"Crosby\", \"Rust\", \"Karlsson\", \"Novak\"]]",
-    "source": "https://x.com/PensInsideScoop/status/2135047645496279126",
-    "updated_at": "2026-12-22T18:58:12.811Z"
+    "source": "https://www.nhl.com/gamecenter/2026020593",
+    "updated_at": "2026-12-23T18:35:18.607Z"
   },
   "SEA": {
     "goalie": "Grubauer",
