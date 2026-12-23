@@ -5509,6 +5509,50 @@
    }
   },
   "SEA": {
+   "dfo": {
+    "at": "2026-12-23T02:50:46+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Evans"
+     ],
+     [
+      "Mahura",
+      "Montour"
+     ],
+     [
+      "Lindgren",
+      "Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "McCann",
+      "Stephenson",
+      "Gaudreau"
+     ],
+     [
+      "McMann",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "Winterton",
+      "Meyers",
+      "Melanson"
+     ]
+    ],
+    "goalie": "Grubauer",
+    "info_at": "2026-12-23T02:34:43+00:00",
+    "ref": "2135564729867186374",
+    "via": "Seattle Kraken"
+   },
    "gameday": {
     "at": "2026-12-22T17:54:35+00:00",
     "defense": [
@@ -5598,7 +5642,7 @@
   },
   "SJS": {
    "dfo": {
-    "at": "2026-12-23T02:46:04+00:00",
+    "at": "2026-12-23T02:50:46+00:00",
     "defense": [
      [
       "Nurse",
@@ -5623,23 +5667,23 @@
      [
       "Toffoli",
       "Wennberg",
-      "Gaudette"
+      "Sherwood"
      ],
      [
       "Marchment",
       "Misa",
-      "Sherwood"
+      "Lund"
      ],
      [
       "Goodrow",
       "Ostapchuk",
-      "Lund"
+      "Gaudette"
      ]
     ],
     "goalie": "Nedeljkovic",
-    "info_at": "2026-12-23T02:17:03+00:00",
-    "ref": "2135560286656696649",
-    "via": "Sheng Peng"
+    "info_at": "2026-12-23T02:43:52+00:00",
+    "ref": "2135567033819611205",
+    "via": "San Jose Sharks"
    },
    "gameday": {
     "at": "2026-12-23T02:18:31+00:00",
