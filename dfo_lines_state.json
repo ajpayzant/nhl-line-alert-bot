@@ -229,7 +229,7 @@
       "Robertson",
       "Steel"
     ],
-    "signature": "[[[\"Robertson\", \"Hintz\", \"Hyry\"], [\"Hryckowian\", \"Johnston\", \"Benn\"], [\"Kiviranta\", \"Steel\", \"Perron\"], [\"Back\", \"Blackwell\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Bichsel\", \"Myers\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Benn\", \"Heiskanen\", \"Robertson\"], [\"Capobianco\"]]",
+    "signature": "[[[\"Robertson\", \"Hintz\", \"Hyry\"], [\"Hryckowian\", \"Johnston\", \"Benn\"], [\"Kiviranta\", \"Steel\", \"Perron\"], [\"Back\", \"Blackwell\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Bichsel\", \"Myers\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Benn\", \"Heiskanen\", \"Hryckowian\"], [\"Capobianco\"]]",
     "source": "https://x.com/RobertTiffin/status/2135535030445437139",
     "updated_at": "2026-12-23T00:42:35.346Z"
   },
@@ -331,9 +331,9 @@
       "Turcotte",
       "Zuccarello"
     ],
-    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Zuccarello\", \"Byfield\", \"Perry\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Laughton\", \"Turcotte\"]], [[\"Gustafsson\", \"Clarke\"], [\"Edmundson\", \"Doughty\"], [\"Anderson\", \"Dumoulin\"]], [\"Forsberg\"], [\"Byfield\", \"Laferriere\", \"Kempe\", \"Panarin\", \"Clarke\"]]",
-    "source": "https://x.com/DooleyLAK/status/2135535245336453450",
-    "updated_at": "2026-12-23T00:45:10.937Z"
+    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Zuccarello\", \"Byfield\", \"Armia\"], [\"Moore\", \"Haula\", \"Perry\"], [\"Lee\", \"Laughton\", \"Turcotte\"]], [[\"Gustafsson\", \"Clarke\"], [\"Edmundson\", \"Doughty\"], [\"Anderson\", \"Dumoulin\"]], [\"Forsberg\"], [\"Byfield\", \"Laferriere\", \"Kempe\", \"Panarin\", \"Clarke\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020598",
+    "updated_at": "2026-12-23T18:49:10.999Z"
   },
   "MIN": {
     "goalie": "Wallstedt",
@@ -356,9 +356,9 @@
       "Sturm",
       "Yurov"
     ],
-    "signature": "[[[\"Kaprizov\", \"Eriksson Ek\", \"Boldy\"], [\"Shabanov\", \"Hartman\", \"Brink\"], [\"Coleman\", \"Yurov\", \"McCarron\"], [\"Foligno\", \"Sturm\", \"Foligno\"]], [[\"Hughes\", \"Faber\"], [\"Brodin\", \"Spurgeon\"], [\"Maatta\", \"Bogosian\"]], [\"Wallstedt\"], [\"Boldy\", \"Eriksson Ek\", \"Shabanov\", \"Hughes\", \"Kaprizov\"]]",
-    "source": "https://x.com/RussoHockey/status/2135062850247041120",
-    "updated_at": "2026-12-21T18:10:28.978Z"
+    "signature": "[[[\"Kaprizov\", \"Eriksson Ek\", \"Boldy\"], [\"Shabanov\", \"Hartman\", \"Brink\"], [\"Coleman\", \"Yurov\", \"McCarron\"], [\"Foligno\", \"Sturm\", \"Foligno\"]], [[\"Hughes\", \"Faber\"], [\"Brodin\", \"Spurgeon\"], [\"Maatta\", \"Bogosian\"]], [\"Wallstedt\"], [\"Boldy\", \"Eriksson Ek\", \"Hartman\", \"Hughes\", \"Kaprizov\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020598",
+    "updated_at": "2026-12-23T18:49:52.833Z"
   },
   "MTL": {
     "goalie": "Dobes",
