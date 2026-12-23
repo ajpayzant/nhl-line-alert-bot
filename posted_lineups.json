@@ -3841,7 +3841,7 @@
     "via": "Zach Cavanagh"
    },
    "gameday": {
-    "at": "2026-12-22T17:40:31+00:00",
+    "at": "2026-12-23T02:18:32+00:00",
     "defense": [
      [
       "LaCombe",
@@ -3880,8 +3880,8 @@
      ]
     ],
     "goalie": "",
-    "info_at": "2026-12-22T17:39:53+00:00",
-    "ref": "2135430134614438386",
+    "info_at": "2026-12-23T02:18:03+00:00",
+    "ref": "2135560537417331105",
     "via": "@ZachCav"
    },
    "nhlcom": {
@@ -5597,6 +5597,50 @@
    }
   },
   "SJS": {
+   "gameday": {
+    "at": "2026-12-23T02:18:31+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Graf"
+     ],
+     [
+      "Marchment",
+      "Misa",
+      "Sherwood"
+     ],
+     [
+      "Goodrow",
+      "Ostapchuk",
+      "Lund"
+     ]
+    ],
+    "goalie": "Nedeljkovic",
+    "info_at": "2026-12-23T02:17:36+00:00",
+    "ref": "2135560424808657285",
+    "via": "@Sheng_Peng"
+   },
    "nhlcom": {
     "at": "2026-12-22T19:16:22+00:00",
     "defense": [
