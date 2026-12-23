@@ -4502,7 +4502,7 @@
     "via": "Robert Tiffin"
    },
    "gameday": {
-    "at": "2026-12-22T16:54:29+00:00",
+    "at": "2026-12-23T00:37:34+00:00",
     "defense": [
      [
       "Lindell",
@@ -4533,16 +4533,11 @@
       "Kiviranta",
       "Steel",
       "Perron"
-     ],
-     [
-      "Bäck",
-      "Seminoff",
-      "Blackwell"
      ]
     ],
     "goalie": "Oettinger",
-    "info_at": "2026-12-22T16:53:51+00:00",
-    "ref": "2135418553243402550",
+    "info_at": "2026-12-23T00:37:10+00:00",
+    "ref": "2135535149844721894",
     "via": "@RobertTiffin"
    },
    "nhlcom": {
@@ -5029,6 +5024,50 @@
    }
   },
   "NSH": {
+   "gameday": {
+    "at": "2026-12-23T00:37:33+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Hunt"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Bourque"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Niederreiter",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Annunen",
+    "info_at": "2026-12-23T00:36:36+00:00",
+    "ref": "2135535006848356784",
+    "via": "@KieserNick"
+   },
    "nhlcom": {
     "at": "2026-12-22T19:25:38+00:00",
     "defense": [
