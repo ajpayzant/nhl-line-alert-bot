@@ -599,6 +599,7 @@
       "Cagnoni",
       "Celebrini",
       "Dickinson",
+      "Gaudette",
       "Goodrow",
       "Graf",
       "Kesselring",
@@ -610,12 +611,11 @@
       "Ostapchuk",
       "Sherwood",
       "Smith",
-      "Stenberg",
       "Toffoli",
       "Trouba",
       "Wennberg"
     ],
-    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Graf\"], [\"Marchment\", \"Misa\", \"Sherwood\"], [\"Goodrow\", \"Ostapchuk\", \"Lund\"]], [[\"Nurse\", \"Kesselring\"], [\"Dickinson\", \"Trouba\"], [\"Orlov\", \"Cagnoni\"]], [\"Nedeljkovic\"], [\"Stenberg\", \"Wennberg\", \"Smith\", \"Celebrini\", \"Cagnoni\"]]",
+    "signature": "[[[\"Graf\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Gaudette\"], [\"Marchment\", \"Misa\", \"Sherwood\"], [\"Goodrow\", \"Ostapchuk\", \"Lund\"]], [[\"Nurse\", \"Kesselring\"], [\"Dickinson\", \"Trouba\"], [\"Orlov\", \"Cagnoni\"]], [\"Nedeljkovic\"], [\"Misa\", \"Wennberg\", \"Smith\", \"Celebrini\", \"Cagnoni\"]]",
     "source": "https://x.com/Sheng_Peng/status/2135560286656696649",
     "updated_at": "2026-12-23T02:25:55.881Z"
   },
@@ -752,9 +752,9 @@
   "VGK": {
     "goalie": "Hart",
     "players": [
-      "Andersson",
       "Barbashev",
       "Bowman",
+      "Coghlan",
       "Connelly",
       "Dowd",
       "Eichel",
@@ -771,9 +771,9 @@
       "Theodore",
       "Wotherspoon"
     ],
-    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Lavoie\", \"Hertl\", \"Bowman\"], [\"Rondbjerg\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Wotherspoon\", \"Andersson\"], [\"Lauzon\", \"Hanifin\"]], [\"Hart\"], [\"Stone\", \"Hertl\", \"Connelly\", \"Eichel\", \"Marner\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020589",
-    "updated_at": "2026-12-22T15:19:48.746Z"
+    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Lavoie\", \"Hertl\", \"Bowman\"], [\"Rondbjerg\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Lauzon\", \"Hanifin\"], [\"Wotherspoon\", \"Coghlan\"]], [\"Hart\"], [\"Stone\", \"Hertl\", \"Connelly\", \"Eichel\", \"Marner\"]]",
+    "source": "https://x.com/DannyWebster21/status/2135566934322376856",
+    "updated_at": "2026-12-23T02:44:09.332Z"
   },
   "WPG": {
     "goalie": "Skinner",

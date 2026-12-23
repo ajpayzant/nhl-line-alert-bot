@@ -5598,7 +5598,7 @@
   },
   "SJS": {
    "dfo": {
-    "at": "2026-12-23T02:30:45+00:00",
+    "at": "2026-12-23T02:46:04+00:00",
     "defense": [
      [
       "Nurse",
@@ -5616,14 +5616,14 @@
     "extra": [],
     "forwards": [
      [
-      "Stenberg",
+      "Graf",
       "Celebrini",
       "Smith"
      ],
      [
       "Toffoli",
       "Wennberg",
-      "Graf"
+      "Gaudette"
      ],
      [
       "Marchment",
@@ -6082,19 +6082,19 @@
   },
   "VGK": {
    "dfo": {
-    "at": "2026-12-22T06:18:43+00:00",
+    "at": "2026-12-23T02:46:04+00:00",
     "defense": [
      [
       "McNabb",
       "Theodore"
      ],
      [
-      "Wotherspoon",
-      "Andersson"
-     ],
-     [
       "Lauzon",
       "Hanifin"
+     ],
+     [
+      "Wotherspoon",
+      "Coghlan"
      ]
     ],
     "extra": [],
@@ -6121,9 +6121,53 @@
      ]
     ],
     "goalie": "Hart",
-    "info_at": "2026-12-22T02:35:32+00:00",
-    "ref": "2135202548772717010",
-    "via": "Hannah Kirkell"
+    "info_at": "2026-12-23T02:43:28+00:00",
+    "ref": "2135566934322376856",
+    "via": "Danny Webster"
+   },
+   "gameday": {
+    "at": "2026-12-23T02:45:50+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ],
+     [
+      "Wotherspoon",
+      "Coghlan"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Stone"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Lavoie",
+      "Hertl",
+      "Bowman"
+     ],
+     [
+      "Rondbjerg",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hart",
+    "info_at": "2026-12-23T02:44:50+00:00",
+    "ref": "2135567278515310841",
+    "via": "@DannyWebster21"
    },
    "nhlcom": {
     "at": "2026-12-22T18:31:31+00:00",
