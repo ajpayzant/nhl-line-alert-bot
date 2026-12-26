@@ -47,6 +47,50 @@
    }
   },
   "CAR": {
+   "dfo": {
+    "at": "2026-12-26T15:40:49+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-26T15:26:27+00:00",
+    "ref": "2136846106604576976",
+    "via": "Walt Ruff"
+   },
    "gameday": {
     "at": "2026-12-26T15:36:37+00:00",
     "defense": [],
@@ -70,6 +114,50 @@
    }
   },
   "TBL": {
+   "dfo": {
+    "at": "2026-12-26T15:40:49+00:00",
+    "defense": [
+     [
+      "Moser",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "D'Astous",
+      "Crozier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Goncalves",
+      "Point",
+      "Kucherov"
+     ],
+     [
+      "Hagel",
+      "Cirelli",
+      "Guentzel"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Hedman"
+     ],
+     [
+      "Viel",
+      "O'Reilly",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Vasilevskiy",
+    "info_at": "2026-12-26T15:25:11+00:00",
+    "ref": "2136845789167034377",
+    "via": "Gabby Shirley"
+   },
    "gameday": {
     "at": "2026-12-26T15:36:34+00:00",
     "defense": [],
