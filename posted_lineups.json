@@ -877,6 +877,50 @@
     "ref": "2136954109240520778",
     "via": "Jameson Olive"
    },
+   "gameday": {
+    "at": "2026-12-26T22:46:47+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Imama",
+      "Eller",
+      "Hathaway"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2026-12-26T22:37:00+00:00",
+    "ref": "2136954459721011688",
+    "via": "@JamesonCoop"
+   },
    "nhlcom": {
     "at": "2026-12-26T16:33:41+00:00",
     "defense": [
@@ -2171,8 +2215,21 @@
     "via": "Eduardo Encina"
    },
    "gameday": {
-    "at": "2026-12-26T15:36:34+00:00",
-    "defense": [],
+    "at": "2026-12-26T22:46:46+00:00",
+    "defense": [
+     [
+      "Moser",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "D'Astous",
+      "Crozier"
+     ]
+    ],
     "extra": [],
     "forwards": [
      [
@@ -2197,9 +2254,9 @@
      ]
     ],
     "goalie": "",
-    "info_at": "2026-12-26T15:30:54+00:00",
-    "ref": "2136847229658742827",
-    "via": "@Gabby_Shirley_"
+    "info_at": "2026-12-26T22:36:54+00:00",
+    "ref": "2136954434311864385",
+    "via": "@Diandra_loux"
    },
    "nhlcom": {
     "at": "2026-12-26T16:33:41+00:00",
