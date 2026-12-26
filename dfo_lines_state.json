@@ -130,7 +130,7 @@
     "updated_at": "2026-12-23T18:37:30.368Z"
   },
   "CGY": {
-    "goalie": "Wolf",
+    "goalie": "Cooley",
     "players": [
       "Backlund",
       "Castagna",
@@ -151,9 +151,9 @@
       "Suniev",
       "Whitecloud"
     ],
-    "signature": "[[[\"Huberdeau\", \"Pospisil\", \"Gridin\"], [\"Farabee\", \"Frost\", \"Suniev\"], [\"Sharangovich\", \"Backlund\", \"Coronato\"], [\"Strome\", \"Castagna\", \"Klapka\"]], [[\"Middleton\", \"Whitecloud\"], [\"Hanley\", \"Nemec\"], [\"Kuznetsov\", \"Pachal\"]], [\"Wolf\"], [\"Coronato\", \"Frost\", \"Farabee\", \"Gridin\", \"Nemec\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020597",
-    "updated_at": "2026-12-23T18:42:34.376Z"
+    "signature": "[[[\"Huberdeau\", \"Pospisil\", \"Gridin\"], [\"Farabee\", \"Frost\", \"Suniev\"], [\"Sharangovich\", \"Backlund\", \"Coronato\"], [\"Strome\", \"Castagna\", \"Klapka\"]], [[\"Middleton\", \"Nemec\"], [\"Hanley\", \"Whitecloud\"], [\"Kuznetsov\", \"Pachal\"]], [\"Cooley\"], [\"Coronato\", \"Frost\", \"Farabee\", \"Gridin\", \"Nemec\"]]",
+    "source": "https://x.com/SteinbergYYC/status/2136869429858406602",
+    "updated_at": "2026-12-26T18:28:35.668Z"
   },
   "CHI": {
     "goalie": "Commesso",
