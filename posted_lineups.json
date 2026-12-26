@@ -310,6 +310,50 @@
    }
   },
   "MIN": {
+   "dfo": {
+    "at": "2026-12-26T16:50:44+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Spurgeon"
+     ],
+     [
+      "Brodin",
+      "Faber"
+     ],
+     [
+      "Maatta",
+      "Bogosian"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Shabanov",
+      "Hartman",
+      "Brink"
+     ],
+     [
+      "Coleman",
+      "Yurov",
+      "McCarron"
+     ],
+     [
+      "Foligno",
+      "Sturm",
+      "Foligno"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2026-12-26T16:05:09+00:00",
+    "ref": "2136855848504942938",
+    "via": "Michael Russo"
+   },
    "gameday": {
     "at": "2026-12-26T16:27:29+00:00",
     "defense": [
@@ -353,6 +397,52 @@
     "info_at": "2026-12-26T16:22:59+00:00",
     "ref": "2136860333478146391",
     "via": "@RussoHockey"
+   }
+  },
+  "MTL": {
+   "dfo": {
+    "at": "2026-12-26T16:50:44+00:00",
+    "defense": [
+     [
+      "Matheson",
+      "Dobson"
+     ],
+     [
+      "Hutson",
+      "Reinbacher"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Kapanen"
+     ],
+     [
+      "Kreider",
+      "Evans",
+      "Anderson"
+     ],
+     [
+      "Bolduc",
+      "Danault",
+      "Texier"
+     ]
+    ],
+    "goalie": "Dobes",
+    "info_at": "2026-12-26T16:21:46+00:00",
+    "ref": "2136860030641082877",
+    "via": "Eric Engels"
    }
   },
   "NSH": {
@@ -446,6 +536,50 @@
    }
   },
   "NYI": {
+   "dfo": {
+    "at": "2026-12-26T16:50:44+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Barzal",
+      "Palat"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Finley",
+      "Pageau",
+      "Maccelli"
+     ],
+     [
+      "MacLean",
+      "Cizikas",
+      "Engvall"
+     ]
+    ],
+    "goalie": "Varlamov",
+    "info_at": "2026-12-26T16:32:37+00:00",
+    "ref": "2136862758759223343",
+    "via": "Russ Macias"
+   },
    "gameday": {
     "at": "2026-12-26T16:36:30+00:00",
     "defense": [],
@@ -479,6 +613,50 @@
    }
   },
   "NYR": {
+   "dfo": {
+    "at": "2026-12-26T16:50:44+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Morrow"
+     ],
+     [
+      "Robertson",
+      "Durzi"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Perreault",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Dorofeyev"
+     ],
+     [
+      "Cuylle",
+      "McLeod",
+      "Tarasenko"
+     ],
+     [
+      "Chmelar",
+      "Laba",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2026-12-26T16:25:51+00:00",
+    "ref": "2136861055083245800",
+    "via": "Colin Stephenson"
+   },
    "gameday": {
     "at": "2026-12-26T16:31:41+00:00",
     "defense": [],
@@ -512,6 +690,50 @@
    }
   },
   "OTT": {
+   "dfo": {
+    "at": "2026-12-26T16:50:44+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Burakovsky",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Tomasino",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Zetterlund"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2026-12-26T16:00:06+00:00",
+    "ref": "2136854574753599799",
+    "via": "Andrew Wilimek"
+   },
    "gameday": {
     "at": "2026-12-26T16:31:41+00:00",
     "defense": [
@@ -558,6 +780,50 @@
    }
   },
   "PIT": {
+   "dfo": {
+    "at": "2026-12-26T16:50:44+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Blankenburg",
+      "Korczak"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Novak",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "McGroarty",
+      "Kindel",
+      "Koivunen"
+     ],
+     [
+      "Soderblom",
+      "Lapierre",
+      "Robertson"
+     ],
+     [
+      "Dewar",
+      "Zonnon",
+      "Calvert"
+     ]
+    ],
+    "goalie": "Silovs",
+    "info_at": "2026-12-26T16:35:12+00:00",
+    "ref": "2136863411183276187",
+    "via": "@PensInsideScoop"
+   },
    "gameday": {
     "at": "2026-12-26T16:41:29+00:00",
     "defense": [
@@ -766,6 +1032,52 @@
     "info_at": "2026-12-26T16:35:49+00:00",
     "ref": "2136863563566190774",
     "via": "@MitchellClinton"
+   }
+  },
+  "WSH": {
+   "dfo": {
+    "at": "2026-12-26T16:50:44+00:00",
+    "defense": [
+     [
+      "Sandin",
+      "Roy"
+     ],
+     [
+      "Fehérváry",
+      "Desharnais"
+     ],
+     [
+      "Hutson",
+      "Liljegren"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Wilson"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Tuch"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Miroshnichenko",
+      "Sourdif",
+      "Frank"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-26T16:11:09+00:00",
+    "ref": "2136857357212594542",
+    "via": "Tarik El-Bashir"
    }
   }
  }
