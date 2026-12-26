@@ -1375,7 +1375,7 @@
   },
   "TOR": {
    "dfo": {
-    "at": "2026-12-26T18:00:56+00:00",
+    "at": "2026-12-26T18:25:39+00:00",
     "defense": [
      [
       "McCabe",
@@ -1386,7 +1386,7 @@
       "Stecher"
      ],
      [
-      "Tanev",
+      "Mermis",
       "Ekman-Larsson"
      ]
     ],
@@ -1400,10 +1400,10 @@
      [
       "Paul",
       "Tavares",
-      "Cowan"
+      "McKenna"
      ],
      [
-      "McKenna",
+      "Cowan",
       "Sissons",
       "Nylander"
      ],
@@ -1414,9 +1414,9 @@
      ]
     ],
     "goalie": "Stolarz",
-    "info_at": "2026-12-26T17:38:59+00:00",
-    "ref": "2136879461261889882",
-    "via": "Projected"
+    "info_at": "2026-12-26T16:48:19+00:00",
+    "ref": "2136866712238665775",
+    "via": "David Alter"
    },
    "gameday": {
     "at": "2026-12-26T16:51:33+00:00",

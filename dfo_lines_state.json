@@ -683,6 +683,7 @@
       "Matthews",
       "McCabe",
       "McKenna",
+      "Mermis",
       "Nylander",
       "Paul",
       "Raddysh",
@@ -690,12 +691,11 @@
       "Roslovic",
       "Sissons",
       "Stecher",
-      "Tanev",
       "Tavares"
     ],
-    "signature": "[[[\"Marchenko\", \"Matthews\", \"Roslovic\"], [\"Paul\", \"Tavares\", \"Cowan\"], [\"McKenna\", \"Sissons\", \"Nylander\"], [\"Duhaime\", \"Blueger\", \"Joshua\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Tanev\", \"Ekman-Larsson\"]], [\"Stolarz\"], [\"Marchenko\", \"Nylander\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
-    "source": "https://x.com/lukefoxjukebox/status/2136879461261889882",
-    "updated_at": "2026-12-26T17:52:58.089Z"
+    "signature": "[[[\"Marchenko\", \"Matthews\", \"Roslovic\"], [\"Paul\", \"Tavares\", \"McKenna\"], [\"Cowan\", \"Sissons\", \"Nylander\"], [\"Duhaime\", \"Blueger\", \"Joshua\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Mermis\", \"Ekman-Larsson\"]], [\"Stolarz\"], [\"Marchenko\", \"Nylander\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
+    "source": "https://x.com/davidalter/status/2136866712238665775",
+    "updated_at": "2026-12-26T18:23:39.913Z"
   },
   "UTA": {
     "goalie": "Vejmelka",
