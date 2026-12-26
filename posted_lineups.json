@@ -1635,7 +1635,7 @@
   },
   "TOR": {
    "dfo": {
-    "at": "2026-12-26T18:25:39+00:00",
+    "at": "2026-12-26T18:40:40+00:00",
     "defense": [
      [
       "McCabe",
@@ -1646,8 +1646,8 @@
       "Stecher"
      ],
      [
-      "Mermis",
-      "Ekman-Larsson"
+      "Tanev",
+      "Danford"
      ]
     ],
     "extra": [],
@@ -1766,6 +1766,50 @@
    }
   },
   "VAN": {
+   "dfo": {
+    "at": "2026-12-26T18:40:40+00:00",
+    "defense": [
+     [
+      "?Pettersson",
+      "Hronek"
+     ],
+     [
+      "Oleksiak",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Ohgren",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Lekkerimäki",
+      "Quillan",
+      "Gallagher"
+     ],
+     [
+      "Bains",
+      "Wouters",
+      "Cotter"
+     ]
+    ],
+    "goalie": "Meriläinen",
+    "info_at": "2026-12-26T18:14:11+00:00",
+    "ref": "2136888318264819958",
+    "via": "Thomas Drance"
+   },
    "gameday": {
     "at": "2026-12-26T18:26:33+00:00",
     "defense": [
