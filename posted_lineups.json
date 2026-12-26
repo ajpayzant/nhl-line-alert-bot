@@ -876,6 +876,50 @@
     "info_at": "2026-12-26T16:32:47+00:00"
    }
   },
+  "LAK": {
+   "nhlcom": {
+    "at": "2026-12-26T21:23:28+00:00",
+    "defense": [
+     [
+      "Gustafsson",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Doughty"
+     ],
+     [
+      "Anderson",
+      "Dumoulin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Turcotte"
+     ]
+    ],
+    "goalie": "Forsberg",
+    "info_at": "2026-12-26T21:22:57+00:00"
+   }
+  },
   "MIN": {
    "dfo": {
     "at": "2026-12-26T16:50:44+00:00",
@@ -2202,6 +2246,50 @@
     ],
     "goalie": "Stolarz",
     "info_at": "2026-12-26T18:28:55+00:00"
+   }
+  },
+  "UTA": {
+   "nhlcom": {
+    "at": "2026-12-26T21:23:28+00:00",
+    "defense": [
+     [
+      "Sergachev",
+      "Peeke"
+     ],
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Trocheck",
+      "Schmaltz"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Crouse",
+      "Hayton",
+      "McBain"
+     ],
+     [
+      "Yamamoto",
+      "Stenlund",
+      "Borikov"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-26T21:22:57+00:00"
    }
   },
   "VAN": {
