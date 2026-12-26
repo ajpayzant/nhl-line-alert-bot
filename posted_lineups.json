@@ -1463,6 +1463,47 @@
     "via": "@davidalter"
    }
   },
+  "VAN": {
+   "gameday": {
+    "at": "2026-12-26T18:26:33+00:00",
+    "defense": [
+     [
+      "?DPetey",
+      "Hronek"
+     ],
+     [
+      "Oleksiak",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "?DOC",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Lekkerimäki",
+      "Quillan",
+      "Gallagher"
+     ],
+     [
+      "Bains",
+      "Wouters",
+      "Cotter"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-26T18:16:57+00:00",
+    "ref": "2136889015311946046",
+    "via": "@ThomasDrance"
+   }
+  },
   "WPG": {
    "dfo": {
     "at": "2026-12-26T18:05:49+00:00",
