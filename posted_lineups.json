@@ -174,6 +174,48 @@
     "info_at": "2026-12-26T15:52:44+00:00",
     "ref": "2136852721613390156",
     "via": "@MatthewFairburn"
+   },
+   "nhlcom": {
+    "at": "2026-12-26T17:53:34+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Schneider"
+     ],
+     [
+      "Timmins",
+      "Metsa"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Krebs",
+      "Helenius",
+      "Quinn"
+     ],
+     [
+      "Kozak",
+      "Norris",
+      "Danforth"
+     ],
+     [
+      "Malenstyn",
+      "Carrick",
+      "Polin"
+     ]
+    ],
+    "goalie": "Ellis",
+    "info_at": "2026-12-26T17:52:15+00:00"
    }
   },
   "CAR": {
@@ -574,6 +616,50 @@
     "info_at": "2026-12-26T16:21:46+00:00",
     "ref": "2136860030641082877",
     "via": "Eric Engels"
+   }
+  },
+  "NJD": {
+   "nhlcom": {
+    "at": "2026-12-26T17:53:34+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Bratt"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Boqvist",
+      "Rodrigues",
+      "Brown"
+     ],
+     [
+      "Mantha",
+      "Lombardi",
+      "Noesen"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-26T17:52:15+00:00"
    }
   },
   "NSH": {
