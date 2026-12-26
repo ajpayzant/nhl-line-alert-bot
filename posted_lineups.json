@@ -401,6 +401,85 @@
     "via": "@MaxHerzTalks"
    }
   },
+  "NYR": {
+   "gameday": {
+    "at": "2026-12-26T16:31:41+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "?Gabe",
+      "?Mika",
+      "?Laf"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Dorofeyev"
+     ],
+     [
+      "Cuylle",
+      "McLeod",
+      "Tarasenko"
+     ],
+     [
+      "Chmelar",
+      "Laba",
+      "Rempe"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-26T16:29:14+00:00",
+    "ref": "2136861906862223772",
+    "via": "@ColinSNewsday"
+   }
+  },
+  "OTT": {
+   "gameday": {
+    "at": "2026-12-26T16:31:41+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Burakovsky",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Tomasino",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Zetterlund"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-26T16:27:56+00:00",
+    "ref": "2136861580608344129",
+    "via": "@TSN1200"
+   }
+  },
   "TBL": {
    "dfo": {
     "at": "2026-12-26T15:40:49+00:00",
