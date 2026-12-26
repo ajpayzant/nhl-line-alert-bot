@@ -526,6 +526,50 @@
    }
   },
   "CHI": {
+   "dfo": {
+    "at": "2026-12-26T18:35:43+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Kane"
+     ],
+     [
+      "Donato",
+      "Greene",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Commesso",
+    "info_at": "2026-12-26T17:10:20+00:00",
+    "ref": "2136872249500344495",
+    "via": "Scott Powers"
+   },
    "gameday": {
     "at": "2026-12-26T17:16:33+00:00",
     "defense": [
@@ -789,6 +833,50 @@
    }
   },
   "NJD": {
+   "dfo": {
+    "at": "2026-12-26T18:35:43+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hughes"
+     ],
+     [
+      "Silaev",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Bratt"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Boqvist",
+      "Rodrigues",
+      "Brown"
+     ],
+     [
+      "Mantha",
+      "Lombardi",
+      "Noesen"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-26T17:34:45+00:00",
+    "ref": "2136878395359195593",
+    "via": "Amanda Stein"
+   },
    "nhlcom": {
     "at": "2026-12-26T17:53:34+00:00",
     "defense": [
