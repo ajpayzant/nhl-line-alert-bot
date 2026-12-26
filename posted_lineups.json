@@ -786,6 +786,52 @@
     "info_at": "2026-12-26T18:37:59+00:00"
    }
   },
+  "EDM": {
+   "gameday": {
+    "at": "2026-12-26T21:01:42+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Walman",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Savoie",
+      "Michaels",
+      "Brazeau"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-26T20:54:43+00:00",
+    "ref": "2136928717163446543",
+    "via": "@Bob_Stauffer"
+   }
+  },
   "FLA": {
    "nhlcom": {
     "at": "2026-12-26T16:33:41+00:00",
@@ -1859,6 +1905,52 @@
     ],
     "goalie": "Nedeljkovic",
     "info_at": "2026-12-26T20:32:30+00:00"
+   }
+  },
+  "STL": {
+   "gameday": {
+    "at": "2026-12-26T21:01:42+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Kaskimaki",
+      "Holloway",
+      "Buchnevich"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-26T20:55:09+00:00",
+    "ref": "2136928828782264639",
+    "via": "@lkorac10"
    }
   },
   "TBL": {
