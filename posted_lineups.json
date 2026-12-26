@@ -265,6 +265,50 @@
     "ref": "2136848794910159359"
    }
   },
+  "CBJ": {
+   "nhlcom": {
+    "at": "2026-12-26T17:12:28+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Mateychuk"
+     ],
+     [
+      "Christiansen",
+      "Fabbro"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Garland"
+     ],
+     [
+      "Sillinger",
+      "Coyle",
+      "Johnson"
+     ],
+     [
+      "Lomberg",
+      "Monahan",
+      "Nichushkin"
+     ],
+     [
+      "Pyyhtia",
+      "Lundeström",
+      "Williams"
+     ]
+    ],
+    "goalie": "Greaves",
+    "info_at": "2026-12-26T17:11:31+00:00"
+   }
+  },
   "CGY": {
    "gameday": {
     "at": "2026-12-26T17:01:30+00:00",
@@ -1170,6 +1214,48 @@
     "info_at": "2026-12-26T16:11:09+00:00",
     "ref": "2136857357212594542",
     "via": "Tarik El-Bashir"
+   },
+   "nhlcom": {
+    "at": "2026-12-26T17:12:28+00:00",
+    "defense": [
+     [
+      "Sandin",
+      "Roy"
+     ],
+     [
+      "Fehérváry",
+      "Desharnais"
+     ],
+     [
+      "Hutson",
+      "Liljegren"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Tuch"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Wilson"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Miroshnichenko",
+      "Sourdif",
+      "Frank"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-26T17:11:31+00:00"
    }
   }
  }
