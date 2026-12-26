@@ -1185,6 +1185,49 @@
     "ref": "2136860030641082877",
     "via": "Eric Engels"
    },
+   "gameday": {
+    "at": "2026-12-26T23:46:37+00:00",
+    "defense": [
+     [
+      "Matheson",
+      "Dobson"
+     ],
+     [
+      "Hutson",
+      "Reinbacher"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Kapanen"
+     ],
+     [
+      "Kreider",
+      "Evans",
+      "Anderson"
+     ],
+     [
+      "Bolduc",
+      "Danault",
+      "Texier"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-26T23:45:38+00:00",
+    "ref": "2136971730203943340"
+   },
    "nhlcom": {
     "at": "2026-12-26T18:29:43+00:00",
     "defense": [
