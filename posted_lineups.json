@@ -557,6 +557,52 @@
     "via": "@TSN1200"
    }
   },
+  "PIT": {
+   "gameday": {
+    "at": "2026-12-26T16:41:29+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Blankenburg",
+      "Korczak"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Novak",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "McGroarty",
+      "Kindel",
+      "Koivunen"
+     ],
+     [
+      "Soderblom",
+      "Lapierre",
+      "Robertson"
+     ],
+     [
+      "Dewar",
+      "Zonnon",
+      "Calvert"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-26T16:36:26+00:00",
+    "ref": "2136863718520606753",
+    "via": "@PensInsideScoop"
+   }
+  },
   "TBL": {
    "dfo": {
     "at": "2026-12-26T15:40:49+00:00",
