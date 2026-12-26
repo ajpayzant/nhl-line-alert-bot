@@ -305,6 +305,48 @@
     "goalie": "",
     "info_at": "2026-12-26T15:37:08+00:00",
     "ref": "2136848794910159359"
+   },
+   "nhlcom": {
+    "at": "2026-12-26T18:00:56+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-26T18:00:45+00:00"
    }
   },
   "CBJ": {
@@ -1084,6 +1126,48 @@
     "info_at": "2026-12-26T16:36:26+00:00",
     "ref": "2136863718520606753",
     "via": "@PensInsideScoop"
+   },
+   "nhlcom": {
+    "at": "2026-12-26T18:00:56+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Blankenburg",
+      "Korczak"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Novak",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "McGroarty",
+      "Kindel",
+      "Koivunen"
+     ],
+     [
+      "Soderblom",
+      "Lapierre",
+      "Robertson"
+     ],
+     [
+      "Dewar",
+      "Zonnon",
+      "Calvert"
+     ]
+    ],
+    "goalie": "Silovs",
+    "info_at": "2026-12-26T18:00:45+00:00"
    }
   },
   "TBL": {
@@ -1206,6 +1290,50 @@
    }
   },
   "TOR": {
+   "dfo": {
+    "at": "2026-12-26T18:00:56+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Tanev",
+      "Ekman-Larsson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Marchenko",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "Paul",
+      "Tavares",
+      "Cowan"
+     ],
+     [
+      "McKenna",
+      "Sissons",
+      "Nylander"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2026-12-26T17:38:59+00:00",
+    "ref": "2136879461261889882",
+    "via": "Projected"
+   },
    "gameday": {
     "at": "2026-12-26T16:51:33+00:00",
     "defense": [

@@ -676,14 +676,13 @@
     "players": [
       "Blueger",
       "Cowan",
-      "Danford",
       "Duhaime",
+      "Ekman-Larsson",
       "Joshua",
       "Marchenko",
       "Matthews",
       "McCabe",
       "McKenna",
-      "Mermis",
       "Nylander",
       "Paul",
       "Raddysh",
@@ -691,11 +690,12 @@
       "Roslovic",
       "Sissons",
       "Stecher",
+      "Tanev",
       "Tavares"
     ],
-    "signature": "[[[\"Marchenko\", \"Matthews\", \"Roslovic\"], [\"Paul\", \"Tavares\", \"Cowan\"], [\"McKenna\", \"Sissons\", \"Nylander\"], [\"Duhaime\", \"Blueger\", \"Joshua\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Mermis\", \"Danford\"]], [\"Stolarz\"], [\"Marchenko\", \"Nylander\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020595",
-    "updated_at": "2026-12-23T18:38:30.442Z"
+    "signature": "[[[\"Marchenko\", \"Matthews\", \"Roslovic\"], [\"Paul\", \"Tavares\", \"Cowan\"], [\"McKenna\", \"Sissons\", \"Nylander\"], [\"Duhaime\", \"Blueger\", \"Joshua\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Tanev\", \"Ekman-Larsson\"]], [\"Stolarz\"], [\"Marchenko\", \"Nylander\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
+    "source": "https://x.com/lukefoxjukebox/status/2136879461261889882",
+    "updated_at": "2026-12-26T17:52:58.089Z"
   },
   "UTA": {
     "goalie": "Vejmelka",
