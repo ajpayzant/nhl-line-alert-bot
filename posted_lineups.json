@@ -355,6 +355,47 @@
     "via": "@SteinbergYYC"
    }
   },
+  "CHI": {
+   "gameday": {
+    "at": "2026-12-26T17:16:33+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Kane"
+     ],
+     [
+      "Donato",
+      "Greene",
+      "Teravainen"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-26T17:11:28+00:00",
+    "ref": "2136872538399486086",
+    "via": "@ByScottPowers"
+   }
+  },
   "FLA": {
    "nhlcom": {
     "at": "2026-12-26T16:33:41+00:00",
