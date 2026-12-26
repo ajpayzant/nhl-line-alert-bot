@@ -743,6 +743,50 @@
    }
   },
   "DET": {
+   "dfo": {
+    "at": "2026-12-26T23:55:45+00:00",
+    "defense": [
+     [
+      "Johansson",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Faulk"
+     ],
+     [
+      "Wallinder",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Kasper",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ],
+     [
+      "Rasmussen",
+      "Danielson",
+      "Mazur"
+     ]
+    ],
+    "goalie": "Postava",
+    "info_at": "2026-12-26T23:52:09+00:00",
+    "ref": "2136973372001333673",
+    "via": "@DetroitRedWings"
+   },
    "nhlcom": {
     "at": "2026-12-26T18:38:32+00:00",
     "defense": [
@@ -1273,7 +1317,7 @@
   },
   "NJD": {
    "dfo": {
-    "at": "2026-12-26T18:35:43+00:00",
+    "at": "2026-12-26T23:55:45+00:00",
     "defense": [
      [
       "Siegenthaler",
@@ -1312,9 +1356,9 @@
      ]
     ],
     "goalie": "Hellebuyck",
-    "info_at": "2026-12-26T17:34:45+00:00",
-    "ref": "2136878395359195593",
-    "via": "Amanda Stein"
+    "info_at": "2026-12-26T23:49:27+00:00",
+    "ref": "2136972690443636832",
+    "via": "Kristy Flannery"
    },
    "nhlcom": {
     "at": "2026-12-26T17:53:34+00:00",
