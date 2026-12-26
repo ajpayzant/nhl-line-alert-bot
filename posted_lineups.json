@@ -833,6 +833,50 @@
    }
   },
   "FLA": {
+   "dfo": {
+    "at": "2026-12-26T22:40:49+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Imama",
+      "Eller",
+      "Hathaway"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2026-12-26T22:35:36+00:00",
+    "ref": "2136954109240520778",
+    "via": "Jameson Olive"
+   },
    "nhlcom": {
     "at": "2026-12-26T16:33:41+00:00",
     "defense": [
@@ -2083,7 +2127,7 @@
   },
   "TBL": {
    "dfo": {
-    "at": "2026-12-26T15:40:49+00:00",
+    "at": "2026-12-26T22:40:49+00:00",
     "defense": [
      [
       "Moser",
@@ -2122,9 +2166,9 @@
      ]
     ],
     "goalie": "Vasilevskiy",
-    "info_at": "2026-12-26T15:25:11+00:00",
-    "ref": "2136845789167034377",
-    "via": "Gabby Shirley"
+    "info_at": "2026-12-26T22:35:09+00:00",
+    "ref": "2136953995855851923",
+    "via": "Eduardo Encina"
    },
    "gameday": {
     "at": "2026-12-26T15:36:34+00:00",
