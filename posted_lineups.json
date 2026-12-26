@@ -700,6 +700,48 @@
     "info_at": "2026-12-26T16:21:46+00:00",
     "ref": "2136860030641082877",
     "via": "Eric Engels"
+   },
+   "nhlcom": {
+    "at": "2026-12-26T18:29:43+00:00",
+    "defense": [
+     [
+      "Matheson",
+      "Dobson"
+     ],
+     [
+      "Hutson",
+      "Carrier"
+     ],
+     [
+      "Xhekaj",
+      "Reinbacher"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Slafkovský"
+     ],
+     [
+      "Newhook",
+      "Larkin",
+      "Kapanen"
+     ],
+     [
+      "Kreider",
+      "Evans",
+      "Anderson"
+     ],
+     [
+      "Bolduc",
+      "Danault",
+      "Texier"
+     ]
+    ],
+    "goalie": "Dobes",
+    "info_at": "2026-12-26T18:28:55+00:00"
    }
   },
   "NJD": {
@@ -1461,6 +1503,48 @@
     "info_at": "2026-12-26T16:50:21+00:00",
     "ref": "2136867222295359504",
     "via": "@davidalter"
+   },
+   "nhlcom": {
+    "at": "2026-12-26T18:29:43+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Ekman-Larsson",
+      "Tanev"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Roslovic",
+      "Matthews",
+      "Marchenko"
+     ],
+     [
+      "Paul",
+      "Tavares",
+      "McKenna"
+     ],
+     [
+      "Nylander",
+      "Sissons",
+      "Cowan"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2026-12-26T18:28:55+00:00"
    }
   },
   "VAN": {
