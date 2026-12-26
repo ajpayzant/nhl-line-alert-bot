@@ -1380,6 +1380,50 @@
    }
   },
   "WPG": {
+   "dfo": {
+    "at": "2026-12-26T18:05:49+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Rosen",
+      "Lowry",
+      "Iafallo"
+     ],
+     [
+      "Gregor",
+      "Namestnikov",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-12-26T16:33:24+00:00",
+    "ref": "2136862958449820025",
+    "via": "Mitchell Clinton"
+   },
    "gameday": {
     "at": "2026-12-26T16:36:31+00:00",
     "defense": [
