@@ -2,7 +2,7 @@
  "2026-12-26": {
   "BOS": {
    "dfo": {
-    "at": "2026-12-26T15:45:56+00:00",
+    "at": "2026-12-26T16:00:49+00:00",
     "defense": [
      [
       "Lohrei",
@@ -13,8 +13,8 @@
       "Clifton"
      ],
      [
-      "Harris",
-      "Aspirot"
+      "Aspirot",
+      "Jokiharju"
      ]
     ],
     "extra": [],
@@ -91,6 +91,50 @@
    }
   },
   "BUF": {
+   "dfo": {
+    "at": "2026-12-26T16:00:50+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Schneider"
+     ],
+     [
+      "Timmins",
+      "Metsa"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Krebs",
+      "Helenius",
+      "Quinn"
+     ],
+     [
+      "Kozak",
+      "Norris",
+      "Danforth"
+     ],
+     [
+      "Malenstyn",
+      "Carrick",
+      "Polin"
+     ]
+    ],
+    "goalie": "Ellis",
+    "info_at": "2026-12-26T15:50:56+00:00",
+    "ref": "2136852270159405330",
+    "via": "Paul Hamilton"
+   },
    "gameday": {
     "at": "2026-12-26T15:56:30+00:00",
     "defense": [
