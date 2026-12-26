@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-26T21:22:57.637Z",
+ "article_updated": "2026-12-26T21:56:59.691Z",
  "lineups": {
   "2026-12-26:BOS": {
    "article_updated": "2026-12-26T18:09:31.43Z",
@@ -624,6 +624,55 @@
     "Pierre Engvall"
    ]
   },
+  "2026-12-26:NYR": {
+   "article_updated": "2026-12-26T21:56:59.691Z",
+   "defense": [
+    [
+     "Vladislav Gavrikov",
+     "Adam Fox"
+    ],
+    [
+     "Marcus Pettersson",
+     "Scott Morrow"
+    ],
+    [
+     "Matthew Robertson",
+     "Sean Durzi"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Gabe Perreault",
+     "Mika Zibanejad",
+     "Alexis Lafrenière"
+    ],
+    [
+     "Tye Kartye",
+     "J.T. Miller",
+     "Pavel Dorofeyev"
+    ],
+    [
+     "Will Cuylle",
+     "Ryan McLeod",
+     "Vladimir Tarasenko"
+    ],
+    [
+     "Jaroslav Chmelar",
+     "Noah Laba",
+     "Matt Rempe"
+    ]
+   ],
+   "goalies": [
+    "Dylan Garand",
+    "Joonas Korpisalo"
+   ],
+   "scratched": [
+    "Taylor Raddysh",
+    "Max Sasson",
+    "Marc Del Gaizo"
+   ]
+  },
   "2026-12-26:PIT": {
    "article_updated": "2026-12-26T18:00:45.914Z",
    "defense": [
@@ -718,6 +767,55 @@
    "scratched": [
     "Nolan Allan",
     "Cam Lund"
+   ]
+  },
+  "2026-12-26:STL": {
+   "article_updated": "2026-12-26T21:56:59.691Z",
+   "defense": [
+    [
+     "Philip Broberg",
+     "Colton Parayko"
+    ],
+    [
+     "Justin Barron",
+     "Logan Mailloux"
+    ],
+    [
+     "Cam Fowler",
+     "Brandon Carlo"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Jake Neighbours",
+     "Robert Thomas",
+     "Jimmy Snuggerud"
+    ],
+    [
+     "Connor McMichael",
+     "Mason McTavish",
+     "Jonatan Berggren"
+    ],
+    [
+     "Aleksanteri Kaskimaki",
+     "Dylan Holloway",
+     "Pavel Buchnevich"
+    ],
+    [
+     "Alexey Toropchenko",
+     "Pius Suter",
+     "Ross Johnston"
+    ]
+   ],
+   "goalies": [
+    "Joel Hofer",
+    "Jordan Binnington"
+   ],
+   "scratched": [
+    "Otto Stenberg",
+    "Nathan Walker",
+    "Tyler Tucker"
    ]
   },
   "2026-12-26:TBL": {
@@ -2350,6 +2448,124 @@
      "G"
     ]
    ],
+   "NYR": [
+    [
+     "Oliver Bjorkstrand",
+     "R"
+    ],
+    [
+     "Jaroslav Chmelar",
+     "R"
+    ],
+    [
+     "Will Cuylle",
+     "L"
+    ],
+    [
+     "Pavel Dorofeyev",
+     "R"
+    ],
+    [
+     "Tye Kartye",
+     "L"
+    ],
+    [
+     "Noah Laba",
+     "C"
+    ],
+    [
+     "Alexis Lafrenière",
+     "L"
+    ],
+    [
+     "Ryan McLeod",
+     "C"
+    ],
+    [
+     "J.T. Miller",
+     "C"
+    ],
+    [
+     "Gabe Perreault",
+     "R"
+    ],
+    [
+     "Taylor Raddysh",
+     "R"
+    ],
+    [
+     "Matt Rempe",
+     "C"
+    ],
+    [
+     "Max Sasson",
+     "C"
+    ],
+    [
+     "Adam Sykora",
+     "L"
+    ],
+    [
+     "Vladimir Tarasenko",
+     "R"
+    ],
+    [
+     "Eeli Tolvanen",
+     "R"
+    ],
+    [
+     "Joseph Veleno",
+     "C"
+    ],
+    [
+     "Mika Zibanejad",
+     "C"
+    ],
+    [
+     "Marc Del Gaizo",
+     "D"
+    ],
+    [
+     "Sean Durzi",
+     "D"
+    ],
+    [
+     "Adam Fox",
+     "D"
+    ],
+    [
+     "Vladislav Gavrikov",
+     "D"
+    ],
+    [
+     "Scott Morrow",
+     "D"
+    ],
+    [
+     "Marcus Pettersson",
+     "D"
+    ],
+    [
+     "Matthew Robertson",
+     "D"
+    ],
+    [
+     "Alberts Smits",
+     "D"
+    ],
+    [
+     "Dylan Garand",
+     "G"
+    ],
+    [
+     "Joonas Korpisalo",
+     "G"
+    ],
+    [
+     "Igor Shesterkin",
+     "G"
+    ]
+   ],
    "PIT": [
     [
      "Atley Calvert",
@@ -2563,6 +2779,104 @@
     ],
     [
      "Alex Nedeljkovic",
+     "G"
+    ]
+   ],
+   "STL": [
+    [
+     "Jonatan Berggren",
+     "R"
+    ],
+    [
+     "Pavel Buchnevich",
+     "L"
+    ],
+    [
+     "Dillon Dube",
+     "C"
+    ],
+    [
+     "Dylan Holloway",
+     "L"
+    ],
+    [
+     "Ross Johnston",
+     "L"
+    ],
+    [
+     "Aleksanteri Kaskimaki",
+     "C"
+    ],
+    [
+     "Connor McMichael",
+     "L"
+    ],
+    [
+     "Mason McTavish",
+     "C"
+    ],
+    [
+     "Jake Neighbours",
+     "L"
+    ],
+    [
+     "Jimmy Snuggerud",
+     "R"
+    ],
+    [
+     "Otto Stenberg",
+     "C"
+    ],
+    [
+     "Pius Suter",
+     "C"
+    ],
+    [
+     "Robert Thomas",
+     "C"
+    ],
+    [
+     "Alexey Toropchenko",
+     "R"
+    ],
+    [
+     "Nathan Walker",
+     "L"
+    ],
+    [
+     "Justin Barron",
+     "D"
+    ],
+    [
+     "Philip Broberg",
+     "D"
+    ],
+    [
+     "Brandon Carlo",
+     "D"
+    ],
+    [
+     "Cam Fowler",
+     "D"
+    ],
+    [
+     "Logan Mailloux",
+     "D"
+    ],
+    [
+     "Colton Parayko",
+     "D"
+    ],
+    [
+     "Tyler Tucker",
+     "D"
+    ],
+    [
+     "Jordan Binnington",
+     "G"
+    ],
+    [
+     "Joel Hofer",
      "G"
     ]
    ],

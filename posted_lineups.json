@@ -1554,6 +1554,48 @@
     "info_at": "2026-12-26T16:29:14+00:00",
     "ref": "2136861906862223772",
     "via": "@ColinSNewsday"
+   },
+   "nhlcom": {
+    "at": "2026-12-26T21:57:38+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Morrow"
+     ],
+     [
+      "Robertson",
+      "Durzi"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Perreault",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Dorofeyev"
+     ],
+     [
+      "Cuylle",
+      "McLeod",
+      "Tarasenko"
+     ],
+     [
+      "Chmelar",
+      "Laba",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Garand",
+    "info_at": "2026-12-26T21:56:59+00:00"
    }
   },
   "OTT": {
@@ -1995,6 +2037,48 @@
     "info_at": "2026-12-26T20:55:09+00:00",
     "ref": "2136928828782264639",
     "via": "@lkorac10"
+   },
+   "nhlcom": {
+    "at": "2026-12-26T21:57:38+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Kaskimaki",
+      "Holloway",
+      "Buchnevich"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-26T21:56:59+00:00"
    }
   },
   "TBL": {
