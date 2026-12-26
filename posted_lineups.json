@@ -45,6 +45,62 @@
     "ref": "2136847069277020248",
     "via": "@smclaughlin9"
    }
+  },
+  "CAR": {
+   "gameday": {
+    "at": "2026-12-26T15:36:37+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-26T15:32:05+00:00",
+    "ref": "2136847524795146573",
+    "via": "@WaltRuff"
+   }
+  },
+  "TBL": {
+   "gameday": {
+    "at": "2026-12-26T15:36:34+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Goncalves",
+      "Point",
+      "Kucherov"
+     ],
+     [
+      "Hagel",
+      "Cirelli",
+      "Guentzel"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Hedman"
+     ],
+     [
+      "Viel",
+      "O'Reilly",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-26T15:30:54+00:00",
+    "ref": "2136847229658742827",
+    "via": "@Gabby_Shirley_"
+   }
   }
  }
 }
