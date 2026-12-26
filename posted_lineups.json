@@ -92,8 +92,21 @@
     "via": "Walt Ruff"
    },
    "gameday": {
-    "at": "2026-12-26T15:36:37+00:00",
-    "defense": [],
+    "at": "2026-12-26T15:41:32+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
     "extra": [],
     "forwards": [
      [
@@ -105,12 +118,21 @@
       "Hall",
       "Stankoven",
       "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
      ]
     ],
     "goalie": "",
-    "info_at": "2026-12-26T15:32:05+00:00",
-    "ref": "2136847524795146573",
-    "via": "@WaltRuff"
+    "info_at": "2026-12-26T15:37:08+00:00",
+    "ref": "2136848794910159359"
    }
   },
   "TBL": {
