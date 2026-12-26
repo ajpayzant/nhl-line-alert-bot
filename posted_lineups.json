@@ -610,6 +610,50 @@
     "via": "@ByScottPowers"
    }
   },
+  "DET": {
+   "nhlcom": {
+    "at": "2026-12-26T18:38:32+00:00",
+    "defense": [
+     [
+      "Johansson",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Faulk"
+     ],
+     [
+      "Wallinder",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Arvidsson",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ],
+     [
+      "Kasper",
+      "Danielson",
+      "Mazur"
+     ]
+    ],
+    "goalie": "Postava",
+    "info_at": "2026-12-26T18:37:59+00:00"
+   }
+  },
   "FLA": {
    "nhlcom": {
     "at": "2026-12-26T16:33:41+00:00",
@@ -1008,6 +1052,48 @@
     "info_at": "2026-12-26T15:42:53+00:00",
     "ref": "2136850242909684137",
     "via": "@MaxHerzTalks"
+   },
+   "nhlcom": {
+    "at": "2026-12-26T18:38:32+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Hunt"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Bourque"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Niederreiter",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-26T18:37:59+00:00"
    }
   },
   "NYI": {
