@@ -265,6 +265,50 @@
     "ref": "2136848794910159359"
    }
   },
+  "FLA": {
+   "nhlcom": {
+    "at": "2026-12-26T16:33:41+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Hathaway",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2026-12-26T16:32:47+00:00"
+   }
+  },
   "MIN": {
    "gameday": {
     "at": "2026-12-26T16:27:29+00:00",
@@ -555,6 +599,48 @@
     "info_at": "2026-12-26T15:30:54+00:00",
     "ref": "2136847229658742827",
     "via": "@Gabby_Shirley_"
+   },
+   "nhlcom": {
+    "at": "2026-12-26T16:33:41+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Crozier"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "Moser",
+      "Carlson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Goncalves",
+      "Point",
+      "Kucherov"
+     ],
+     [
+      "Hagel",
+      "Cirelli",
+      "Guentzel"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Hedman"
+     ],
+     [
+      "Viel",
+      "O'Reilly",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Vasilevskiy",
+    "info_at": "2026-12-26T16:32:47+00:00"
    }
   }
  }
