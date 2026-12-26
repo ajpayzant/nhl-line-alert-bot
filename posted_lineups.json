@@ -179,6 +179,52 @@
     "ref": "2136848794910159359"
    }
   },
+  "NSH": {
+   "gameday": {
+    "at": "2026-12-26T15:47:48+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Hunt"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Bourque"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Niederreiter",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-26T15:42:53+00:00",
+    "ref": "2136850242909684137",
+    "via": "@MaxHerzTalks"
+   }
+  },
   "TBL": {
    "dfo": {
     "at": "2026-12-26T15:40:49+00:00",
