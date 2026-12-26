@@ -88,6 +88,48 @@
     "info_at": "2026-12-26T15:30:16+00:00",
     "ref": "2136847069277020248",
     "via": "@smclaughlin9"
+   },
+   "nhlcom": {
+    "at": "2026-12-26T18:09:40+00:00",
+    "defense": [
+     [
+      "Lohrei",
+      "McAvoy"
+     ],
+     [
+      "Jokiharju",
+      "Aspirot"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Geekie",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Khusnutdinov",
+      "Poitras",
+      "Peterka"
+     ],
+     [
+      "Mittelstadt",
+      "Minten",
+      "Hagens"
+     ],
+     [
+      "Jeannot",
+      "Ivan",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "DiPietro",
+    "info_at": "2026-12-26T18:09:31+00:00"
    }
   },
   "BUF": {
@@ -869,6 +911,48 @@
     "info_at": "2026-12-26T16:34:49+00:00",
     "ref": "2136863314210697399",
     "via": "@AGrossNewsday"
+   },
+   "nhlcom": {
+    "at": "2026-12-26T18:09:40+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Palat",
+      "Barzal",
+      "Holmstrom"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Finley",
+      "Pageau",
+      "Maccelli"
+     ],
+     [
+      "MacLean",
+      "Cizikas",
+      "DeAngelo"
+     ]
+    ],
+    "goalie": "Varlamov",
+    "info_at": "2026-12-26T18:09:31+00:00"
    }
   },
   "NYR": {
