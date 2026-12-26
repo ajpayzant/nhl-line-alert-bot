@@ -26,18 +26,18 @@
     "updated_at": "2026-12-23T18:53:32.639Z"
   },
   "BOS": {
-    "goalie": "Swayman",
+    "goalie": "DiPietro",
     "players": [
       "Aspirot",
       "Brunet",
       "Clifton",
       "Geekie",
       "Hagens",
+      "Harris",
+      "Ivan",
       "Jeannot",
-      "Jokiharju",
       "Kastelic",
       "Khusnutdinov",
-      "Kuraly",
       "Lohrei",
       "McAvoy",
       "Minten",
@@ -47,9 +47,9 @@
       "Poitras",
       "Zacha"
     ],
-    "signature": "[[[\"Mittelstadt\", \"Zacha\", \"Pastrnak\"], [\"Hagens\", \"Minten\", \"Geekie\"], [\"Khusnutdinov\", \"Poitras\", \"Peterka\"], [\"Jeannot\", \"Kuraly\", \"Kastelic\"]], [[\"Aspirot\", \"McAvoy\"], [\"Lohrei\", \"Jokiharju\"], [\"Brunet\", \"Clifton\"]], [\"Swayman\"], [\"Peterka\", \"Zacha\", \"Geekie\", \"Pastrnak\", \"McAvoy\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020591",
-    "updated_at": "2026-12-23T18:27:44.964Z"
+    "signature": "[[[\"Geekie\", \"Zacha\", \"Pastrnak\"], [\"Mittelstadt\", \"Minten\", \"Hagens\"], [\"Khusnutdinov\", \"Poitras\", \"Peterka\"], [\"Jeannot\", \"Ivan\", \"Kastelic\"]], [[\"Lohrei\", \"McAvoy\"], [\"Brunet\", \"Clifton\"], [\"Harris\", \"Aspirot\"]], [\"DiPietro\"], [\"Peterka\", \"Zacha\", \"Geekie\", \"Pastrnak\", \"McAvoy\"]]",
+    "source": "https://x.com/Russ_Macias/status/2136847322294403174",
+    "updated_at": "2026-12-26T15:41:48.451Z"
   },
   "BUF": {
     "goalie": "Ellis",
