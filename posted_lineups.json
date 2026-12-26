@@ -1494,8 +1494,21 @@
     "via": "Russ Macias"
    },
    "gameday": {
-    "at": "2026-12-26T16:36:30+00:00",
-    "defense": [],
+    "at": "2026-12-26T23:37:32+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
     "extra": [],
     "forwards": [
      [
@@ -1516,12 +1529,12 @@
      [
       "MacLean",
       "Cizikas",
-      "Engvall"
+      "DeAngelo"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-26T16:34:49+00:00",
-    "ref": "2136863314210697399",
+    "goalie": "Varlamov",
+    "info_at": "2026-12-26T23:37:07+00:00",
+    "ref": "2136969589120721011",
     "via": "@AGrossNewsday"
    },
    "nhlcom": {
