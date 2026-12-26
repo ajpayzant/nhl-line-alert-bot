@@ -445,6 +445,39 @@
     "via": "@MaxHerzTalks"
    }
   },
+  "NYI": {
+   "gameday": {
+    "at": "2026-12-26T16:36:30+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Palat",
+      "Barzal",
+      "Holmstrom"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Finley",
+      "Pageau",
+      "Maccelli"
+     ],
+     [
+      "MacLean",
+      "Cizikas",
+      "Engvall"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-26T16:34:49+00:00",
+    "ref": "2136863314210697399",
+    "via": "@AGrossNewsday"
+   }
+  },
   "NYR": {
    "gameday": {
     "at": "2026-12-26T16:31:41+00:00",
@@ -641,6 +674,52 @@
     ],
     "goalie": "Vasilevskiy",
     "info_at": "2026-12-26T16:32:47+00:00"
+   }
+  },
+  "WPG": {
+   "gameday": {
+    "at": "2026-12-26T16:36:31+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "Thrun"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Rosen",
+      "Lowry",
+      "Iafallo"
+     ],
+     [
+      "Gregor",
+      "Namestnikov",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-12-26T16:35:49+00:00",
+    "ref": "2136863563566190774",
+    "via": "@MitchellClinton"
    }
   }
  }
