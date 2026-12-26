@@ -180,6 +180,50 @@
    }
   },
   "NSH": {
+   "dfo": {
+    "at": "2026-12-26T15:55:41+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Hunt"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Bourque"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Niederreiter",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-26T15:42:28+00:00",
+    "ref": "2136850138677088502",
+    "via": "Max Herz"
+   },
    "gameday": {
     "at": "2026-12-26T15:47:48+00:00",
     "defense": [
