@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-26T19:21:27.634Z",
+ "article_updated": "2026-12-26T20:05:02.121Z",
  "lineups": {
   "2026-12-26:BOS": {
    "article_updated": "2026-12-26T18:09:31.43Z",
@@ -335,6 +335,54 @@
    "scratched": [
     "Radko Gudas",
     "Bokondji Imama"
+   ]
+  },
+  "2026-12-26:MIN": {
+   "article_updated": "2026-12-26T20:05:02.121Z",
+   "defense": [
+    [
+     "Quinn Hughes",
+     "Jared Spurgeon"
+    ],
+    [
+     "Jonas Brodin",
+     "Brock Faber"
+    ],
+    [
+     "Olli Maatta",
+     "Zach Bogosian"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Kirill Kaprizov",
+     "Joel Eriksson Ek",
+     "Matt Boldy"
+    ],
+    [
+     "Maxim Shabanov",
+     "Ryan Hartman",
+     "Bobby Brink"
+    ],
+    [
+     "Blake Coleman",
+     "Danila Yurov",
+     "Michael McCarron"
+    ],
+    [
+     "Marcus Foligno",
+     "Nico Sturm",
+     "Nick Foligno"
+    ]
+   ],
+   "goalies": [
+    "Jesper Wallstedt",
+    "Filip Gustavsson"
+   ],
+   "scratched": [
+    "Matt Kiersted",
+    "David Spacek"
    ]
   },
   "2026-12-26:MTL": {
@@ -718,6 +766,51 @@
     "Cameron Crotty",
     "Cole Reinhardt"
    ]
+  },
+  "2026-12-26:WPG": {
+   "article_updated": "2026-12-26T20:05:02.121Z",
+   "defense": [
+    [
+     "Josh Morrissey",
+     "Elias Salomonsson"
+    ],
+    [
+     "Dylan Samberg",
+     "Neal Pionk"
+    ],
+    [
+     "Mario Ferraro",
+     "Henry Thrun"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Kyle Connor",
+     "Mark Scheifele",
+     "Viggo Björck"
+    ],
+    [
+     "Cole Perfetti",
+     "Morgan Barron",
+     "Dawson Mercer"
+    ],
+    [
+     "Isak Rosen",
+     "Adam Lowry",
+     "Alex Iafallo"
+    ],
+    [
+     "Noah Gregor",
+     "Vladislav Namestnikov",
+     "Tyrel Bauer"
+    ]
+   ],
+   "goalies": [
+    "Stuart Skinner",
+    "Domenic DiVincentiis"
+   ],
+   "scratched": []
   },
   "2026-12-26:WSH": {
    "article_updated": "2026-12-26T17:11:31.673Z",
@@ -1473,6 +1566,100 @@
     ],
     [
      "Akira Schmid",
+     "G"
+    ]
+   ],
+   "MIN": [
+    [
+     "Matt Boldy",
+     "L"
+    ],
+    [
+     "Bobby Brink",
+     "R"
+    ],
+    [
+     "Blake Coleman",
+     "L"
+    ],
+    [
+     "Joel Eriksson Ek",
+     "C"
+    ],
+    [
+     "Marcus Foligno",
+     "L"
+    ],
+    [
+     "Nick Foligno",
+     "L"
+    ],
+    [
+     "Ryan Hartman",
+     "R"
+    ],
+    [
+     "Kirill Kaprizov",
+     "L"
+    ],
+    [
+     "Michael McCarron",
+     "C"
+    ],
+    [
+     "Maxim Shabanov",
+     "R"
+    ],
+    [
+     "Nico Sturm",
+     "C"
+    ],
+    [
+     "Yakov Trenin",
+     "C"
+    ],
+    [
+     "Danila Yurov",
+     "R"
+    ],
+    [
+     "Zach Bogosian",
+     "D"
+    ],
+    [
+     "Jonas Brodin",
+     "D"
+    ],
+    [
+     "Brock Faber",
+     "D"
+    ],
+    [
+     "Quinn Hughes",
+     "D"
+    ],
+    [
+     "Matt Kiersted",
+     "D"
+    ],
+    [
+     "Olli Maatta",
+     "D"
+    ],
+    [
+     "David Spacek",
+     "D"
+    ],
+    [
+     "Jared Spurgeon",
+     "D"
+    ],
+    [
+     "Filip Gustavsson",
+     "G"
+    ],
+    [
+     "Jesper Wallstedt",
      "G"
     ]
    ],
@@ -2301,6 +2488,108 @@
     ],
     [
      "Leevi Meriläinen",
+     "G"
+    ]
+   ],
+   "WPG": [
+    [
+     "Morgan Barron",
+     "C"
+    ],
+    [
+     "Viggo Björck",
+     "C"
+    ],
+    [
+     "Kyle Connor",
+     "L"
+    ],
+    [
+     "Noah Gregor",
+     "L"
+    ],
+    [
+     "Alex Iafallo",
+     "L"
+    ],
+    [
+     "Cole Koepke",
+     "L"
+    ],
+    [
+     "Adam Lowry",
+     "C"
+    ],
+    [
+     "Dawson Mercer",
+     "C"
+    ],
+    [
+     "Vladislav Namestnikov",
+     "C"
+    ],
+    [
+     "Cole Perfetti",
+     "C"
+    ],
+    [
+     "Isak Rosen",
+     "R"
+    ],
+    [
+     "Mark Scheifele",
+     "C"
+    ],
+    [
+     "Gabriel Vilardi",
+     "C"
+    ],
+    [
+     "Tyrel Bauer",
+     "D"
+    ],
+    [
+     "Dylan DeMelo",
+     "D"
+    ],
+    [
+     "Mario Ferraro",
+     "D"
+    ],
+    [
+     "Haydn Fleury",
+     "D"
+    ],
+    [
+     "Josh Morrissey",
+     "D"
+    ],
+    [
+     "Neal Pionk",
+     "D"
+    ],
+    [
+     "Elias Salomonsson",
+     "D"
+    ],
+    [
+     "Dylan Samberg",
+     "D"
+    ],
+    [
+     "Henry Thrun",
+     "D"
+    ],
+    [
+     "Nico Daws",
+     "G"
+    ],
+    [
+     "Domenic DiVincentiis",
+     "G"
+    ],
+    [
+     "Stuart Skinner",
      "G"
     ]
    ],
