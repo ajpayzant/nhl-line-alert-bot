@@ -1515,6 +1515,50 @@
    }
   },
   "SJS": {
+   "dfo": {
+    "at": "2026-12-26T18:55:56+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Sherwood"
+     ],
+     [
+      "Marchment",
+      "Gaudette",
+      "Graf"
+     ],
+     [
+      "Goodrow",
+      "Ostapchuk",
+      "Dellandrea"
+     ]
+    ],
+    "goalie": "Nedeljkovic",
+    "info_at": "2026-12-26T18:34:31+00:00",
+    "ref": "2136893438595309616",
+    "via": "Max Miller"
+   },
    "gameday": {
     "at": "2026-12-26T18:41:30+00:00",
     "defense": [
