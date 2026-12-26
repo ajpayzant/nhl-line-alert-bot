@@ -1514,6 +1514,47 @@
     "via": "@TSN1200"
    }
   },
+  "PHI": {
+   "gameday": {
+    "at": "2026-12-26T19:26:31+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "Seeler",
+      "York"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zegras",
+      "Dvorak",
+      "Konecny"
+     ],
+     [
+      "Foerster",
+      "Barkey",
+      "Knuble"
+     ],
+     [
+      "?Bump",
+      "Cates",
+      "Michkov"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-26T19:16:33+00:00",
+    "ref": "2136904012666720405",
+    "via": "@jackiespiegel93"
+   }
+  },
   "PIT": {
    "dfo": {
     "at": "2026-12-26T16:50:44+00:00",
