@@ -613,6 +613,48 @@
     "info_at": "2026-12-26T16:59:35+00:00",
     "ref": "2136869545541317062",
     "via": "@SteinbergYYC"
+   },
+   "nhlcom": {
+    "at": "2026-12-26T19:21:33+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Nemec"
+     ],
+     [
+      "Hanley",
+      "Whitecloud"
+     ],
+     [
+      "Kuznetsov",
+      "Pachal"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Farabee",
+      "Frost",
+      "Suniev"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Strome",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-26T19:21:27+00:00"
    }
   },
   "CHI": {
@@ -2028,6 +2070,48 @@
     "info_at": "2026-12-26T18:16:57+00:00",
     "ref": "2136889015311946046",
     "via": "@ThomasDrance"
+   },
+   "nhlcom": {
+    "at": "2026-12-26T19:21:33+00:00",
+    "defense": [
+     [
+      "Pettersson",
+      "Hronek"
+     ],
+     [
+      "Oleksiak",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Ohgren",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Gallagher",
+      "Quillan",
+      "Lekkerimäki"
+     ],
+     [
+      "Bains",
+      "Wouters",
+      "Cotter"
+     ]
+    ],
+    "goalie": "Meriläinen",
+    "info_at": "2026-12-26T19:21:27+00:00"
    }
   },
   "WPG": {
