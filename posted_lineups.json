@@ -1053,6 +1053,50 @@
    }
   },
   "LAK": {
+   "dfo": {
+    "at": "2026-12-27T02:40:52+00:00",
+    "defense": [
+     [
+      "Gustafsson",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Doughty"
+     ],
+     [
+      "Anderson",
+      "Dumoulin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Turcotte"
+     ]
+    ],
+    "goalie": "Forsberg",
+    "info_at": "2026-12-27T02:35:37+00:00",
+    "ref": "2137014507302174950",
+    "via": "Zach Dooley"
+   },
    "gameday": {
     "at": "2026-12-27T02:38:28+00:00",
     "defense": [
@@ -2139,7 +2183,7 @@
   },
   "SJS": {
    "dfo": {
-    "at": "2026-12-26T18:55:56+00:00",
+    "at": "2026-12-27T02:40:52+00:00",
     "defense": [
      [
       "Nurse",
@@ -2178,8 +2222,8 @@
      ]
     ],
     "goalie": "Nedeljkovic",
-    "info_at": "2026-12-26T18:34:31+00:00",
-    "ref": "2136893438595309616",
+    "info_at": "2026-12-27T02:35:38+00:00",
+    "ref": "2137014514646163751",
     "via": "Max Miller"
    },
    "gameday": {
@@ -2666,6 +2710,50 @@
    }
   },
   "UTA": {
+   "dfo": {
+    "at": "2026-12-27T02:40:51+00:00",
+    "defense": [
+     [
+      "Sergachev",
+      "Peeke"
+     ],
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Schmaltz",
+      "Crouse"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Borikov",
+      "Trocheck",
+      "Yamamoto"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "Stenlund"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-27T02:34:45+00:00",
+    "ref": "2137014293166276981",
+    "via": "Utah Mammoth"
+   },
    "nhlcom": {
     "at": "2026-12-26T21:23:28+00:00",
     "defense": [
