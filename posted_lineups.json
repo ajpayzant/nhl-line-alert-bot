@@ -2882,7 +2882,7 @@
   },
   "WSH": {
    "dfo": {
-    "at": "2026-12-26T16:50:44+00:00",
+    "at": "2026-12-27T00:40:48+00:00",
     "defense": [
      [
       "Sandin",
@@ -2910,20 +2910,20 @@
       "Tuch"
      ],
      [
-      "Ovechkin",
+      "Frank",
       "Strome",
       "Beauvillier"
      ],
      [
-      "Miroshnichenko",
+      "Ovechkin",
       "Sourdif",
-      "Frank"
+      "Miroshnichenko"
      ]
     ],
     "goalie": "Thompson",
-    "info_at": "2026-12-26T16:11:09+00:00",
-    "ref": "2136857357212594542",
-    "via": "Tarik El-Bashir"
+    "info_at": "2026-12-27T00:34:17+00:00",
+    "ref": "2136983974438453483",
+    "via": "Sammi Silber"
    },
    "gameday": {
     "at": "2026-12-27T00:38:33+00:00",
