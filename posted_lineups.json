@@ -4245,6 +4245,41 @@
     "info_at": "2026-12-27T17:48:42+00:00",
     "ref": "2137244294511833353",
     "via": "Pens Inside Scoop"
+   },
+   "gameday": {
+    "at": "2026-12-27T18:09:26+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Malkin",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "McGroarty",
+      "Kindel",
+      "Koivunen"
+     ],
+     [
+      "Soderblom",
+      "Lapierre",
+      "Robertson"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-27T18:08:27+00:00",
+    "ref": "2137249265932292152",
+    "via": "@PensInsideScoop"
    }
   },
   "STL": {
