@@ -4505,6 +4505,50 @@
    }
   },
   "UTA": {
+   "dfo": {
+    "at": "2026-12-27T20:32:40+00:00",
+    "defense": [
+     [
+      "Sergachev",
+      "Peeke"
+     ],
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Schmaltz",
+      "Crouse"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Borikov",
+      "Trocheck",
+      "Yamamoto"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "Stenlund"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-27T20:25:39+00:00",
+    "ref": "2137283790448062766",
+    "via": "Brogan Houston"
+   },
    "gameday": {
     "at": "2026-12-27T20:30:43+00:00",
     "defense": [
@@ -4551,6 +4595,50 @@
    }
   },
   "VAN": {
+   "dfo": {
+    "at": "2026-12-27T20:32:40+00:00",
+    "defense": [
+     [
+      "?Pettersson",
+      "Hronek"
+     ],
+     [
+      "Oleksiak",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Ohgren",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Lekkerimäki",
+      "Quillan",
+      "?Fix-Wolansky"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Gallagher"
+     ]
+    ],
+    "goalie": "Meriläinen",
+    "info_at": "2026-12-27T20:09:44+00:00",
+    "ref": "2137279785625935911",
+    "via": "Jeff Paterson"
+   },
    "gameday": {
     "at": "2026-12-27T20:13:31+00:00",
     "defense": [
