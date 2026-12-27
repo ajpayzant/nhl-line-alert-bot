@@ -4504,6 +4504,52 @@
     "info_at": "2026-12-27T13:22:15+00:00"
    }
   },
+  "UTA": {
+   "gameday": {
+    "at": "2026-12-27T20:30:43+00:00",
+    "defense": [
+     [
+      "Sergachev",
+      "Peeke"
+     ],
+     [
+      "Simashev",
+      "Weegar"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Schmaltz",
+      "Crouse"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Borikov",
+      "Trocheck",
+      "Yamamoto"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "Stenlund"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-27T20:29:37+00:00",
+    "ref": "2137284789686370515",
+    "via": "@houston_brogan"
+   }
+  },
   "VAN": {
    "gameday": {
     "at": "2026-12-27T20:13:31+00:00",
