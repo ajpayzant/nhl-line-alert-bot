@@ -3278,6 +3278,50 @@
   }
  },
  "2026-12-27": {
+  "CBJ": {
+   "nhlcom": {
+    "at": "2026-12-27T14:11:43+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Mateychuk"
+     ],
+     [
+      "Christiansen",
+      "?Talbot"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Sillinger",
+      "Coyle",
+      "Nichushkin"
+     ],
+     [
+      "Lomberg",
+      "Monahan",
+      "Garland"
+     ],
+     [
+      "Pyyhtia",
+      "Lundeström",
+      "Williams"
+     ]
+    ],
+    "goalie": "Greaves",
+    "info_at": "2026-12-27T14:10:45+00:00"
+   }
+  },
   "CHI": {
    "dfo": {
     "at": "2026-12-27T13:31:42+00:00",
@@ -3364,6 +3408,50 @@
     ],
     "goalie": "Knight",
     "info_at": "2026-12-27T13:22:15+00:00"
+   }
+  },
+  "EDM": {
+   "nhlcom": {
+    "at": "2026-12-27T14:11:43+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Walman",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Savoie",
+      "Michaels",
+      "Brazeau"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-12-27T14:10:45+00:00"
    }
   },
   "MTL": {

@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-27T13:22:15.61Z",
+ "article_updated": "2026-12-27T14:10:45.662Z",
  "lineups": {
   "2026-12-26:BOS": {
    "article_updated": "2026-12-26T18:09:31.43Z",
@@ -1150,6 +1150,52 @@
     "Jack St. Ivany"
    ]
   },
+  "2026-12-27:CBJ": {
+   "article_updated": "2026-12-27T14:10:45.662Z",
+   "defense": [
+    [
+     "Zach Werenski",
+     "Damon Severson"
+    ],
+    [
+     "Ivan Provorov",
+     "Denton Mateychuk"
+    ],
+    [
+     "Jake Christiansen",
+     "Dante Fabbro Cam Talbot"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Matthew Knies",
+     "Luca Del Bel Belluz",
+     "Kent Johnson"
+    ],
+    [
+     "Cole Sillinger",
+     "Charlie Coyle",
+     "Valeri Nichushkin"
+    ],
+    [
+     "Ryan Lomberg",
+     "Sean Monahan",
+     "Conor Garland"
+    ],
+    [
+     "Mikael Pyyhtia",
+     "Isac Lundeström",
+     "Jack Williams"
+    ]
+   ],
+   "goalies": [
+    "Jet Greaves"
+   ],
+   "scratched": [
+    "Erik Gudbranson"
+   ]
+  },
   "2026-12-27:CHI": {
    "article_updated": "2026-12-27T13:22:15.61Z",
    "defense": [
@@ -1197,6 +1243,54 @@
     "Dillon Boucher",
     "Kevin Korchinski",
     "Jordan Greenway"
+   ]
+  },
+  "2026-12-27:EDM": {
+   "article_updated": "2026-12-27T14:10:45.662Z",
+   "defense": [
+    [
+     "Mattias Ekholm",
+     "Evan Bouchard"
+    ],
+    [
+     "Ryan Shea",
+     "Connor Murphy"
+    ],
+    [
+     "Jake Walman",
+     "Ty Emberson"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Vasily Podkolzin",
+     "Connor McDavid",
+     "Leon Draisaitl"
+    ],
+    [
+     "Colton Dach",
+     "Ryan Nugent-Hopkins",
+     "Kasperi Kapanen"
+    ],
+    [
+     "Alex Formenton",
+     "Jason Dickinson",
+     "Mathieu Joseph"
+    ],
+    [
+     "Matt Savoie",
+     "Owen Michaels",
+     "Justin Brazeau"
+    ]
+   ],
+   "goalies": [
+    "Devon Levi",
+    "Tristan Jarry"
+   ],
+   "scratched": [
+    "Max Jones",
+    "Mattias Janmark"
    ]
   },
   "2026-12-27:NYR": {
@@ -2065,6 +2159,116 @@
     ],
     [
      "Daniil Tarasov",
+     "G"
+    ]
+   ],
+   "EDM": [
+    [
+     "Justin Brazeau",
+     "R"
+    ],
+    [
+     "Colton Dach",
+     "C"
+    ],
+    [
+     "Jason Dickinson",
+     "C"
+    ],
+    [
+     "Leon Draisaitl",
+     "C"
+    ],
+    [
+     "Alex Formenton",
+     "L"
+    ],
+    [
+     "Trent Frederic",
+     "C"
+    ],
+    [
+     "Filip Hallander",
+     "C"
+    ],
+    [
+     "Zach Hyman",
+     "L"
+    ],
+    [
+     "Mattias Janmark",
+     "C"
+    ],
+    [
+     "Max Jones",
+     "L"
+    ],
+    [
+     "Mathieu Joseph",
+     "R"
+    ],
+    [
+     "Kasperi Kapanen",
+     "R"
+    ],
+    [
+     "Connor McDavid",
+     "C"
+    ],
+    [
+     "Owen Michaels",
+     "R"
+    ],
+    [
+     "Ryan Nugent-Hopkins",
+     "C"
+    ],
+    [
+     "Vasily Podkolzin",
+     "R"
+    ],
+    [
+     "Matt Savoie",
+     "C"
+    ],
+    [
+     "Evan Bouchard",
+     "D"
+    ],
+    [
+     "Mattias Ekholm",
+     "D"
+    ],
+    [
+     "Ty Emberson",
+     "D"
+    ],
+    [
+     "Shakir Mukhamadullin",
+     "D"
+    ],
+    [
+     "Connor Murphy",
+     "D"
+    ],
+    [
+     "Ryan Shea",
+     "D"
+    ],
+    [
+     "Jake Walman",
+     "D"
+    ],
+    [
+     "Frederik Andersen",
+     "G"
+    ],
+    [
+     "Tristan Jarry",
+     "G"
+    ],
+    [
+     "Devon Levi",
      "G"
     ]
    ],
