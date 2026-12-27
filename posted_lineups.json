@@ -4030,6 +4030,50 @@
     "ref": "2136861055083245800",
     "via": "Colin Stephenson"
    },
+   "gameday": {
+    "at": "2026-12-27T21:36:25+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Morrow"
+     ],
+     [
+      "Robertson",
+      "Durzi"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Perreault",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Dorofeyev"
+     ],
+     [
+      "Cuylle",
+      "McLeod",
+      "Tarasenko"
+     ],
+     [
+      "Chmelar",
+      "Laba",
+      "Rempe"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2026-12-27T21:35:33+00:00",
+    "ref": "2137301384118857892",
+    "via": "@Peter_Baugh"
+   },
    "nhlcom": {
     "at": "2026-12-27T13:22:36+00:00",
     "defense": [
