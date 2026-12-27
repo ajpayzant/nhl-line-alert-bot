@@ -542,28 +542,28 @@
   "PIT": {
     "goalie": "Silovs",
     "players": [
-      "Blankenburg",
       "Calvert",
       "Carlile",
       "Crosby",
-      "Dewar",
       "Karlsson",
       "Kindel",
       "Koivunen",
       "Korczak",
       "Lapierre",
       "Letang",
+      "Malkin",
       "McGroarty",
       "Novak",
       "Robertson",
       "Rust",
       "Soderblom",
       "Stastney",
-      "Zonnon"
+      "Zonnon",
+      "van Riemsdyk"
     ],
-    "signature": "[[[\"Novak\", \"Crosby\", \"Rust\"], [\"McGroarty\", \"Kindel\", \"Koivunen\"], [\"Soderblom\", \"Lapierre\", \"Robertson\"], [\"Dewar\", \"Zonnon\", \"Calvert\"]], [[\"Stastney\", \"Karlsson\"], [\"Blankenburg\", \"Korczak\"], [\"Carlile\", \"Letang\"]], [\"Silovs\"], [\"Kindel\", \"Crosby\", \"Rust\", \"Karlsson\", \"Novak\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020606",
-    "updated_at": "2026-12-27T16:42:54.010Z"
+    "signature": "[[[\"Malkin\", \"Crosby\", \"Rust\"], [\"McGroarty\", \"Kindel\", \"Koivunen\"], [\"Soderblom\", \"Lapierre\", \"Robertson\"], [\"Novak\", \"Zonnon\", \"Calvert\"]], [[\"Stastney\", \"Karlsson\"], [\"van Riemsdyk\", \"Korczak\"], [\"Carlile\", \"Letang\"]], [\"Silovs\"], [\"Kindel\", \"Crosby\", \"Rust\", \"Karlsson\", \"Malkin\"]]",
+    "source": "https://x.com/PensInsideScoop/status/2137244294511833353?9W=npc510cLGd9IBIzZTTI&s=20",
+    "updated_at": "2026-12-27T17:53:36.379Z"
   },
   "SEA": {
     "goalie": "Grubauer",

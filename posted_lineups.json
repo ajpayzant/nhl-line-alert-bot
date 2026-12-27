@@ -4201,6 +4201,52 @@
     "info_at": "2026-12-27T13:22:15+00:00"
    }
   },
+  "PIT": {
+   "dfo": {
+    "at": "2026-12-27T17:57:37+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "van Riemsdyk",
+      "Korczak"
+     ],
+     [
+      "Carlile",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Malkin",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "McGroarty",
+      "Kindel",
+      "Koivunen"
+     ],
+     [
+      "Soderblom",
+      "Lapierre",
+      "Robertson"
+     ],
+     [
+      "Novak",
+      "Zonnon",
+      "Calvert"
+     ]
+    ],
+    "goalie": "Silovs",
+    "info_at": "2026-12-27T17:48:42+00:00",
+    "ref": "2137244294511833353",
+    "via": "Pens Inside Scoop"
+   }
+  },
   "STL": {
    "nhlcom": {
     "at": "2026-12-27T13:22:36+00:00",
