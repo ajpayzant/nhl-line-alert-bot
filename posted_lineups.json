@@ -3455,6 +3455,50 @@
     "ref": "2136872249500344495",
     "via": "Scott Powers"
    },
+   "gameday": {
+    "at": "2026-12-27T19:38:44+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Kane"
+     ],
+     [
+      "Donato",
+      "Greene",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Greenway"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2026-12-27T19:37:47+00:00",
+    "ref": "2137271745937895478",
+    "via": "@BenPopeCST"
+   },
    "nhlcom": {
     "at": "2026-12-27T13:22:36+00:00",
     "defense": [
