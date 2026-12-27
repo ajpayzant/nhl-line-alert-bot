@@ -3720,6 +3720,52 @@
     "info_at": "2026-12-27T16:16:15+00:00"
    }
   },
+  "NSH": {
+   "dfo": {
+    "at": "2026-12-27T17:21:37+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Hunt"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Marchessault"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Niederreiter",
+      "Kerfoot",
+      "Schaefer"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-27T17:15:45+00:00",
+    "ref": "2137236001785348106",
+    "via": "Brooks Bratten"
+   }
+  },
   "NYR": {
    "dfo": {
     "at": "2026-12-27T13:31:42+00:00",
