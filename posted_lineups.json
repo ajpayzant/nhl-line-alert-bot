@@ -3278,6 +3278,50 @@
   }
  },
  "2026-12-27": {
+  "ANA": {
+   "nhlcom": {
+    "at": "2026-12-27T16:09:29+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Nesterenko",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Myatovic",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Wahlberg",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Husso",
+    "info_at": "2026-12-27T16:08:44+00:00"
+   }
+  },
   "CBJ": {
    "nhlcom": {
     "at": "2026-12-27T14:11:43+00:00",
@@ -3408,6 +3452,50 @@
     ],
     "goalie": "Knight",
     "info_at": "2026-12-27T13:22:15+00:00"
+   }
+  },
+  "COL": {
+   "nhlcom": {
+    "at": "2026-12-27T16:09:29+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Reilly",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "MacKinnon",
+      "Necas"
+     ],
+     [
+      "Landeskog",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Schwartz",
+      "Kadri",
+      "Svechkov"
+     ],
+     [
+      "L'Heureux",
+      "Roy",
+      "Kelly"
+     ]
+    ],
+    "goalie": "Nabokov",
+    "info_at": "2026-12-27T16:08:44+00:00"
    }
   },
   "EDM": {
