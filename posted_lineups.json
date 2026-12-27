@@ -3323,6 +3323,50 @@
    }
   },
   "BOS": {
+   "dfo": {
+    "at": "2026-12-27T23:42:41+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Lohrei",
+      "Jokiharju"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Geekie",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Mittelstadt",
+      "Minten",
+      "Hagens"
+     ],
+     [
+      "Khusnutdinov",
+      "Poitras",
+      "Peterka"
+     ],
+     [
+      "Jeannot",
+      "Ivan",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "DiPietro",
+    "info_at": "2026-12-27T23:36:09+00:00",
+    "ref": "2137331731204112510",
+    "via": "Belle Fraser"
+   },
    "nhlcom": {
     "at": "2026-12-27T16:16:36+00:00",
     "defense": [
@@ -3809,7 +3853,7 @@
   },
   "MTL": {
    "dfo": {
-    "at": "2026-12-27T13:31:42+00:00",
+    "at": "2026-12-27T23:42:41+00:00",
     "defense": [
      [
       "Matheson",
@@ -3829,11 +3873,11 @@
      [
       "Caufield",
       "Suzuki",
-      "Slafkovský"
+      "Bolduc"
      ],
      [
+      "Texier",
       "Newhook",
-      "Larkin",
       "Kapanen"
      ],
      [
@@ -3842,15 +3886,15 @@
       "Anderson"
      ],
      [
-      "Bolduc",
+      "?Berard",
       "Danault",
-      "Texier"
+      "Beck"
      ]
     ],
     "goalie": "Fowler",
-    "info_at": "2026-12-26T23:51:18+00:00",
-    "ref": "2136973156657336677",
-    "via": "Montreal Canadiens"
+    "info_at": "2026-12-27T23:36:48+00:00",
+    "ref": "2137331898624139345",
+    "via": "J-F Chaumont"
    },
    "nhlcom": {
     "at": "2026-12-27T17:54:31+00:00",
@@ -4075,7 +4119,7 @@
   },
   "NYI": {
    "dfo": {
-    "at": "2026-12-27T23:37:53+00:00",
+    "at": "2026-12-27T23:42:41+00:00",
     "defense": [
      [
       "Stanley",
@@ -4114,9 +4158,9 @@
      ]
     ],
     "goalie": "Varlamov",
-    "info_at": "2026-12-26T23:36:36+00:00",
-    "ref": "2136969459118076303",
-    "via": "Russ Macias"
+    "info_at": "2026-12-27T23:36:10+00:00",
+    "ref": "2137331737994662227",
+    "via": "Stefan Rosner"
    },
    "nhlcom": {
     "at": "2026-12-27T17:24:28+00:00",
