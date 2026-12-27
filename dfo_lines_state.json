@@ -364,27 +364,27 @@
     "goalie": "Fowler",
     "players": [
       "Anderson",
+      "Beck",
       "Bolduc",
       "Carrier",
       "Caufield",
       "Danault",
+      "Demidov",
       "Dobson",
       "Evans",
       "Hutson",
       "Kapanen",
       "Kreider",
-      "Larkin",
       "Matheson",
       "Newhook",
       "Reinbacher",
-      "Slafkovsky",
       "Suzuki",
       "Texier",
       "Xhekaj"
     ],
-    "signature": "[[[\"Caufield\", \"Suzuki\", \"Slafkovsky\"], [\"Newhook\", \"Larkin\", \"Kapanen\"], [\"Kreider\", \"Evans\", \"Anderson\"], [\"Bolduc\", \"Danault\", \"Texier\"]], [[\"Matheson\", \"Dobson\"], [\"Hutson\", \"Reinbacher\"], [\"Xhekaj\", \"Carrier\"]], [\"Fowler\"], [\"Larkin\", \"Suzuki\", \"Slafkovsky\", \"Caufield\", \"Hutson\"]]",
-    "source": "https://x.com/CanadiensMTL/status/2136973156657336677",
-    "updated_at": "2026-12-26T23:56:47.189Z"
+    "signature": "[[[\"Caufield\", \"Suzuki\", \"Texier\"], [\"Newhook\", \"Kapanen\", \"Demidov\"], [\"Kreider\", \"Evans\", \"Anderson\"], [\"Bolduc\", \"Danault\", \"Beck\"]], [[\"Matheson\", \"Dobson\"], [\"Hutson\", \"Reinbacher\"], [\"Xhekaj\", \"Carrier\"]], [\"Fowler\"], [\"Kreider\", \"Suzuki\", \"Demidov\", \"Caufield\", \"Hutson\"]]",
+    "source": "",
+    "updated_at": "2026-12-27T15:23:21.212Z"
   },
   "NJD": {
     "goalie": "Allen",
@@ -615,9 +615,9 @@
       "Trouba",
       "Wennberg"
     ],
-    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Sherwood\"], [\"Marchment\", \"Gaudette\", \"Graf\"], [\"Goodrow\", \"Ostapchuk\", \"Dellandrea\"]], [[\"Nurse\", \"Kesselring\"], [\"Dickinson\", \"Trouba\"], [\"Orlov\", \"Cagnoni\"]], [\"Nedeljkovic\"], [\"Stenberg\", \"Wennberg\", \"Smith\", \"Celebrini\", \"Cagnoni\"]]",
-    "source": "https://x.com/Real_Max_Miller/status/2137014514646163751",
-    "updated_at": "2026-12-27T02:38:06.458Z"
+    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Sherwood\"], [\"Marchment\", \"Gaudette\", \"Graf\"], [\"Goodrow\", \"Ostapchuk\", \"Dellandrea\"]], [[\"Nurse\", \"Cagnoni\"], [\"Dickinson\", \"Trouba\"], [\"Orlov\", \"Kesselring\"]], [\"Nedeljkovic\"], [\"Stenberg\", \"Wennberg\", \"Smith\", \"Celebrini\", \"Cagnoni\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020611",
+    "updated_at": "2026-12-27T15:26:20.035Z"
   },
   "STL": {
     "goalie": "Hofer",
@@ -694,8 +694,8 @@
       "Tavares"
     ],
     "signature": "[[[\"Marchenko\", \"Matthews\", \"Roslovic\"], [\"McKenna\", \"Tavares\", \"Paul\"], [\"Cowan\", \"Sissons\", \"Nylander\"], [\"Duhaime\", \"Blueger\", \"Joshua\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Ekman-Larsson\", \"Tanev\"]], [\"Stolarz\"], [\"Marchenko\", \"Nylander\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
-    "source": "https://x.com/davidalter/status/2136971617813020718",
-    "updated_at": "2026-12-26T23:48:10.831Z"
+    "source": "https://www.nhl.com/gamecenter/2026020604",
+    "updated_at": "2026-12-27T15:26:01.466Z"
   },
   "UTA": {
     "goalie": "Vejmelka",
@@ -750,7 +750,7 @@
     "updated_at": "2026-12-27T15:10:55.154Z"
   },
   "VGK": {
-    "goalie": "Hart",
+    "goalie": "Hill",
     "players": [
       "Barbashev",
       "Bowman",
@@ -771,9 +771,9 @@
       "Theodore",
       "Wotherspoon"
     ],
-    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Lavoie\", \"Hertl\", \"Bowman\"], [\"Rondbjerg\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Lauzon\", \"Hanifin\"], [\"Wotherspoon\", \"Coghlan\"]], [\"Hart\"], [\"Stone\", \"Hertl\", \"Connelly\", \"Eichel\", \"Marner\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020600",
-    "updated_at": "2026-12-23T18:52:58.290Z"
+    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Lavoie\", \"Hertl\", \"Bowman\"], [\"Rondbjerg\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Lauzon\", \"Hanifin\"], [\"Wotherspoon\", \"Coghlan\"]], [\"Hill\"], [\"Stone\", \"Hertl\", \"Connelly\", \"Eichel\", \"Marner\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020611",
+    "updated_at": "2026-12-27T15:24:59.651Z"
   },
   "WPG": {
     "goalie": "Skinner",
