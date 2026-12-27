@@ -2925,6 +2925,50 @@
     "ref": "2136857357212594542",
     "via": "Tarik El-Bashir"
    },
+   "gameday": {
+    "at": "2026-12-27T00:38:33+00:00",
+    "defense": [
+     [
+      "Sandin",
+      "Roy"
+     ],
+     [
+      "Fehérváry",
+      "Desharnais"
+     ],
+     [
+      "Hutson",
+      "Liljegren"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Ovechkin",
+      "Sourdif",
+      "Miroshnichenko"
+     ],
+     [
+      "Protas",
+      "Dubois",
+      "Wilson"
+     ],
+     [
+      "Tuch",
+      "Protas",
+      "Leonard"
+     ],
+     [
+      "Beauvillier",
+      "Strome",
+      "Frank"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-27T00:38:08+00:00",
+    "ref": "2136984942311887309",
+    "via": "@TomGulittiNHL"
+   },
    "nhlcom": {
     "at": "2026-12-26T17:12:28+00:00",
     "defense": [
