@@ -3896,6 +3896,50 @@
     "ref": "2137331898624139345",
     "via": "J-F Chaumont"
    },
+   "gameday": {
+    "at": "2026-12-27T23:50:31+00:00",
+    "defense": [
+     [
+      "Matheson",
+      "Dobson"
+     ],
+     [
+      "Hutson",
+      "Reinbacher"
+     ],
+     [
+      "Xhekaj",
+      "Carrier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Bolduc"
+     ],
+     [
+      "Texier",
+      "Newhook",
+      "Kapanen"
+     ],
+     [
+      "Kreider",
+      "Evans",
+      "Anderson"
+     ],
+     [
+      "?Berard",
+      "Danault",
+      "Beck"
+     ]
+    ],
+    "goalie": "Fowler",
+    "info_at": "2026-12-27T23:49:31+00:00",
+    "ref": "2137335098433577177",
+    "via": "@ArponBasu"
+   },
    "nhlcom": {
     "at": "2026-12-27T17:54:31+00:00",
     "defense": [
@@ -4161,6 +4205,50 @@
     "info_at": "2026-12-27T23:36:10+00:00",
     "ref": "2137331737994662227",
     "via": "Stefan Rosner"
+   },
+   "gameday": {
+    "at": "2026-12-27T23:50:32+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Palat",
+      "Barzal",
+      "Holmstrom"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Finley",
+      "Pageau",
+      "Maccelli"
+     ],
+     [
+      "MacLean",
+      "Cizikas",
+      "Engvall"
+     ]
+    ],
+    "goalie": "Varlamov",
+    "info_at": "2026-12-27T23:50:07+00:00",
+    "ref": "2137335249629741557",
+    "via": "@AGrossNewsday"
    },
    "nhlcom": {
     "at": "2026-12-27T17:24:28+00:00",
