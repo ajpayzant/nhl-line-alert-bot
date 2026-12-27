@@ -3809,6 +3809,50 @@
    }
   },
   "OTT": {
+   "dfo": {
+    "at": "2026-12-27T16:51:42+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Burakovsky",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Tomasino",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Zetterlund"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2026-12-27T16:23:07+00:00",
+    "ref": "2137222756672602456",
+    "via": "Andrew Wilimek"
+   },
    "gameday": {
     "at": "2026-12-27T16:43:42+00:00",
     "defense": [
@@ -3980,6 +4024,52 @@
     ],
     "goalie": "Hofer",
     "info_at": "2026-12-27T13:22:15+00:00"
+   }
+  },
+  "WSH": {
+   "dfo": {
+    "at": "2026-12-27T16:51:42+00:00",
+    "defense": [
+     [
+      "Sandin",
+      "Roy"
+     ],
+     [
+      "Fehérváry",
+      "Desharnais"
+     ],
+     [
+      "Hutson",
+      "Liljegren"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Wilson"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Tuch"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Frank",
+      "Sourdif",
+      "Miroshnichenko"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-27T16:44:12+00:00",
+    "ref": "2137228061527433464",
+    "via": "Sammi Silber"
    }
   }
  }
