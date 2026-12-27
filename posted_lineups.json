@@ -4326,6 +4326,52 @@
     "via": "@PensInsideScoop"
    }
   },
+  "SEA": {
+   "dfo": {
+    "at": "2026-12-27T19:08:01+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Montour"
+     ],
+     [
+      "Mahura",
+      "Larsson"
+     ],
+     [
+      "Lindgren",
+      "Ottavainen"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "McCann",
+      "Stephenson",
+      "Gaudreau"
+     ],
+     [
+      "McMann",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "Winterton",
+      "Meyers",
+      "Melanson"
+     ]
+    ],
+    "goalie": "Grubauer",
+    "info_at": "2026-12-27T19:01:22+00:00",
+    "ref": "2137262582579016165",
+    "via": "Sound of Hockey"
+   }
+  },
   "STL": {
    "nhlcom": {
     "at": "2026-12-27T13:22:36+00:00",
