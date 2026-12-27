@@ -3851,6 +3851,50 @@
     "info_at": "2026-12-27T17:18:41+00:00",
     "ref": "2137236738623918196",
     "via": "Nick Kieser"
+   },
+   "gameday": {
+    "at": "2026-12-27T18:10:34+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Hunt"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Marchessault"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Niederreiter",
+      "Kerfoot",
+      "Schaefer"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-27T18:10:14+00:00",
+    "ref": "2137249715339055554",
+    "via": "@KieserNick"
    }
   },
   "NYI": {
