@@ -106,11 +106,11 @@
   "CBJ": {
     "goalie": "Greaves",
     "players": [
-      "Christiansen",
       "Coyle",
       "Del Bel Belluz",
       "Fabbro",
       "Garland",
+      "Gudbranson",
       "Johnson",
       "Knies",
       "Lomberg",
@@ -125,9 +125,9 @@
       "Werenski",
       "Williams"
     ],
-    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Sillinger\", \"Coyle\", \"Nichushkin\"], [\"Lomberg\", \"Monahan\", \"Garland\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Christiansen\", \"Fabbro\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020605",
-    "updated_at": "2026-12-27T15:36:37.867Z"
+    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Monahan\", \"Coyle\", \"Nichushkin\"], [\"Lomberg\", \"Sillinger\", \"Garland\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Gudbranson\", \"Fabbro\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
+    "source": "https://x.com/mark_scheig/status/2137317073202151597?P7=vl94IAuhwi0SplvDcL0&s=20",
+    "updated_at": "2026-12-27T22:41:19.639Z"
   },
   "CGY": {
     "goalie": "Cooley",
