@@ -3542,6 +3542,51 @@
     "info_at": "2026-12-27T16:08:44+00:00"
    }
   },
+  "DAL": {
+   "nhlcom": {
+    "at": "2026-12-27T17:54:31+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Bichsel",
+      "Myers"
+     ]
+    ],
+    "extra": [
+     "Capobianco"
+    ],
+    "forwards": [
+     [
+      "Benn",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Hryckowian"
+     ],
+     [
+      "Kiviranta",
+      "Steel",
+      "Perron"
+     ],
+     [
+      "Bäck",
+      "Blackwell"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-27T17:54:15+00:00"
+   }
+  },
   "EDM": {
    "nhlcom": {
     "at": "2026-12-27T14:11:43+00:00",
@@ -3630,6 +3675,48 @@
     "info_at": "2026-12-26T23:51:18+00:00",
     "ref": "2136973156657336677",
     "via": "Montreal Canadiens"
+   },
+   "nhlcom": {
+    "at": "2026-12-27T17:54:31+00:00",
+    "defense": [
+     [
+      "Matheson",
+      "Dobson"
+     ],
+     [
+      "Hutson",
+      "Carrier"
+     ],
+     [
+      "Xhekaj",
+      "Reinbacher"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Bolduc"
+     ],
+     [
+      "Kreider",
+      "Newhook",
+      "Kapanen"
+     ],
+     [
+      "Texier",
+      "Evans",
+      "Anderson"
+     ],
+     [
+      "?Berard",
+      "Danault",
+      "Beck"
+     ]
+    ],
+    "goalie": "Fowler",
+    "info_at": "2026-12-27T17:54:15+00:00"
    }
   },
   "NJD": {

@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-27T17:23:34.12Z",
+ "article_updated": "2026-12-27T17:54:15.487Z",
  "lineups": {
   "2026-12-26:BOS": {
    "article_updated": "2026-12-26T18:09:31.43Z",
@@ -1388,6 +1388,56 @@
     "Noah Juulsen"
    ]
   },
+  "2026-12-27:DAL": {
+   "article_updated": "2026-12-27T17:54:15.487Z",
+   "defense": [
+    [
+     "Esa Lindell",
+     "Miro Heiskanen"
+    ],
+    [
+     "Thomas Harley",
+     "Nils Lundkvist"
+    ],
+    [
+     "Lian Bichsel",
+     "Tyler Myers"
+    ]
+   ],
+   "extra": [
+    "Kyle Capobianco"
+   ],
+   "forwards": [
+    [
+     "Jamie Benn",
+     "Roope Hintz",
+     "Arttu Hyry"
+    ],
+    [
+     "Justin Hryckowian",
+     "Wyatt Johnston",
+     "Dylan Hryckowian"
+    ],
+    [
+     "Joel Kiviranta",
+     "Sam Steel",
+     "David Perron"
+    ],
+    [
+     "Oskar Bäck",
+     "Colin Blackwell"
+    ]
+   ],
+   "goalies": [
+    "Jake Oettinger",
+    "Brandon Halverson"
+   ],
+   "scratched": [
+    "Kyle Burroughs",
+    "Matthew Seminoff",
+    "Casey DeSmith"
+   ]
+  },
   "2026-12-27:EDM": {
    "article_updated": "2026-12-27T14:10:45.662Z",
    "defense": [
@@ -1435,6 +1485,51 @@
     "Max Jones",
     "Mattias Janmark"
    ]
+  },
+  "2026-12-27:MTL": {
+   "article_updated": "2026-12-27T17:54:15.487Z",
+   "defense": [
+    [
+     "Mike Matheson",
+     "Noah Dobson"
+    ],
+    [
+     "Lane Hutson",
+     "Alexandre Carrier"
+    ],
+    [
+     "Arber Xhekaj",
+     "David Reinbacher"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Cole Caufield",
+     "Nick Suzuki",
+     "Zachary Bolduc"
+    ],
+    [
+     "Chris Kreider",
+     "Alex Newhook",
+     "Oliver Kapanen"
+    ],
+    [
+     "Alexandre Texier",
+     "Jake Evans",
+     "Josh Anderson"
+    ],
+    [
+     "Brett Berard",
+     "Phillip Danault",
+     "Owen Beck"
+    ]
+   ],
+   "goalies": [
+    "Jacob Fowler",
+    "Jakub Dobes"
+   ],
+   "scratched": []
   },
   "2026-12-27:NJD": {
    "article_updated": "2026-12-27T16:16:15.675Z",
@@ -2543,6 +2638,120 @@
     ],
     [
      "Scott Wedgewood",
+     "G"
+    ]
+   ],
+   "DAL": [
+    [
+     "Jamie Benn",
+     "L"
+    ],
+    [
+     "Colin Blackwell",
+     "C"
+    ],
+    [
+     "Oskar Bäck",
+     "C"
+    ],
+    [
+     "Matt Duchene",
+     "C"
+    ],
+    [
+     "Radek Faksa",
+     "C"
+    ],
+    [
+     "Roope Hintz",
+     "C"
+    ],
+    [
+     "Dylan Hryckowian",
+     "R"
+    ],
+    [
+     "Justin Hryckowian",
+     "C"
+    ],
+    [
+     "Arttu Hyry",
+     "R"
+    ],
+    [
+     "Wyatt Johnston",
+     "C"
+    ],
+    [
+     "Joel Kiviranta",
+     "L"
+    ],
+    [
+     "David Perron",
+     "L"
+    ],
+    [
+     "Mikko Rantanen",
+     "R"
+    ],
+    [
+     "Jason Robertson",
+     "L"
+    ],
+    [
+     "Tyler Seguin",
+     "C"
+    ],
+    [
+     "Matthew Seminoff",
+     "R"
+    ],
+    [
+     "Sam Steel",
+     "C"
+    ],
+    [
+     "Lian Bichsel",
+     "D"
+    ],
+    [
+     "Kyle Burroughs",
+     "D"
+    ],
+    [
+     "Kyle Capobianco",
+     "D"
+    ],
+    [
+     "Thomas Harley",
+     "D"
+    ],
+    [
+     "Miro Heiskanen",
+     "D"
+    ],
+    [
+     "Esa Lindell",
+     "D"
+    ],
+    [
+     "Nils Lundkvist",
+     "D"
+    ],
+    [
+     "Tyler Myers",
+     "D"
+    ],
+    [
+     "Casey DeSmith",
+     "G"
+    ],
+    [
+     "Brandon Halverson",
+     "G"
+    ],
+    [
+     "Jake Oettinger",
      "G"
     ]
    ],
