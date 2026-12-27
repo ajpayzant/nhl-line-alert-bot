@@ -3720,6 +3720,50 @@
    }
   },
   "EDM": {
+   "dfo": {
+    "at": "2026-12-27T22:47:38+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Walman",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Savoie",
+      "Michaels",
+      "Brazeau"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-12-27T22:15:20+00:00",
+    "ref": "2137311395163042087",
+    "via": "Edmonton Oilers"
+   },
    "nhlcom": {
     "at": "2026-12-27T14:11:43+00:00",
     "defense": [
