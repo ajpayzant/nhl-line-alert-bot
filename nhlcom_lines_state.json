@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-27T16:08:44.977Z",
+ "article_updated": "2026-12-27T16:16:15.675Z",
  "lineups": {
   "2026-12-26:BOS": {
    "article_updated": "2026-12-26T18:09:31.43Z",
@@ -1198,6 +1198,54 @@
     "Frank Vatrano"
    ]
   },
+  "2026-12-27:BOS": {
+   "article_updated": "2026-12-27T16:16:15.675Z",
+   "defense": [
+    [
+     "Jonathan Aspirot",
+     "Charlie McAvoy"
+    ],
+    [
+     "Mason Lohrei",
+     "Henri Jokiharju"
+    ],
+    [
+     "Frederic Brunet",
+     "Connor Clifton"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Morgan Geekie",
+     "Pavel Zacha",
+     "David Pastrnak"
+    ],
+    [
+     "JJ Peterka",
+     "Matthew Poitras",
+     "Marat Khusnutdinov"
+    ],
+    [
+     "Casey Mittelstadt",
+     "Fraser Minten",
+     "James Hagens"
+    ],
+    [
+     "Tanner Jeannot",
+     "Ivan Ivan",
+     "Mark Kastelic"
+    ]
+   ],
+   "goalies": [
+    "Michael DiPietro",
+    "Simon Zajicek"
+   ],
+   "scratched": [
+    "Jordan Harris",
+    "Sean Kuraly"
+   ]
+  },
   "2026-12-27:CBJ": {
    "article_updated": "2026-12-27T14:10:45.662Z",
    "defense": [
@@ -1386,6 +1434,54 @@
    "scratched": [
     "Max Jones",
     "Mattias Janmark"
+   ]
+  },
+  "2026-12-27:NJD": {
+   "article_updated": "2026-12-27T16:16:15.675Z",
+   "defense": [
+    [
+     "Jonas Siegenthaler",
+     "Luke Hughes"
+    ],
+    [
+     "Anton Silaev",
+     "Dougie Hamilton"
+    ],
+    [
+     "Declan Chisholm",
+     "Brenden Dillon"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Timo Meier",
+     "Jack Hughes",
+     "Jesper Bratt"
+    ],
+    [
+     "Arseny Gritsyuk",
+     "Nico Hischier",
+     "Luke Evangelista"
+    ],
+    [
+     "Jesper Boqvist",
+     "Evan Rodrigues",
+     "Connor Brown"
+    ],
+    [
+     "Anthony Mantha",
+     "Amadeus Lombardi",
+     "Stefan Noesen"
+    ]
+   ],
+   "goalies": [
+    "Jake Allen",
+    "Connor Hellebuyck"
+   ],
+   "scratched": [
+    "Topias Vilen",
+    "Ben Steeves"
    ]
   },
   "2026-12-27:NYR": {
