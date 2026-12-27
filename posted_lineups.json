@@ -1053,6 +1053,50 @@
    }
   },
   "LAK": {
+   "gameday": {
+    "at": "2026-12-27T02:38:28+00:00",
+    "defense": [
+     [
+      "Gustafsson",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Doughty"
+     ],
+     [
+      "Anderson",
+      "Dumoulin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Turcotte"
+     ]
+    ],
+    "goalie": "Forsberg",
+    "info_at": "2026-12-27T02:38:10+00:00",
+    "ref": "2137015150926557488",
+    "via": "@DooleyLAK"
+   },
    "nhlcom": {
     "at": "2026-12-26T21:23:28+00:00",
     "defense": [
@@ -2139,7 +2183,7 @@
     "via": "Max Miller"
    },
    "gameday": {
-    "at": "2026-12-26T18:41:30+00:00",
+    "at": "2026-12-27T02:38:29+00:00",
     "defense": [
      [
       "Nurse",
@@ -2178,9 +2222,9 @@
      ]
     ],
     "goalie": "",
-    "info_at": "2026-12-26T18:38:09+00:00",
-    "ref": "2136894352517747105",
-    "via": "@Sheng_Peng"
+    "info_at": "2026-12-27T02:38:18+00:00",
+    "ref": "2137015184615227521",
+    "via": "@Real_Max_Miller"
    },
    "nhlcom": {
     "at": "2026-12-26T20:32:45+00:00",
