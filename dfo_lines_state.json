@@ -369,7 +369,6 @@
       "Carrier",
       "Caufield",
       "Danault",
-      "Demidov",
       "Dobson",
       "Evans",
       "Hutson",
@@ -382,9 +381,9 @@
       "Texier",
       "Xhekaj"
     ],
-    "signature": "[[[\"Caufield\", \"Suzuki\", \"Texier\"], [\"Newhook\", \"Kapanen\", \"Demidov\"], [\"Kreider\", \"Evans\", \"Anderson\"], [\"Bolduc\", \"Danault\", \"Beck\"]], [[\"Matheson\", \"Dobson\"], [\"Hutson\", \"Reinbacher\"], [\"Xhekaj\", \"Carrier\"]], [\"Fowler\"], [\"Kreider\", \"Suzuki\", \"Demidov\", \"Caufield\", \"Hutson\"]]",
+    "signature": "[[[\"Caufield\", \"Suzuki\", \"Texier\"], [\"Newhook\", \"Kapanen\", \"Bolduc\"], [\"Kreider\", \"Evans\", \"Anderson\"], [\"Xhekaj\", \"Danault\", \"Beck\"]], [[\"Matheson\", \"Dobson\"], [\"Hutson\", \"Reinbacher\"], [\"Xhekaj\", \"Carrier\"]], [\"Fowler\"], [\"Kreider\", \"Suzuki\", \"Bolduc\", \"Caufield\", \"Hutson\"]]",
     "source": "",
-    "updated_at": "2026-12-27T15:23:21.212Z"
+    "updated_at": "2026-12-27T16:30:36.933Z"
   },
   "NJD": {
     "goalie": "Allen",
