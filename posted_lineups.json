@@ -4074,6 +4074,50 @@
    }
   },
   "NYI": {
+   "dfo": {
+    "at": "2026-12-27T23:37:53+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Barzal",
+      "Palat"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Finley",
+      "Pageau",
+      "Maccelli"
+     ],
+     [
+      "MacLean",
+      "Cizikas",
+      "Engvall"
+     ]
+    ],
+    "goalie": "Varlamov",
+    "info_at": "2026-12-26T23:36:36+00:00",
+    "ref": "2136969459118076303",
+    "via": "Russ Macias"
+   },
    "nhlcom": {
     "at": "2026-12-27T17:24:28+00:00",
     "defense": [
