@@ -831,6 +831,50 @@
    }
   },
   "EDM": {
+   "dfo": {
+    "at": "2026-12-27T01:55:39+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Walman",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Savoie",
+      "Michaels",
+      "Brazeau"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-12-26T20:50:52+00:00",
+    "ref": "2136927751915639185",
+    "via": "Bob Stauffer"
+   },
    "gameday": {
     "at": "2026-12-26T21:01:42+00:00",
     "defense": [
@@ -2182,6 +2226,50 @@
    }
   },
   "STL": {
+   "dfo": {
+    "at": "2026-12-27T01:55:39+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "Kaskimaki",
+      "Holloway",
+      "Buchnevich"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-26T20:47:06+00:00",
+    "ref": "2136926800848519193",
+    "via": "Lou Korac"
+   },
    "gameday": {
     "at": "2026-12-26T21:01:42+00:00",
     "defense": [
