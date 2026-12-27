@@ -113,6 +113,7 @@
       "Garland",
       "Johnson",
       "Knies",
+      "Lomberg",
       "Lundestrom",
       "Mateychuk",
       "Monahan",
@@ -121,13 +122,12 @@
       "Pyyhtia",
       "Severson",
       "Sillinger",
-      "Voronkov",
       "Werenski",
       "Williams"
     ],
-    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Sillinger\", \"Coyle\", \"Nichushkin\"], [\"Voronkov\", \"Monahan\", \"Garland\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Christiansen\", \"Fabbro\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020594",
-    "updated_at": "2026-12-23T18:37:30.368Z"
+    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Sillinger\", \"Coyle\", \"Nichushkin\"], [\"Lomberg\", \"Monahan\", \"Garland\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Christiansen\", \"Fabbro\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020605",
+    "updated_at": "2026-12-27T15:36:37.867Z"
   },
   "CGY": {
     "goalie": "Cooley",
@@ -822,8 +822,8 @@
       "Tuch",
       "Wilson"
     ],
-    "signature": "[[[\"Protas\", \"Dubois\", \"Wilson\"], [\"Leonard\", \"Protas\", \"Tuch\"], [\"Frank\", \"Strome\", \"Beauvillier\"], [\"Ovechkin\", \"Sourdif\", \"Miroshnichenko\"]], [[\"Sandin\", \"Roy\"], [\"Fehervary\", \"Desharnais\"], [\"Hutson\", \"Liljegren\"]], [\"Thompson\"], [\"Protas\", \"Dubois\", \"Tuch\", \"Leonard\", \"Hutson\"]]",
-    "source": "https://x.com/sammisilber/status/2136983974438453483",
-    "updated_at": "2026-12-27T00:36:35.779Z"
+    "signature": "[[[\"Protas\", \"Dubois\", \"Wilson\"], [\"Leonard\", \"Protas\", \"Tuch\"], [\"Ovechkin\", \"Strome\", \"Beauvillier\"], [\"Frank\", \"Sourdif\", \"Miroshnichenko\"]], [[\"Sandin\", \"Roy\"], [\"Fehervary\", \"Desharnais\"], [\"Hutson\", \"Liljegren\"]], [\"Thompson\"], [\"Protas\", \"Dubois\", \"Tuch\", \"Leonard\", \"Hutson\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020605",
+    "updated_at": "2026-12-27T15:37:57.236Z"
   }
 }
