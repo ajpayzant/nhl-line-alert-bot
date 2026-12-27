@@ -4070,6 +4070,45 @@
     "info_at": "2026-12-27T16:44:12+00:00",
     "ref": "2137228061527433464",
     "via": "Sammi Silber"
+   },
+   "gameday": {
+    "at": "2026-12-27T16:58:32+00:00",
+    "defense": [
+     [
+      "Fehérváry",
+      "Sandin"
+     ],
+     [
+      "Hutson",
+      "Desharnais"
+     ],
+     [
+      "Liljegren",
+      "St. Ivany"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Protas",
+      "Dubois",
+      "Wilson"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Tuch"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-27T16:57:27+00:00",
+    "ref": "2137231395537699153",
+    "via": "@sammisilber"
    }
   }
  }
