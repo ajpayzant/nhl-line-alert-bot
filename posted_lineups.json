@@ -3766,6 +3766,50 @@
     "via": "Brooks Bratten"
    }
   },
+  "NYI": {
+   "nhlcom": {
+    "at": "2026-12-27T17:24:28+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Kessel"
+     ],
+     [
+      "Hutton",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Barzal",
+      "Palat"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Finley",
+      "Pageau",
+      "Maccelli"
+     ],
+     [
+      "MacLean",
+      "Cizikas",
+      "Engvall"
+     ]
+    ],
+    "goalie": "Varlamov",
+    "info_at": "2026-12-27T17:23:34+00:00"
+   }
+  },
   "NYR": {
    "dfo": {
     "at": "2026-12-27T13:31:42+00:00",
@@ -3938,6 +3982,48 @@
     "info_at": "2026-12-27T16:42:35+00:00",
     "ref": "2137227657091654073",
     "via": "@AndrewWilimek"
+   },
+   "nhlcom": {
+    "at": "2026-12-27T17:24:28+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Burakovsky",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Tomasino",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Zetterlund"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2026-12-27T17:23:34+00:00"
    }
   },
   "PHI": {
