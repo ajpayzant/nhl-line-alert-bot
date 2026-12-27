@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-26T22:37:58.773Z",
+ "article_updated": "2026-12-27T07:24:03.93Z",
  "lineups": {
   "2026-12-26:BOS": {
    "article_updated": "2026-12-26T18:09:31.43Z",
@@ -1152,7 +1152,7 @@
   }
  },
  "rosters": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "teams": {
    "BOS": [
     [
@@ -1257,6 +1257,10 @@
     ],
     [
      "Jeremy Swayman",
+     "G"
+    ],
+    [
+     "Simon Zajicek",
      "G"
     ]
    ],
@@ -2300,6 +2304,10 @@
     [
      "Evan Rodrigues",
      "C"
+    ],
+    [
+     "Ben Steeves",
+     "L"
     ],
     [
      "Declan Chisholm",
