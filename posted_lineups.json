@@ -6045,6 +6045,50 @@
     "via": "@PensInsideScoop"
    }
   },
+  "SJS": {
+   "nhlcom": {
+    "at": "2026-12-28T18:29:26+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Sherwood"
+     ],
+     [
+      "Marchment",
+      "Gaudette",
+      "Graf"
+     ],
+     [
+      "Goodrow",
+      "Dellandrea",
+      "Lund"
+     ]
+    ],
+    "goalie": "Nedeljkovic",
+    "info_at": "2026-12-28T18:29:14+00:00"
+   }
+  },
   "STL": {
    "gameday": {
     "at": "2026-12-28T18:23:25+00:00",
@@ -6262,6 +6306,48 @@
     "info_at": "2026-12-28T15:35:40+00:00",
     "ref": "2137573202557616600",
     "via": "@MitchellClinton"
+   },
+   "nhlcom": {
+    "at": "2026-12-28T18:29:26+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "DeMelo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Rosen",
+      "Lowry",
+      "Iafallo"
+     ],
+     [
+      "Koepke",
+      "Gregor",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-12-28T18:29:14+00:00"
    }
   },
   "WSH": {
