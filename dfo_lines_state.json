@@ -541,16 +541,16 @@
     "updated_at": "2026-12-28T14:58:47.253Z"
   },
   "PIT": {
-    "goalie": "Silovs",
+    "goalie": "Murashov",
     "players": [
       "Calvert",
       "Carlile",
       "Crosby",
+      "Dewar",
       "Karlsson",
       "Kindel",
       "Koivunen",
       "Korczak",
-      "Lapierre",
       "Letang",
       "Malkin",
       "McGroarty",
@@ -562,9 +562,9 @@
       "Zonnon",
       "van Riemsdyk"
     ],
-    "signature": "[[[\"Malkin\", \"Crosby\", \"Rust\"], [\"McGroarty\", \"Kindel\", \"Koivunen\"], [\"Soderblom\", \"Lapierre\", \"Robertson\"], [\"Novak\", \"Zonnon\", \"Calvert\"]], [[\"Stastney\", \"Karlsson\"], [\"van Riemsdyk\", \"Korczak\"], [\"Carlile\", \"Letang\"]], [\"Silovs\"], [\"Kindel\", \"Crosby\", \"Rust\", \"Karlsson\", \"Malkin\"]]",
-    "source": "https://x.com/PensInsideScoop/status/2137244294511833353?9W=npc510cLGd9IBIzZTTI&s=20",
-    "updated_at": "2026-12-27T17:53:36.379Z"
+    "signature": "[[[\"Robertson\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Zonnon\", \"Koivunen\"], [\"Soderblom\", \"Dewar\", \"Calvert\"]], [[\"Stastney\", \"Karlsson\"], [\"Carlile\", \"Korczak\"], [\"van Riemsdyk\", \"Letang\"]], [\"Murashov\"], [\"Kindel\", \"Crosby\", \"Rust\", \"Karlsson\", \"Malkin\"]]",
+    "source": "https://x.com/PensInsideScoop/status/2137583865384370293",
+    "updated_at": "2026-12-28T16:43:38.970Z"
   },
   "SEA": {
     "goalie": "Grubauer",

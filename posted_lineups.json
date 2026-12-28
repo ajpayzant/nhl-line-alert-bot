@@ -5556,6 +5556,50 @@
    }
   },
   "PIT": {
+   "dfo": {
+    "at": "2026-12-28T16:47:42+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Carlile",
+      "Korczak"
+     ],
+     [
+      "van Riemsdyk",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Zonnon",
+      "Koivunen"
+     ],
+     [
+      "Soderblom",
+      "Dewar",
+      "Calvert"
+     ]
+    ],
+    "goalie": "Murashov",
+    "info_at": "2026-12-28T16:18:02+00:00",
+    "ref": "2137583865384370293",
+    "via": "Pens Inside Scoop"
+   },
    "gameday": {
     "at": "2026-12-28T16:21:24+00:00",
     "defense": [
