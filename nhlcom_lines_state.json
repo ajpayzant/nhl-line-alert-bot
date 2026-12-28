@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-28T16:01:27.681Z",
+ "article_updated": "2026-12-28T16:58:46.288Z",
  "lineups": {
   "2026-12-26:BOS": {
    "article_updated": "2026-12-26T18:09:31.43Z",
@@ -1821,6 +1821,55 @@
     "Tyler Tucker"
    ]
   },
+  "2026-12-28:CAR": {
+   "article_updated": "2026-12-28T16:58:46.288Z",
+   "defense": [
+    [
+     "Jaccob Slavin",
+     "Jalen Chatfield"
+    ],
+    [
+     "K'Andre Miller",
+     "Sean Walker"
+    ],
+    [
+     "Shayne Gostisbehere",
+     "Alexander Nikishin"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "William Carrier",
+     "Sebastian Aho",
+     "Andrei Svechnikov"
+    ],
+    [
+     "Taylor Hall",
+     "Logan Stankoven",
+     "Jackson Blake"
+    ],
+    [
+     "Nikolaj Ehlers",
+     "Jordan Staal",
+     "Seth Jarvis"
+    ],
+    [
+     "Eric Robinson",
+     "Mark Jankowski",
+     "Jordan Martinook"
+    ]
+   ],
+   "goalies": [
+    "Pyotr Kochetkov",
+    "Brandon Bussi"
+   ],
+   "scratched": [
+    "Juuso Välimäki",
+    "Jesperi Kotkaniemi",
+    "Nicolas Deslauriers"
+   ]
+  },
   "2026-12-28:FLA": {
    "article_updated": "2026-12-28T16:01:27.681Z",
    "defense": [
@@ -1966,6 +2015,51 @@
     "Reid Schaefer"
    ]
   },
+  "2026-12-28:TBL": {
+   "article_updated": "2026-12-28T16:58:46.288Z",
+   "defense": [
+    [
+     "Charle-Edouard D'Astous",
+     "Max Crozier"
+    ],
+    [
+     "Ryan McDonagh",
+     "Erik Cernak"
+    ],
+    [
+     "J.J. Moser",
+     "John Carlson"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Gage Goncalves",
+     "Brayden Point",
+     "Nikita Kucherov"
+    ],
+    [
+     "Dominic James",
+     "Anthony Cirelli",
+     "Jake Guentzel"
+    ],
+    [
+     "Ilya Mikheyev",
+     "Zemgus Girgensons",
+     "Victor Hedman"
+    ],
+    [
+     "Jeffrey Viel",
+     "Lucas Mercuri",
+     "Scott Sabourin"
+    ]
+   ],
+   "goalies": [
+    "Andrei Vasilevskiy",
+    "Dennis Hildeby"
+   ],
+   "scratched": []
+  },
   "2026-12-28:VGK": {
    "article_updated": "2026-12-28T14:04:04.839Z",
    "defense": [
@@ -2017,6 +2111,100 @@
  "rosters": {
   "date": "2026-12-28",
   "teams": {
+   "CAR": [
+    [
+     "Sebastian Aho",
+     "C"
+    ],
+    [
+     "Jackson Blake",
+     "R"
+    ],
+    [
+     "William Carrier",
+     "L"
+    ],
+    [
+     "Nicolas Deslauriers",
+     "L"
+    ],
+    [
+     "Nikolaj Ehlers",
+     "L"
+    ],
+    [
+     "Taylor Hall",
+     "L"
+    ],
+    [
+     "Mark Jankowski",
+     "L"
+    ],
+    [
+     "Seth Jarvis",
+     "R"
+    ],
+    [
+     "Jesperi Kotkaniemi",
+     "C"
+    ],
+    [
+     "Jordan Martinook",
+     "L"
+    ],
+    [
+     "Eric Robinson",
+     "L"
+    ],
+    [
+     "Jordan Staal",
+     "C"
+    ],
+    [
+     "Logan Stankoven",
+     "C"
+    ],
+    [
+     "Andrei Svechnikov",
+     "R"
+    ],
+    [
+     "Jalen Chatfield",
+     "D"
+    ],
+    [
+     "Shayne Gostisbehere",
+     "D"
+    ],
+    [
+     "K'Andre Miller",
+     "D"
+    ],
+    [
+     "Alexander Nikishin",
+     "D"
+    ],
+    [
+     "Jaccob Slavin",
+     "D"
+    ],
+    [
+     "Juuso Välimäki",
+     "D"
+    ],
+    [
+     "Sean Walker",
+     "D"
+    ],
+    [
+     "Brandon Bussi",
+     "G"
+    ],
+    [
+     "Pyotr Kochetkov",
+     "G"
+    ]
+   ],
    "FLA": [
     [
      "Aleksander Barkov",
@@ -2296,6 +2484,108 @@
     ],
     [
      "Juuse Saros",
+     "G"
+    ]
+   ],
+   "TBL": [
+    [
+     "Anthony Cirelli",
+     "C"
+    ],
+    [
+     "Conor Geekie",
+     "C"
+    ],
+    [
+     "Zemgus Girgensons",
+     "C"
+    ],
+    [
+     "Gage Goncalves",
+     "C"
+    ],
+    [
+     "Yanni Gourde",
+     "C"
+    ],
+    [
+     "Jake Guentzel",
+     "C"
+    ],
+    [
+     "Brandon Hagel",
+     "L"
+    ],
+    [
+     "Pontus Holmberg",
+     "R"
+    ],
+    [
+     "Nikita Kucherov",
+     "R"
+    ],
+    [
+     "Lucas Mercuri",
+     "C"
+    ],
+    [
+     "Ilya Mikheyev",
+     "R"
+    ],
+    [
+     "Sam O'Reilly",
+     "R"
+    ],
+    [
+     "Brayden Point",
+     "C"
+    ],
+    [
+     "Scott Sabourin",
+     "R"
+    ],
+    [
+     "Jeffrey Viel",
+     "L"
+    ],
+    [
+     "John Carlson",
+     "D"
+    ],
+    [
+     "Erik Cernak",
+     "D"
+    ],
+    [
+     "Max Crozier",
+     "D"
+    ],
+    [
+     "Charle-Edouard D'Astous",
+     "D"
+    ],
+    [
+     "Victor Hedman",
+     "D"
+    ],
+    [
+     "Emil Lilleberg",
+     "D"
+    ],
+    [
+     "Ryan McDonagh",
+     "D"
+    ],
+    [
+     "J.J. Moser",
+     "D"
+    ],
+    [
+     "Dennis Hildeby",
+     "G"
+    ],
+    [
+     "Andrei Vasilevskiy",
      "G"
     ]
    ],

@@ -5423,6 +5423,50 @@
   }
  },
  "2026-12-28": {
+  "CAR": {
+   "nhlcom": {
+    "at": "2026-12-28T16:59:31+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-28T16:58:46+00:00"
+   }
+  },
   "CHI": {
    "dfo": {
     "at": "2026-12-28T16:52:40+00:00",
@@ -5733,6 +5777,50 @@
     "info_at": "2026-12-28T16:20:36+00:00",
     "ref": "2137584510023712774",
     "via": "@PensInsideScoop"
+   }
+  },
+  "TBL": {
+   "nhlcom": {
+    "at": "2026-12-28T16:59:31+00:00",
+    "defense": [
+     [
+      "D'Astous",
+      "Crozier"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "Moser",
+      "Carlson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Goncalves",
+      "Point",
+      "Kucherov"
+     ],
+     [
+      "?James",
+      "Cirelli",
+      "Guentzel"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Hedman"
+     ],
+     [
+      "Viel",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Vasilevskiy",
+    "info_at": "2026-12-28T16:58:46+00:00"
    }
   },
   "VGK": {
