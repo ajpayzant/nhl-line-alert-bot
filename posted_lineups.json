@@ -5467,6 +5467,52 @@
     "info_at": "2026-12-28T16:58:46+00:00"
    }
   },
+  "CGY": {
+   "gameday": {
+    "at": "2026-12-28T17:02:32+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Nemec"
+     ],
+     [
+      "Hanley",
+      "Whitecloud"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Farabee",
+      "Frost",
+      "Suniev"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Strome",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-28T17:01:24+00:00",
+    "ref": "2137594780364181739",
+    "via": "@SteinbergYYC"
+   }
+  },
   "CHI": {
    "dfo": {
     "at": "2026-12-28T16:52:40+00:00",
@@ -5511,6 +5557,50 @@
     "info_at": "2026-12-28T16:37:00+00:00",
     "ref": "2137588638406115757",
     "via": "Ben Pope"
+   },
+   "gameday": {
+    "at": "2026-12-28T17:02:34+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Greene",
+      "Boucher"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-28T17:01:55+00:00",
+    "ref": "2137594909452349944",
+    "via": "@CHGO_Blackhawks"
    }
   },
   "FLA": {
