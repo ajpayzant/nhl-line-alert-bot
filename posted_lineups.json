@@ -6350,6 +6350,50 @@
    }
   },
   "VGK": {
+   "dfo": {
+    "at": "2026-12-28T19:02:42+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ],
+     [
+      "Wotherspoon",
+      "Coghlan"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Stone"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Lavoie",
+      "Hertl",
+      "Bowman"
+     ],
+     [
+      "Rondbjerg",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hart",
+    "info_at": "2026-12-28T18:59:16+00:00",
+    "ref": "2137624440443896160",
+    "via": "@SinBinVegas"
+   },
    "nhlcom": {
     "at": "2026-12-28T14:04:46+00:00",
     "defense": [
