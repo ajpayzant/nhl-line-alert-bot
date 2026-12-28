@@ -6045,6 +6045,47 @@
     "via": "@PensInsideScoop"
    }
   },
+  "STL": {
+   "gameday": {
+    "at": "2026-12-28T18:23:25+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Kaskimaki",
+      "Holloway",
+      "Buchnevich"
+     ],
+     [
+      "Toropchenko",
+      "Stenberg",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-28T18:22:42+00:00",
+    "ref": "2137615238706938199",
+    "via": "@lkorac10"
+   }
+  },
   "TBL": {
    "nhlcom": {
     "at": "2026-12-28T16:59:31+00:00",
