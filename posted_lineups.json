@@ -5868,6 +5868,50 @@
     "ref": "2137607138726101433",
     "via": "Projected"
    },
+   "gameday": {
+    "at": "2026-12-28T18:37:33+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Spurgeon"
+     ],
+     [
+      "Brodin",
+      "Faber"
+     ],
+     [
+      "Maatta",
+      "Kiersted"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Yurov",
+      "Shabanov"
+     ],
+     [
+      "Foligno",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "?Lorenz",
+      "Hartman",
+      "Foligno"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-28T18:37:21+00:00",
+    "ref": "2137618927102390385",
+    "via": "@DylanLoucks4"
+   },
    "nhlcom": {
     "at": "2026-12-28T14:04:46+00:00",
     "defense": [
