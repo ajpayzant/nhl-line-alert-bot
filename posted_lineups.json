@@ -5423,6 +5423,50 @@
   }
  },
  "2026-12-28": {
+  "BUF": {
+   "nhlcom": {
+    "at": "2026-12-28T17:30:52+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Schneider"
+     ],
+     [
+      "Timmins",
+      "Metsa"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Krebs",
+      "Kulich",
+      "Quinn"
+     ],
+     [
+      "Kozak",
+      "Helenius",
+      "Danforth"
+     ],
+     [
+      "Malenstyn",
+      "Carrick",
+      "Polin"
+     ]
+    ],
+    "goalie": "Ellis",
+    "info_at": "2026-12-28T17:29:41+00:00"
+   }
+  },
   "CAR": {
    "nhlcom": {
     "at": "2026-12-28T16:59:31+00:00",
@@ -5601,6 +5645,50 @@
     "info_at": "2026-12-28T17:01:55+00:00",
     "ref": "2137594909452349944",
     "via": "@CHGO_Blackhawks"
+   }
+  },
+  "DET": {
+   "nhlcom": {
+    "at": "2026-12-28T17:30:52+00:00",
+    "defense": [
+     [
+      "Johansson",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Faulk"
+     ],
+     [
+      "Wallinder",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Arvidsson",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ],
+     [
+      "Kasper",
+      "Danielson",
+      "Mazur"
+     ]
+    ],
+    "goalie": "Postava",
+    "info_at": "2026-12-28T17:29:41+00:00"
    }
   },
   "EDM": {
