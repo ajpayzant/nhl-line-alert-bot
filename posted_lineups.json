@@ -5558,6 +5558,50 @@
    }
   },
   "CAR": {
+   "gameday": {
+    "at": "2026-12-28T23:37:31+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Svechnikov",
+      "Aho",
+      "Carrier"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-28T23:36:26+00:00",
+    "ref": "2137694190964449561",
+    "via": "@RyanHenkel_"
+   },
    "nhlcom": {
     "at": "2026-12-28T16:59:31+00:00",
     "defense": [
@@ -5990,6 +6034,50 @@
     "info_at": "2026-12-28T15:43:10+00:00",
     "ref": "2137575091093323983",
     "via": "Projected"
+   },
+   "gameday": {
+    "at": "2026-12-28T23:37:32+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Hathaway",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Schmid",
+    "info_at": "2026-12-28T23:36:54+00:00",
+    "ref": "2137694310510579794",
+    "via": "@JamesonCoop"
    },
    "nhlcom": {
     "at": "2026-12-28T16:01:30+00:00",
@@ -7393,18 +7481,18 @@
   },
   "WSH": {
    "dfo": {
-    "at": "2026-12-28T20:07:41+00:00",
+    "at": "2026-12-28T23:37:45+00:00",
     "defense": [
      [
-      "Sandin",
+      "Chychrun",
       "Roy"
      ],
      [
-      "Hutson",
-      "Chychrun"
+      "Fehérváry",
+      "Sandin"
      ],
      [
-      "Fehérváry",
+      "Hutson",
       "Desharnais"
      ]
     ],
@@ -7432,8 +7520,8 @@
      ]
     ],
     "goalie": "Thompson",
-    "info_at": "2026-12-27T16:44:12+00:00",
-    "ref": "2137228061527433464",
+    "info_at": "2026-12-28T23:34:26+00:00",
+    "ref": "2137693689115799616",
     "via": "Sammi Silber"
    },
    "gameday": {
