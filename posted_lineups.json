@@ -3279,6 +3279,50 @@
  },
  "2026-12-27": {
   "ANA": {
+   "dfo": {
+    "at": "2026-12-28T00:37:37+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Nesterenko",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Myatovic",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Wahlberg",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Husso",
+    "info_at": "2026-12-28T00:35:49+00:00",
+    "ref": "2137346747055947993",
+    "via": "Derek Lee"
+   },
    "nhlcom": {
     "at": "2026-12-27T16:09:29+00:00",
     "defense": [
@@ -3720,7 +3764,7 @@
   },
   "DAL": {
    "dfo": {
-    "at": "2026-12-28T00:12:40+00:00",
+    "at": "2026-12-28T00:37:37+00:00",
     "defense": [
      [
       "Lindell",
@@ -3752,16 +3796,16 @@
      [
       "Bäck",
       "Steel",
-      "Blackwell"
+      "Perron"
      ],
      [
       "Hryckowian",
-      "Perron"
+      "Blackwell"
      ]
     ],
     "goalie": "Oettinger",
-    "info_at": "2026-12-28T00:11:36+00:00",
-    "ref": "2137340652228866431",
+    "info_at": "2026-12-28T00:32:48+00:00",
+    "ref": "2137345988625064281",
     "via": "Robert Tiffin"
    },
    "gameday": {
