@@ -5421,5 +5421,95 @@
     "via": "@sammisilber"
    }
   }
+ },
+ "2026-12-28": {
+  "MIN": {
+   "nhlcom": {
+    "at": "2026-12-28T14:04:46+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Spurgeon"
+     ],
+     [
+      "Brodin",
+      "Faber"
+     ],
+     [
+      "Maatta",
+      "Kiersted"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Shabanov",
+      "Hartman",
+      "Brink"
+     ],
+     [
+      "Coleman",
+      "Yurov",
+      "McCarron"
+     ],
+     [
+      "Foligno",
+      "Sturm",
+      "Foligno"
+     ]
+    ],
+    "goalie": "Gustavsson",
+    "info_at": "2026-12-28T14:04:04+00:00"
+   }
+  },
+  "VGK": {
+   "nhlcom": {
+    "at": "2026-12-28T14:04:46+00:00",
+    "defense": [
+     [
+      "?McNabb",
+      "?Theodore"
+     ],
+     [
+      "?Lauzon",
+      "?Hanifin"
+     ],
+     [
+      "?Wotherspoon",
+      "?Coghlan"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "?Barbashev",
+      "?Eichel",
+      "?Stone"
+     ],
+     [
+      "?Connelly",
+      "?Karlsson",
+      "?Marner"
+     ],
+     [
+      "?Bowman",
+      "?Hertl",
+      "?Lavoie"
+     ],
+     [
+      "?Rondbjerg",
+      "?Dowd",
+      "?Gatcomb"
+     ]
+    ],
+    "goalie": "?Hill",
+    "info_at": "2026-12-28T14:04:04+00:00"
+   }
+  }
  }
 }
