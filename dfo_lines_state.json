@@ -804,13 +804,13 @@
     "goalie": "Thompson",
     "players": [
       "Beauvillier",
+      "Chychrun",
       "Desharnais",
       "Dubois",
       "Fehervary",
       "Frank",
       "Hutson",
       "Leonard",
-      "Liljegren",
       "Miroshnichenko",
       "Ovechkin",
       "Protas",
@@ -821,8 +821,8 @@
       "Tuch",
       "Wilson"
     ],
-    "signature": "[[[\"Protas\", \"Dubois\", \"Wilson\"], [\"Leonard\", \"Protas\", \"Tuch\"], [\"Ovechkin\", \"Strome\", \"Beauvillier\"], [\"Frank\", \"Sourdif\", \"Miroshnichenko\"]], [[\"Sandin\", \"Roy\"], [\"Fehervary\", \"Desharnais\"], [\"Hutson\", \"Liljegren\"]], [\"Thompson\"], [\"Protas\", \"Dubois\", \"Tuch\", \"Leonard\", \"Hutson\"]]",
+    "signature": "[[[\"Protas\", \"Dubois\", \"Wilson\"], [\"Leonard\", \"Protas\", \"Tuch\"], [\"Ovechkin\", \"Strome\", \"Beauvillier\"], [\"Frank\", \"Sourdif\", \"Miroshnichenko\"]], [[\"Sandin\", \"Roy\"], [\"Hutson\", \"Chychrun\"], [\"Fehervary\", \"Desharnais\"]], [\"Thompson\"], [\"Protas\", \"Dubois\", \"Tuch\", \"Leonard\", \"Hutson\"]]",
     "source": "https://x.com/sammisilber/status/2137228061527433464?Dk=066JKL5R1VrtOeURzL8&s=20",
-    "updated_at": "2026-12-27T16:48:47.140Z"
+    "updated_at": "2026-12-28T20:02:46.302Z"
   }
 }
