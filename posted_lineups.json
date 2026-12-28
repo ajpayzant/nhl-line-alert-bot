@@ -7392,6 +7392,50 @@
     "ref": "2137228061527433464",
     "via": "Sammi Silber"
    },
+   "gameday": {
+    "at": "2026-12-28T23:35:39+00:00",
+    "defense": [
+     [
+      "Chychrun",
+      "Roy"
+     ],
+     [
+      "Fehérváry",
+      "Sandin"
+     ],
+     [
+      "Desharnais",
+      "Hutson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Protas",
+      "Dubois",
+      "Wilson"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Tuch"
+     ],
+     [
+      "Frank",
+      "Sourdif",
+      "Miroshnichenko"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-28T23:34:57+00:00",
+    "ref": "2137693818447351811",
+    "via": "@sammisilber"
+   },
    "nhlcom": {
     "at": "2026-12-28T17:10:57+00:00",
     "defense": [
