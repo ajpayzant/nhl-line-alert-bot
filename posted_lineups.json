@@ -5514,6 +5514,50 @@
    }
   },
   "BUF": {
+   "dfo": {
+    "at": "2026-12-28T23:43:50+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Schneider"
+     ],
+     [
+      "Timmins",
+      "Metsa"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Krebs",
+      "Helenius",
+      "Quinn"
+     ],
+     [
+      "Danforth",
+      "Kulich",
+      "Polin"
+     ],
+     [
+      "Malenstyn",
+      "Kozak",
+      "Carrick"
+     ]
+    ],
+    "goalie": "Ellis",
+    "info_at": "2026-12-28T23:38:07+00:00",
+    "ref": "2137694615377420718",
+    "via": "Rachel Lenzi"
+   },
    "gameday": {
     "at": "2026-12-28T23:39:27+00:00",
     "defense": [
@@ -5602,6 +5646,50 @@
    }
   },
   "CAR": {
+   "dfo": {
+    "at": "2026-12-28T23:43:51+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-28T23:35:44+00:00",
+    "ref": "2137694016074354829",
+    "via": "Walt Ruff"
+   },
    "gameday": {
     "at": "2026-12-28T23:37:31+00:00",
     "defense": [
@@ -6036,7 +6124,7 @@
   },
   "FLA": {
    "dfo": {
-    "at": "2026-12-28T16:52:40+00:00",
+    "at": "2026-12-28T23:43:51+00:00",
     "defense": [
      [
       "Forsling",
@@ -6069,15 +6157,15 @@
       "Marchand"
      ],
      [
-      "Vilmanis",
+      "Hathaway",
       "Eller",
-      "Hathaway"
+      "Vilmanis"
      ]
     ],
     "goalie": "Schmid",
-    "info_at": "2026-12-28T15:43:10+00:00",
-    "ref": "2137575091093323983",
-    "via": "Projected"
+    "info_at": "2026-12-28T23:36:04+00:00",
+    "ref": "2137694100635963811",
+    "via": "Jameson Olive"
    },
    "gameday": {
     "at": "2026-12-28T23:37:32+00:00",
@@ -7481,7 +7569,7 @@
     "via": "Mitchell Clinton"
    },
    "gameday": {
-    "at": "2026-12-28T15:36:28+00:00",
+    "at": "2026-12-28T23:43:37+00:00",
     "defense": [
      [
       "Morrissey",
@@ -7514,15 +7602,15 @@
       "Iafallo"
      ],
      [
-      "Koepke",
       "Gregor",
+      "Namestnikov",
       "Bauer"
      ]
     ],
     "goalie": "Skinner",
-    "info_at": "2026-12-28T15:35:40+00:00",
-    "ref": "2137573202557616600",
-    "via": "@MitchellClinton"
+    "info_at": "2026-12-28T23:42:02+00:00",
+    "ref": "2137695599432716571",
+    "via": "@ConnorHrabchak1"
    },
    "nhlcom": {
     "at": "2026-12-28T18:29:26+00:00",

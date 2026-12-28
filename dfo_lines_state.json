@@ -65,17 +65,17 @@
       "Kulich",
       "Malenstyn",
       "Metsa",
+      "Polin",
       "Power",
       "Quinn",
       "Schneider",
       "Thompson",
       "Timmins",
-      "Zellweger",
-      "Zucker"
+      "Zellweger"
     ],
-    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Zucker\", \"Kulich\", \"Quinn\"], [\"Krebs\", \"Helenius\", \"Danforth\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Metsa\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
-    "source": "",
-    "updated_at": "2026-12-28T20:17:10.829Z"
+    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Krebs\", \"Helenius\", \"Quinn\"], [\"Danforth\", \"Kulich\", \"Polin\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Metsa\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "source": "https://x.com/rachelmlenzi/status/2137694615377420718",
+    "updated_at": "2026-12-28T23:40:26.971Z"
   },
   "CAR": {
     "goalie": "Kochetkov",
@@ -100,8 +100,8 @@
       "Walker"
     ],
     "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Martinook\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Kochetkov\"], [\"Svechnikov\", \"Aho\", \"Blake\", \"Jarvis\", \"Gostisbehere\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020606",
-    "updated_at": "2026-12-27T15:35:37.622Z"
+    "source": "https://x.com/WaltRuff/status/2137694016074354829",
+    "updated_at": "2026-12-28T23:43:23.264Z"
   },
   "CBJ": {
     "goalie": "Greaves",
@@ -304,9 +304,9 @@
       "Verhaeghe",
       "Vilmanis"
     ],
-    "signature": "[[[\"Tkachuk\", \"Barkov\", \"Reinhart\"], [\"Verhaeghe\", \"Bennett\", \"Tkachuk\"], [\"Luostarinen\", \"Lundell\", \"Marchand\"], [\"Vilmanis\", \"Eller\", \"Hathaway\"]], [[\"Forsling\", \"Ekblad\"], [\"Mikkola\", \"Jones\"], [\"Balinskis\", \"Kulikov\"]], [\"Schmid\"], [\"Tkachuk\", \"Barkov\", \"Reinhart\", \"Jones\", \"Tkachuk\"]]",
-    "source": "https://x.com/JamesonCoop/status/2137575091093323983?AN=df3KoYNWhE5qkX_BIZE&s=20",
-    "updated_at": "2026-12-28T16:50:04.389Z"
+    "signature": "[[[\"Tkachuk\", \"Barkov\", \"Reinhart\"], [\"Verhaeghe\", \"Bennett\", \"Tkachuk\"], [\"Luostarinen\", \"Lundell\", \"Marchand\"], [\"Hathaway\", \"Eller\", \"Vilmanis\"]], [[\"Forsling\", \"Ekblad\"], [\"Mikkola\", \"Jones\"], [\"Balinskis\", \"Kulikov\"]], [\"Schmid\"], [\"Tkachuk\", \"Barkov\", \"Reinhart\", \"Jones\", \"Tkachuk\"]]",
+    "source": "https://x.com/JamesonCoop/status/2137694100635963811",
+    "updated_at": "2026-12-28T23:42:30.530Z"
   },
   "LAK": {
     "goalie": "Forsberg",
