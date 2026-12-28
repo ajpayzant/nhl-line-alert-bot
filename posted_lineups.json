@@ -6046,6 +6046,50 @@
    }
   },
   "SJS": {
+   "gameday": {
+    "at": "2026-12-28T18:34:31+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Cagnoni"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Kesselring"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Sherwood"
+     ],
+     [
+      "Marchment",
+      "Gaudette",
+      "Graf"
+     ],
+     [
+      "Goodrow",
+      "Dellandrea",
+      "Lund"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-28T18:34:14+00:00",
+    "ref": "2137618139730903341",
+    "via": "@Sheng_Peng"
+   },
    "nhlcom": {
     "at": "2026-12-28T18:29:26+00:00",
     "defense": [
