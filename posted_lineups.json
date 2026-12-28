@@ -3323,6 +3323,50 @@
     "ref": "2137346747055947993",
     "via": "Derek Lee"
    },
+   "gameday": {
+    "at": "2026-12-28T00:40:55+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Nesterenko",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Myatovic",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Wahlberg",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Husso",
+    "info_at": "2026-12-28T00:40:03+00:00",
+    "ref": "2137347812367159758",
+    "via": "@Derek_Lee27"
+   },
    "nhlcom": {
     "at": "2026-12-27T16:09:29+00:00",
     "defense": [
