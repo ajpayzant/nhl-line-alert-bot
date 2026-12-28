@@ -5423,6 +5423,52 @@
   }
  },
  "2026-12-28": {
+  "ANA": {
+   "gameday": {
+    "at": "2026-12-28T19:27:25+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Nesterenko",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Myatovic",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Wahlberg",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-28T19:27:01+00:00",
+    "ref": "2137631425423655151",
+    "via": "@Derek_Lee27"
+   }
+  },
   "BUF": {
    "nhlcom": {
     "at": "2026-12-28T17:30:52+00:00",
@@ -5689,6 +5735,39 @@
     "info_at": "2026-12-28T17:01:55+00:00",
     "ref": "2137594909452349944",
     "via": "@CHGO_Blackhawks"
+   }
+  },
+  "COL": {
+   "gameday": {
+    "at": "2026-12-28T19:27:24+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "MacKinnon",
+      "Necas"
+     ],
+     [
+      "Landeskog",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Schwartz",
+      "Kadri",
+      "Svechkov"
+     ],
+     [
+      "Kelly",
+      "Roy",
+      "L'Heureux"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-28T19:26:22+00:00",
+    "ref": "2137631260532973850",
+    "via": "@baileyycurtis"
    }
   },
   "DET": {
