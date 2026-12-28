@@ -5738,6 +5738,50 @@
    }
   },
   "COL": {
+   "dfo": {
+    "at": "2026-12-28T19:57:53+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Juulsen",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "MacKinnon",
+      "Necas"
+     ],
+     [
+      "Landeskog",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Schwartz",
+      "Kadri",
+      "Svechkov"
+     ],
+     [
+      "L'Heureux",
+      "Roy",
+      "Kelly"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-12-28T19:15:55+00:00",
+    "ref": "2137628629907460100",
+    "via": "@HockeyMtnHighCO"
+   },
    "gameday": {
     "at": "2026-12-28T19:27:24+00:00",
     "defense": [],
@@ -6349,6 +6393,50 @@
    }
   },
   "SJS": {
+   "dfo": {
+    "at": "2026-12-28T19:57:53+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Cagnoni"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Kesselring"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Sherwood"
+     ],
+     [
+      "Marchment",
+      "Gaudette",
+      "Graf"
+     ],
+     [
+      "Goodrow",
+      "Dellandrea",
+      "Lund"
+     ]
+    ],
+    "goalie": "Nedeljkovic",
+    "info_at": "2026-12-28T18:30:41+00:00",
+    "ref": "2137617247959216584",
+    "via": "Sheng Peng"
+   },
    "gameday": {
     "at": "2026-12-28T18:34:31+00:00",
     "defense": [
