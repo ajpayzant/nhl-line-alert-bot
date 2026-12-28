@@ -5867,6 +5867,50 @@
     "info_at": "2026-12-28T16:01:27+00:00"
    }
   },
+  "LAK": {
+   "nhlcom": {
+    "at": "2026-12-28T19:18:52+00:00",
+    "defense": [
+     [
+      "Gustafsson",
+      "Clarke"
+     ],
+     [
+      "Dumoulin",
+      "Doughty"
+     ],
+     [
+      "Edmundson",
+      "Ceci"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Turcotte"
+     ]
+    ],
+    "goalie": "Forsberg",
+    "info_at": "2026-12-28T19:18:22+00:00"
+   }
+  },
   "MIN": {
    "dfo": {
     "at": "2026-12-28T18:42:43+00:00",
@@ -6525,6 +6569,50 @@
     "info_at": "2026-12-28T18:57:03+00:00",
     "ref": "2137623882429280654",
     "via": "@houston_brogan"
+   }
+  },
+  "VAN": {
+   "nhlcom": {
+    "at": "2026-12-28T19:18:52+00:00",
+    "defense": [
+     [
+      "Pettersson",
+      "Hronek"
+     ],
+     [
+      "Oleksiak",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Ohgren",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Fix-Wolansky",
+      "Quillan",
+      "Lekkerimäki"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Gallagher"
+     ]
+    ],
+    "goalie": "Lankinen",
+    "info_at": "2026-12-28T19:18:22+00:00"
    }
   },
   "VGK": {
