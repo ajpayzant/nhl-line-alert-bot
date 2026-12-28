@@ -3763,6 +3763,50 @@
    }
   },
   "COL": {
+   "dfo": {
+    "at": "2026-12-28T01:02:42+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Juulsen",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "MacKinnon",
+      "Necas"
+     ],
+     [
+      "Landeskog",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Svechkov",
+      "Kadri",
+      "Schwartz"
+     ],
+     [
+      "Kelly",
+      "Roy",
+      "L'Heureux"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-12-28T00:53:22+00:00",
+    "ref": "2137351165797101588",
+    "via": "Colorado Avalanche"
+   },
    "nhlcom": {
     "at": "2026-12-27T16:09:29+00:00",
     "defense": [
