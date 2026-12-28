@@ -5825,7 +5825,7 @@
   },
   "MIN": {
    "dfo": {
-    "at": "2026-12-28T18:02:46+00:00",
+    "at": "2026-12-28T18:42:43+00:00",
     "defense": [
      [
       "Hughes",
@@ -5848,25 +5848,25 @@
       "Boldy"
      ],
      [
-      "Shabanov",
-      "Hartman",
-      "Brink"
-     ],
-     [
       "Coleman",
       "Yurov",
-      "?Lorenz"
+      "Shabanov"
      ],
      [
       "Foligno",
       "McCarron",
+      "Brink"
+     ],
+     [
+      "?Lorenz",
+      "Hartman",
       "Foligno"
      ]
     ],
-    "goalie": "Wallstedt",
-    "info_at": "2026-12-28T17:50:31+00:00",
-    "ref": "2137607138726101433",
-    "via": "Projected"
+    "goalie": "Gustavsson",
+    "info_at": "2026-12-28T18:36:46+00:00",
+    "ref": "2137618777894498595",
+    "via": "Michael Russo"
    },
    "gameday": {
     "at": "2026-12-28T18:37:33+00:00",
@@ -5997,6 +5997,52 @@
     ],
     "goalie": "Saros",
     "info_at": "2026-12-28T16:01:27+00:00"
+   }
+  },
+  "NYR": {
+   "dfo": {
+    "at": "2026-12-28T18:42:43+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Morrow"
+     ],
+     [
+      "Robertson",
+      "Durzi"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Perreault",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Dorofeyev"
+     ],
+     [
+      "Cuylle",
+      "McLeod",
+      "Tarasenko"
+     ],
+     [
+      "Sasson",
+      "Laba",
+      "Chmelar"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2026-12-28T17:20:38+00:00",
+    "ref": "2137599620943687912",
+    "via": "Vince Mercogliano"
    }
   },
   "PIT": {

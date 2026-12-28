@@ -335,7 +335,7 @@
     "updated_at": "2026-12-27T15:28:13.506Z"
   },
   "MIN": {
-    "goalie": "Wallstedt",
+    "goalie": "Gustavsson",
     "players": [
       "Boldy",
       "Brink",
@@ -355,9 +355,9 @@
       "Spurgeon",
       "Yurov"
     ],
-    "signature": "[[[\"Kaprizov\", \"Eriksson Ek\", \"Boldy\"], [\"Shabanov\", \"Hartman\", \"Brink\"], [\"Coleman\", \"Yurov\", \"Lorenz\"], [\"Foligno\", \"McCarron\", \"Foligno\"]], [[\"Hughes\", \"Spurgeon\"], [\"Brodin\", \"Faber\"], [\"Maatta\", \"Kiersted\"]], [\"Wallstedt\"], [\"Boldy\", \"Eriksson Ek\", \"Shabanov\", \"Hughes\", \"Kaprizov\"]]",
-    "source": "https://x.com/DylanLoucks4/status/2137607138726101433?LW=0vq4PLQ2gwh5RfiZoQ0&s=20",
-    "updated_at": "2026-12-28T17:59:26.134Z"
+    "signature": "[[[\"Kaprizov\", \"Eriksson Ek\", \"Boldy\"], [\"Coleman\", \"Yurov\", \"Shabanov\"], [\"Foligno\", \"McCarron\", \"Brink\"], [\"Lorenz\", \"Hartman\", \"Foligno\"]], [[\"Hughes\", \"Spurgeon\"], [\"Brodin\", \"Faber\"], [\"Maatta\", \"Kiersted\"]], [\"Gustavsson\"], [\"Boldy\", \"Eriksson Ek\", \"Shabanov\", \"Hughes\", \"Kaprizov\"]]",
+    "source": "https://x.com/RussoHockey/status/2137618777894498595",
+    "updated_at": "2026-12-28T18:40:26.910Z"
   },
   "MTL": {
     "goalie": "Fowler",
@@ -463,7 +463,7 @@
     "updated_at": "2026-12-28T15:17:22.948Z"
   },
   "NYR": {
-    "goalie": "Garand",
+    "goalie": "Korpisalo",
     "players": [
       "Chmelar",
       "Cuylle",
@@ -479,14 +479,14 @@
       "Morrow",
       "Perreault",
       "Pettersson",
-      "Rempe",
       "Robertson",
+      "Sasson",
       "Tarasenko",
       "Zibanejad"
     ],
-    "signature": "[[[\"Perreault\", \"Zibanejad\", \"Lafreni\\u00e8re\"], [\"Kartye\", \"Miller\", \"Dorofeyev\"], [\"Cuylle\", \"McLeod\", \"Tarasenko\"], [\"Chmelar\", \"Laba\", \"Rempe\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Morrow\"], [\"Robertson\", \"Durzi\"]], [\"Garand\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Perreault\", \"Zibanejad\", \"Fox\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020614",
-    "updated_at": "2026-12-28T15:04:59.284Z"
+    "signature": "[[[\"Perreault\", \"Zibanejad\", \"Lafreni\\u00e8re\"], [\"Kartye\", \"Miller\", \"Dorofeyev\"], [\"Cuylle\", \"McLeod\", \"Tarasenko\"], [\"Sasson\", \"Laba\", \"Chmelar\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Morrow\"], [\"Robertson\", \"Durzi\"]], [\"Korpisalo\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Perreault\", \"Zibanejad\", \"Fox\"]]",
+    "source": "https://x.com/vzmercogliano/status/2137599620943687912?SJ=BThuJqWgmYT-J4jRwt0&s=20",
+    "updated_at": "2026-12-28T18:39:38.932Z"
   },
   "OTT": {
     "goalie": "Ullmark",
