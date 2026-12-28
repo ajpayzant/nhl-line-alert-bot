@@ -6298,6 +6298,50 @@
     "ref": "2137236738623918196",
     "via": "Nick Kieser"
    },
+   "gameday": {
+    "at": "2026-12-28T23:36:33+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Hunt"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Marchessault"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Schaefer",
+      "Kerfoot",
+      "Niederreiter"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Annunen",
+    "info_at": "2026-12-28T23:36:15+00:00",
+    "ref": "2137694147024921036",
+    "via": "@brooksbratten"
+   },
    "nhlcom": {
     "at": "2026-12-28T22:12:45+00:00",
     "defense": [
