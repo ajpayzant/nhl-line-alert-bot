@@ -6385,6 +6385,50 @@
     "info_at": "2026-12-28T17:20:38+00:00",
     "ref": "2137599620943687912",
     "via": "Vince Mercogliano"
+   },
+   "gameday": {
+    "at": "2026-12-28T23:28:24+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Morrow"
+     ],
+     [
+      "Robertson",
+      "Durzi"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Perreault",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Dorofeyev"
+     ],
+     [
+      "Cuylle",
+      "McLeod",
+      "Tarasenko"
+     ],
+     [
+      "Sasson",
+      "Laba",
+      "Chmelar"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-28T23:27:58+00:00",
+    "ref": "2137692060228694362",
+    "via": "@vzmercogliano"
    }
   },
   "PHI": {
