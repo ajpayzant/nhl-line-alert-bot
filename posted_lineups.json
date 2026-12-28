@@ -6179,6 +6179,52 @@
     "via": "@PensInsideScoop"
    }
   },
+  "SEA": {
+   "dfo": {
+    "at": "2026-12-28T19:12:58+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Montour"
+     ],
+     [
+      "Mahura",
+      "Larsson"
+     ],
+     [
+      "Lindgren",
+      "Fleury"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "McCann",
+      "Stephenson",
+      "Samoskevich"
+     ],
+     [
+      "McMann",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "Melanson",
+      "Gaudreau",
+      "Winterton"
+     ]
+    ],
+    "goalie": "Grubauer",
+    "info_at": "2026-12-28T18:44:12+00:00",
+    "ref": "2137620650730914281",
+    "via": "Sound of Hockey"
+   }
+  },
   "SJS": {
    "gameday": {
     "at": "2026-12-28T18:34:31+00:00",
@@ -6268,6 +6314,50 @@
    }
   },
   "STL": {
+   "dfo": {
+    "at": "2026-12-28T19:12:58+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Kaskimaki",
+      "Holloway",
+      "Buchnevich"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-28T18:08:17+00:00",
+    "ref": "2137611609363140985",
+    "via": "Lou Korac"
+   },
    "gameday": {
     "at": "2026-12-28T18:23:25+00:00",
     "defense": [
@@ -6353,6 +6443,50 @@
    }
   },
   "UTA": {
+   "dfo": {
+    "at": "2026-12-28T19:12:58+00:00",
+    "defense": [
+     [
+      "Sergachev",
+      "Weegar"
+     ],
+     [
+      "Simashev",
+      "Peeke"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Schmaltz",
+      "Crouse"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "Stenlund"
+     ],
+     [
+      "O'Brien",
+      "Trocheck",
+      "Yamamoto"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-28T18:43:47+00:00",
+    "ref": "2137620544669540783",
+    "via": "Brogan Houston"
+   },
    "gameday": {
     "at": "2026-12-28T18:57:29+00:00",
     "defense": [
