@@ -5512,6 +5512,50 @@
    }
   },
   "CGY": {
+   "dfo": {
+    "at": "2026-12-28T19:07:45+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Nemec"
+     ],
+     [
+      "Hanley",
+      "Whitecloud"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Farabee",
+      "Frost",
+      "Suniev"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Strome",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Cooley",
+    "info_at": "2026-12-28T16:46:47+00:00",
+    "ref": "2137591101989216398",
+    "via": "Pat Steinberg"
+   },
    "gameday": {
     "at": "2026-12-28T17:02:32+00:00",
     "defense": [
