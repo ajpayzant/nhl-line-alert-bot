@@ -5603,6 +5603,50 @@
     "via": "@CHGO_Blackhawks"
    }
   },
+  "EDM": {
+   "nhlcom": {
+    "at": "2026-12-28T17:10:57+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Walman",
+      "Emberson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Savoie",
+      "Michaels",
+      "Brazeau"
+     ]
+    ],
+    "goalie": "Jarry",
+    "info_at": "2026-12-28T17:09:17+00:00"
+   }
+  },
   "FLA": {
    "dfo": {
     "at": "2026-12-28T16:52:40+00:00",
@@ -6045,6 +6089,50 @@
     "info_at": "2026-12-28T15:35:40+00:00",
     "ref": "2137573202557616600",
     "via": "@MitchellClinton"
+   }
+  },
+  "WSH": {
+   "nhlcom": {
+    "at": "2026-12-28T17:10:57+00:00",
+    "defense": [
+     [
+      "Chychrun",
+      "Roy"
+     ],
+     [
+      "Fehérváry",
+      "Sandin"
+     ],
+     [
+      "Hutson",
+      "Desharnais"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Wilson"
+     ],
+     [
+      "Tuch",
+      "Protas",
+      "Leonard"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Frank",
+      "Sourdif",
+      "Miroshnichenko"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2026-12-28T17:09:17+00:00"
    }
   }
  }
