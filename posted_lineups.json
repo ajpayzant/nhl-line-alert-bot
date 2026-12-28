@@ -6035,6 +6035,50 @@
    }
   },
   "DET": {
+   "gameday": {
+    "at": "2026-12-28T23:54:29+00:00",
+    "defense": [
+     [
+      "Johansson",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Faulk"
+     ],
+     [
+      "Chiarot",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Kasper",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ],
+     [
+      "Rasmussen",
+      "Danielson",
+      "Mazur"
+     ]
+    ],
+    "goalie": "Postava",
+    "info_at": "2026-12-28T23:53:51+00:00",
+    "ref": "2137698576658784522",
+    "via": "@JoeYerdon"
+   },
    "nhlcom": {
     "at": "2026-12-28T17:30:52+00:00",
     "defense": [
