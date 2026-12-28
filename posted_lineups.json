@@ -5423,6 +5423,50 @@
   }
  },
  "2026-12-28": {
+  "FLA": {
+   "nhlcom": {
+    "at": "2026-12-28T16:01:30+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Hathaway",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Schmid",
+    "info_at": "2026-12-28T16:01:27+00:00"
+   }
+  },
   "MIN": {
    "nhlcom": {
     "at": "2026-12-28T14:04:46+00:00",
@@ -5465,6 +5509,50 @@
     ],
     "goalie": "Gustavsson",
     "info_at": "2026-12-28T14:04:04+00:00"
+   }
+  },
+  "NSH": {
+   "nhlcom": {
+    "at": "2026-12-28T16:01:30+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Hunt"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Bourque"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Niederreiter",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-28T16:01:27+00:00"
    }
   },
   "VGK": {
