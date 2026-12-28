@@ -5424,6 +5424,50 @@
  },
  "2026-12-28": {
   "ANA": {
+   "dfo": {
+    "at": "2026-12-28T20:22:38+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Nesterenko",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Myatovic",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Wahlberg",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "?Brossoit",
+    "info_at": "2026-12-28T19:18:52+00:00",
+    "ref": "2137629374858068440",
+    "via": "Derek Lee"
+   },
    "gameday": {
     "at": "2026-12-28T19:27:25+00:00",
     "defense": [
@@ -5991,6 +6035,49 @@
    }
   },
   "LAK": {
+   "dfo": {
+    "at": "2026-12-28T20:22:38+00:00",
+    "defense": [
+     [
+      "Gustafsson",
+      "Clarke"
+     ],
+     [
+      "Dumoulin",
+      "Doughty"
+     ],
+     [
+      "Edmundson",
+      "Ceci"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Turcotte"
+     ]
+    ],
+    "goalie": "Forsberg",
+    "info_at": "2026-12-28T20:20:02+00:00",
+    "via": "Zach Dooley"
+   },
    "nhlcom": {
     "at": "2026-12-28T19:18:52+00:00",
     "defense": [
@@ -6167,6 +6254,50 @@
    }
   },
   "NSH": {
+   "dfo": {
+    "at": "2026-12-28T20:22:37+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Hunt"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Marchessault"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Niederreiter",
+      "Kerfoot",
+      "Schaefer"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-27T17:18:41+00:00",
+    "ref": "2137236738623918196",
+    "via": "Nick Kieser"
+   },
    "nhlcom": {
     "at": "2026-12-28T16:01:30+00:00",
     "defense": [
@@ -6780,6 +6911,50 @@
    }
   },
   "VAN": {
+   "dfo": {
+    "at": "2026-12-28T20:22:37+00:00",
+    "defense": [
+     [
+      "?Pettersson",
+      "Hronek"
+     ],
+     [
+      "Oleksiak",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Ohgren",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Fix-Wolansky",
+      "Quillan",
+      "Lekkerimäki"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Gallagher"
+     ]
+    ],
+    "goalie": "Lankinen",
+    "info_at": "2026-12-27T20:09:44+00:00",
+    "ref": "2137279785625935911",
+    "via": "Jeff Paterson"
+   },
    "nhlcom": {
     "at": "2026-12-28T19:18:52+00:00",
     "defense": [

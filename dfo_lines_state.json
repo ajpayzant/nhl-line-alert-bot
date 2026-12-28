@@ -1,6 +1,6 @@
 {
   "ANA": {
-    "goalie": "Husso",
+    "goalie": "Brossoit",
     "players": [
       "Carlsson",
       "Caulfield",
@@ -21,9 +21,9 @@
       "Solberg",
       "Wahlberg"
     ],
-    "signature": "[[[\"Nesterenko\", \"Carlsson\", \"Gauthier\"], [\"Killorn\", \"Granlund\", \"Sennecke\"], [\"Myatovic\", \"Poehling\", \"Caulfield\"], [\"Greer\", \"Wahlberg\", \"Colangelo\"]], [[\"Lacombe\", \"Moore\"], [\"Solberg\", \"Luneau\"], [\"Mintyukov\", \"Helleson\"]], [\"Husso\"], [\"Sennecke\", \"Carlsson\", \"Granlund\", \"Lacombe\", \"Gauthier\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020618",
-    "updated_at": "2026-12-28T15:18:52.561Z"
+    "signature": "[[[\"Nesterenko\", \"Carlsson\", \"Gauthier\"], [\"Killorn\", \"Granlund\", \"Sennecke\"], [\"Myatovic\", \"Poehling\", \"Caulfield\"], [\"Greer\", \"Wahlberg\", \"Colangelo\"]], [[\"Lacombe\", \"Moore\"], [\"Solberg\", \"Luneau\"], [\"Mintyukov\", \"Helleson\"]], [\"Brossoit\"], [\"Sennecke\", \"Carlsson\", \"Granlund\", \"Lacombe\", \"Gauthier\"]]",
+    "source": "https://x.com/Derek_Lee27/status/2137629374858068440",
+    "updated_at": "2026-12-28T20:21:23.324Z"
   },
   "BOS": {
     "goalie": "DiPietro",
@@ -62,20 +62,20 @@
       "Helenius",
       "Kozak",
       "Krebs",
+      "Kulich",
       "Malenstyn",
       "Metsa",
-      "Norris",
-      "Polin",
       "Power",
       "Quinn",
       "Schneider",
       "Thompson",
       "Timmins",
-      "Zellweger"
+      "Zellweger",
+      "Zucker"
     ],
-    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Krebs\", \"Helenius\", \"Quinn\"], [\"Kozak\", \"Norris\", \"Danforth\"], [\"Malenstyn\", \"Carrick\", \"Polin\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Metsa\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
-    "source": "https://x.com/rachelmlenzi/status/2136969497177096272",
-    "updated_at": "2026-12-27T17:07:59.728Z"
+    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Zucker\", \"Kulich\", \"Quinn\"], [\"Krebs\", \"Helenius\", \"Danforth\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Metsa\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "source": "",
+    "updated_at": "2026-12-28T20:17:10.829Z"
   },
   "CAR": {
     "goalie": "Kochetkov",
@@ -311,9 +311,9 @@
   "LAK": {
     "goalie": "Forsberg",
     "players": [
-      "Anderson",
       "Armia",
       "Byfield",
+      "Ceci",
       "Clarke",
       "Doughty",
       "Dumoulin",
@@ -330,9 +330,9 @@
       "Turcotte",
       "Zuccarello"
     ],
-    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Fiala\", \"Byfield\", \"Zuccarello\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Laughton\", \"Turcotte\"]], [[\"Gustafsson\", \"Clarke\"], [\"Edmundson\", \"Doughty\"], [\"Anderson\", \"Dumoulin\"]], [\"Forsberg\"], [\"Byfield\", \"Laferriere\", \"Kempe\", \"Panarin\", \"Clarke\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020610",
-    "updated_at": "2026-12-27T15:28:13.506Z"
+    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Fiala\", \"Byfield\", \"Zuccarello\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Laughton\", \"Turcotte\"]], [[\"Gustafsson\", \"Clarke\"], [\"Dumoulin\", \"Doughty\"], [\"Edmundson\", \"Ceci\"]], [\"Forsberg\"], [\"Byfield\", \"Laferriere\", \"Kempe\", \"Panarin\", \"Clarke\"]]",
+    "source": "https://lakingsinsider.com/2026/12/28/12-28-preview-anderson-to-ir-haula-ceci-to-play-revange-game-forsbergs-play-kempe-nhl-star/",
+    "updated_at": "2026-12-28T20:20:02.341Z"
   },
   "MIN": {
     "goalie": "Gustavsson",
@@ -433,8 +433,8 @@
       "Wright"
     ],
     "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Marchessault\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Niederreiter\", \"Kerfoot\", \"Schaefer\"], [\"Colton\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Hunt\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
-    "source": "https://x.com/KieserNick/status/2137236738623918196?SJ=bb1nhcZfPOnENevdPd0&s=20",
-    "updated_at": "2026-12-27T17:27:10.459Z"
+    "source": "https://x.com/KieserNick/status/2137236738623918196",
+    "updated_at": "2026-12-28T20:13:31.403Z"
   },
   "NYI": {
     "goalie": "Varlamov",
@@ -723,7 +723,7 @@
     "updated_at": "2026-12-28T19:09:36.974Z"
   },
   "VAN": {
-    "goalie": "Merilainen",
+    "goalie": "Lankinen",
     "players": [
       "Boeser",
       "Cotter",
@@ -744,7 +744,7 @@
       "Willander",
       "Wouters"
     ],
-    "signature": "[[[\"Ohgren\", \"Rossi\", \"Boeser\"], [\"O'Connor\", \"Mueller\", \"Karlsson\"], [\"Lekkerimaki\", \"Quillan\", \"Fix-Wolansky\"], [\"Cotter\", \"Wouters\", \"Gallagher\"]], [[\"Nils Pettersson\", \"Hronek\"], [\"Oleksiak\", \"Willander\"], [\"Kudryavtsev\", \"Schenn\"]], [\"Merilainen\"], [\"Lekkerimaki\", \"Rossi\", \"Boeser\", \"Hronek\", \"Ohgren\"]]",
+    "signature": "[[[\"Ohgren\", \"Rossi\", \"Boeser\"], [\"O'Connor\", \"Mueller\", \"Karlsson\"], [\"Fix-Wolansky\", \"Quillan\", \"Lekkerimaki\"], [\"Cotter\", \"Wouters\", \"Gallagher\"]], [[\"Nils Pettersson\", \"Hronek\"], [\"Oleksiak\", \"Willander\"], [\"Kudryavtsev\", \"Schenn\"]], [\"Lankinen\"], [\"Lekkerimaki\", \"Rossi\", \"Boeser\", \"Hronek\", \"Ohgren\"]]",
     "source": "https://x.com/patersonjeff/status/2137279785625935911?Yg=38RHU3fScSGXOvuFPj4&s=46",
     "updated_at": "2026-12-27T20:32:05.462Z"
   },
