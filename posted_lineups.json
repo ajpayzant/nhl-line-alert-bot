@@ -6830,15 +6830,15 @@
     "via": "Sheng Peng"
    },
    "gameday": {
-    "at": "2026-12-28T18:34:31+00:00",
+    "at": "2026-12-28T23:41:43+00:00",
     "defense": [
-     [
-      "Nurse",
-      "Cagnoni"
-     ],
      [
       "Dickinson",
       "Trouba"
+     ],
+     [
+      "Nurse",
+      "Cagnoni"
      ],
      [
       "Orlov",
@@ -6868,9 +6868,9 @@
       "Lund"
      ]
     ],
-    "goalie": "",
-    "info_at": "2026-12-28T18:34:14+00:00",
-    "ref": "2137618139730903341",
+    "goalie": "Nedeljkovic",
+    "info_at": "2026-12-28T23:41:23+00:00",
+    "ref": "2137695437620715909",
     "via": "@Sheng_Peng"
    },
    "nhlcom": {
@@ -7002,6 +7002,50 @@
    }
   },
   "TBL": {
+   "gameday": {
+    "at": "2026-12-28T23:41:42+00:00",
+    "defense": [
+     [
+      "Moser",
+      "Crozier"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "D'Astous",
+      "Carlson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cirelli",
+      "Point",
+      "Kucherov"
+     ],
+     [
+      "Guentzel",
+      "?James",
+      "Goncalves"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Hedman"
+     ],
+     [
+      "Viel",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-28T23:41:16+00:00",
+    "ref": "2137695410303254952",
+    "via": "@BenjaminJReport"
+   },
    "nhlcom": {
     "at": "2026-12-28T16:59:31+00:00",
     "defense": [
