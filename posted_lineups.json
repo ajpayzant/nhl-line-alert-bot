@@ -5510,6 +5510,52 @@
     "goalie": "?Hill",
     "info_at": "2026-12-28T14:04:04+00:00"
    }
+  },
+  "WPG": {
+   "gameday": {
+    "at": "2026-12-28T15:36:28+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "DeMelo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Rosen",
+      "Lowry",
+      "Iafallo"
+     ],
+     [
+      "Koepke",
+      "Gregor",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-12-28T15:35:40+00:00",
+    "ref": "2137573202557616600",
+    "via": "@MitchellClinton"
+   }
   }
  }
 }
