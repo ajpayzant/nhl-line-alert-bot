@@ -4718,6 +4718,98 @@
   }
  },
  "2026-12-29": {
+  "CAR": {
+   "dfo": {
+    "at": "2026-12-29T12:59:48+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Bussi",
+    "info_at": "2026-12-28T23:35:44+00:00",
+    "ref": "2137694016074354829",
+    "via": "Walt Ruff"
+   }
+  },
+  "SJS": {
+   "dfo": {
+    "at": "2026-12-29T12:59:48+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Cagnoni"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Kesselring"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Sherwood"
+     ],
+     [
+      "Marchment",
+      "Gaudette",
+      "Graf"
+     ],
+     [
+      "Goodrow",
+      "Dellandrea",
+      "Lund"
+     ]
+    ],
+    "goalie": "Comrie",
+    "info_at": "2026-12-28T23:40:24+00:00",
+    "ref": "2137695189569601768",
+    "via": "Sheng Peng"
+   }
+  },
   "TBL": {
    "dfo": {
     "at": "2026-12-29T12:54:39+00:00",
@@ -4762,6 +4854,52 @@
     "info_at": "2026-12-28T23:39:45+00:00",
     "ref": "2137695028546039849",
     "via": "Benjamin Pierce"
+   }
+  },
+  "VGK": {
+   "dfo": {
+    "at": "2026-12-29T12:59:46+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ],
+     [
+      "Wotherspoon",
+      "Coghlan"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Barbashev",
+      "Eichel",
+      "Stone"
+     ],
+     [
+      "Connelly",
+      "Karlsson",
+      "Marner"
+     ],
+     [
+      "Lavoie",
+      "Hertl",
+      "Bowman"
+     ],
+     [
+      "Rondbjerg",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hill",
+    "info_at": "2026-12-28T18:59:16+00:00",
+    "ref": "2137624440443896160",
+    "via": "@SinBinVegas"
    }
   }
  }

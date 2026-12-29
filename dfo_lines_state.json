@@ -78,7 +78,7 @@
     "updated_at": "2026-12-28T23:40:26.971Z"
   },
   "CAR": {
-    "goalie": "Kochetkov",
+    "goalie": "Bussi",
     "players": [
       "Aho",
       "Blake",
@@ -99,7 +99,7 @@
       "Svechnikov",
       "Walker"
     ],
-    "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Martinook\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Kochetkov\"], [\"Svechnikov\", \"Aho\", \"Blake\", \"Jarvis\", \"Gostisbehere\"]]",
+    "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Martinook\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Bussi\"], [\"Svechnikov\", \"Aho\", \"Blake\", \"Jarvis\", \"Gostisbehere\"]]",
     "source": "https://x.com/WaltRuff/status/2137694016074354829",
     "updated_at": "2026-12-28T23:43:23.264Z"
   },
@@ -593,7 +593,7 @@
     "updated_at": "2026-12-28T19:08:05.913Z"
   },
   "SJS": {
-    "goalie": "Nedeljkovic",
+    "goalie": "Comrie",
     "players": [
       "Cagnoni",
       "Celebrini",
@@ -614,7 +614,7 @@
       "Trouba",
       "Wennberg"
     ],
-    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Sherwood\"], [\"Marchment\", \"Gaudette\", \"Graf\"], [\"Goodrow\", \"Dellandrea\", \"Lund\"]], [[\"Nurse\", \"Cagnoni\"], [\"Dickinson\", \"Trouba\"], [\"Orlov\", \"Kesselring\"]], [\"Nedeljkovic\"], [\"Stenberg\", \"Wennberg\", \"Smith\", \"Celebrini\", \"Cagnoni\"]]",
+    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Sherwood\"], [\"Marchment\", \"Gaudette\", \"Graf\"], [\"Goodrow\", \"Dellandrea\", \"Lund\"]], [[\"Nurse\", \"Cagnoni\"], [\"Dickinson\", \"Trouba\"], [\"Orlov\", \"Kesselring\"]], [\"Comrie\"], [\"Stenberg\", \"Wennberg\", \"Smith\", \"Celebrini\", \"Cagnoni\"]]",
     "source": "https://x.com/Sheng_Peng/status/2137695189569601768",
     "updated_at": "2026-12-28T23:49:13.214Z"
   },
@@ -749,7 +749,7 @@
     "updated_at": "2026-12-29T02:16:03.401Z"
   },
   "VGK": {
-    "goalie": "Hart",
+    "goalie": "Hill",
     "players": [
       "Barbashev",
       "Bowman",
@@ -770,7 +770,7 @@
       "Theodore",
       "Wotherspoon"
     ],
-    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Lavoie\", \"Hertl\", \"Bowman\"], [\"Rondbjerg\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Lauzon\", \"Hanifin\"], [\"Wotherspoon\", \"Coghlan\"]], [\"Hart\"], [\"Stone\", \"Hertl\", \"Connelly\", \"Eichel\", \"Marner\"]]",
+    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Lavoie\", \"Hertl\", \"Bowman\"], [\"Rondbjerg\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Lauzon\", \"Hanifin\"], [\"Wotherspoon\", \"Coghlan\"]], [\"Hill\"], [\"Stone\", \"Hertl\", \"Connelly\", \"Eichel\", \"Marner\"]]",
     "source": "https://x.com/SinBinVegas/status/2137624440443896160",
     "updated_at": "2026-12-28T19:00:07.600Z"
   },
