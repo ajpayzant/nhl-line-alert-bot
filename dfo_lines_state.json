@@ -233,9 +233,10 @@
     "updated_at": "2026-12-28T15:10:23.417Z"
   },
   "DET": {
-    "goalie": "Postava",
+    "goalie": "Tarasov",
     "players": [
       "Brandsegg-Nyg\u00e5rd",
+      "Chiarot",
       "Compher",
       "Copp",
       "Dach",
@@ -250,12 +251,11 @@
       "Mazur",
       "Rasmussen",
       "Raymond",
-      "Seider",
-      "Wallinder"
+      "Seider"
     ],
-    "signature": "[[[\"DeBrincat\", \"Finnie\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Kasper\", \"Copp\", \"Raymond\"], [\"Compher\", \"Dach\", \"Kolesar\"], [\"Rasmussen\", \"Danielson\", \"Mazur\"]], [[\"Johansson\", \"Seider\"], [\"Edvinsson\", \"Faulk\"], [\"Wallinder\", \"Johansson\"]], [\"Postava\"], [\"Brandsegg-Nyg\\u00e5rd\", \"Finnie\", \"Raymond\", \"DeBrincat\", \"Seider\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020607",
-    "updated_at": "2026-12-27T15:33:59.894Z"
+    "signature": "[[[\"DeBrincat\", \"Finnie\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Kasper\", \"Copp\", \"Raymond\"], [\"Compher\", \"Dach\", \"Kolesar\"], [\"Rasmussen\", \"Danielson\", \"Mazur\"]], [[\"Johansson\", \"Seider\"], [\"Edvinsson\", \"Faulk\"], [\"Chiarot\", \"Johansson\"]], [\"Tarasov\"], [\"DeBrincat\", \"Copp\", \"Raymond\", \"Edvinsson\", \"Seider\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020620",
+    "updated_at": "2026-12-29T14:48:58.714Z"
   },
   "EDM": {
     "goalie": "Levi",
@@ -335,7 +335,7 @@
     "updated_at": "2026-12-29T02:17:59.176Z"
   },
   "MIN": {
-    "goalie": "Gustavsson",
+    "goalie": "Wallstedt",
     "players": [
       "Boldy",
       "Brink",
@@ -355,9 +355,9 @@
       "Spurgeon",
       "Yurov"
     ],
-    "signature": "[[[\"Kaprizov\", \"Eriksson Ek\", \"Boldy\"], [\"Coleman\", \"Yurov\", \"Shabanov\"], [\"Foligno\", \"McCarron\", \"Brink\"], [\"Lorenz\", \"Hartman\", \"Foligno\"]], [[\"Hughes\", \"Spurgeon\"], [\"Brodin\", \"Faber\"], [\"Maatta\", \"Kiersted\"]], [\"Gustavsson\"], [\"Boldy\", \"Eriksson Ek\", \"Shabanov\", \"Hughes\", \"Kaprizov\"]]",
-    "source": "https://x.com/RussoHockey/status/2137618777894498595",
-    "updated_at": "2026-12-28T18:40:26.910Z"
+    "signature": "[[[\"Kaprizov\", \"Eriksson Ek\", \"Boldy\"], [\"Coleman\", \"Yurov\", \"Shabanov\"], [\"Foligno\", \"McCarron\", \"Brink\"], [\"Lorenz\", \"Hartman\", \"Foligno\"]], [[\"Hughes\", \"Spurgeon\"], [\"Brodin\", \"Faber\"], [\"Maatta\", \"Kiersted\"]], [\"Wallstedt\"], [\"Boldy\", \"Eriksson Ek\", \"Shabanov\", \"Hughes\", \"Kaprizov\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020619",
+    "updated_at": "2026-12-29T14:47:01.744Z"
   },
   "MTL": {
     "goalie": "Fowler",
@@ -768,9 +768,9 @@
       "Theodore",
       "Wotherspoon"
     ],
-    "signature": "[[[\"Barbashev\", \"Eichel\", \"Stone\"], [\"Connelly\", \"Karlsson\", \"Marner\"], [\"Lavoie\", \"Hertl\", \"Bowman\"], [\"Rondbjerg\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Lauzon\", \"Hanifin\"], [\"Wotherspoon\", \"Coghlan\"]], [\"Hill\"], [\"Stone\", \"Hertl\", \"Connelly\", \"Eichel\", \"Marner\"]]",
-    "source": "https://x.com/SinBinVegas/status/2137624440443896160",
-    "updated_at": "2026-12-28T19:00:07.600Z"
+    "signature": "[[[\"Connelly\", \"Eichel\", \"Marner\"], [\"Barbashev\", \"Karlsson\", \"Stone\"], [\"Lavoie\", \"Hertl\", \"Bowman\"], [\"Rondbjerg\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Lauzon\", \"Hanifin\"], [\"Wotherspoon\", \"Coghlan\"]], [\"Hill\"], [\"Stone\", \"Hertl\", \"Connelly\", \"Eichel\", \"Marner\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020619",
+    "updated_at": "2026-12-29T14:46:11.075Z"
   },
   "WPG": {
     "goalie": "Skinner",
