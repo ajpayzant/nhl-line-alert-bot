@@ -4986,6 +4986,48 @@
     "info_at": "2026-12-29T17:42:27+00:00",
     "ref": "2137967495407423604",
     "via": "@SteinbergYYC"
+   },
+   "nhlcom": {
+    "at": "2026-12-29T17:49:39+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Nemec"
+     ],
+     [
+      "Hanley",
+      "Whitecloud"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Farabee",
+      "Frost",
+      "Suniev"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Strome",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-29T17:49:28+00:00"
    }
   },
   "CHI": {
@@ -5569,6 +5611,48 @@
     "info_at": "2026-12-28T23:40:24+00:00",
     "ref": "2137695189569601768",
     "via": "Sheng Peng"
+   },
+   "nhlcom": {
+    "at": "2026-12-29T17:49:39+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Sherwood"
+     ],
+     [
+      "Marchment",
+      "Gaudette",
+      "Graf"
+     ],
+     [
+      "Goodrow",
+      "Dellandrea",
+      "Lund"
+     ]
+    ],
+    "goalie": "Comrie",
+    "info_at": "2026-12-29T17:49:28+00:00"
    }
   },
   "TBL": {
