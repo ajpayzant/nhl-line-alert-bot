@@ -5032,6 +5032,53 @@
     "via": "@HockeyMtnHighCO"
    }
   },
+  "DAL": {
+   "dfo": {
+    "at": "2026-12-29T17:29:41+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Bichsel",
+      "Myers"
+     ]
+    ],
+    "extra": [
+     "Capobianco"
+    ],
+    "forwards": [
+     [
+      "Kiviranta",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Benn"
+     ],
+     [
+      "Bäck",
+      "Steel",
+      "Perron"
+     ],
+     [
+      "Blackwell",
+      "Seminoff"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-29T17:22:24+00:00",
+    "ref": "2137962452717547891",
+    "via": "Projected"
+   }
+  },
   "DET": {
    "nhlcom": {
     "at": "2026-12-29T17:03:49+00:00",
