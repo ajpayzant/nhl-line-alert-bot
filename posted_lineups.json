@@ -4898,7 +4898,7 @@
   },
   "CAR": {
    "dfo": {
-    "at": "2026-12-29T12:59:48+00:00",
+    "at": "2026-12-29T23:48:59+00:00",
     "defense": [
      [
       "Slavin",
@@ -4937,8 +4937,8 @@
      ]
     ],
     "goalie": "Bussi",
-    "info_at": "2026-12-28T23:35:44+00:00",
-    "ref": "2137694016074354829",
+    "info_at": "2026-12-29T23:42:06+00:00",
+    "ref": "2138058005816185162",
     "via": "Walt Ruff"
    },
    "gameday": {
@@ -5869,6 +5869,50 @@
    }
   },
   "NYR": {
+   "dfo": {
+    "at": "2026-12-29T23:48:59+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Morrow"
+     ],
+     [
+      "Robertson",
+      "Durzi"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Perreault",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Dorofeyev"
+     ],
+     [
+      "Cuylle",
+      "McLeod",
+      "Tarasenko"
+     ],
+     [
+      "Sasson",
+      "Laba",
+      "Chmelar"
+     ]
+    ],
+    "goalie": "Garand",
+    "info_at": "2026-12-29T23:35:09+00:00",
+    "ref": "2138056255428284479",
+    "via": "Mollie Walker"
+   },
    "gameday": {
     "at": "2026-12-29T23:36:37+00:00",
     "defense": [
@@ -6129,6 +6173,50 @@
    }
   },
   "PIT": {
+   "dfo": {
+    "at": "2026-12-29T23:48:59+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Carlile",
+      "Korczak"
+     ],
+     [
+      "van Riemsdyk",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Zonnon",
+      "Koivunen"
+     ],
+     [
+      "Soderblom",
+      "Dewar",
+      "Calvert"
+     ]
+    ],
+    "goalie": "Murashov",
+    "info_at": "2026-12-29T23:36:01+00:00",
+    "ref": "2138056476958855265",
+    "via": "@penguins"
+   },
    "nhlcom": {
     "at": "2026-12-29T16:32:24+00:00",
     "defense": [
