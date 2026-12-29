@@ -4988,6 +4988,52 @@
     "via": "@HockeyMtnHighCO"
    }
   },
+  "MTL": {
+   "dfo": {
+    "at": "2026-12-29T16:44:37+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Dobson"
+     ],
+     [
+      "Matheson",
+      "Carrier"
+     ],
+     [
+      "Xhekaj",
+      "?Engstrom"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Bolduc"
+     ],
+     [
+      "Texier",
+      "Newhook",
+      "Kapanen"
+     ],
+     [
+      "Kreider",
+      "Evans",
+      "Anderson"
+     ],
+     [
+      "Xhekaj",
+      "Danault",
+      "Beck"
+     ]
+    ],
+    "goalie": "Dobes",
+    "info_at": "2026-12-29T16:32:59+00:00",
+    "ref": "2137950015427367237",
+    "via": "Projected"
+   }
+  },
   "NYI": {
    "dfo": {
     "at": "2026-12-29T16:14:58+00:00",
