@@ -4765,6 +4765,50 @@
    }
   },
   "BOS": {
+   "dfo": {
+    "at": "2026-12-29T15:59:39+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Lohrei",
+      "Jokiharju"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Geekie",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Peterka",
+      "Poitras",
+      "Khusnutdinov"
+     ],
+     [
+      "Mittelstadt",
+      "Minten",
+      "Hagens"
+     ],
+     [
+      "Jeannot",
+      "Ivan",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "DiPietro",
+    "info_at": "2026-12-29T15:31:37+00:00",
+    "ref": "2137934572398494063",
+    "via": "Belle Fraser"
+   },
    "gameday": {
     "at": "2026-12-29T15:34:28+00:00",
     "defense": [
@@ -4903,6 +4947,50 @@
    }
   },
   "OTT": {
+   "dfo": {
+    "at": "2026-12-29T15:59:39+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zetterlund",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Burakovsky",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Hodgson"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2026-12-29T15:31:33+00:00",
+    "ref": "2137934553842962480",
+    "via": "Andrew Wilimek"
+   },
    "gameday": {
     "at": "2026-12-29T15:35:30+00:00",
     "defense": [
