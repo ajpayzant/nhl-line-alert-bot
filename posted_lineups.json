@@ -5472,19 +5472,19 @@
   },
   "MTL": {
    "dfo": {
-    "at": "2026-12-29T16:44:37+00:00",
+    "at": "2026-12-29T23:58:49+00:00",
     "defense": [
      [
-      "Hutson",
+      "Matheson",
       "Dobson"
      ],
      [
-      "Matheson",
-      "Carrier"
+      "Hutson",
+      "?Engstrom"
      ],
      [
       "Xhekaj",
-      "?Engstrom"
+      "Carrier"
      ]
     ],
     "extra": [],
@@ -5511,9 +5511,9 @@
      ]
     ],
     "goalie": "Dobes",
-    "info_at": "2026-12-29T16:32:59+00:00",
-    "ref": "2137950015427367237",
-    "via": "Projected"
+    "info_at": "2026-12-29T23:54:43+00:00",
+    "ref": "2138061182174949809",
+    "via": "Montreal Canadiens"
    },
    "nhlcom": {
     "at": "2026-12-29T17:55:24+00:00",
