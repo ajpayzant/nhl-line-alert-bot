@@ -4902,6 +4902,48 @@
     "via": "@HockeyMtnHighCO"
    }
   },
+  "OTT": {
+   "gameday": {
+    "at": "2026-12-29T15:35:30+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zetterlund",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Burakovsky",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Hodgson"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2026-12-29T15:34:59+00:00",
+    "ref": "2137935418603557206",
+    "via": "@SunGarrioch"
+   }
+  },
   "SEA": {
    "dfo": {
     "at": "2026-12-29T13:14:43+00:00",
