@@ -5603,6 +5603,50 @@
    }
   },
   "NSH": {
+   "gameday": {
+    "at": "2026-12-29T23:37:30+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Perbix"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Marchessault"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Pinchuk",
+      "Kerfoot",
+      "Niederreiter"
+     ],
+     [
+      "Schaefer",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-29T23:36:41+00:00",
+    "ref": "2138056642600267993",
+    "via": "@brooksbratten"
+   },
    "nhlcom": {
     "at": "2026-12-29T18:43:49+00:00",
     "defense": [
