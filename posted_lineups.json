@@ -4946,6 +4946,52 @@
     "via": "@HockeyMtnHighCO"
    }
   },
+  "NYI": {
+   "gameday": {
+    "at": "2026-12-29T16:13:27+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Mayfield"
+     ],
+     [
+      "Hutton",
+      "Pulock"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Holmstrom",
+      "Barzal",
+      "Palat"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "DeAngelo"
+     ],
+     [
+      "Maccelli",
+      "Pageau",
+      "Finley"
+     ],
+     [
+      "MacLean",
+      "Cizikas",
+      "Engvall"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-12-29T16:12:44+00:00",
+    "ref": "2137944919616450930",
+    "via": "@stefen_rosner"
+   }
+  },
   "OTT": {
    "dfo": {
     "at": "2026-12-29T15:59:39+00:00",
