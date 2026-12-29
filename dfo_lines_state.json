@@ -182,7 +182,7 @@
     "updated_at": "2026-12-28T17:54:42.627Z"
   },
   "COL": {
-    "goalie": "Wedgewood",
+    "goalie": "Nabokov",
     "players": [
       "Burns",
       "Hughes",
@@ -203,7 +203,7 @@
       "Svechkov",
       "Toews"
     ],
-    "signature": "[[[\"Lehkonen\", \"MacKinnon\", \"Necas\"], [\"Landeskog\", \"Nelson\", \"Hughes\"], [\"Schwartz\", \"Kadri\", \"Svechkov\"], [\"L'Heureux\", \"Roy\", \"Kelly\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Juulsen\", \"Burns\"]], [\"Wedgewood\"], [\"Necas\", \"Kadri\", \"Landeskog\", \"MacKinnon\", \"Makar\"]]",
+    "signature": "[[[\"Lehkonen\", \"MacKinnon\", \"Necas\"], [\"Landeskog\", \"Nelson\", \"Hughes\"], [\"Schwartz\", \"Kadri\", \"Svechkov\"], [\"L'Heureux\", \"Roy\", \"Kelly\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Juulsen\", \"Burns\"]], [\"Nabokov\"], [\"Necas\", \"Kadri\", \"Landeskog\", \"MacKinnon\", \"Makar\"]]",
     "source": "https://x.com/HockeyMtnHighCO/status/2137628629907460100?R5=F5_ekB05VFNW2Jku0Kk&s=20",
     "updated_at": "2026-12-28T19:55:06.550Z"
   },
@@ -567,7 +567,7 @@
     "updated_at": "2026-12-28T16:43:38.970Z"
   },
   "SEA": {
-    "goalie": "Grubauer",
+    "goalie": "Daccord",
     "players": [
       "Beniers",
       "Dunn",
@@ -588,7 +588,7 @@
       "Winterton",
       "Wood"
     ],
-    "signature": "[[[\"Kakko\", \"Beniers\", \"Eberle\"], [\"McCann\", \"Stephenson\", \"Samoskevich\"], [\"McMann\", \"Wood\", \"Firkus\"], [\"Melanson\", \"Gaudreau\", \"Winterton\"]], [[\"Dunn\", \"Montour\"], [\"Mahura\", \"Larsson\"], [\"Lindgren\", \"Fleury\"]], [\"Grubauer\"], [\"Eberle\", \"Beniers\", \"McCann\", \"Stephenson\", \"Dunn\"]]",
+    "signature": "[[[\"Kakko\", \"Beniers\", \"Eberle\"], [\"McCann\", \"Stephenson\", \"Samoskevich\"], [\"McMann\", \"Wood\", \"Firkus\"], [\"Melanson\", \"Gaudreau\", \"Winterton\"]], [[\"Dunn\", \"Montour\"], [\"Mahura\", \"Larsson\"], [\"Lindgren\", \"Fleury\"]], [\"Daccord\"], [\"Eberle\", \"Beniers\", \"McCann\", \"Stephenson\", \"Dunn\"]]",
     "source": "https://x.com/sound_hockey/status/2137620650730914281",
     "updated_at": "2026-12-28T19:08:05.913Z"
   },

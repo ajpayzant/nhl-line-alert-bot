@@ -4764,6 +4764,98 @@
     "via": "Walt Ruff"
    }
   },
+  "COL": {
+   "dfo": {
+    "at": "2026-12-29T13:14:43+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Juulsen",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "MacKinnon",
+      "Necas"
+     ],
+     [
+      "Landeskog",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Schwartz",
+      "Kadri",
+      "Svechkov"
+     ],
+     [
+      "L'Heureux",
+      "Roy",
+      "Kelly"
+     ]
+    ],
+    "goalie": "Nabokov",
+    "info_at": "2026-12-28T19:15:55+00:00",
+    "ref": "2137628629907460100",
+    "via": "@HockeyMtnHighCO"
+   }
+  },
+  "SEA": {
+   "dfo": {
+    "at": "2026-12-29T13:14:43+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Montour"
+     ],
+     [
+      "Mahura",
+      "Larsson"
+     ],
+     [
+      "Lindgren",
+      "Fleury"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "McCann",
+      "Stephenson",
+      "Samoskevich"
+     ],
+     [
+      "McMann",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "Melanson",
+      "Gaudreau",
+      "Winterton"
+     ]
+    ],
+    "goalie": "Daccord",
+    "info_at": "2026-12-28T18:44:12+00:00",
+    "ref": "2137620650730914281",
+    "via": "Sound of Hockey"
+   }
+  },
   "SJS": {
    "dfo": {
     "at": "2026-12-29T12:59:48+00:00",
