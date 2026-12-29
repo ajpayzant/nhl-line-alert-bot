@@ -109,11 +109,11 @@
       "Coyle",
       "Del Bel Belluz",
       "Fabbro",
+      "Fantilli",
       "Garland",
       "Gudbranson",
       "Johnson",
       "Knies",
-      "Lomberg",
       "Lundestrom",
       "Mateychuk",
       "Monahan",
@@ -125,9 +125,9 @@
       "Werenski",
       "Williams"
     ],
-    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Monahan\", \"Coyle\", \"Nichushkin\"], [\"Lomberg\", \"Sillinger\", \"Garland\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Gudbranson\", \"Fabbro\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020613",
-    "updated_at": "2026-12-28T15:01:15.874Z"
+    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Nichushkin\", \"Fantilli\", \"Coyle\"], [\"Sillinger\", \"Monahan\", \"Garland\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Gudbranson\", \"Fabbro\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
+    "source": "",
+    "updated_at": "2026-12-29T17:57:18.998Z"
   },
   "CGY": {
     "goalie": "Wolf",
@@ -182,11 +182,10 @@
     "updated_at": "2026-12-28T17:54:42.627Z"
   },
   "COL": {
-    "goalie": "Nabokov",
+    "goalie": "Wedgewood",
     "players": [
       "Burns",
       "Hughes",
-      "Juulsen",
       "Kadri",
       "Kelly",
       "Kulak",
@@ -196,6 +195,7 @@
       "MacKinnon",
       "Makar",
       "Malinski",
+      "Manson",
       "Necas",
       "Nelson",
       "Roy",
@@ -203,7 +203,7 @@
       "Svechkov",
       "Toews"
     ],
-    "signature": "[[[\"Lehkonen\", \"MacKinnon\", \"Necas\"], [\"Landeskog\", \"Nelson\", \"Hughes\"], [\"Schwartz\", \"Kadri\", \"Svechkov\"], [\"L'Heureux\", \"Roy\", \"Kelly\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Juulsen\", \"Burns\"]], [\"Nabokov\"], [\"Necas\", \"Kadri\", \"Landeskog\", \"MacKinnon\", \"Makar\"]]",
+    "signature": "[[[\"Lehkonen\", \"MacKinnon\", \"Necas\"], [\"Landeskog\", \"Nelson\", \"Hughes\"], [\"Schwartz\", \"Kadri\", \"Svechkov\"], [\"L'Heureux\", \"Roy\", \"Kelly\"]], [[\"Kulak\", \"Makar\"], [\"Toews\", \"Malinski\"], [\"Burns\", \"Manson\"]], [\"Wedgewood\"], [\"Necas\", \"Kadri\", \"Landeskog\", \"MacKinnon\", \"Makar\"]]",
     "source": "https://x.com/HockeyMtnHighCO/status/2137628629907460100?R5=F5_ekB05VFNW2Jku0Kk&s=20",
     "updated_at": "2026-12-28T19:55:06.550Z"
   },
