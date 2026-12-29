@@ -4762,6 +4762,48 @@
     "info_at": "2026-12-28T19:18:52+00:00",
     "ref": "2137629374858068440",
     "via": "Derek Lee"
+   },
+   "nhlcom": {
+    "at": "2026-12-29T20:40:51+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Mintyukov",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Nesterenko",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Myatovic",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Wahlberg",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Dostal",
+    "info_at": "2026-12-29T20:40:41+00:00"
    }
   },
   "BOS": {
@@ -6257,6 +6299,50 @@
     ],
     "goalie": "Hildeby",
     "info_at": "2026-12-29T18:42:32+00:00"
+   }
+  },
+  "TOR": {
+   "nhlcom": {
+    "at": "2026-12-29T20:40:51+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Ekman-Larsson",
+      "Tanev"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Marchenko",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "McKenna",
+      "Tavares",
+      "Paul"
+     ],
+     [
+      "Cowan",
+      "Sissons",
+      "Nylander"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2026-12-29T20:40:41+00:00"
    }
   },
   "UTA": {
