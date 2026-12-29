@@ -5162,6 +5162,48 @@
     "info_at": "2026-12-28T19:15:55+00:00",
     "ref": "2137628629907460100",
     "via": "@HockeyMtnHighCO"
+   },
+   "nhlcom": {
+    "at": "2026-12-29T18:34:54+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Manson",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "MacKinnon",
+      "Necas"
+     ],
+     [
+      "Landeskog",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Schwartz",
+      "Kadri",
+      "Svechkov"
+     ],
+     [
+      "L'Heureux",
+      "Roy",
+      "Kelly"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-12-29T18:34:03+00:00"
    }
   },
   "DAL": {
@@ -5955,6 +5997,48 @@
     "goalie": "Hofer",
     "info_at": "2026-12-29T18:08:51+00:00",
     "via": "Chris Pinkert"
+   },
+   "nhlcom": {
+    "at": "2026-12-29T18:34:54+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Kaskimaki",
+      "Holloway",
+      "Buchnevich"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-29T18:34:03+00:00"
    }
   },
   "TBL": {
