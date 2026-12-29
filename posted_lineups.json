@@ -7701,11 +7701,11 @@
     "via": "Connor Hrabchak"
    },
    "gameday": {
-    "at": "2026-12-28T23:43:37+00:00",
+    "at": "2026-12-29T01:34:29+00:00",
     "defense": [
      [
       "Morrissey",
-      "Salomonsson"
+      "DeMelo"
      ],
      [
       "Samberg",
@@ -7713,7 +7713,7 @@
      ],
      [
       "Ferraro",
-      "DeMelo"
+      "Salomonsson"
      ]
     ],
     "extra": [],
@@ -7721,7 +7721,7 @@
      [
       "Connor",
       "Scheifele",
-      "Björck"
+      "Iafallo"
      ],
      [
       "Perfetti",
@@ -7729,19 +7729,19 @@
       "Mercer"
      ],
      [
-      "Rosen",
+      "Gregor",
       "Lowry",
-      "Iafallo"
+      "Björck"
      ],
      [
-      "Gregor",
+      "Rosen",
       "Namestnikov",
       "Bauer"
      ]
     ],
-    "goalie": "Skinner",
-    "info_at": "2026-12-28T23:42:02+00:00",
-    "ref": "2137695599432716571",
+    "goalie": "",
+    "info_at": "2026-12-29T01:33:33+00:00",
+    "ref": "2137723666637136212",
     "via": "@ConnorHrabchak1"
    },
    "nhlcom": {
