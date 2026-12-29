@@ -5472,6 +5472,48 @@
     "info_at": "2026-12-29T18:41:05+00:00",
     "ref": "2137982254324568326",
     "via": "Amanda Stein"
+   },
+   "nhlcom": {
+    "at": "2026-12-29T19:47:47+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hamilton"
+     ],
+     [
+      "Silaev",
+      "Kovacevic"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Boqvist",
+      "Glass",
+      "Bratt"
+     ],
+     [
+      "Mantha",
+      "Rodrigues",
+      "Noesen"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-29T19:47:06+00:00"
    }
   },
   "NSH": {
@@ -6215,6 +6257,50 @@
     ],
     "goalie": "Hildeby",
     "info_at": "2026-12-29T18:42:32+00:00"
+   }
+  },
+  "UTA": {
+   "nhlcom": {
+    "at": "2026-12-29T19:47:47+00:00",
+    "defense": [
+     [
+      "Sergachev",
+      "Weegar"
+     ],
+     [
+      "Simashev",
+      "Peeke"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Schmaltz",
+      "Crouse"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "Stenlund"
+     ],
+     [
+      "Borikov",
+      "Trocheck",
+      "Yamamoto"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-29T19:47:06+00:00"
    }
   },
   "VGK": {
