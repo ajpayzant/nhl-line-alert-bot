@@ -4764,6 +4764,52 @@
     "via": "Derek Lee"
    }
   },
+  "BOS": {
+   "gameday": {
+    "at": "2026-12-29T15:34:28+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Lohrei",
+      "Jokiharju"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Geekie",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Peterka",
+      "Poitras",
+      "Khusnutdinov"
+     ],
+     [
+      "Mittelstadt",
+      "Minten",
+      "Hagens"
+     ],
+     [
+      "Jeannot",
+      "Ivan",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-29T15:34:07+00:00",
+    "ref": "2137935201682547046",
+    "via": "@bellefraser1"
+   }
+  },
   "CAR": {
    "dfo": {
     "at": "2026-12-29T12:59:48+00:00",
