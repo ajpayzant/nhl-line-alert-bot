@@ -5603,6 +5603,50 @@
    }
   },
   "NSH": {
+   "dfo": {
+    "at": "2026-12-29T23:43:39+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Perbix"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Marchessault"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Pinchuk",
+      "Kerfoot",
+      "Niederreiter"
+     ],
+     [
+      "Schaefer",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2026-12-29T23:35:56+00:00",
+    "ref": "2138056452095054201",
+    "via": "Brooks Bratten"
+   },
    "gameday": {
     "at": "2026-12-29T23:37:30+00:00",
     "defense": [
@@ -6349,7 +6393,7 @@
   },
   "TBL": {
    "dfo": {
-    "at": "2026-12-29T14:44:44+00:00",
+    "at": "2026-12-29T23:43:39+00:00",
     "defense": [
      [
       "Moser",
@@ -6360,24 +6404,26 @@
       "Cernak"
      ],
      [
+      "Hedman",
       "Crozier"
      ]
     ],
     "extra": [],
     "forwards": [
      [
-      "Cirelli",
+      "Goncalves",
       "Point",
       "Kucherov"
      ],
      [
-      "?James",
-      "Goncalves"
+      "Mikheyev",
+      "Cirelli",
+      "Girgensons"
      ],
      [
-      "Mikheyev",
-      "Girgensons",
-      "Hedman"
+      "?Pelletier",
+      "?James",
+      "?Abruzzese"
      ],
      [
       "Viel",
@@ -6386,9 +6432,9 @@
      ]
     ],
     "goalie": "Hildeby",
-    "info_at": "2026-12-28T23:39:45+00:00",
-    "ref": "2137695028546039849",
-    "via": "Benjamin Pierce"
+    "info_at": "2026-12-29T23:36:21+00:00",
+    "ref": "2138056558810370206",
+    "via": "Gabby Shirley"
    },
    "gameday": {
     "at": "2026-12-29T23:36:36+00:00",

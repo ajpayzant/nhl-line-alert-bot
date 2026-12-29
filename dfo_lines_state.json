@@ -419,13 +419,13 @@
       "Forsberg",
       "Hague",
       "Hoglander",
-      "Hunt",
       "Josi",
       "Kerfoot",
       "Marchessault",
       "Niederreiter",
-      "O'Hara",
       "O'Reilly",
+      "Perbix",
+      "Pinchuk",
       "Schaefer",
       "Skjei",
       "Stamkos",
@@ -433,9 +433,9 @@
       "Wilsby",
       "Wright"
     ],
-    "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Marchessault\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Schaefer\", \"Drury\", \"Edstrom\"], [\"Niederreiter\", \"Kerfoot\", \"O'Hara\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Hunt\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
-    "source": "",
-    "updated_at": "2026-12-29T21:21:11.692Z"
+    "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Marchessault\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Pinchuk\", \"Kerfoot\", \"Niederreiter\"], [\"Schaefer\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Perbix\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
+    "source": "https://x.com/brooksbratten/status/2138056452095054201",
+    "updated_at": "2026-12-29T23:41:13.931Z"
   },
   "NYI": {
     "goalie": "Varlamov",
@@ -667,9 +667,9 @@
       "Sabourin",
       "Viel"
     ],
-    "signature": "[[[\"Cirelli\", \"Point\", \"Kucherov\"], [\"Pelletier\", \"James\", \"Goncalves\"], [\"Viel\", \"Girgensons\", \"Mikheyev\"], [\"Abruzzese\", \"Mercuri\", \"Sabourin\"]], [[\"Moser\", \"Carlson\"], [\"McDonagh\", \"Cernak\"], [\"Hedman\", \"Crozier\"]], [\"Hildeby\"], [\"Goncalves\", \"Cirelli\", \"Kucherov\", \"Point\", \"Carlson\"]]",
-    "source": "",
-    "updated_at": "2026-12-29T15:13:18.212Z"
+    "signature": "[[[\"Goncalves\", \"Point\", \"Kucherov\"], [\"Mikheyev\", \"Cirelli\", \"Girgensons\"], [\"Pelletier\", \"James\", \"Abruzzese\"], [\"Viel\", \"Mercuri\", \"Sabourin\"]], [[\"Moser\", \"Carlson\"], [\"McDonagh\", \"Cernak\"], [\"Hedman\", \"Crozier\"]], [\"Hildeby\"], [\"Goncalves\", \"Cirelli\", \"Kucherov\", \"Point\", \"Carlson\"]]",
+    "source": "https://x.com/Gabby_Shirley_/status/2138056558810370206",
+    "updated_at": "2026-12-29T23:38:35.450Z"
   },
   "TOR": {
     "goalie": "Stolarz",
