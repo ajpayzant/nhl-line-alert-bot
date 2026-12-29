@@ -4898,6 +4898,48 @@
     "info_at": "2026-12-28T23:35:44+00:00",
     "ref": "2137694016074354829",
     "via": "Walt Ruff"
+   },
+   "nhlcom": {
+    "at": "2026-12-29T16:32:24+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Bussi",
+    "info_at": "2026-12-29T16:31:48+00:00"
    }
   },
   "COL": {
@@ -5120,6 +5162,50 @@
     "info_at": "2026-12-29T15:34:59+00:00",
     "ref": "2137935418603557206",
     "via": "@SunGarrioch"
+   }
+  },
+  "PIT": {
+   "nhlcom": {
+    "at": "2026-12-29T16:32:24+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Carlile",
+      "Korczak"
+     ],
+     [
+      "van Riemsdyk",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Zonnon",
+      "Koivunen"
+     ],
+     [
+      "Soderblom",
+      "Dewar",
+      "Calvert"
+     ]
+    ],
+    "goalie": "Murashov",
+    "info_at": "2026-12-29T16:31:48+00:00"
    }
   },
   "SEA": {
