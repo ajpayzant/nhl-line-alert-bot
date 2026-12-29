@@ -5648,6 +5648,50 @@
     "info_at": "2026-12-29T18:00:10+00:00"
    }
   },
+  "PHI": {
+   "nhlcom": {
+    "at": "2026-12-29T18:09:52+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "Seeler",
+      "York"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zegras",
+      "Dvorak",
+      "Konecny"
+     ],
+     [
+      "Foerster",
+      "Barkey",
+      "Knuble"
+     ],
+     [
+      "Bump",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Martone",
+      "Couturier",
+      "Bunting"
+     ]
+    ],
+    "goalie": "Vladar",
+    "info_at": "2026-12-29T18:08:45+00:00"
+   }
+  },
   "PIT": {
    "nhlcom": {
     "at": "2026-12-29T16:32:24+00:00",
@@ -5736,6 +5780,48 @@
     "info_at": "2026-12-28T18:44:12+00:00",
     "ref": "2137620650730914281",
     "via": "Sound of Hockey"
+   },
+   "nhlcom": {
+    "at": "2026-12-29T18:09:52+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Montour"
+     ],
+     [
+      "Mahura",
+      "Larsson"
+     ],
+     [
+      "Lindgren",
+      "Fleury"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "McCann",
+      "Stephenson",
+      "Samoskevich"
+     ],
+     [
+      "McMann",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "Melanson",
+      "Gaudreau",
+      "Winterton"
+     ]
+    ],
+    "goalie": "Grubauer",
+    "info_at": "2026-12-29T18:08:45+00:00"
    }
   },
   "SJS": {
@@ -5824,6 +5910,51 @@
     ],
     "goalie": "Comrie",
     "info_at": "2026-12-29T17:49:28+00:00"
+   }
+  },
+  "STL": {
+   "dfo": {
+    "at": "2026-12-29T18:09:51+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Kaskimaki",
+      "Holloway",
+      "Buchnevich"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-29T18:08:51+00:00",
+    "via": "Chris Pinkert"
    }
   },
   "TBL": {
