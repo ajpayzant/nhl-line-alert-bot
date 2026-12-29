@@ -4988,6 +4988,50 @@
     "via": "@HockeyMtnHighCO"
    }
   },
+  "DET": {
+   "nhlcom": {
+    "at": "2026-12-29T17:03:49+00:00",
+    "defense": [
+     [
+      "Johansson",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Faulk"
+     ],
+     [
+      "Chiarot",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Kasper",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ],
+     [
+      "Rasmussen",
+      "Danielson",
+      "Mazur"
+     ]
+    ],
+    "goalie": "Tarasov",
+    "info_at": "2026-12-29T17:03:36+00:00"
+   }
+  },
   "MTL": {
    "dfo": {
     "at": "2026-12-29T16:44:37+00:00",
@@ -5122,6 +5166,50 @@
     "info_at": "2026-12-29T16:12:44+00:00",
     "ref": "2137944919616450930",
     "via": "@stefen_rosner"
+   }
+  },
+  "NYR": {
+   "nhlcom": {
+    "at": "2026-12-29T17:03:49+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Morrow"
+     ],
+     [
+      "Robertson",
+      "Durzi"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Perreault",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Dorofeyev"
+     ],
+     [
+      "Cuylle",
+      "McLeod",
+      "Tarasenko"
+     ],
+     [
+      "Sasson",
+      "Laba",
+      "Chmelar"
+     ]
+    ],
+    "goalie": "Garand",
+    "info_at": "2026-12-29T17:03:36+00:00"
    }
   },
   "OTT": {
