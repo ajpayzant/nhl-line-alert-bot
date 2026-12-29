@@ -5737,6 +5737,50 @@
    }
   },
   "NYR": {
+   "gameday": {
+    "at": "2026-12-29T23:36:37+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Morrow"
+     ],
+     [
+      "Robertson",
+      "Durzi"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Perreault",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Dorofeyev"
+     ],
+     [
+      "Cuylle",
+      "McLeod",
+      "Tarasenko"
+     ],
+     [
+      "Sasson",
+      "Laba",
+      "Chmelar"
+     ]
+    ],
+    "goalie": "Garand",
+    "info_at": "2026-12-29T23:36:16+00:00",
+    "ref": "2138056538699034660",
+    "via": "@Peter_Baugh"
+   },
    "nhlcom": {
     "at": "2026-12-29T17:03:49+00:00",
     "defense": [
@@ -6301,6 +6345,50 @@
     "info_at": "2026-12-28T23:39:45+00:00",
     "ref": "2137695028546039849",
     "via": "Benjamin Pierce"
+   },
+   "gameday": {
+    "at": "2026-12-29T23:36:36+00:00",
+    "defense": [
+     [
+      "Moser",
+      "Carlson"
+     ],
+     [
+      "Hedman",
+      "Crozier"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Goncalves",
+      "Point",
+      "Kucherov"
+     ],
+     [
+      "Mikheyev",
+      "Cirelli",
+      "Girgensons"
+     ],
+     [
+      "?Pelletier",
+      "?James",
+      "?Abruzzese"
+     ],
+     [
+      "Viel",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-29T23:36:10+00:00",
+    "ref": "2138056513130541175",
+    "via": "@BenjaminJReport"
    },
    "nhlcom": {
     "at": "2026-12-29T18:43:49+00:00",
