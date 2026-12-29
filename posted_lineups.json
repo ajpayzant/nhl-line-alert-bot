@@ -5209,6 +5209,49 @@
     "info_at": "2026-12-29T17:22:24+00:00",
     "ref": "2137962452717547891",
     "via": "Projected"
+   },
+   "nhlcom": {
+    "at": "2026-12-29T18:01:27+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Bichsel",
+      "Myers"
+     ]
+    ],
+    "extra": [
+     "Capobianco"
+    ],
+    "forwards": [
+     [
+      "Kiviranta",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Benn"
+     ],
+     [
+      "Bäck",
+      "Steel",
+      "Perron"
+     ],
+     [
+      "Blackwell",
+      "Seminoff"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-29T18:00:10+00:00"
    }
   },
   "DET": {
@@ -5561,6 +5604,48 @@
     "info_at": "2026-12-29T15:34:59+00:00",
     "ref": "2137935418603557206",
     "via": "@SunGarrioch"
+   },
+   "nhlcom": {
+    "at": "2026-12-29T18:01:27+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zetterlund",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Burakovsky",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Hodgson"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2026-12-29T18:00:10+00:00"
    }
   },
   "PIT": {
