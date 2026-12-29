@@ -74,8 +74,8 @@
       "Zellweger"
     ],
     "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Krebs\", \"Helenius\", \"Quinn\"], [\"Danforth\", \"Kulich\", \"Polin\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Metsa\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
-    "source": "https://x.com/rachelmlenzi/status/2137694615377420718",
-    "updated_at": "2026-12-28T23:40:26.971Z"
+    "source": "https://www.nhl.com/gamecenter/2026020620",
+    "updated_at": "2026-12-29T14:49:52.954Z"
   },
   "CAR": {
     "goalie": "Bussi",
@@ -100,8 +100,8 @@
       "Walker"
     ],
     "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Martinook\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Bussi\"], [\"Svechnikov\", \"Aho\", \"Blake\", \"Jarvis\", \"Gostisbehere\"]]",
-    "source": "https://x.com/WaltRuff/status/2137694016074354829",
-    "updated_at": "2026-12-28T23:43:23.264Z"
+    "source": "https://www.nhl.com/gamecenter/2026020623",
+    "updated_at": "2026-12-29T14:54:27.553Z"
   },
   "CBJ": {
     "goalie": "Greaves",
@@ -258,7 +258,7 @@
     "updated_at": "2026-12-29T14:48:58.714Z"
   },
   "EDM": {
-    "goalie": "Levi",
+    "goalie": "Jarry",
     "players": [
       "Bouchard",
       "Brazeau",
@@ -279,9 +279,9 @@
       "Shea",
       "Walman"
     ],
-    "signature": "[[[\"Podkolzin\", \"McDavid\", \"Draisaitl\"], [\"Dach\", \"Nugent-Hopkins\", \"Kapanen\"], [\"Formenton\", \"Dickinson\", \"Joseph\"], [\"Savoie\", \"Michaels\", \"Brazeau\"]], [[\"Ekholm\", \"Bouchard\"], [\"Shea\", \"Murphy\"], [\"Walman\", \"Emberson\"]], [\"Levi\"], [\"Brazeau\", \"Nugent-Hopkins\", \"Draisaitl\", \"McDavid\", \"Bouchard\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020613",
-    "updated_at": "2026-12-28T15:00:21.699Z"
+    "signature": "[[[\"Podkolzin\", \"McDavid\", \"Draisaitl\"], [\"Dach\", \"Nugent-Hopkins\", \"Kapanen\"], [\"Formenton\", \"Dickinson\", \"Joseph\"], [\"Savoie\", \"Michaels\", \"Brazeau\"]], [[\"Ekholm\", \"Bouchard\"], [\"Shea\", \"Murphy\"], [\"Walman\", \"Emberson\"]], [\"Jarry\"], [\"Brazeau\", \"Nugent-Hopkins\", \"Draisaitl\", \"McDavid\", \"Bouchard\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020622",
+    "updated_at": "2026-12-29T14:52:29.025Z"
   },
   "FLA": {
     "goalie": "Schmid",
@@ -305,8 +305,8 @@
       "Vilmanis"
     ],
     "signature": "[[[\"Tkachuk\", \"Barkov\", \"Reinhart\"], [\"Verhaeghe\", \"Bennett\", \"Tkachuk\"], [\"Luostarinen\", \"Lundell\", \"Marchand\"], [\"Hathaway\", \"Eller\", \"Vilmanis\"]], [[\"Forsling\", \"Ekblad\"], [\"Mikkola\", \"Jones\"], [\"Balinskis\", \"Kulikov\"]], [\"Schmid\"], [\"Tkachuk\", \"Barkov\", \"Reinhart\", \"Jones\", \"Tkachuk\"]]",
-    "source": "https://x.com/JamesonCoop/status/2137694100635963811",
-    "updated_at": "2026-12-28T23:42:30.530Z"
+    "source": "https://www.nhl.com/gamecenter/2026020621",
+    "updated_at": "2026-12-29T14:51:47.505Z"
   },
   "LAK": {
     "goalie": "Forsberg",
@@ -432,9 +432,9 @@
       "Wilsby",
       "Wright"
     ],
-    "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Marchessault\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Niederreiter\", \"Kerfoot\", \"Schaefer\"], [\"Colton\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Hunt\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
-    "source": "https://x.com/KieserNick/status/2137236738623918196",
-    "updated_at": "2026-12-28T20:13:31.403Z"
+    "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Marchessault\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Niederreiter\", \"Kerfoot\", \"Colton\"], [\"Schaefer\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Hunt\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020621",
+    "updated_at": "2026-12-29T14:50:54.780Z"
   },
   "NYI": {
     "goalie": "Varlamov",
@@ -820,7 +820,7 @@
       "Wilson"
     ],
     "signature": "[[[\"Protas\", \"Dubois\", \"Wilson\"], [\"Leonard\", \"Protas\", \"Tuch\"], [\"Ovechkin\", \"Strome\", \"Beauvillier\"], [\"Frank\", \"Sourdif\", \"Miroshnichenko\"]], [[\"Chychrun\", \"Roy\"], [\"Fehervary\", \"Sandin\"], [\"Hutson\", \"Desharnais\"]], [\"Thompson\"], [\"Protas\", \"Dubois\", \"Tuch\", \"Leonard\", \"Hutson\"]]",
-    "source": "https://x.com/sammisilber/status/2137693689115799616",
-    "updated_at": "2026-12-28T23:35:49.637Z"
+    "source": "https://www.nhl.com/gamecenter/2026020622",
+    "updated_at": "2026-12-29T14:53:15.347Z"
   }
 }
