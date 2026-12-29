@@ -414,7 +414,6 @@
   "NSH": {
     "goalie": "Saros",
     "players": [
-      "Colton",
       "Drury",
       "Edstrom",
       "Forsberg",
@@ -425,6 +424,7 @@
       "Kerfoot",
       "Marchessault",
       "Niederreiter",
+      "O'Hara",
       "O'Reilly",
       "Schaefer",
       "Skjei",
@@ -433,9 +433,9 @@
       "Wilsby",
       "Wright"
     ],
-    "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Marchessault\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Niederreiter\", \"Kerfoot\", \"Colton\"], [\"Schaefer\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Hunt\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020621",
-    "updated_at": "2026-12-29T14:50:54.780Z"
+    "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Marchessault\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Schaefer\", \"Drury\", \"Edstrom\"], [\"Niederreiter\", \"Kerfoot\", \"O'Hara\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Hunt\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
+    "source": "",
+    "updated_at": "2026-12-29T21:21:11.692Z"
   },
   "NYI": {
     "goalie": "Varlamov",
