@@ -4942,6 +4942,50 @@
     "info_at": "2026-12-29T16:31:48+00:00"
    }
   },
+  "CBJ": {
+   "nhlcom": {
+    "at": "2026-12-29T17:55:24+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Mateychuk"
+     ],
+     [
+      "Gudbranson",
+      "Fabbro"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Sillinger",
+      "Fantilli",
+      "Garland"
+     ],
+     [
+      "Monahan",
+      "Coyle",
+      "Nichushkin"
+     ],
+     [
+      "Pyyhtia",
+      "Lundeström",
+      "Williams"
+     ]
+    ],
+    "goalie": "Greaves",
+    "info_at": "2026-12-29T17:55:02+00:00"
+   }
+  },
   "CGY": {
    "gameday": {
     "at": "2026-12-29T17:43:32+00:00",
@@ -5255,6 +5299,48 @@
     "info_at": "2026-12-29T16:32:59+00:00",
     "ref": "2137950015427367237",
     "via": "Projected"
+   },
+   "nhlcom": {
+    "at": "2026-12-29T17:55:24+00:00",
+    "defense": [
+     [
+      "Matheson",
+      "Dobson"
+     ],
+     [
+      "Hutson",
+      "Carrier"
+     ],
+     [
+      "Xhekaj",
+      "?Engstrom"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Bolduc"
+     ],
+     [
+      "Texier",
+      "Newhook",
+      "Kapanen"
+     ],
+     [
+      "Kreider",
+      "Evans",
+      "Anderson"
+     ],
+     [
+      "?Xhekaj",
+      "Danault",
+      "Beck"
+     ]
+    ],
+    "goalie": "Dobes",
+    "info_at": "2026-12-29T17:55:02+00:00"
    }
   },
   "NYI": {
