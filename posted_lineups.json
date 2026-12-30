@@ -5292,6 +5292,48 @@
     "info_at": "2026-12-30T17:07:18+00:00",
     "ref": "2138321040077926415",
     "via": "@ByMHarrington"
+   },
+   "nhlcom": {
+    "at": "2026-12-30T17:27:33+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Schneider"
+     ],
+     [
+      "Timmins",
+      "Metsa"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Zucker",
+      "Kulich",
+      "Helenius"
+     ],
+     [
+      "Krebs",
+      "Danforth",
+      "Kozak"
+     ],
+     [
+      "Polin",
+      "Carrick",
+      "Malenstyn"
+     ]
+    ],
+    "goalie": "Luukkonen",
+    "info_at": "2026-12-30T17:27:04+00:00"
    }
   },
   "EDM": {
@@ -5338,6 +5380,50 @@
     "info_at": "2026-12-30T16:45:20+00:00",
     "ref": "2138315509183414315",
     "via": "@Bob_Stauffer"
+   }
+  },
+  "FLA": {
+   "nhlcom": {
+    "at": "2026-12-30T17:27:33+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Hathaway",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2026-12-30T17:27:04+00:00"
    }
   },
   "NYI": {
