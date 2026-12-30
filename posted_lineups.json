@@ -6306,6 +6306,50 @@
    }
   },
   "PHI": {
+   "gameday": {
+    "at": "2026-12-30T02:17:29+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "York",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zegras",
+      "Dvorak",
+      "Konecny"
+     ],
+     [
+      "Bump",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Foerster",
+      "Barkey",
+      "Knuble"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Martone"
+     ]
+    ],
+    "goalie": "Vladar",
+    "info_at": "2026-12-30T02:16:57+00:00",
+    "ref": "2138096974746534058",
+    "via": "@jackiespiegel93"
+   },
    "nhlcom": {
     "at": "2026-12-29T18:09:52+00:00",
     "defense": [
