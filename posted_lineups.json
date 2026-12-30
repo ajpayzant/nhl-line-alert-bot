@@ -5647,6 +5647,50 @@
    }
   },
   "FLA": {
+   "gameday": {
+    "at": "2026-12-30T23:38:27+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Hathaway",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2026-12-30T23:38:00+00:00",
+    "ref": "2138419363820761410",
+    "via": "@JamesonCoop"
+   },
    "nhlcom": {
     "at": "2026-12-30T17:27:33+00:00",
     "defense": [
