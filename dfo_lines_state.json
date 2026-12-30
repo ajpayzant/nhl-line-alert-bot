@@ -52,7 +52,7 @@
     "updated_at": "2026-12-29T15:57:27.542Z"
   },
   "BUF": {
-    "goalie": "Ellis",
+    "goalie": "Luukkonen",
     "players": [
       "Benson",
       "Carrick",
@@ -73,9 +73,9 @@
       "Timmins",
       "Zellweger"
     ],
-    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Krebs\", \"Helenius\", \"Quinn\"], [\"Danforth\", \"Kulich\", \"Polin\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Metsa\"]], [\"Ellis\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Krebs\", \"Helenius\", \"Quinn\"], [\"Danforth\", \"Kulich\", \"Polin\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Metsa\"]], [\"Luukkonen\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
     "source": "https://www.nhl.com/gamecenter/2026020620",
-    "updated_at": "2026-12-29T14:49:52.954Z"
+    "updated_at": "2026-12-30T04:00:14.388Z"
   },
   "CAR": {
     "goalie": "Bussi",
@@ -438,7 +438,7 @@
     "updated_at": "2026-12-29T23:41:13.931Z"
   },
   "NYI": {
-    "goalie": "Varlamov",
+    "goalie": "Sorokin",
     "players": [
       "Barzal",
       "Cizikas",
@@ -459,7 +459,7 @@
       "Schenn",
       "Stanley"
     ],
-    "signature": "[[[\"Holmstrom\", \"Barzal\", \"Palat\"], [\"Heineman\", \"Schenn\", \"Eklund\"], [\"Maccelli\", \"Pageau\", \"Finley\"], [\"MacLean\", \"Cizikas\", \"Engvall\"]], [[\"Stanley\", \"Schaefer\"], [\"Pelech\", \"Mayfield\"], [\"Hutton\", \"Pulock\"]], [\"Varlamov\"], [\"Holmstrom\", \"Barzal\", \"Palat\", \"Maccelli\", \"Schaefer\"]]",
+    "signature": "[[[\"Holmstrom\", \"Barzal\", \"Palat\"], [\"Heineman\", \"Schenn\", \"Eklund\"], [\"Maccelli\", \"Pageau\", \"Finley\"], [\"MacLean\", \"Cizikas\", \"Engvall\"]], [[\"Stanley\", \"Schaefer\"], [\"Pelech\", \"Mayfield\"], [\"Hutton\", \"Pulock\"]], [\"Sorokin\"], [\"Holmstrom\", \"Barzal\", \"Palat\", \"Maccelli\", \"Schaefer\"]]",
     "source": "https://x.com/stefen_rosner/status/2137942649323897041?R5=YiepMS0bNT5-Cc1w7C0&s=20",
     "updated_at": "2026-12-29T16:14:07.548Z"
   },
@@ -591,7 +591,7 @@
     ],
     "signature": "[[[\"Kakko\", \"Beniers\", \"Eberle\"], [\"McCann\", \"Stephenson\", \"Samoskevich\"], [\"McMann\", \"Wood\", \"Firkus\"], [\"Melanson\", \"Gaudreau\", \"Winterton\"]], [[\"Dunn\", \"Montour\"], [\"Mahura\", \"Larsson\"], [\"Lindgren\", \"Fleury\"]], [\"Daccord\"], [\"Eberle\", \"Beniers\", \"McCann\", \"Stephenson\", \"Dunn\"]]",
     "source": "https://x.com/sound_hockey/status/2137620650730914281",
-    "updated_at": "2026-12-28T19:08:05.913Z"
+    "updated_at": "2026-12-30T04:01:15.279Z"
   },
   "SJS": {
     "goalie": "Comrie",
@@ -672,7 +672,7 @@
     "updated_at": "2026-12-29T23:38:35.450Z"
   },
   "TOR": {
-    "goalie": "Stolarz",
+    "goalie": "Bobrovsky",
     "players": [
       "Blueger",
       "Cowan",
@@ -693,7 +693,7 @@
       "Tanev",
       "Tavares"
     ],
-    "signature": "[[[\"Marchenko\", \"Matthews\", \"Roslovic\"], [\"McKenna\", \"Tavares\", \"Paul\"], [\"Cowan\", \"Sissons\", \"Nylander\"], [\"Duhaime\", \"Blueger\", \"Joshua\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Ekman-Larsson\", \"Tanev\"]], [\"Stolarz\"], [\"Marchenko\", \"Nylander\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
+    "signature": "[[[\"Marchenko\", \"Matthews\", \"Roslovic\"], [\"McKenna\", \"Tavares\", \"Paul\"], [\"Cowan\", \"Sissons\", \"Nylander\"], [\"Duhaime\", \"Blueger\", \"Joshua\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Ekman-Larsson\", \"Tanev\"]], [\"Bobrovsky\"], [\"Marchenko\", \"Nylander\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
     "source": "https://x.com/davidalter/status/2138102237281099903",
     "updated_at": "2026-12-30T02:40:03.513Z"
   },
