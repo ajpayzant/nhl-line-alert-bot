@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-30T17:27:04.64Z",
+ "article_updated": "2026-12-30T17:38:11.845Z",
  "lineups": {
   "2026-12-27:ANA": {
    "article_updated": "2026-12-27T16:08:44.977Z",
@@ -2405,7 +2405,7 @@
    ]
   },
   "2026-12-30:BUF": {
-   "article_updated": "2026-12-30T17:27:04.64Z",
+   "article_updated": "2026-12-30T17:38:11.845Z",
    "defense": [
     [
      "Olen Zellweger",
@@ -2417,7 +2417,7 @@
     ],
     [
      "Conor Timmins",
-     "Zach Metsa"
+     "Louis Crevier"
     ]
    ],
    "extra": [],
@@ -2448,7 +2448,7 @@
     "Alex Lyon"
    ],
    "scratched": [
-    "Louis Crevier",
+    "Zach Metsa",
     "Colten Ellis"
    ]
   },
