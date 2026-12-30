@@ -5073,6 +5073,50 @@
    }
   },
   "CGY": {
+   "dfo": {
+    "at": "2026-12-30T00:43:39+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Nemec"
+     ],
+     [
+      "Hanley",
+      "Whitecloud"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Farabee",
+      "Frost",
+      "Suniev"
+     ],
+     [
+      "Strome",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-30T00:35:41+00:00",
+    "ref": "2138071492428763161",
+    "via": "Ryan Pike"
+   },
    "gameday": {
     "at": "2026-12-30T00:37:43+00:00",
     "defense": [
@@ -5162,7 +5206,7 @@
   },
   "CHI": {
    "dfo": {
-    "at": "2026-12-29T21:34:38+00:00",
+    "at": "2026-12-30T00:43:39+00:00",
     "defense": [
      [
       "Vlasic",
@@ -5201,9 +5245,9 @@
      ]
     ],
     "goalie": "Knight",
-    "info_at": "2026-12-28T16:37:00+00:00",
-    "ref": "2137588638406115757",
-    "via": "Ben Pope"
+    "info_at": "2026-12-30T00:37:18+00:00",
+    "ref": "2138071895698186577",
+    "via": "Kalen Lumpkins"
    },
    "gameday": {
     "at": "2026-12-30T00:38:39+00:00",
