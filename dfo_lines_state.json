@@ -67,15 +67,15 @@
       "Metsa",
       "Polin",
       "Power",
-      "Quinn",
       "Schneider",
       "Thompson",
       "Timmins",
-      "Zellweger"
+      "Zellweger",
+      "Zucker"
     ],
-    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Krebs\", \"Helenius\", \"Quinn\"], [\"Danforth\", \"Kulich\", \"Polin\"], [\"Malenstyn\", \"Kozak\", \"Carrick\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Metsa\"]], [\"Luukkonen\"], [\"Benson\", \"Doan\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020620",
-    "updated_at": "2026-12-30T04:00:14.388Z"
+    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Zucker\", \"Kulich\", \"Helenius\"], [\"Krebs\", \"Danforth\", \"Kozak\"], [\"Polin\", \"Carrick\", \"Malenstyn\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Metsa\"]], [\"Luukkonen\"], [\"Zucker\", \"Benson\", \"Doan\", \"Thompson\", \"Dahlin\"]]",
+    "source": "https://x.com/ByMHarrington/status/2138320178362630516?M5=jl2AR_0-6IsJPW8VmHI&s=20",
+    "updated_at": "2026-12-30T18:02:26.111Z"
   },
   "CAR": {
     "goalie": "Kochetkov",
@@ -357,8 +357,8 @@
       "Yurov"
     ],
     "signature": "[[[\"Kaprizov\", \"Eriksson Ek\", \"Boldy\"], [\"Coleman\", \"Yurov\", \"Shabanov\"], [\"Foligno\", \"McCarron\", \"Brink\"], [\"Lorenz\", \"Hartman\", \"Foligno\"]], [[\"Hughes\", \"Spurgeon\"], [\"Brodin\", \"Faber\"], [\"Maatta\", \"Kiersted\"]], [\"Wallstedt\"], [\"Boldy\", \"Eriksson Ek\", \"Shabanov\", \"Hughes\", \"Kaprizov\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020619",
-    "updated_at": "2026-12-29T14:47:01.744Z"
+    "source": "https://x.com/RussoHockey/status/2138324645036122566?EC=klA1s_MjZZF9fxzLF2c&s=20",
+    "updated_at": "2026-12-30T18:03:23.906Z"
   },
   "MTL": {
     "goalie": "Fowler",

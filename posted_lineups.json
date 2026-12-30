@@ -5306,6 +5306,50 @@
    }
   },
   "BUF": {
+   "dfo": {
+    "at": "2026-12-30T18:03:37+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Schneider"
+     ],
+     [
+      "Timmins",
+      "Metsa"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Zucker",
+      "Kulich",
+      "Helenius"
+     ],
+     [
+      "Krebs",
+      "Danforth",
+      "Kozak"
+     ],
+     [
+      "Polin",
+      "Carrick",
+      "Malenstyn"
+     ]
+    ],
+    "goalie": "Luukkonen",
+    "info_at": "2026-12-30T17:03:53+00:00",
+    "ref": "2138320178362630516",
+    "via": "Mike Harrington"
+   },
    "gameday": {
     "at": "2026-12-30T17:08:26+00:00",
     "defense": [],
@@ -5603,6 +5647,50 @@
    }
   },
   "MIN": {
+   "dfo": {
+    "at": "2026-12-30T18:03:37+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Spurgeon"
+     ],
+     [
+      "Brodin",
+      "Faber"
+     ],
+     [
+      "Maatta",
+      "Kiersted"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Yurov",
+      "Shabanov"
+     ],
+     [
+      "Foligno",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "?Lorenz",
+      "Hartman",
+      "Foligno"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2026-12-30T17:21:38+00:00",
+    "ref": "2138324645036122566",
+    "via": "Michael Russo"
+   },
    "gameday": {
     "at": "2026-12-30T17:36:34+00:00",
     "defense": [
