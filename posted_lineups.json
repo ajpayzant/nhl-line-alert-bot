@@ -5914,6 +5914,50 @@
     "info_at": "2026-12-30T13:59:45+00:00"
    }
   },
+  "SEA": {
+   "nhlcom": {
+    "at": "2026-12-30T19:04:28+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Montour"
+     ],
+     [
+      "Mahura",
+      "Larsson"
+     ],
+     [
+      "Lindgren",
+      "Fleury"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "McCann",
+      "Stephenson",
+      "Samoskevich"
+     ],
+     [
+      "McMann",
+      "Wood",
+      "Firkus"
+     ],
+     [
+      "Melanson",
+      "Gaudreau",
+      "Winterton"
+     ]
+    ],
+    "goalie": "Daccord",
+    "info_at": "2026-12-30T19:04:18+00:00"
+   }
+  },
   "TOR": {
    "nhlcom": {
     "at": "2026-12-30T18:36:25+00:00",
@@ -6041,6 +6085,48 @@
     "info_at": "2026-12-30T17:39:20+00:00",
     "ref": "2138329100314202340",
     "via": "@patersonjeff"
+   },
+   "nhlcom": {
+    "at": "2026-12-30T19:04:28+00:00",
+    "defense": [
+     [
+      "Pettersson",
+      "Hronek"
+     ],
+     [
+      "Oleksiak",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Ohgren",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Fix-Wolansky",
+      "Quillan",
+      "Lekkerimäki"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Gallagher"
+     ]
+    ],
+    "goalie": "Meriläinen",
+    "info_at": "2026-12-30T19:04:18+00:00"
    }
   },
   "WPG": {
