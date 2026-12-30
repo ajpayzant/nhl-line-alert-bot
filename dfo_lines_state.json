@@ -629,7 +629,6 @@
       "Carlo",
       "Fowler",
       "Holloway",
-      "Johnston",
       "Kaskimaki",
       "Mailloux",
       "McMichael",
@@ -637,11 +636,12 @@
       "Neighbours",
       "Parayko",
       "Snuggerud",
+      "Stenberg",
       "Suter",
       "Thomas",
       "Toropchenko"
     ],
-    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"McMichael\", \"McTavish\", \"Berggren\"], [\"Kaskimaki\", \"Holloway\", \"Buchnevich\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Barron\", \"Mailloux\"], [\"Fowler\", \"Carlo\"]], [\"Hofer\"], [\"Neighbours\", \"Thomas\", \"Buchnevich\", \"Snuggerud\", \"Broberg\"]]",
+    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"McMichael\", \"McTavish\", \"Berggren\"], [\"Kaskimaki\", \"Holloway\", \"Buchnevich\"], [\"Stenberg\", \"Suter\", \"Toropchenko\"]], [[\"Broberg\", \"Parayko\"], [\"Barron\", \"Mailloux\"], [\"Fowler\", \"Carlo\"]], [\"Hofer\"], [\"Neighbours\", \"Thomas\", \"Buchnevich\", \"Snuggerud\", \"Broberg\"]]",
     "source": "https://www.nhl.com/blues/news/projected-lineup-dec-29-at-avalanche",
     "updated_at": "2026-12-29T18:08:51.137Z"
   },
