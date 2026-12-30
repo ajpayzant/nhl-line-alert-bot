@@ -6921,6 +6921,50 @@
    }
   },
   "UTA": {
+   "dfo": {
+    "at": "2026-12-30T01:38:44+00:00",
+    "defense": [
+     [
+      "Sergachev",
+      "Weegar"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ],
+     [
+      "Simashev",
+      "Peeke"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Schmaltz",
+      "Crouse"
+     ],
+     [
+      "Lee",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Borikov",
+      "Trocheck",
+      "Yamamoto"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "Stenlund"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-30T01:34:30+00:00",
+    "ref": "2138086292533678525",
+    "via": "Utah Mammoth"
+   },
    "nhlcom": {
     "at": "2026-12-29T19:47:47+00:00",
     "defense": [
