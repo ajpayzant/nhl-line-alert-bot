@@ -5562,6 +5562,47 @@
     "info_at": "2026-12-30T13:59:45+00:00"
    }
   },
+  "VAN": {
+   "gameday": {
+    "at": "2026-12-30T17:39:51+00:00",
+    "defense": [
+     [
+      "?DPetey",
+      "Hronek"
+     ],
+     [
+      "Oleksiak",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Fix-Wolansky",
+      "Quillan",
+      "Lekkerimäki"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Gallagher"
+     ]
+    ],
+    "goalie": "Meriläinen",
+    "info_at": "2026-12-30T17:39:20+00:00",
+    "ref": "2138329100314202340",
+    "via": "@patersonjeff"
+   }
+  },
   "WPG": {
    "gameday": {
     "at": "2026-12-30T16:22:32+00:00",
