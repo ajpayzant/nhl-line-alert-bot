@@ -5871,6 +5871,50 @@
    }
   },
   "NYI": {
+   "gameday": {
+    "at": "2026-12-30T20:37:29+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "Mayfield"
+     ],
+     [
+      "Hutton",
+      "Pulock"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Palat",
+      "Barzal",
+      "Holmstrom"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Eklund"
+     ],
+     [
+      "Finley",
+      "Pageau",
+      "Maccelli"
+     ],
+     [
+      "MacLean",
+      "Cizikas",
+      "Engvall"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2026-12-30T20:36:34+00:00",
+    "ref": "2138373702043701343",
+    "via": "@AGrossNewsday"
+   },
    "nhlcom": {
     "at": "2026-12-30T14:00:48+00:00",
     "defense": [
