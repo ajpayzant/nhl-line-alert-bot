@@ -5205,6 +5205,50 @@
     "ref": "2137588638406115757",
     "via": "Ben Pope"
    },
+   "gameday": {
+    "at": "2026-12-30T00:38:39+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Greenway",
+      "Greene",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2026-12-30T00:37:40+00:00",
+    "ref": "2138071989072097789",
+    "via": "@BenPopeCST"
+   },
    "nhlcom": {
     "at": "2026-12-29T17:27:27+00:00",
     "defense": [
@@ -6437,6 +6481,50 @@
     "info_at": "2026-12-29T22:31:01+00:00",
     "ref": "2138040118883811735",
     "via": "Projected"
+   },
+   "gameday": {
+    "at": "2026-12-30T00:38:40+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Cagnoni"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Kesselring"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Toffoli",
+      "Wennberg",
+      "Sherwood"
+     ],
+     [
+      "Marchment",
+      "Gaudette",
+      "Graf"
+     ],
+     [
+      "Goodrow",
+      "Giles",
+      "Dellandrea"
+     ]
+    ],
+    "goalie": "Comrie",
+    "info_at": "2026-12-30T00:37:47+00:00",
+    "ref": "2138072020395130886",
+    "via": "@Sheng_Peng"
    },
    "nhlcom": {
     "at": "2026-12-29T17:49:39+00:00",
