@@ -234,7 +234,7 @@
     "updated_at": "2026-12-30T14:23:24.608Z"
   },
   "DET": {
-    "goalie": "Tarasov",
+    "goalie": "Postava",
     "players": [
       "Brandsegg-Nyg\u00e5rd",
       "Chiarot",
@@ -246,17 +246,17 @@
       "Edvinsson",
       "Faulk",
       "Finnie",
+      "James",
       "Johansson",
       "Kasper",
       "Kolesar",
       "Mazur",
-      "Rasmussen",
       "Raymond",
       "Seider"
     ],
-    "signature": "[[[\"DeBrincat\", \"Finnie\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Kasper\", \"Copp\", \"Raymond\"], [\"Compher\", \"Dach\", \"Kolesar\"], [\"Rasmussen\", \"Danielson\", \"Mazur\"]], [[\"Johansson\", \"Seider\"], [\"Edvinsson\", \"Faulk\"], [\"Chiarot\", \"Johansson\"]], [\"Tarasov\"], [\"DeBrincat\", \"Copp\", \"Raymond\", \"Edvinsson\", \"Seider\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020620",
-    "updated_at": "2026-12-29T14:48:58.714Z"
+    "signature": "[[[\"DeBrincat\", \"Finnie\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Kasper\", \"Copp\", \"Raymond\"], [\"Compher\", \"Dach\", \"Kolesar\"], [\"James\", \"Danielson\", \"Mazur\"]], [[\"Johansson\", \"Seider\"], [\"Edvinsson\", \"Faulk\"], [\"Chiarot\", \"Johansson\"]], [\"Postava\"], [\"DeBrincat\", \"Copp\", \"Raymond\", \"Edvinsson\", \"Seider\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020629",
+    "updated_at": "2026-12-30T14:27:42.294Z"
   },
   "EDM": {
     "goalie": "Jarry",
@@ -433,9 +433,9 @@
       "Wilsby",
       "Wright"
     ],
-    "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Marchessault\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Pinchuk\", \"Kerfoot\", \"Niederreiter\"], [\"Schaefer\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Perbix\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
-    "source": "https://x.com/brooksbratten/status/2138056452095054201",
-    "updated_at": "2026-12-29T23:41:13.931Z"
+    "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Niederreiter\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Pinchuk\", \"Kerfoot\", \"Marchessault\"], [\"Schaefer\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Perbix\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020628",
+    "updated_at": "2026-12-30T14:25:29.240Z"
   },
   "NYI": {
     "goalie": "Sorokin",
@@ -486,8 +486,8 @@
       "Zibanejad"
     ],
     "signature": "[[[\"Perreault\", \"Zibanejad\", \"Lafreni\\u00e8re\"], [\"Kartye\", \"Miller\", \"Dorofeyev\"], [\"Cuylle\", \"McLeod\", \"Tarasenko\"], [\"Sasson\", \"Laba\", \"Chmelar\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Morrow\"], [\"Robertson\", \"Durzi\"]], [\"Garand\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Perreault\", \"Zibanejad\", \"Fox\"]]",
-    "source": "https://x.com/MollieeWalkerr/status/2138056255428284479",
-    "updated_at": "2026-12-29T23:45:51.500Z"
+    "source": "https://www.nhl.com/gamecenter/2026020629",
+    "updated_at": "2026-12-30T14:28:18.664Z"
   },
   "OTT": {
     "goalie": "Ullmark",
@@ -512,8 +512,8 @@
       "Zub"
     ],
     "signature": "[[[\"Zetterlund\", \"St\\u00fctzle\", \"Cozens\"], [\"Burakovsky\", \"Pinto\", \"Batherson\"], [\"Amadio\", \"Greig\", \"Giroux\"], [\"Cousins\", \"Halliday\", \"Hodgson\"]], [[\"Sanderson\", \"Zub\"], [\"Chabot\", \"Spence\"], [\"Kleven\", \"Matinpalo\"]], [\"Ullmark\"], [\"Greig\", \"St\\u00fctzle\", \"Batherson\", \"Burakovsky\", \"Sanderson\"]]",
-    "source": "https://x.com/AndrewWilimek/status/2137934553842962480?Ow=usq9AAQeQDWgfQlURbM&s=20",
-    "updated_at": "2026-12-29T15:56:44.949Z"
+    "source": "https://www.nhl.com/gamecenter/2026020627",
+    "updated_at": "2026-12-30T14:24:35.909Z"
   },
   "PHI": {
     "goalie": "Vladar",
@@ -668,8 +668,8 @@
       "Viel"
     ],
     "signature": "[[[\"Goncalves\", \"Point\", \"Kucherov\"], [\"Mikheyev\", \"Cirelli\", \"Girgensons\"], [\"Pelletier\", \"James\", \"Abruzzese\"], [\"Viel\", \"Mercuri\", \"Sabourin\"]], [[\"Moser\", \"Carlson\"], [\"McDonagh\", \"Cernak\"], [\"Hedman\", \"Crozier\"]], [\"Hildeby\"], [\"Goncalves\", \"Cirelli\", \"Kucherov\", \"Point\", \"Carlson\"]]",
-    "source": "https://x.com/Gabby_Shirley_/status/2138056558810370206",
-    "updated_at": "2026-12-29T23:38:35.450Z"
+    "source": "https://www.nhl.com/gamecenter/2026020628",
+    "updated_at": "2026-12-30T14:26:54.730Z"
   },
   "TOR": {
     "goalie": "Bobrovsky",
