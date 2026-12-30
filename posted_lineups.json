@@ -5351,8 +5351,21 @@
     "via": "Mike Harrington"
    },
    "gameday": {
-    "at": "2026-12-30T17:08:26+00:00",
-    "defense": [],
+    "at": "2026-12-30T23:41:43+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Schneider"
+     ],
+     [
+      "Timmins",
+      "Crevier"
+     ]
+    ],
     "extra": [],
     "forwards": [
      [
@@ -5367,18 +5380,18 @@
      ],
      [
       "Krebs",
-      "Danforth",
-      "Kozak"
+      "Kozak",
+      "Danforth"
      ],
      [
-      "Polin",
+      "Malenstyn",
       "Carrick",
-      "Malenstyn"
+      "Polin"
      ]
     ],
     "goalie": "",
-    "info_at": "2026-12-30T17:07:18+00:00",
-    "ref": "2138321040077926415",
+    "info_at": "2026-12-30T23:40:50+00:00",
+    "ref": "2138420077255131572",
     "via": "@ByMHarrington"
    },
    "nhlcom": {
@@ -6175,6 +6188,52 @@
     ],
     "goalie": "Bobrovsky",
     "info_at": "2026-12-30T18:35:51+00:00"
+   }
+  },
+  "UTA": {
+   "gameday": {
+    "at": "2026-12-30T23:41:42+00:00",
+    "defense": [
+     [
+      "Sergachev",
+      "Weegar"
+     ],
+     [
+      "Simashev",
+      "Peeke"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Schmaltz",
+      "Crouse"
+     ],
+     [
+      "Yamamoto",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "Stenlund"
+     ],
+     [
+      "Lee",
+      "Trocheck",
+      "Borikov"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-30T23:40:25+00:00",
+    "ref": "2138419969759285313",
+    "via": "@houston_brogan"
    }
   },
   "VAN": {
