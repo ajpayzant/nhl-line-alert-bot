@@ -5261,6 +5261,50 @@
   }
  },
  "2026-12-30": {
+  "BOS": {
+   "nhlcom": {
+    "at": "2026-12-30T18:00:46+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Lohrei",
+      "Jokiharju"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Geekie",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Peterka",
+      "Poitras",
+      "Khusnutdinov"
+     ],
+     [
+      "Mittelstadt",
+      "Minten",
+      "Hagens"
+     ],
+     [
+      "Jeannot",
+      "Ivan",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "DiPietro",
+    "info_at": "2026-12-30T18:00:45+00:00"
+   }
+  },
   "BUF": {
    "gameday": {
     "at": "2026-12-30T17:08:26+00:00",
@@ -5470,6 +5514,48 @@
     "info_at": "2026-12-30T16:45:20+00:00",
     "ref": "2138315509183414315",
     "via": "@Bob_Stauffer"
+   },
+   "nhlcom": {
+    "at": "2026-12-30T18:00:46+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Walman",
+      "?Brown"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Savoie",
+      "Michaels",
+      "Brazeau"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-12-30T18:00:45+00:00"
    }
   },
   "FLA": {
