@@ -4720,7 +4720,7 @@
  "2026-12-29": {
   "ANA": {
    "dfo": {
-    "at": "2026-12-29T14:30:00+00:00",
+    "at": "2026-12-30T02:43:47+00:00",
     "defense": [
      [
       "LaCombe",
@@ -4759,9 +4759,9 @@
      ]
     ],
     "goalie": "Dostal",
-    "info_at": "2026-12-28T19:18:52+00:00",
-    "ref": "2137629374858068440",
-    "via": "Derek Lee"
+    "info_at": "2026-12-30T02:36:57+00:00",
+    "ref": "2138102007567380955",
+    "via": "Zach Cavanagh"
    },
    "gameday": {
     "at": "2026-12-30T02:38:28+00:00",
@@ -7053,6 +7053,50 @@
    }
   },
   "TOR": {
+   "dfo": {
+    "at": "2026-12-30T02:43:46+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Ekman-Larsson",
+      "Tanev"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Marchenko",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "McKenna",
+      "Tavares",
+      "Paul"
+     ],
+     [
+      "Cowan",
+      "Sissons",
+      "Nylander"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2026-12-30T02:37:52+00:00",
+    "ref": "2138102237281099903",
+    "via": "David Alter"
+   },
    "gameday": {
     "at": "2026-12-30T02:39:32+00:00",
     "defense": [
