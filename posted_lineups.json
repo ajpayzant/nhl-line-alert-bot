@@ -6306,6 +6306,50 @@
    }
   },
   "PHI": {
+   "dfo": {
+    "at": "2026-12-30T02:23:44+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "York",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zegras",
+      "Dvorak",
+      "Konecny"
+     ],
+     [
+      "Foerster",
+      "Barkey",
+      "Knuble"
+     ],
+     [
+      "Bump",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Bunting",
+      "Couturier",
+      "Martone"
+     ]
+    ],
+    "goalie": "Vladar",
+    "info_at": "2026-12-30T02:16:37+00:00",
+    "ref": "2138096893188362263",
+    "via": "Jackie Spiegel"
+   },
    "gameday": {
     "at": "2026-12-30T02:17:29+00:00",
     "defense": [
