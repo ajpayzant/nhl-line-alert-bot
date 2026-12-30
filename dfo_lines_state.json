@@ -125,9 +125,9 @@
       "Werenski",
       "Williams"
     ],
-    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Nichushkin\", \"Fantilli\", \"Coyle\"], [\"Sillinger\", \"Monahan\", \"Garland\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Gudbranson\", \"Fabbro\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
-    "source": "",
-    "updated_at": "2026-12-29T17:57:18.998Z"
+    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Nichushkin\", \"Monahan\", \"Coyle\"], [\"Sillinger\", \"Fantilli\", \"Garland\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Gudbranson\", \"Fabbro\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020626",
+    "updated_at": "2026-12-30T14:21:43.634Z"
   },
   "CGY": {
     "goalie": "Wolf",
@@ -230,8 +230,8 @@
       "Steel"
     ],
     "signature": "[[[\"Kiviranta\", \"Hintz\", \"Hyry\"], [\"Hryckowian\", \"Johnston\", \"Benn\"], [\"Back\", \"Steel\", \"Perron\"], [\"Blackwell\", \"Seminoff\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Bichsel\", \"Myers\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Benn\", \"Heiskanen\", \"Hryckowian\"], [\"Capobianco\"]]",
-    "source": "https://x.com/MikeHeika/status/2137962452717547891?P7=Dwh98hLKaOh6ZlTQpZM&s=20",
-    "updated_at": "2026-12-29T17:24:43.851Z"
+    "source": "https://www.nhl.com/gamecenter/2026020627",
+    "updated_at": "2026-12-30T14:23:24.608Z"
   },
   "DET": {
     "goalie": "Tarasov",
@@ -361,7 +361,7 @@
     "updated_at": "2026-12-29T14:47:01.744Z"
   },
   "MTL": {
-    "goalie": "Dobes",
+    "goalie": "Fowler",
     "players": [
       "Anderson",
       "Beck",
@@ -381,9 +381,9 @@
       "Texier",
       "Xhekaj"
     ],
-    "signature": "[[[\"Caufield\", \"Suzuki\", \"Bolduc\"], [\"Texier\", \"Newhook\", \"Kapanen\"], [\"Kreider\", \"Evans\", \"Anderson\"], [\"Xhekaj\", \"Danault\", \"Beck\"]], [[\"Matheson\", \"Dobson\"], [\"Hutson\", \"Engstrom\"], [\"Xhekaj\", \"Carrier\"]], [\"Dobes\"], [\"Kreider\", \"Suzuki\", \"Bolduc\", \"Caufield\", \"Hutson\"]]",
-    "source": "https://x.com/CanadiensMTL/status/2138061182174949809/photo/1",
-    "updated_at": "2026-12-29T23:56:55.502Z"
+    "signature": "[[[\"Caufield\", \"Suzuki\", \"Bolduc\"], [\"Texier\", \"Newhook\", \"Kapanen\"], [\"Kreider\", \"Evans\", \"Anderson\"], [\"Xhekaj\", \"Danault\", \"Beck\"]], [[\"Hutson\", \"Dobson\"], [\"Matheson\", \"Carrier\"], [\"Xhekaj\", \"Engstrom\"]], [\"Fowler\"], [\"Kreider\", \"Suzuki\", \"Bolduc\", \"Caufield\", \"Hutson\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020626",
+    "updated_at": "2026-12-30T14:22:41.242Z"
   },
   "NJD": {
     "goalie": "Hellebuyck",
