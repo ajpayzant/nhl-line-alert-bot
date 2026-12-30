@@ -5261,6 +5261,39 @@
   }
  },
  "2026-12-30": {
+  "BUF": {
+   "gameday": {
+    "at": "2026-12-30T17:08:26+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Zucker",
+      "Kulich",
+      "Helenius"
+     ],
+     [
+      "Krebs",
+      "Danforth",
+      "Kozak"
+     ],
+     [
+      "Polin",
+      "Carrick",
+      "Malenstyn"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-30T17:07:18+00:00",
+    "ref": "2138321040077926415",
+    "via": "@ByMHarrington"
+   }
+  },
   "EDM": {
    "gameday": {
     "at": "2026-12-30T16:45:33+00:00",
