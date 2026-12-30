@@ -5736,6 +5736,50 @@
     "ref": "2137982254324568326",
     "via": "Amanda Stein"
    },
+   "gameday": {
+    "at": "2026-12-30T01:51:30+00:00",
+    "defense": [
+     [
+      "Siegenthaler",
+      "Hamilton"
+     ],
+     [
+      "Silaev",
+      "Kovacevic"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Boqvist",
+      "Glass",
+      "Bratt"
+     ],
+     [
+      "Mantha",
+      "Rodrigues",
+      "Noesen"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-30T01:50:53+00:00",
+    "ref": "2138090415165411553",
+    "via": "@InStilettos_NHL"
+   },
    "nhlcom": {
     "at": "2026-12-29T19:47:47+00:00",
     "defense": [
