@@ -5074,7 +5074,7 @@
   },
   "CGY": {
    "gameday": {
-    "at": "2026-12-29T17:43:32+00:00",
+    "at": "2026-12-30T00:37:43+00:00",
     "defense": [
      [
       "Middleton",
@@ -5097,14 +5097,14 @@
       "Gridin"
      ],
      [
-      "Farabee",
-      "Frost",
-      "Suniev"
-     ],
-     [
       "Sharangovich",
       "Backlund",
       "Coronato"
+     ],
+     [
+      "Farabee",
+      "Frost",
+      "Suniev"
      ],
      [
       "Strome",
@@ -5113,9 +5113,9 @@
      ]
     ],
     "goalie": "Wolf",
-    "info_at": "2026-12-29T17:42:27+00:00",
-    "ref": "2137967495407423604",
-    "via": "@SteinbergYYC"
+    "info_at": "2026-12-30T00:36:40+00:00",
+    "ref": "2138071739984933269",
+    "via": "@RyanNPike"
    },
    "nhlcom": {
     "at": "2026-12-29T17:49:39+00:00",
