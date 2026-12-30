@@ -5691,6 +5691,49 @@
    }
   },
   "LAK": {
+   "dfo": {
+    "at": "2026-12-30T21:03:43+00:00",
+    "defense": [
+     [
+      "Gustafsson",
+      "Clarke"
+     ],
+     [
+      "Edmundson",
+      "Doughty"
+     ],
+     [
+      "Dumoulin",
+      "Ceci"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Panarin",
+      "Laferriere",
+      "Kempe"
+     ],
+     [
+      "Fiala",
+      "Byfield",
+      "Zuccarello"
+     ],
+     [
+      "Moore",
+      "Haula",
+      "Armia"
+     ],
+     [
+      "Lee",
+      "Laughton",
+      "Turcotte"
+     ]
+    ],
+    "goalie": "Forsberg",
+    "info_at": "2026-12-30T20:59:24+00:00",
+    "via": "Zach Dooley"
+   },
    "nhlcom": {
     "at": "2026-12-30T18:36:25+00:00",
     "defense": [
