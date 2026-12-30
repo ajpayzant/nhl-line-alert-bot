@@ -5425,6 +5425,50 @@
    }
   },
   "CGY": {
+   "dfo": {
+    "at": "2026-12-30T18:08:40+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Nemec"
+     ],
+     [
+      "Hanley",
+      "Whitecloud"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Farabee",
+      "Frost",
+      "Suniev"
+     ],
+     [
+      "Strome",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-30T17:29:48+00:00",
+    "ref": "2138326702837334141",
+    "via": "Pat Steinberg"
+   },
    "gameday": {
     "at": "2026-12-30T17:30:38+00:00",
     "defense": [
@@ -5827,6 +5871,50 @@
    }
   },
   "VAN": {
+   "dfo": {
+    "at": "2026-12-30T18:08:40+00:00",
+    "defense": [
+     [
+      "?Pettersson",
+      "Hronek"
+     ],
+     [
+      "Oleksiak",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Ohgren",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Fix-Wolansky",
+      "Quillan",
+      "Lekkerimäki"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Gallagher"
+     ]
+    ],
+    "goalie": "Meriläinen",
+    "info_at": "2026-12-30T17:42:07+00:00",
+    "ref": "2138329803191398494",
+    "via": "Ben Kuzma"
+   },
    "gameday": {
     "at": "2026-12-30T17:39:51+00:00",
     "defense": [
