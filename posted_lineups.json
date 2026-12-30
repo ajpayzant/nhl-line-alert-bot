@@ -6965,6 +6965,50 @@
     "ref": "2137624440443896160",
     "via": "@SinBinVegas"
    },
+   "gameday": {
+    "at": "2026-12-30T00:56:31+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ],
+     [
+      "Wotherspoon",
+      "Coghlan"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connelly",
+      "Eichel",
+      "Marner"
+     ],
+     [
+      "Barbashev",
+      "Karlsson",
+      "Stone"
+     ],
+     [
+      "Lavoie",
+      "Hertl",
+      "Bowman"
+     ],
+     [
+      "Rondbjerg",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hill",
+    "info_at": "2026-12-30T00:55:26+00:00",
+    "ref": "2138076462976737768",
+    "via": "@SinBinVegas"
+   },
    "nhlcom": {
     "at": "2026-12-29T17:27:27+00:00",
     "defense": [
