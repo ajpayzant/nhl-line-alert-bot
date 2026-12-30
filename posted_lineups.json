@@ -5562,6 +5562,52 @@
     "via": "@RussoHockey"
    }
   },
+  "MTL": {
+   "dfo": {
+    "at": "2026-12-30T17:58:41+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Dobson"
+     ],
+     [
+      "Matheson",
+      "Carrier"
+     ],
+     [
+      "Xhekaj",
+      "Engstrom"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Bolduc"
+     ],
+     [
+      "Texier",
+      "Newhook",
+      "Kapanen"
+     ],
+     [
+      "Kreider",
+      "Evans",
+      "Anderson"
+     ],
+     [
+      "Xhekaj",
+      "Danault",
+      "Beck"
+     ]
+    ],
+    "goalie": "Fowler",
+    "info_at": "2026-12-30T17:07:26+00:00",
+    "ref": "2138321073070301250",
+    "via": "Marc-Olivier Cook"
+   }
+  },
   "NYI": {
    "nhlcom": {
     "at": "2026-12-30T14:00:48+00:00",
