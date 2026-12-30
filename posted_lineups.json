@@ -5261,6 +5261,52 @@
   }
  },
  "2026-12-30": {
+  "EDM": {
+   "gameday": {
+    "at": "2026-12-30T16:45:33+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Emberson"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Walman",
+      "?Brown"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Savoie",
+      "Michaels",
+      "Brazeau"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2026-12-30T16:45:20+00:00",
+    "ref": "2138315509183414315",
+    "via": "@Bob_Stauffer"
+   }
+  },
   "NYI": {
    "nhlcom": {
     "at": "2026-12-30T14:00:48+00:00",
