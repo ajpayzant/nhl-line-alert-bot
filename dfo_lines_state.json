@@ -78,7 +78,7 @@
     "updated_at": "2026-12-30T04:00:14.388Z"
   },
   "CAR": {
-    "goalie": "Bussi",
+    "goalie": "Kochetkov",
     "players": [
       "Aho",
       "Blake",
@@ -99,9 +99,9 @@
       "Svechnikov",
       "Walker"
     ],
-    "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Martinook\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Bussi\"], [\"Svechnikov\", \"Aho\", \"Blake\", \"Jarvis\", \"Gostisbehere\"]]",
-    "source": "https://x.com/WaltRuff/status/2138058005816185162",
-    "updated_at": "2026-12-29T23:45:25.468Z"
+    "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Martinook\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Kochetkov\"], [\"Svechnikov\", \"Aho\", \"Blake\", \"Jarvis\", \"Gostisbehere\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020630",
+    "updated_at": "2026-12-30T14:59:18.240Z"
   },
   "CBJ": {
     "goalie": "Greaves",
@@ -178,8 +178,8 @@
       "Vlasic"
     ],
     "signature": "[[[\"Frondell\", \"Kantserov\", \"Bertuzzi\"], [\"Moore\", \"Nazar\", \"Donato\"], [\"Greenway\", \"Greene\", \"Teravainen\"], [\"Smith\", \"Glendening\", \"Mangiapane\"]], [[\"Vlasic\", \"Rinzel\"], [\"Kaiser\", \"Cole\"], [\"Del Mastro\", \"Levshunov\"]], [\"Knight\"], [\"Bertuzzi\", \"Nazar\", \"Kantserov\", \"Rinzel\", \"Frondell\"]]",
-    "source": "https://x.com/kalenalumpkins/status/2138071895698186577",
-    "updated_at": "2026-12-30T00:39:06.527Z"
+    "source": "https://www.nhl.com/gamecenter/2026020631",
+    "updated_at": "2026-12-30T15:01:55.151Z"
   },
   "COL": {
     "goalie": "Wedgewood",
@@ -542,7 +542,7 @@
     "updated_at": "2026-12-30T02:21:47.046Z"
   },
   "PIT": {
-    "goalie": "Murashov",
+    "goalie": "Silovs",
     "players": [
       "Calvert",
       "Carlile",
@@ -563,9 +563,9 @@
       "Zonnon",
       "van Riemsdyk"
     ],
-    "signature": "[[[\"Robertson\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Zonnon\", \"Koivunen\"], [\"Soderblom\", \"Dewar\", \"Calvert\"]], [[\"Stastney\", \"Karlsson\"], [\"Carlile\", \"Korczak\"], [\"van Riemsdyk\", \"Letang\"]], [\"Murashov\"], [\"Rust\", \"Crosby\", \"Novak\", \"Karlsson\", \"Malkin\"]]",
-    "source": "https://x.com/penguins/status/2138056476958855265/photo/1",
-    "updated_at": "2026-12-29T23:44:28.726Z"
+    "signature": "[[[\"Robertson\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Zonnon\", \"Koivunen\"], [\"Soderblom\", \"Dewar\", \"Calvert\"]], [[\"Stastney\", \"Karlsson\"], [\"Carlile\", \"Korczak\"], [\"van Riemsdyk\", \"Letang\"]], [\"Silovs\"], [\"Rust\", \"Crosby\", \"Novak\", \"Karlsson\", \"Malkin\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020630",
+    "updated_at": "2026-12-30T15:00:11.154Z"
   },
   "SEA": {
     "goalie": "Daccord",
@@ -594,7 +594,7 @@
     "updated_at": "2026-12-30T04:01:15.279Z"
   },
   "SJS": {
-    "goalie": "Comrie",
+    "goalie": "Nedeljkovic",
     "players": [
       "Cagnoni",
       "Celebrini",
@@ -615,9 +615,9 @@
       "Trouba",
       "Wennberg"
     ],
-    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Sherwood\"], [\"Marchment\", \"Gaudette\", \"Graf\"], [\"Goodrow\", \"Giles\", \"Dellandrea\"]], [[\"Nurse\", \"Cagnoni\"], [\"Dickinson\", \"Trouba\"], [\"Orlov\", \"Kesselring\"]], [\"Comrie\"], [\"Stenberg\", \"Wennberg\", \"Smith\", \"Celebrini\", \"Cagnoni\"]]",
-    "source": "https://x.com/curtispashelka/status/2138040118883811735",
-    "updated_at": "2026-12-29T23:24:22.540Z"
+    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Toffoli\", \"Wennberg\", \"Sherwood\"], [\"Marchment\", \"Gaudette\", \"Graf\"], [\"Goodrow\", \"Giles\", \"Dellandrea\"]], [[\"Nurse\", \"Cagnoni\"], [\"Dickinson\", \"Trouba\"], [\"Orlov\", \"Kesselring\"]], [\"Nedeljkovic\"], [\"Stenberg\", \"Wennberg\", \"Smith\", \"Celebrini\", \"Cagnoni\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020632",
+    "updated_at": "2026-12-30T15:02:59.864Z"
   },
   "STL": {
     "goalie": "Hofer",
@@ -772,8 +772,8 @@
       "Wotherspoon"
     ],
     "signature": "[[[\"Connelly\", \"Eichel\", \"Marner\"], [\"Barbashev\", \"Karlsson\", \"Stone\"], [\"Lavoie\", \"Hertl\", \"Bowman\"], [\"Rondbjerg\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Lauzon\", \"Hanifin\"], [\"Wotherspoon\", \"Coghlan\"]], [\"Hill\"], [\"Stone\", \"Hertl\", \"Connelly\", \"Eichel\", \"Marner\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020619",
-    "updated_at": "2026-12-29T14:46:11.075Z"
+    "source": "https://www.nhl.com/gamecenter/2026020631",
+    "updated_at": "2026-12-30T15:00:58.456Z"
   },
   "WPG": {
     "goalie": "Skinner",
