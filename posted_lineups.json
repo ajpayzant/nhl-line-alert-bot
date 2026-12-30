@@ -5382,6 +5382,51 @@
     "ref": "2137962452717547891",
     "via": "Projected"
    },
+   "gameday": {
+    "at": "2026-12-30T00:13:32+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Bichsel",
+      "Myers"
+     ]
+    ],
+    "extra": [
+     "Capobianco"
+    ],
+    "forwards": [
+     [
+      "Kiviranta",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Benn"
+     ],
+     [
+      "Bäck",
+      "Steel",
+      "Perron"
+     ],
+     [
+      "Seminoff",
+      "Blackwell"
+     ]
+    ],
+    "goalie": "Oettinger",
+    "info_at": "2026-12-30T00:13:18+00:00",
+    "ref": "2138065859373654263",
+    "via": "@MikeHeika"
+   },
    "nhlcom": {
     "at": "2026-12-29T18:01:27+00:00",
     "defense": [
