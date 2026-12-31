@@ -4314,6 +4314,52 @@
   }
  },
  "2026-12-31": {
+  "ANA": {
+   "dfo": {
+    "at": "2026-12-31T19:16:40+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Hinds",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Nesterenko",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Myatovic",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Wahlberg",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Dostal",
+    "info_at": "2026-12-31T18:54:07+00:00",
+    "ref": "2138710306444710277",
+    "via": "Zach Cavanagh"
+   }
+  },
   "BOS": {
    "dfo": {
     "at": "2026-12-31T18:01:40+00:00",

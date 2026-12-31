@@ -9,10 +9,10 @@
       "Granlund",
       "Greer",
       "Helleson",
+      "Hinds",
       "Killorn",
       "Lacombe",
       "Luneau",
-      "Mintyukov",
       "Moore",
       "Myatovic",
       "Nesterenko",
@@ -21,9 +21,9 @@
       "Solberg",
       "Wahlberg"
     ],
-    "signature": "[[[\"Nesterenko\", \"Carlsson\", \"Gauthier\"], [\"Killorn\", \"Granlund\", \"Sennecke\"], [\"Myatovic\", \"Poehling\", \"Caulfield\"], [\"Greer\", \"Wahlberg\", \"Colangelo\"]], [[\"Lacombe\", \"Moore\"], [\"Solberg\", \"Luneau\"], [\"Mintyukov\", \"Helleson\"]], [\"Dostal\"], [\"Sennecke\", \"Carlsson\", \"Granlund\", \"Lacombe\", \"Gauthier\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020636",
-    "updated_at": "2026-12-30T15:13:32.291Z"
+    "signature": "[[[\"Nesterenko\", \"Carlsson\", \"Gauthier\"], [\"Killorn\", \"Granlund\", \"Sennecke\"], [\"Myatovic\", \"Poehling\", \"Caulfield\"], [\"Greer\", \"Wahlberg\", \"Colangelo\"]], [[\"Lacombe\", \"Moore\"], [\"Solberg\", \"Luneau\"], [\"Hinds\", \"Helleson\"]], [\"Dostal\"], [\"Sennecke\", \"Carlsson\", \"Granlund\", \"Lacombe\", \"Gauthier\"]]",
+    "source": "https://x.com/ZachCav/status/2138710306444710277",
+    "updated_at": "2026-12-31T19:11:38.112Z"
   },
   "BOS": {
     "goalie": "DiPietro",
