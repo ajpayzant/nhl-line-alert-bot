@@ -655,9 +655,9 @@
       "Crozier",
       "Girgensons",
       "Goncalves",
+      "Guentzel",
       "Hedman",
       "James",
-      "Kucherov",
       "McDonagh",
       "Mercuri",
       "Mikheyev",
@@ -667,9 +667,9 @@
       "Sabourin",
       "Viel"
     ],
-    "signature": "[[[\"Goncalves\", \"Point\", \"Kucherov\"], [\"Mikheyev\", \"Cirelli\", \"Girgensons\"], [\"Pelletier\", \"James\", \"Abruzzese\"], [\"Viel\", \"Mercuri\", \"Sabourin\"]], [[\"Moser\", \"Carlson\"], [\"McDonagh\", \"Cernak\"], [\"Hedman\", \"Crozier\"]], [\"Hildeby\"], [\"Goncalves\", \"Cirelli\", \"Kucherov\", \"Point\", \"Carlson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020628",
-    "updated_at": "2026-12-30T14:26:54.730Z"
+    "signature": "[[[\"Guentzel\", \"Point\", \"Goncalves\"], [\"Mikheyev\", \"Cirelli\", \"Girgensons\"], [\"Pelletier\", \"James\", \"Abruzzese\"], [\"Viel\", \"Mercuri\", \"Sabourin\"]], [[\"Moser\", \"Carlson\"], [\"McDonagh\", \"Cernak\"], [\"Hedman\", \"Crozier\"]], [\"Hildeby\"], [\"Guentzel\", \"Cirelli\", \"Goncalves\", \"Point\", \"Carlson\"]]",
+    "source": "",
+    "updated_at": "2026-12-31T03:49:46.395Z"
   },
   "TOR": {
     "goalie": "Bobrovsky",
