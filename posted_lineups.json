@@ -4315,6 +4315,50 @@
  },
  "2026-12-31": {
   "BOS": {
+   "dfo": {
+    "at": "2026-12-31T18:01:40+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Lohrei",
+      "Jokiharju"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Geekie",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Khusnutdinov",
+      "Poitras",
+      "Peterka"
+     ],
+     [
+      "Mittelstadt",
+      "Minten",
+      "Hagens"
+     ],
+     [
+      "Jeannot",
+      "Ivan",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "DiPietro",
+    "info_at": "2026-12-31T16:01:11+00:00",
+    "ref": "2138666786283196668",
+    "via": "Jack Studley"
+   },
    "gameday": {
     "at": "2026-12-31T16:32:30+00:00",
     "defense": [
@@ -4449,6 +4493,50 @@
    }
   },
   "CGY": {
+   "dfo": {
+    "at": "2026-12-31T18:01:40+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Nemec"
+     ],
+     [
+      "Hanley",
+      "Whitecloud"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Farabee",
+      "Frost",
+      "Suniev"
+     ],
+     [
+      "Strome",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-31T17:15:29+00:00",
+    "ref": "2138685488290804066",
+    "via": "Pat Steinberg"
+   },
    "gameday": {
     "at": "2026-12-31T17:32:45+00:00",
     "defense": [
@@ -4495,6 +4583,50 @@
    }
   },
   "CHI": {
+   "dfo": {
+    "at": "2026-12-31T18:01:41+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Teravainen",
+      "Greene",
+      "Kane"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2026-12-31T17:01:29+00:00",
+    "ref": "2138681962420109623",
+    "via": "Ben Pope"
+   },
    "gameday": {
     "at": "2026-12-31T17:03:33+00:00",
     "defense": [
@@ -4675,6 +4807,50 @@
    }
   },
   "MIN": {
+   "dfo": {
+    "at": "2026-12-31T18:01:41+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Spurgeon"
+     ],
+     [
+      "Brodin",
+      "Faber"
+     ],
+     [
+      "Maatta",
+      "Kiersted"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Hartman",
+      "Shabanov"
+     ],
+     [
+      "Yurov",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Foligno",
+      "Foligno",
+      "?Lorenz"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2026-12-31T16:23:52+00:00",
+    "ref": "2138672496513847480",
+    "via": "Joe Smith"
+   },
    "gameday": {
     "at": "2026-12-31T16:31:41+00:00",
     "defense": [
