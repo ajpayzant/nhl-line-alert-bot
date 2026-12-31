@@ -4358,6 +4358,50 @@
     "info_at": "2026-12-31T18:54:07+00:00",
     "ref": "2138710306444710277",
     "via": "Zach Cavanagh"
+   },
+   "gameday": {
+    "at": "2026-12-31T19:20:29+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Hinds",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Nesterenko",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Myatovic",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Wahlberg",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-31T19:20:15+00:00",
+    "ref": "2138716885961118111",
+    "via": "@ZachCav"
    }
   },
   "BOS": {
@@ -5861,6 +5905,50 @@
     "goalie": "Hofer",
     "info_at": "2026-12-31T18:56:33+00:00",
     "via": "Chris Pinkert"
+   },
+   "gameday": {
+    "at": "2026-12-31T19:20:30+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Stenberg"
+     ],
+     [
+      "Kaskimaki",
+      "Holloway",
+      "Buchnevich"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2026-12-31T19:20:21+00:00",
+    "ref": "2138716911340814510",
+    "via": "@jprutherford"
    },
    "nhlcom": {
     "at": "2026-12-31T13:51:19+00:00",
