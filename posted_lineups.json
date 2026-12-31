@@ -4717,6 +4717,50 @@
    }
   },
   "DAL": {
+   "dfo": {
+    "at": "2026-12-31T18:07:02+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Bichsel",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Seguin",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Steel",
+      "Blackwell"
+     ],
+     [
+      "Perron",
+      "Bäck",
+      "Seminoff"
+     ]
+    ],
+    "goalie": "DeSmith",
+    "info_at": "2026-12-31T16:33:11+00:00",
+    "ref": "2138674841590902795",
+    "via": "Robert Tiffin"
+   },
    "gameday": {
     "at": "2026-12-31T16:36:28+00:00",
     "defense": [
@@ -4938,6 +4982,52 @@
     ],
     "goalie": "Fowler",
     "info_at": "2026-12-31T13:51:13+00:00"
+   }
+  },
+  "NYR": {
+   "dfo": {
+    "at": "2026-12-31T18:07:02+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Morrow"
+     ],
+     [
+      "Robertson",
+      "Durzi"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Perreault",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Dorofeyev"
+     ],
+     [
+      "Cuylle",
+      "McLeod",
+      "Tarasenko"
+     ],
+     [
+      "Veleno",
+      "Laba",
+      "Chmelar"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2026-12-31T17:32:55+00:00",
+    "ref": "2138689874421252532",
+    "via": "Vince Mercogliano"
    }
   },
   "OTT": {
