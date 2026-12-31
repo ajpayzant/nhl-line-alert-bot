@@ -5881,7 +5881,7 @@
   },
   "LAK": {
    "dfo": {
-    "at": "2026-12-30T21:03:43+00:00",
+    "at": "2026-12-31T03:03:44+00:00",
     "defense": [
      [
       "Gustafsson",
@@ -5905,7 +5905,7 @@
      ],
      [
       "Fiala",
-      "Byfield",
+      "Turcotte",
       "Zuccarello"
      ],
      [
@@ -5916,11 +5916,12 @@
      [
       "Lee",
       "Laughton",
-      "Turcotte"
+      "Perry"
      ]
     ],
     "goalie": "Forsberg",
-    "info_at": "2026-12-30T20:59:24+00:00",
+    "info_at": "2026-12-31T02:58:16+00:00",
+    "ref": "2138469759922692544",
     "via": "Zach Dooley"
    },
    "gameday": {
@@ -6499,6 +6500,50 @@
    }
   },
   "UTA": {
+   "dfo": {
+    "at": "2026-12-31T03:03:44+00:00",
+    "defense": [
+     [
+      "Sergachev",
+      "Weegar"
+     ],
+     [
+      "Simashev",
+      "Peeke"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Schmaltz",
+      "Crouse"
+     ],
+     [
+      "Yamamoto",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Lee",
+      "Trocheck",
+      "Borikov"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "Stenlund"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-30T23:38:25+00:00",
+    "ref": "2138419468812611897",
+    "via": "Brogan Houston"
+   },
    "gameday": {
     "at": "2026-12-30T23:41:42+00:00",
     "defense": [
