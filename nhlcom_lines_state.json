@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-31T05:48:05.606Z",
+ "article_updated": "2026-12-31T13:51:13.594Z",
  "lineups": {
   "2026-12-28:BUF": {
    "article_updated": "2026-12-28T17:29:41.48Z",
@@ -2214,6 +2214,582 @@
    "scratched": [
     "Jack St. Ivany",
     "Timothy Liljegren"
+   ]
+  },
+  "2026-12-31:CAR": {
+   "article_updated": "2026-12-31T13:51:13.594Z",
+   "defense": [
+    [
+     "Jaccob Slavin",
+     "Jalen Chatfield"
+    ],
+    [
+     "K'Andre Miller",
+     "Sean Walker"
+    ],
+    [
+     "Shayne Gostisbehere",
+     "Alexander Nikishin"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "William Carrier",
+     "Sebastian Aho",
+     "Andrei Svechnikov"
+    ],
+    [
+     "Taylor Hall",
+     "Logan Stankoven",
+     "Jackson Blake"
+    ],
+    [
+     "Nikolaj Ehlers",
+     "Jordan Staal",
+     "Seth Jarvis"
+    ],
+    [
+     "Eric Robinson",
+     "Mark Jankowski",
+     "Jordan Martinook"
+    ]
+   ],
+   "goalies": [
+    "Brandon Bussi",
+    "Pyotr Kochetkov"
+   ],
+   "scratched": [
+    "Juuso Välimäki",
+    "Jesperi Kotkaniemi",
+    "Nicolas Deslauriers"
+   ]
+  },
+  "2026-12-31:CBJ": {
+   "article_updated": "2026-12-31T13:51:13.594Z",
+   "defense": [
+    [
+     "Zach Werenski",
+     "Damon Severson"
+    ],
+    [
+     "Ivan Provorov",
+     "Denton Mateychuk"
+    ],
+    [
+     "Erik Gudbranson",
+     "Dante Fabbro"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Matthew Knies",
+     "Luca Del Bel Belluz",
+     "Kent Johnson"
+    ],
+    [
+     "Cole Sillinger",
+     "Adam Fantilli",
+     "Conor Garland"
+    ],
+    [
+     "Sean Monahan",
+     "Charlie Coyle",
+     "Valeri Nichushkin"
+    ],
+    [
+     "Mikael Pyyhtia",
+     "Isac Lundeström",
+     "Jack Williams"
+    ]
+   ],
+   "goalies": [
+    "Cam Talbot",
+    "Jet Greaves"
+   ],
+   "scratched": [
+    "Ryan Lomberg",
+    "Jake Christiansen"
+   ]
+  },
+  "2026-12-31:COL": {
+   "article_updated": "2026-12-31T13:51:13.594Z",
+   "defense": [
+    [
+     "Brett Kulak",
+     "Cale Makar"
+    ],
+    [
+     "Devon Toews",
+     "Sam Malinski"
+    ],
+    [
+     "Josh Manson",
+     "Brent Burns"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Artturi Lehkonen",
+     "Nathan MacKinnon",
+     "Martin Necas"
+    ],
+    [
+     "Gabriel Landeskog",
+     "Brock Nelson",
+     "T.J. Hughes"
+    ],
+    [
+     "Jaden Schwartz",
+     "Nazem Kadri",
+     "Parker Kelly"
+    ],
+    [
+     "Zachary L'Heureux",
+     "Nicolas Roy",
+     "Logan O'Connor"
+    ]
+   ],
+   "goalies": [
+    "Scott Wedgewood",
+    "Ilya Nabokov"
+   ],
+   "scratched": [
+    "Mike Reilly",
+    "Noah Juulsen",
+    "Fedor Svechkov"
+   ]
+  },
+  "2026-12-31:DET": {
+   "article_updated": "2026-12-31T13:51:13.594Z",
+   "defense": [
+    [
+     "Albert Johansson",
+     "Moritz Seider"
+    ],
+    [
+     "Simon Edvinsson",
+     "Justin Faulk"
+    ],
+    [
+     "Ben Chiarot",
+     "Anton Johansson"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Alex DeBrincat",
+     "Emmitt Finnie",
+     "Michael Brandsegg-Nygård"
+    ],
+    [
+     "Marco Kasper",
+     "Andrew Copp",
+     "Lucas Raymond"
+    ],
+    [
+     "J.T. Compher",
+     "Kirby Dach",
+     "Keegan Kolesar"
+    ],
+    [
+     "Dylan James",
+     "Nate Danielson",
+     "Carter Mazur"
+    ]
+   ],
+   "goalies": [
+    "Michal Postava",
+    "Daniil Tarasov"
+   ],
+   "scratched": [
+    "John Gibson",
+    "William Wallinder",
+    "Michael Rasmussen"
+   ]
+  },
+  "2026-12-31:MTL": {
+   "article_updated": "2026-12-31T13:51:13.594Z",
+   "defense": [
+    [
+     "Mike Matheson",
+     "Noah Dobson"
+    ],
+    [
+     "Lane Hutson",
+     "Alexandre Carrier"
+    ],
+    [
+     "Arber Xhekaj",
+     "Adam Engstrom"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Cole Caufield",
+     "Nick Suzuki",
+     "Zachary Bolduc"
+    ],
+    [
+     "Alexandre Texier",
+     "Alex Newhook",
+     "Oliver Kapanen"
+    ],
+    [
+     "Chris Kreider",
+     "Jake Evans",
+     "Josh Anderson"
+    ],
+    [
+     "Florian Xhekaj",
+     "Phillip Danault",
+     "Owen Beck"
+    ]
+   ],
+   "goalies": [
+    "Jacob Fowler",
+    "Jakub Dobes"
+   ],
+   "scratched": [
+    "David Reinbacher",
+    "Brett Berard"
+   ]
+  },
+  "2026-12-31:OTT": {
+   "article_updated": "2026-12-31T13:51:13.594Z",
+   "defense": [
+    [
+     "Jake Sanderson",
+     "Artem Zub"
+    ],
+    [
+     "Thomas Chabot",
+     "Jordan Spence"
+    ],
+    [
+     "Tyler Kleven",
+     "Nikolas Matinpalo"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Fabian Zetterlund",
+     "Tim Stützle",
+     "Dylan Cozens"
+    ],
+    [
+     "Andre Burakovsky",
+     "Shane Pinto",
+     "Drake Batherson"
+    ],
+    [
+     "Michael Amadio",
+     "Ridly Greig",
+     "Claude Giroux"
+    ],
+    [
+     "Nick Cousins",
+     "Stephen Halliday",
+     "Hayden Hodgson"
+    ]
+   ],
+   "goalies": [
+    "Samuel Ersson",
+    "Linus Ullmark"
+   ],
+   "scratched": [
+    "Philip Tomasino"
+   ]
+  },
+  "2026-12-31:PIT": {
+   "article_updated": "2026-12-31T13:51:13.594Z",
+   "defense": [
+    [
+     "Spencer Stastney",
+     "Erik Karlsson"
+    ],
+    [
+     "Declan Carlile",
+     "Kaedan Korczak"
+    ],
+    [
+     "Trevor van Riemsdyk",
+     "Kris Letang"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Nick Robertson",
+     "Sidney Crosby",
+     "Bryan Rust"
+    ],
+    [
+     "Tommy Novak",
+     "Ben Kindel",
+     "Evgeni Malkin"
+    ],
+    [
+     "Rutger McGroarty",
+     "Bill Zonnon",
+     "Ville Koivunen"
+    ],
+    [
+     "Elmer Soderblom",
+     "Connor Dewar",
+     "Atley Calvert"
+    ]
+   ],
+   "goalies": [
+    "Arturs Silovs",
+    "Sergei Murashov"
+   ],
+   "scratched": [
+    "Nick Blankenburg",
+    "Hendrix Lapierre"
+   ]
+  },
+  "2026-12-31:STL": {
+   "article_updated": "2026-12-31T13:51:13.594Z",
+   "defense": [
+    [
+     "Philip Broberg",
+     "Colton Parayko"
+    ],
+    [
+     "Justin Barron",
+     "Logan Mailloux"
+    ],
+    [
+     "Cam Fowler",
+     "Brandon Carlo"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Jake Neighbours",
+     "Robert Thomas",
+     "Jimmy Snuggerud"
+    ],
+    [
+     "Connor McMichael",
+     "Mason McTavish",
+     "Jonatan Berggren"
+    ],
+    [
+     "Aleksanteri Kaskimaki",
+     "Dylan Holloway",
+     "Pavel Buchnevich"
+    ],
+    [
+     "Alexey Toropchenko",
+     "Pius Suter",
+     "Ross Johnston"
+    ]
+   ],
+   "goalies": [
+    "Joel Hofer",
+    "Jordan Binnington"
+   ],
+   "scratched": [
+    "Otto Stenberg",
+    "Tyler Tucker"
+   ]
+  },
+  "2026-12-31:TBL": {
+   "article_updated": "2026-12-31T13:51:13.594Z",
+   "defense": [
+    [
+     "J.J. Moser",
+     "John Carlson"
+    ],
+    [
+     "Ryan McDonagh",
+     "Erik Cernak"
+    ],
+    [
+     "Victor Hedman",
+     "Max Crozier"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Gage Goncalves",
+     "Brayden Point",
+     "Dominic James"
+    ],
+    [
+     "Brandon Hagel",
+     "Anthony Cirelli",
+     "Jakob Pelletier"
+    ],
+    [
+     "Jeffrey Viel",
+     "Zemgus Girgensons",
+     "Ilya Mikheyev"
+    ],
+    [
+     "Nick Abruzzese",
+     "Lucas Mercuri",
+     "Scott Sabourin"
+    ]
+   ],
+   "goalies": [
+    "Andrei Vasilevskiy",
+    "Dennis Hildeby"
+   ],
+   "scratched": []
+  },
+  "2026-12-31:UTA": {
+   "article_updated": "2026-12-31T13:51:13.594Z",
+   "defense": [
+    [
+     "Mikhail Sergachev",
+     "MacKenzie Weegar"
+    ],
+    [
+     "Dmitri Simashev",
+     "Andrew Peeke"
+    ],
+    [
+     "Nate Schmidt",
+     "John Marino"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Clayton Keller",
+     "Nick Schmaltz",
+     "Lawson Crouse"
+    ],
+    [
+     "Dylan Guenther",
+     "Logan Cooley",
+     "Kailer Yamamoto"
+    ],
+    [
+     "Anders Lee",
+     "Vincent Trocheck",
+     "Yegor Borikov"
+    ],
+    [
+     "Jack McBain",
+     "Barrett Hayton",
+     "Kevin Stenlund"
+    ]
+   ],
+   "goalies": [
+    "Karel Vejmelka",
+    "Sebastian Cossa"
+   ],
+   "scratched": [
+    "Nick DeSimone",
+    "Liam O'Brien",
+    "Zac Jones"
+   ]
+  },
+  "2026-12-31:VGK": {
+   "article_updated": "2026-12-31T13:51:13.594Z",
+   "defense": [
+    [
+     "Shea Theodore",
+     "Brayden McNabb"
+    ],
+    [
+     "Jeremy Lauzon",
+     "Noah Hanifin"
+    ],
+    [
+     "Parker Wotherspoon",
+     "Dylan Coghlan"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Trevor Connelly",
+     "Jack Eichel",
+     "Mitch Marner"
+    ],
+    [
+     "Ivan Barbashev",
+     "William Karlsson",
+     "Mark Stone"
+    ],
+    [
+     "Raphael Lavoie",
+     "Tomas Hertl",
+     "Braeden Bowman"
+    ],
+    [
+     "Jonas Rondbjerg",
+     "Nic Dowd",
+     "Marc Gatcomb"
+    ]
+   ],
+   "goalies": [
+    "Carter Hart",
+    "Adin Hill"
+   ],
+   "scratched": [
+    "Viliam Kmec"
+   ]
+  },
+  "2026-12-31:WSH": {
+   "article_updated": "2026-12-31T13:51:13.594Z",
+   "defense": [
+    [
+     "Jakob Chychrun",
+     "Matt Roy"
+    ],
+    [
+     "Martin Fehérváry",
+     "Rasmus Sandin"
+    ],
+    [
+     "Cole Hutson",
+     "Vincent Desharnais"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Alex Ovechkin",
+     "Dylan Strome",
+     "Anthony Beauvillier"
+    ],
+    [
+     "Aliaksei Protas",
+     "Pierre-Luc Dubois",
+     "Tom Wilson"
+    ],
+    [
+     "Ryan Leonard",
+     "Ilya Protas",
+     "Alex Tuch"
+    ],
+    [
+     "Ivan Miroshnichenko",
+     "Justin Sourdif",
+     "Jordan Kyrou"
+    ]
+   ],
+   "goalies": [
+    "Charlie Lindgren",
+    "Logan Thompson"
+   ],
+   "scratched": [
+    "Jack St. Ivany",
+    "Timothy Liljegren",
+    "Ethen Frank"
    ]
   }
  },
