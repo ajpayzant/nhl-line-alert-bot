@@ -5262,6 +5262,50 @@
  },
  "2026-12-30": {
   "BOS": {
+   "dfo": {
+    "at": "2026-12-31T00:23:45+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Lohrei",
+      "Jokiharju"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Geekie",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Peterka",
+      "Poitras",
+      "Khusnutdinov"
+     ],
+     [
+      "Mittelstadt",
+      "Minten",
+      "Hagens"
+     ],
+     [
+      "Jeannot",
+      "Ivan",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "DiPietro",
+    "info_at": "2026-12-31T00:14:06+00:00",
+    "ref": "2138428445789176311",
+    "via": "Russ Macias"
+   },
    "gameday": {
     "at": "2026-12-31T00:14:39+00:00",
     "defense": [
