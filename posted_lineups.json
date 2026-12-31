@@ -5294,6 +5294,52 @@
     "info_at": "2026-12-31T13:51:13+00:00"
    }
   },
+  "WPG": {
+   "dfo": {
+    "at": "2026-12-31T18:11:35+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "DeMelo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Gregor",
+      "Lowry",
+      "Iafallo"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-12-31T17:41:10+00:00",
+    "ref": "2138691948672381058",
+    "via": "Mitchell Clinton"
+   }
+  },
   "WSH": {
    "nhlcom": {
     "at": "2026-12-31T13:51:19+00:00",
