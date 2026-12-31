@@ -5733,6 +5733,47 @@
     "info_at": "2026-12-31T13:51:13+00:00"
    }
   },
+  "SJS": {
+   "gameday": {
+    "at": "2026-12-31T19:17:19+00:00",
+    "defense": [
+     [
+      "Cagnoni",
+      "Nurse"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Kesselring"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Gaudette",
+      "Smith"
+     ],
+     [
+      "Marchment",
+      "Wennberg",
+      "Sherwood"
+     ],
+     [
+      "Toffoli",
+      "Misa",
+      "Graf"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-31T19:16:47+00:00",
+    "ref": "2138716012925050985",
+    "via": "@CurtisPashelka"
+   }
+  },
   "STL": {
    "dfo": {
     "at": "2026-12-31T18:56:41+00:00",
