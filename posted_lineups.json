@@ -4314,6 +4314,52 @@
   }
  },
  "2026-12-31": {
+  "BOS": {
+   "gameday": {
+    "at": "2026-12-31T16:32:30+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Lohrei",
+      "Jokiharju"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Geekie",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Peterka",
+      "Poitras",
+      "Khusnutdinov"
+     ],
+     [
+      "Mittelstadt",
+      "Minten",
+      "Hagens"
+     ],
+     [
+      "Jeannot",
+      "Ivan",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-31T16:31:38+00:00",
+    "ref": "2138674452749504955",
+    "via": "@bellefraser1"
+   }
+  },
   "CAR": {
    "nhlcom": {
     "at": "2026-12-31T13:51:19+00:00",
