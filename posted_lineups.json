@@ -6170,6 +6170,94 @@
    }
   },
   "VGK": {
+   "dfo": {
+    "at": "2026-12-31T19:41:43+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ],
+     [
+      "Wotherspoon",
+      "Coghlan"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Marner",
+      "Eichel",
+      "Bowman"
+     ],
+     [
+      "Barbashev",
+      "Karlsson",
+      "Stone"
+     ],
+     [
+      "Connelly",
+      "Hertl",
+      "Lavoie"
+     ],
+     [
+      "?Laczynski",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hart",
+    "info_at": "2026-12-31T19:38:20+00:00",
+    "ref": "2138721437720719775",
+    "via": "@SinBinVegas"
+   },
+   "gameday": {
+    "at": "2026-12-31T19:41:29+00:00",
+    "defense": [
+     [
+      "McNabb",
+      "Theodore"
+     ],
+     [
+      "Lauzon",
+      "Hanifin"
+     ],
+     [
+      "Wotherspoon",
+      "Coghlan"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Marner",
+      "Eichel",
+      "Bowman"
+     ],
+     [
+      "Barbashev",
+      "Karlsson",
+      "Stone"
+     ],
+     [
+      "Connelly",
+      "Hertl",
+      "Lavoie"
+     ],
+     [
+      "?Laczynski",
+      "Dowd",
+      "Gatcomb"
+     ]
+    ],
+    "goalie": "Hart",
+    "info_at": "2026-12-31T19:40:55+00:00",
+    "ref": "2138722087321981122",
+    "via": "@SinBinVegas"
+   },
    "nhlcom": {
     "at": "2026-12-31T13:51:19+00:00",
     "defense": [

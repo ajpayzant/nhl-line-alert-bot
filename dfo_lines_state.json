@@ -750,7 +750,7 @@
     "updated_at": "2026-12-31T13:19:26.682Z"
   },
   "VGK": {
-    "goalie": "Hill",
+    "goalie": "Hart",
     "players": [
       "Barbashev",
       "Bowman",
@@ -762,18 +762,18 @@
       "Hanifin",
       "Hertl",
       "Karlsson",
+      "Laczynski",
       "Lauzon",
       "Lavoie",
       "Marner",
       "McNabb",
-      "Rondbjerg",
       "Stone",
       "Theodore",
       "Wotherspoon"
     ],
-    "signature": "[[[\"Connelly\", \"Eichel\", \"Marner\"], [\"Barbashev\", \"Karlsson\", \"Stone\"], [\"Lavoie\", \"Hertl\", \"Bowman\"], [\"Rondbjerg\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Lauzon\", \"Hanifin\"], [\"Wotherspoon\", \"Coghlan\"]], [\"Hill\"], [\"Stone\", \"Hertl\", \"Connelly\", \"Eichel\", \"Marner\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020631",
-    "updated_at": "2026-12-30T15:00:58.456Z"
+    "signature": "[[[\"Marner\", \"Eichel\", \"Bowman\"], [\"Barbashev\", \"Karlsson\", \"Stone\"], [\"Connelly\", \"Hertl\", \"Lavoie\"], [\"Laczynski\", \"Dowd\", \"Gatcomb\"]], [[\"McNabb\", \"Theodore\"], [\"Lauzon\", \"Hanifin\"], [\"Wotherspoon\", \"Coghlan\"]], [\"Hart\"], [\"Stone\", \"Hertl\", \"Connelly\", \"Eichel\", \"Marner\"]]",
+    "source": "https://x.com/sinbinvegas/status/2138721437720719775",
+    "updated_at": "2026-12-31T19:39:05.073Z"
   },
   "WPG": {
     "goalie": "Skinner",
