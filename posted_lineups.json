@@ -5643,6 +5643,50 @@
     "info_at": "2026-12-31T19:04:08+00:00",
     "ref": "2138712830711054742",
     "via": "Charlie O'Connor"
+   },
+   "gameday": {
+    "at": "2026-12-31T19:19:31+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "York",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Bump",
+      "Dvorak",
+      "Konecny"
+     ],
+     [
+      "Zegras",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Foerster",
+      "Barkey",
+      "Knuble"
+     ],
+     [
+      "Acciari",
+      "Couturier",
+      "Martone"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-31T19:19:17+00:00",
+    "ref": "2138716643748438191",
+    "via": "@jackiespiegel93"
    }
   },
   "PIT": {
