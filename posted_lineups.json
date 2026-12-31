@@ -4848,6 +4848,49 @@
     "info_at": "2026-12-31T16:36:03+00:00",
     "ref": "2138675560914014467",
     "via": "@RobertTiffin"
+   },
+   "nhlcom": {
+    "at": "2026-12-31T18:47:28+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Bichsel",
+      "Myers"
+     ]
+    ],
+    "extra": [
+     "Capobianco"
+    ],
+    "forwards": [
+     [
+      "Seguin",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Steel",
+      "Blackwell"
+     ],
+     [
+      "Bäck",
+      "Perron"
+     ]
+    ],
+    "goalie": "DeSmith",
+    "info_at": "2026-12-31T18:47:05+00:00"
    }
   },
   "DET": {
@@ -5204,6 +5247,48 @@
     "info_at": "2026-12-31T17:32:55+00:00",
     "ref": "2138689874421252532",
     "via": "Vince Mercogliano"
+   },
+   "nhlcom": {
+    "at": "2026-12-31T18:47:28+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Morrow"
+     ],
+     [
+      "Robertson",
+      "Durzi"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Perreault",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Dorofeyev"
+     ],
+     [
+      "Cuylle",
+      "McLeod",
+      "Tarasenko"
+     ],
+     [
+      "Veleno",
+      "Laba",
+      "Chmelar"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2026-12-31T18:47:05+00:00"
    }
   },
   "OTT": {
