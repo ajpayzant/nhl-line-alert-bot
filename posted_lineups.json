@@ -5021,6 +5021,50 @@
    }
   },
   "COL": {
+   "dfo": {
+    "at": "2026-12-31T22:46:33+00:00",
+    "defense": [
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Manson",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "MacKinnon",
+      "Necas"
+     ],
+     [
+      "Landeskog",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Schwartz",
+      "Kadri",
+      "Kelly"
+     ],
+     [
+      "L'Heureux",
+      "Roy",
+      "O'Connor"
+     ]
+    ],
+    "goalie": "Wedgewood",
+    "info_at": "2026-12-31T22:40:59+00:00",
+    "ref": "2138767399684108796",
+    "via": "Bailey Curtis"
+   },
    "gameday": {
     "at": "2026-12-31T22:39:31+00:00",
     "defense": [
@@ -6297,6 +6341,50 @@
    }
   },
   "UTA": {
+   "dfo": {
+    "at": "2026-12-31T22:46:33+00:00",
+    "defense": [
+     [
+      "Sergachev",
+      "Weegar"
+     ],
+     [
+      "Simashev",
+      "Peeke"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Schmaltz",
+      "Crouse"
+     ],
+     [
+      "Yamamoto",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Lee",
+      "Trocheck",
+      "Borikov"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "Stenlund"
+     ]
+    ],
+    "goalie": "Vejmelka",
+    "info_at": "2026-12-31T22:43:27+00:00",
+    "ref": "2138768022919917746",
+    "via": "Utah Mammoth"
+   },
    "nhlcom": {
     "at": "2026-12-31T13:51:19+00:00",
     "defense": [
