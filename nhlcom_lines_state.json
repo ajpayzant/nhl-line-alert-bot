@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-31T21:06:20.713Z",
+ "article_updated": "2026-12-31T21:55:08.622Z",
  "lineups": {
   "2026-12-28:BUF": {
    "article_updated": "2026-12-28T17:29:41.48Z",
@@ -2606,6 +2606,54 @@
     "Michael Rasmussen"
    ]
   },
+  "2026-12-31:MIN": {
+   "article_updated": "2026-12-31T21:55:08.622Z",
+   "defense": [
+    [
+     "Quinn Hughes",
+     "Jared Spurgeon"
+    ],
+    [
+     "Jonas Brodin",
+     "Brock Faber"
+    ],
+    [
+     "Olli Maatta",
+     "Matt Kiersted"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Kirill Kaprizov",
+     "Joel Eriksson Ek",
+     "Matt Boldy"
+    ],
+    [
+     "Blake Coleman",
+     "Ryan Hartman",
+     "Maxim Shabanov"
+    ],
+    [
+     "Danila Yurov",
+     "Michael McCarron",
+     "Bobby Brink"
+    ],
+    [
+     "Marcus Foligno",
+     "Nick Foligno",
+     "Rieger Lorenz"
+    ]
+   ],
+   "goalies": [
+    "Jesper Wallstedt",
+    "Filip Gustavsson"
+   ],
+   "scratched": [
+    "David Spacek",
+    "Nico Sturm"
+   ]
+  },
   "2026-12-31:MTL": {
    "article_updated": "2026-12-31T13:51:13.594Z",
    "defense": [
@@ -2751,14 +2799,14 @@
    ]
   },
   "2026-12-31:PIT": {
-   "article_updated": "2026-12-31T13:51:13.594Z",
+   "article_updated": "2026-12-31T21:55:08.622Z",
    "defense": [
     [
      "Spencer Stastney",
      "Erik Karlsson"
     ],
     [
-     "Declan Carlile",
+     "Samuel Girard",
      "Kaedan Korczak"
     ],
     [
@@ -2780,22 +2828,23 @@
     ],
     [
      "Rutger McGroarty",
-     "Bill Zonnon",
+     "Hendrix Lapierre",
      "Ville Koivunen"
     ],
     [
      "Elmer Soderblom",
-     "Connor Dewar",
-     "Atley Calvert"
+     "Bill Zonnon",
+     "Connor Dewar"
     ]
    ],
    "goalies": [
-    "Arturs Silovs",
-    "Sergei Murashov"
+    "Sergei Murashov",
+    "Arturs Silovs"
    ],
    "scratched": [
     "Nick Blankenburg",
-    "Hendrix Lapierre"
+    "Atley Calvert",
+    "Declan Carlile"
    ]
   },
   "2026-12-31:STL": {
@@ -4420,6 +4469,104 @@
     ],
     [
      "Darcy Kuemper",
+     "G"
+    ]
+   ],
+   "MIN": [
+    [
+     "Matt Boldy",
+     "L"
+    ],
+    [
+     "Bobby Brink",
+     "R"
+    ],
+    [
+     "Blake Coleman",
+     "L"
+    ],
+    [
+     "Joel Eriksson Ek",
+     "C"
+    ],
+    [
+     "Marcus Foligno",
+     "L"
+    ],
+    [
+     "Nick Foligno",
+     "L"
+    ],
+    [
+     "Ryan Hartman",
+     "R"
+    ],
+    [
+     "Kirill Kaprizov",
+     "L"
+    ],
+    [
+     "Rieger Lorenz",
+     "L"
+    ],
+    [
+     "Michael McCarron",
+     "C"
+    ],
+    [
+     "Maxim Shabanov",
+     "R"
+    ],
+    [
+     "Nico Sturm",
+     "C"
+    ],
+    [
+     "Yakov Trenin",
+     "C"
+    ],
+    [
+     "Danila Yurov",
+     "R"
+    ],
+    [
+     "Zach Bogosian",
+     "D"
+    ],
+    [
+     "Jonas Brodin",
+     "D"
+    ],
+    [
+     "Brock Faber",
+     "D"
+    ],
+    [
+     "Quinn Hughes",
+     "D"
+    ],
+    [
+     "Matt Kiersted",
+     "D"
+    ],
+    [
+     "Olli Maatta",
+     "D"
+    ],
+    [
+     "David Spacek",
+     "D"
+    ],
+    [
+     "Jared Spurgeon",
+     "D"
+    ],
+    [
+     "Filip Gustavsson",
+     "G"
+    ],
+    [
+     "Jesper Wallstedt",
      "G"
     ]
    ],

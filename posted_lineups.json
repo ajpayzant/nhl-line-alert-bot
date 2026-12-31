@@ -5417,6 +5417,48 @@
     "info_at": "2026-12-31T16:30:42+00:00",
     "ref": "2138674214462747075",
     "via": "@JoeSmithNHL"
+   },
+   "nhlcom": {
+    "at": "2026-12-31T21:56:33+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Spurgeon"
+     ],
+     [
+      "Brodin",
+      "Faber"
+     ],
+     [
+      "Maatta",
+      "Kiersted"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Hartman",
+      "Shabanov"
+     ],
+     [
+      "Yurov",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Foligno",
+      "Foligno",
+      "?Lorenz"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2026-12-31T21:55:08+00:00"
    }
   },
   "MTL": {
@@ -5863,14 +5905,14 @@
     "via": "@penguins"
    },
    "nhlcom": {
-    "at": "2026-12-31T13:51:19+00:00",
+    "at": "2026-12-31T21:56:33+00:00",
     "defense": [
      [
       "Stastney",
       "Karlsson"
      ],
      [
-      "Carlile",
+      "Girard",
       "Korczak"
      ],
      [
@@ -5892,17 +5934,17 @@
      ],
      [
       "McGroarty",
-      "Zonnon",
+      "Lapierre",
       "Koivunen"
      ],
      [
       "Soderblom",
-      "Dewar",
-      "Calvert"
+      "Zonnon",
+      "Dewar"
      ]
     ],
-    "goalie": "Silovs",
-    "info_at": "2026-12-31T13:51:13+00:00"
+    "goalie": "Murashov",
+    "info_at": "2026-12-31T21:55:08+00:00"
    }
   },
   "SJS": {
