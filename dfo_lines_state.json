@@ -237,7 +237,6 @@
     "goalie": "Postava",
     "players": [
       "Brandsegg-Nyg\u00e5rd",
-      "Chiarot",
       "Compher",
       "Copp",
       "Dach",
@@ -252,11 +251,12 @@
       "Kolesar",
       "Mazur",
       "Raymond",
-      "Seider"
+      "Seider",
+      "Wallinder"
     ],
-    "signature": "[[[\"DeBrincat\", \"Finnie\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Kasper\", \"Copp\", \"Raymond\"], [\"Compher\", \"Dach\", \"Kolesar\"], [\"James\", \"Danielson\", \"Mazur\"]], [[\"Johansson\", \"Seider\"], [\"Edvinsson\", \"Faulk\"], [\"Chiarot\", \"Johansson\"]], [\"Postava\"], [\"DeBrincat\", \"Copp\", \"Raymond\", \"Edvinsson\", \"Seider\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020629",
-    "updated_at": "2026-12-30T14:27:42.294Z"
+    "signature": "[[[\"DeBrincat\", \"Finnie\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Kasper\", \"Copp\", \"Raymond\"], [\"Compher\", \"Dach\", \"Kolesar\"], [\"James\", \"Danielson\", \"Mazur\"]], [[\"Johansson\", \"Seider\"], [\"Edvinsson\", \"Faulk\"], [\"Wallinder\", \"Johansson\"]], [\"Postava\"], [\"DeBrincat\", \"Copp\", \"Raymond\", \"Edvinsson\", \"Seider\"]]",
+    "source": "https://x.com/DetroitRedWings/status/2138711659543748750",
+    "updated_at": "2026-12-31T19:08:07.444Z"
   },
   "EDM": {
     "goalie": "Levi",
@@ -516,13 +516,13 @@
     "updated_at": "2026-12-31T18:52:10.555Z"
   },
   "PHI": {
-    "goalie": "Vladar",
+    "goalie": "Woll",
     "players": [
+      "Acciari",
       "Barkey",
       "Benoit",
       "Bonk",
       "Bump",
-      "Bunting",
       "Cates",
       "Couturier",
       "Drysdale",
@@ -537,9 +537,9 @@
       "York",
       "Zegras"
     ],
-    "signature": "[[[\"Zegras\", \"Dvorak\", \"Konecny\"], [\"Foerster\", \"Barkey\", \"Knuble\"], [\"Bump\", \"Cates\", \"Michkov\"], [\"Bunting\", \"Couturier\", \"Martone\"]], [[\"Sanheim\", \"Ristolainen\"], [\"Benoit\", \"Drysdale\"], [\"York\", \"Bonk\"]], [\"Vladar\"], [\"Foerster\", \"Dvorak\", \"Konecny\", \"Zegras\", \"Bonk\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020635",
-    "updated_at": "2026-12-30T15:09:11.122Z"
+    "signature": "[[[\"Bump\", \"Dvorak\", \"Konecny\"], [\"Zegras\", \"Cates\", \"Michkov\"], [\"Knuble\", \"Barkey\", \"Foerster\"], [\"Acciari\", \"Couturier\", \"Martone\"]], [[\"Sanheim\", \"Ristolainen\"], [\"Benoit\", \"Drysdale\"], [\"York\", \"Bonk\"]], [\"Woll\"], [\"Foerster\", \"Dvorak\", \"Konecny\", \"Zegras\", \"Bonk\"]]",
+    "source": "https://x.com/charlieo_conn/status/2138712830711054742",
+    "updated_at": "2026-12-31T19:07:31.374Z"
   },
   "PIT": {
     "goalie": "Silovs",

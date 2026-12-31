@@ -5024,6 +5024,50 @@
    }
   },
   "DET": {
+   "dfo": {
+    "at": "2026-12-31T19:11:41+00:00",
+    "defense": [
+     [
+      "Johansson",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Faulk"
+     ],
+     [
+      "Wallinder",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Kasper",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ],
+     [
+      "James",
+      "Danielson",
+      "Mazur"
+     ]
+    ],
+    "goalie": "Postava",
+    "info_at": "2026-12-31T18:59:29+00:00",
+    "ref": "2138711659543748750",
+    "via": "Detroit Red Wings"
+   },
    "gameday": {
     "at": "2026-12-31T18:42:25+00:00",
     "defense": [
@@ -5507,6 +5551,52 @@
     ],
     "goalie": "Ersson",
     "info_at": "2026-12-31T13:51:13+00:00"
+   }
+  },
+  "PHI": {
+   "dfo": {
+    "at": "2026-12-31T19:11:41+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "York",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Bump",
+      "Dvorak",
+      "Konecny"
+     ],
+     [
+      "Zegras",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Knuble",
+      "Barkey",
+      "Foerster"
+     ],
+     [
+      "Acciari",
+      "Couturier",
+      "Martone"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2026-12-31T19:04:08+00:00",
+    "ref": "2138712830711054742",
+    "via": "Charlie O'Connor"
    }
   },
   "PIT": {
