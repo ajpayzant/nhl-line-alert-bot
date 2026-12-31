@@ -313,7 +313,6 @@
     "goalie": "Forsberg",
     "players": [
       "Armia",
-      "Byfield",
       "Ceci",
       "Clarke",
       "Doughty",
@@ -328,12 +327,13 @@
       "Lee",
       "Moore",
       "Panarin",
+      "Perry",
       "Turcotte",
       "Zuccarello"
     ],
-    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Fiala\", \"Byfield\", \"Zuccarello\"], [\"Moore\", \"Haula\", \"Armia\"], [\"Lee\", \"Laughton\", \"Turcotte\"]], [[\"Gustafsson\", \"Clarke\"], [\"Edmundson\", \"Doughty\"], [\"Dumoulin\", \"Ceci\"]], [\"Forsberg\"], [\"Byfield\", \"Laferriere\", \"Kempe\", \"Panarin\", \"Clarke\"]]",
-    "source": "https://lakingsinsider.com/2026/12/30/12-30-preview-important-homestand-ahead-gustafssons-streak-faceoff-impact-focus-on-kings-not-leafs/",
-    "updated_at": "2026-12-30T20:59:24.001Z"
+    "signature": "[[[\"Panarin\", \"Laferriere\", \"Kempe\"], [\"Fiala\", \"Haula\", \"Zuccarello\"], [\"Moore\", \"Laughton\", \"Armia\"], [\"Lee\", \"Turcotte\", \"Perry\"]], [[\"Gustafsson\", \"Clarke\"], [\"Edmundson\", \"Doughty\"], [\"Dumoulin\", \"Ceci\"]], [\"Forsberg\"], [\"Fiala\", \"Laferriere\", \"Kempe\", \"Panarin\", \"Clarke\"]]",
+    "source": "",
+    "updated_at": "2026-12-31T02:52:17.171Z"
   },
   "MIN": {
     "goalie": "Wallstedt",
