@@ -5735,11 +5735,11 @@
   },
   "SJS": {
    "gameday": {
-    "at": "2026-12-31T19:17:19+00:00",
+    "at": "2026-12-31T19:18:30+00:00",
     "defense": [
      [
-      "Cagnoni",
-      "Nurse"
+      "Nurse",
+      "Cagnoni"
      ],
      [
       "Dickinson",
@@ -5753,11 +5753,6 @@
     "extra": [],
     "forwards": [
      [
-      "Stenberg",
-      "Gaudette",
-      "Smith"
-     ],
-     [
       "Marchment",
       "Wennberg",
       "Sherwood"
@@ -5766,12 +5761,17 @@
       "Toffoli",
       "Misa",
       "Graf"
+     ],
+     [
+      "Goodrow",
+      "Giles",
+      "Lund"
      ]
     ],
     "goalie": "",
-    "info_at": "2026-12-31T19:16:47+00:00",
-    "ref": "2138716012925050985",
-    "via": "@CurtisPashelka"
+    "info_at": "2026-12-31T19:17:13+00:00",
+    "ref": "2138716123163992502",
+    "via": "@Real_Max_Miller"
    }
   },
   "STL": {
