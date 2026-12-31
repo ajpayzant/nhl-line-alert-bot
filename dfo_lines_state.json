@@ -620,7 +620,7 @@
     "updated_at": "2026-12-30T15:02:59.864Z"
   },
   "STL": {
-    "goalie": "Hofer",
+    "goalie": "Binnington",
     "players": [
       "Barron",
       "Broberg",
@@ -641,9 +641,9 @@
       "Thomas",
       "Toropchenko"
     ],
-    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"McMichael\", \"McTavish\", \"Stenberg\"], [\"Kaskimaki\", \"Holloway\", \"Buchnevich\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Barron\", \"Mailloux\"], [\"Fowler\", \"Carlo\"]], [\"Hofer\"], [\"Neighbours\", \"Thomas\", \"Buchnevich\", \"Snuggerud\", \"Broberg\"]]",
-    "source": "https://www.nhl.com/blues/news/projected-lineup-dec-31-at-vegas",
-    "updated_at": "2026-12-31T18:56:33.762Z"
+    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"McMichael\", \"McTavish\", \"Stenberg\"], [\"Kaskimaki\", \"Holloway\", \"Buchnevich\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Barron\", \"Mailloux\"], [\"Fowler\", \"Carlo\"]], [\"Binnington\"], [\"Neighbours\", \"Thomas\", \"Buchnevich\", \"Snuggerud\", \"Broberg\"]]",
+    "source": "https://x.com/lkorac10/status/2138725202389348515",
+    "updated_at": "2026-12-31T19:55:02.888Z"
   },
   "TBL": {
     "goalie": "Vasilevskiy",
