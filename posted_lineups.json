@@ -5163,6 +5163,50 @@
    }
   },
   "PIT": {
+   "dfo": {
+    "at": "2026-12-31T18:41:45+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ],
+     [
+      "van Riemsdyk",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Soderblom",
+      "Zonnon",
+      "Dewar"
+     ]
+    ],
+    "goalie": "Silovs",
+    "info_at": "2026-12-31T18:37:52+00:00",
+    "ref": "2138706216880574799",
+    "via": "@penguins"
+   },
    "nhlcom": {
     "at": "2026-12-31T13:51:19+00:00",
     "defense": [
@@ -5251,6 +5295,50 @@
    }
   },
   "TBL": {
+   "dfo": {
+    "at": "2026-12-31T18:41:45+00:00",
+    "defense": [
+     [
+      "Moser",
+      "Crozier"
+     ],
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cirelli",
+      "Point",
+      "Guentzel"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Hedman"
+     ],
+     [
+      "Pelletier",
+      "James",
+      "Goncalves"
+     ],
+     [
+      "Viel",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Vasilevskiy",
+    "info_at": "2026-12-31T18:34:25+00:00",
+    "ref": "2138705352120316197",
+    "via": "Benjamin Pierce"
+   },
    "nhlcom": {
     "at": "2026-12-31T13:51:19+00:00",
     "defense": [
@@ -5429,6 +5517,50 @@
    }
   },
   "WSH": {
+   "dfo": {
+    "at": "2026-12-31T18:41:45+00:00",
+    "defense": [
+     [
+      "Chychrun",
+      "Roy"
+     ],
+     [
+      "Fehérváry",
+      "Sandin"
+     ],
+     [
+      "Hutson",
+      "Desharnais"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Protas",
+      "Dubois",
+      "Wilson"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Tuch"
+     ],
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Miroshnichenko",
+      "Sourdif",
+      "Kyrou"
+     ]
+    ],
+    "goalie": "Lindgren",
+    "info_at": "2026-12-31T18:36:58+00:00",
+    "ref": "2138705992305033537",
+    "via": "Mike Vogel"
+   },
    "nhlcom": {
     "at": "2026-12-31T13:51:19+00:00",
     "defense": [
