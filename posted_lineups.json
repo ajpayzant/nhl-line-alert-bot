@@ -6414,12 +6414,8 @@
     "via": "Ben Kuzma"
    },
    "gameday": {
-    "at": "2026-12-30T17:39:51+00:00",
+    "at": "2026-12-31T02:10:50+00:00",
     "defense": [
-     [
-      "?DPetey",
-      "Hronek"
-     ],
      [
       "Oleksiak",
       "Willander"
@@ -6437,20 +6433,15 @@
       "Karlsson"
      ],
      [
-      "Fix-Wolansky",
-      "Quillan",
-      "Lekkerimäki"
-     ],
-     [
       "Cotter",
       "Wouters",
       "Gallagher"
      ]
     ],
-    "goalie": "Meriläinen",
-    "info_at": "2026-12-30T17:39:20+00:00",
-    "ref": "2138329100314202340",
-    "via": "@patersonjeff"
+    "goalie": "",
+    "info_at": "2026-12-31T02:09:55+00:00",
+    "ref": "2138457595224731793",
+    "via": "@BatchHockey"
    },
    "nhlcom": {
     "at": "2026-12-30T19:04:28+00:00",
