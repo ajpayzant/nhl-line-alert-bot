@@ -100,11 +100,11 @@
       "Walker"
     ],
     "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Martinook\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Kochetkov\"], [\"Svechnikov\", \"Aho\", \"Blake\", \"Jarvis\", \"Gostisbehere\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020630",
-    "updated_at": "2026-12-30T14:59:18.240Z"
+    "source": "https://x.com/WaltRuff/status/2138706363953906034",
+    "updated_at": "2026-12-31T18:51:50.123Z"
   },
   "CBJ": {
-    "goalie": "Greaves",
+    "goalie": "Talbot",
     "players": [
       "Coyle",
       "Del Bel Belluz",
@@ -125,9 +125,9 @@
       "Werenski",
       "Williams"
     ],
-    "signature": "[[[\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Nichushkin\", \"Monahan\", \"Coyle\"], [\"Sillinger\", \"Fantilli\", \"Garland\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Gudbranson\", \"Fabbro\"]], [\"Greaves\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020626",
-    "updated_at": "2026-12-30T14:21:43.634Z"
+    "signature": "[[[\"Monahan\", \"Coyle\", \"Nichushkin\"], [\"Sillinger\", \"Fantilli\", \"Garland\"], [\"Knies\", \"Del Bel Belluz\", \"Johnson\"], [\"Pyyhtia\", \"Lundestrom\", \"Williams\"]], [[\"Werenski\", \"Severson\"], [\"Provorov\", \"Mateychuk\"], [\"Fabbro\", \"Gudbranson\"]], [\"Talbot\"], [\"Knies\", \"Del Bel Belluz\", \"Coyle\", \"Werenski\", \"Johnson\"]]",
+    "source": "https://x.com/BlueJacketsPR/status/2138709869980954679/photo/1",
+    "updated_at": "2026-12-31T18:55:38.025Z"
   },
   "CGY": {
     "goalie": "Wolf",
@@ -512,8 +512,8 @@
       "Zub"
     ],
     "signature": "[[[\"Zetterlund\", \"St\\u00fctzle\", \"Cozens\"], [\"Burakovsky\", \"Pinto\", \"Batherson\"], [\"Amadio\", \"Greig\", \"Giroux\"], [\"Cousins\", \"Halliday\", \"Hodgson\"]], [[\"Sanderson\", \"Zub\"], [\"Chabot\", \"Spence\"], [\"Kleven\", \"Matinpalo\"]], [\"Ullmark\"], [\"Greig\", \"St\\u00fctzle\", \"Batherson\", \"Burakovsky\", \"Sanderson\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020627",
-    "updated_at": "2026-12-30T14:24:35.909Z"
+    "source": "https://x.com/GraemeNichols/status/2138708773610885173",
+    "updated_at": "2026-12-31T18:52:10.555Z"
   },
   "PHI": {
     "goalie": "Vladar",
@@ -623,12 +623,12 @@
     "goalie": "Hofer",
     "players": [
       "Barron",
-      "Berggren",
       "Broberg",
       "Buchnevich",
       "Carlo",
       "Fowler",
       "Holloway",
+      "Johnston",
       "Kaskimaki",
       "Mailloux",
       "McMichael",
@@ -641,9 +641,9 @@
       "Thomas",
       "Toropchenko"
     ],
-    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"McMichael\", \"McTavish\", \"Berggren\"], [\"Kaskimaki\", \"Holloway\", \"Buchnevich\"], [\"Stenberg\", \"Suter\", \"Toropchenko\"]], [[\"Broberg\", \"Parayko\"], [\"Barron\", \"Mailloux\"], [\"Fowler\", \"Carlo\"]], [\"Hofer\"], [\"Neighbours\", \"Thomas\", \"Buchnevich\", \"Snuggerud\", \"Broberg\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020633",
-    "updated_at": "2026-12-30T15:05:12.259Z"
+    "signature": "[[[\"Neighbours\", \"Thomas\", \"Snuggerud\"], [\"McMichael\", \"McTavish\", \"Stenberg\"], [\"Kaskimaki\", \"Holloway\", \"Buchnevich\"], [\"Toropchenko\", \"Suter\", \"Johnston\"]], [[\"Broberg\", \"Parayko\"], [\"Barron\", \"Mailloux\"], [\"Fowler\", \"Carlo\"]], [\"Hofer\"], [\"Neighbours\", \"Thomas\", \"Buchnevich\", \"Snuggerud\", \"Broberg\"]]",
+    "source": "https://www.nhl.com/blues/news/projected-lineup-dec-31-at-vegas",
+    "updated_at": "2026-12-31T18:56:33.762Z"
   },
   "TBL": {
     "goalie": "Vasilevskiy",
