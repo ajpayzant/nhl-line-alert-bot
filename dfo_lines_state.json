@@ -365,25 +365,25 @@
     "players": [
       "Anderson",
       "Beck",
+      "Berard",
       "Bolduc",
       "Carrier",
       "Caufield",
       "Danault",
       "Dobson",
-      "Engstrom",
       "Evans",
       "Hutson",
       "Kapanen",
       "Kreider",
       "Matheson",
       "Newhook",
+      "Reinbacher",
       "Suzuki",
-      "Texier",
       "Xhekaj"
     ],
-    "signature": "[[[\"Caufield\", \"Suzuki\", \"Bolduc\"], [\"Texier\", \"Newhook\", \"Kapanen\"], [\"Kreider\", \"Evans\", \"Anderson\"], [\"Xhekaj\", \"Danault\", \"Beck\"]], [[\"Hutson\", \"Dobson\"], [\"Matheson\", \"Carrier\"], [\"Xhekaj\", \"Engstrom\"]], [\"Fowler\"], [\"Kreider\", \"Suzuki\", \"Bolduc\", \"Caufield\", \"Hutson\"]]",
-    "source": "https://x.com/cook_marco/status/2138321073070301250?Ki=ewOeaQxC6pTPpKngHCk&s=46",
-    "updated_at": "2026-12-30T17:57:40.267Z"
+    "signature": "[[[\"Caufield\", \"Suzuki\", \"Bolduc\"], [\"Newhook\", \"Danault\", \"Kapanen\"], [\"Kreider\", \"Evans\", \"Anderson\"], [\"Xhekaj\", \"Beck\", \"Berard\"]], [[\"Hutson\", \"Dobson\"], [\"Matheson\", \"Carrier\"], [\"Xhekaj\", \"Reinbacher\"]], [\"Fowler\"], [\"Kreider\", \"Suzuki\", \"Bolduc\", \"Caufield\", \"Hutson\"]]",
+    "source": "https://x.com/EricEngels/status/2138704643538743635",
+    "updated_at": "2026-12-31T18:35:59.229Z"
   },
   "NJD": {
     "goalie": "Hellebuyck",
