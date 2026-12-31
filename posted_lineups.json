@@ -4712,6 +4712,48 @@
     "info_at": "2026-12-31T17:32:12+00:00",
     "ref": "2138689693193543857",
     "via": "@SteinbergYYC"
+   },
+   "nhlcom": {
+    "at": "2026-12-31T18:59:27+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Nemec"
+     ],
+     [
+      "Hanley",
+      "Whitecloud"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Farabee",
+      "Frost",
+      "Suniev"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Strome",
+      "Castagna",
+      "Klapka"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2026-12-31T18:58:46+00:00"
    }
   },
   "CHI": {
@@ -5906,6 +5948,48 @@
     "info_at": "2026-12-31T17:41:10+00:00",
     "ref": "2138691948672381058",
     "via": "Mitchell Clinton"
+   },
+   "nhlcom": {
+    "at": "2026-12-31T18:59:27+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Salomonsson"
+     ],
+     [
+      "Samberg",
+      "Pionk"
+     ],
+     [
+      "Ferraro",
+      "DeMelo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Björck"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Gregor",
+      "Lowry",
+      "Iafallo"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Skinner",
+    "info_at": "2026-12-31T18:58:46+00:00"
    }
   },
   "WSH": {
