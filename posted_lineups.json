@@ -5021,6 +5021,50 @@
    }
   },
   "COL": {
+   "gameday": {
+    "at": "2026-12-31T22:39:31+00:00",
+    "defense": [
+     [
+      "Toews",
+      "Malinski"
+     ],
+     [
+      "Kulak",
+      "Makar"
+     ],
+     [
+      "Manson",
+      "Burns"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Lehkonen",
+      "MacKinnon",
+      "Necas"
+     ],
+     [
+      "Landeskog",
+      "Nelson",
+      "Hughes"
+     ],
+     [
+      "Schwartz",
+      "Kadri",
+      "Kelly"
+     ],
+     [
+      "L'Heureux",
+      "Roy",
+      "O'Connor"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-31T22:38:51+00:00",
+    "ref": "2138766865539485739",
+    "via": "@evanrawal"
+   },
    "nhlcom": {
     "at": "2026-12-31T13:51:19+00:00",
     "defense": [
