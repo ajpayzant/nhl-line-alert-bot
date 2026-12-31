@@ -6323,6 +6323,50 @@
    }
   },
   "TOR": {
+   "dfo": {
+    "at": "2026-12-31T02:43:38+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Ekman-Larsson",
+      "Tanev"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Marchenko",
+      "Matthews",
+      "Roslovic"
+     ],
+     [
+      "McKenna",
+      "Tavares",
+      "Paul"
+     ],
+     [
+      "Cowan",
+      "Sissons",
+      "Nylander"
+     ],
+     [
+      "Duhaime",
+      "Blueger",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Bobrovsky",
+    "info_at": "2026-12-31T02:37:15+00:00",
+    "ref": "2138464471609913692",
+    "via": "David Alter"
+   },
    "gameday": {
     "at": "2026-12-31T02:38:33+00:00",
     "defense": [
