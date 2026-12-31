@@ -1,5 +1,5 @@
 {
- "article_updated": "2026-12-31T19:21:25.775Z",
+ "article_updated": "2026-12-31T19:44:24.623Z",
  "lineups": {
   "2026-12-28:BUF": {
    "article_updated": "2026-12-28T17:29:41.48Z",
@@ -2216,6 +2216,54 @@
     "Timothy Liljegren"
    ]
   },
+  "2026-12-31:BOS": {
+   "article_updated": "2026-12-31T19:44:24.623Z",
+   "defense": [
+    [
+     "Jonathan Aspirot",
+     "Charlie McAvoy"
+    ],
+    [
+     "Mason Lohrei",
+     "Henri Jokiharju"
+    ],
+    [
+     "Frederic Brunet",
+     "Connor Clifton"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Morgan Geekie",
+     "Pavel Zacha",
+     "David Pastrnak"
+    ],
+    [
+     "JJ Peterka",
+     "Matthew Poitras",
+     "Marat Khusnutdinov"
+    ],
+    [
+     "Casey Mittelstadt",
+     "Fraser Minten",
+     "James Hagens"
+    ],
+    [
+     "Tanner Jeannot",
+     "Ivan Ivan",
+     "Mark Kastelic"
+    ]
+   ],
+   "goalies": [
+    "Michael DiPietro",
+    "Jeremy Swayman"
+   ],
+   "scratched": [
+    "Jordan Harris",
+    "Sean Kuraly"
+   ]
+  },
   "2026-12-31:CAR": {
    "article_updated": "2026-12-31T13:51:13.594Z",
    "defense": [
@@ -2360,6 +2408,55 @@
     "Maxim Tsyplakov",
     "Andreas Englund",
     "Brayden Pachal"
+   ]
+  },
+  "2026-12-31:CHI": {
+   "article_updated": "2026-12-31T19:44:24.623Z",
+   "defense": [
+    [
+     "Alex Vlasic",
+     "Sam Rinzel"
+    ],
+    [
+     "Wyatt Kaiser",
+     "Ian Cole"
+    ],
+    [
+     "Ethan Del Mastro",
+     "Artyom Levshunov"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Anton Frondell",
+     "Roman Kantserov",
+     "Tyler Bertuzzi"
+    ],
+    [
+     "Oliver Moore",
+     "Frank Nazar",
+     "Ryan Donato"
+    ],
+    [
+     "Patrick Kane",
+     "Ryan Greene",
+     "Teuvo Teravainen"
+    ],
+    [
+     "Cole Smith",
+     "Luke Glendening",
+     "Andrew Mangiapane"
+    ]
+   ],
+   "goalies": [
+    "Drew Commesso",
+    "Spencer Knight"
+   ],
+   "scratched": [
+    "Dillon Boucher",
+    "Kevin Korchinski",
+    "Jordan Greenway"
    ]
   },
   "2026-12-31:COL": {
@@ -3499,6 +3596,108 @@
     ],
     [
      "Kirill Zarubin",
+     "G"
+    ]
+   ],
+   "CHI": [
+    [
+     "Connor Bedard",
+     "C"
+    ],
+    [
+     "Tyler Bertuzzi",
+     "L"
+    ],
+    [
+     "Dillon Boucher",
+     "L"
+    ],
+    [
+     "Ryan Donato",
+     "C"
+    ],
+    [
+     "Anton Frondell",
+     "C"
+    ],
+    [
+     "Luke Glendening",
+     "C"
+    ],
+    [
+     "Ryan Greene",
+     "C"
+    ],
+    [
+     "Jordan Greenway",
+     "L"
+    ],
+    [
+     "Patrick Kane",
+     "R"
+    ],
+    [
+     "Roman Kantserov",
+     "R"
+    ],
+    [
+     "Andrew Mangiapane",
+     "L"
+    ],
+    [
+     "Oliver Moore",
+     "C"
+    ],
+    [
+     "Frank Nazar",
+     "C"
+    ],
+    [
+     "Cole Smith",
+     "R"
+    ],
+    [
+     "Teuvo Teravainen",
+     "C"
+    ],
+    [
+     "Bowen Byram",
+     "D"
+    ],
+    [
+     "Ian Cole",
+     "D"
+    ],
+    [
+     "Ethan Del Mastro",
+     "D"
+    ],
+    [
+     "Wyatt Kaiser",
+     "D"
+    ],
+    [
+     "Kevin Korchinski",
+     "D"
+    ],
+    [
+     "Artyom Levshunov",
+     "D"
+    ],
+    [
+     "Sam Rinzel",
+     "D"
+    ],
+    [
+     "Alex Vlasic",
+     "D"
+    ],
+    [
+     "Drew Commesso",
+     "G"
+    ],
+    [
+     "Spencer Knight",
      "G"
     ]
    ],

@@ -4492,6 +4492,48 @@
     "info_at": "2026-12-31T16:31:38+00:00",
     "ref": "2138674452749504955",
     "via": "@bellefraser1"
+   },
+   "nhlcom": {
+    "at": "2026-12-31T19:45:32+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Lohrei",
+      "Jokiharju"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Geekie",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Peterka",
+      "Poitras",
+      "Khusnutdinov"
+     ],
+     [
+      "Mittelstadt",
+      "Minten",
+      "Hagens"
+     ],
+     [
+      "Jeannot",
+      "Ivan",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "DiPietro",
+    "info_at": "2026-12-31T19:44:24+00:00"
    }
   },
   "CAR": {
@@ -4934,6 +4976,48 @@
     "info_at": "2026-12-31T17:03:07+00:00",
     "ref": "2138682372606296245",
     "via": "@CRoumeliotis"
+   },
+   "nhlcom": {
+    "at": "2026-12-31T19:45:32+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Kane",
+      "Greene",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Commesso",
+    "info_at": "2026-12-31T19:44:24+00:00"
    }
   },
   "COL": {
