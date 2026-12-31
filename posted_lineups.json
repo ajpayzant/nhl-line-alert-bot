@@ -4807,6 +4807,50 @@
    }
   },
   "DET": {
+   "gameday": {
+    "at": "2026-12-31T18:42:25+00:00",
+    "defense": [
+     [
+      "Johansson",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Faulk"
+     ],
+     [
+      "Wallinder",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kasper",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ],
+     [
+      "James",
+      "Danielson",
+      "Mazur"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-31T18:41:48+00:00",
+    "ref": "2138707209022312530",
+    "via": "@AnsarKhanMLive"
+   },
    "nhlcom": {
     "at": "2026-12-31T13:51:19+00:00",
     "defense": [
