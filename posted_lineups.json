@@ -4405,6 +4405,50 @@
    }
   },
   "CAR": {
+   "gameday": {
+    "at": "2026-12-31T18:43:38+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2026-12-31T18:42:25+00:00",
+    "ref": "2138707363226177720",
+    "via": "@WaltRuff"
+   },
    "nhlcom": {
     "at": "2026-12-31T13:51:19+00:00",
     "defense": [
@@ -5382,6 +5426,50 @@
     "info_at": "2026-12-31T18:34:25+00:00",
     "ref": "2138705352120316197",
     "via": "Benjamin Pierce"
+   },
+   "gameday": {
+    "at": "2026-12-31T18:43:40+00:00",
+    "defense": [
+     [
+      "Moser",
+      "Crozier"
+     ],
+     [
+      "D'Astous",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cirelli",
+      "Point",
+      "Guentzel"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Hedman"
+     ],
+     [
+      "Pelletier",
+      "James",
+      "Goncalves"
+     ],
+     [
+      "Viel",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2026-12-31T18:42:47+00:00",
+    "ref": "2138707456620474689",
+    "via": "@BenjaminJReport"
    },
    "nhlcom": {
     "at": "2026-12-31T13:51:19+00:00",
