@@ -4910,6 +4910,50 @@
    }
   },
   "MIN": {
+   "dfo": {
+    "at": "2027-01-01T22:45:43+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Spurgeon"
+     ],
+     [
+      "Brodin",
+      "Faber"
+     ],
+     [
+      "Maatta",
+      "Kiersted"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Yurov",
+      "Shabanov"
+     ],
+     [
+      "Foligno",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Lorenz",
+      "Hartman",
+      "Foligno"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2027-01-01T22:35:47+00:00",
+    "ref": "2139128481523130639",
+    "via": "Michael Russo"
+   },
    "gameday": {
     "at": "2027-01-01T22:38:26+00:00",
     "defense": [
