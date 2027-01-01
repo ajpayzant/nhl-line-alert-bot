@@ -1,5 +1,5 @@
 {
- "article_updated": "2027-01-01T15:39:54.138Z",
+ "article_updated": "2027-01-01T18:53:03.946Z",
  "lineups": {
   "2026-12-29:ANA": {
    "article_updated": "2026-12-29T20:40:41.307Z",
@@ -2514,7 +2514,7 @@
    ]
   },
   "2027-01-01:BOS": {
-   "article_updated": "2027-01-01T15:39:54.138Z",
+   "article_updated": "2027-01-01T18:53:03.946Z",
    "defense": [
     [
      "Jonathan Aspirot",
@@ -2553,8 +2553,8 @@
     ]
    ],
    "goalies": [
-    "Michael DiPietro",
-    "Jeremy Swayman"
+    "Jeremy Swayman",
+    "Michael DiPietro"
    ],
    "scratched": [
     "Jordan Harris",
