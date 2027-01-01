@@ -4317,6 +4317,52 @@
     "info_at": "2027-01-01T15:39:54+00:00"
    }
   },
+  "DET": {
+   "dfo": {
+    "at": "2027-01-01T16:20:37+00:00",
+    "defense": [
+     [
+      "Johansson",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Faulk"
+     ],
+     [
+      "Wallinder",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Kasper",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ],
+     [
+      "James",
+      "Danielson",
+      "Mazur"
+     ]
+    ],
+    "goalie": "Postava",
+    "info_at": "2027-01-01T16:01:05+00:00",
+    "ref": "2139029149322731699",
+    "via": "Ansar Khan"
+   }
+  },
   "FLA": {
    "nhlcom": {
     "at": "2027-01-01T15:40:55+00:00",
