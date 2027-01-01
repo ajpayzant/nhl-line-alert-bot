@@ -284,7 +284,7 @@
     "updated_at": "2026-12-31T13:06:53.398Z"
   },
   "FLA": {
-    "goalie": "Markstrom",
+    "goalie": "Schmid",
     "players": [
       "Balinskis",
       "Barkov",
@@ -304,9 +304,9 @@
       "Verhaeghe",
       "Vilmanis"
     ],
-    "signature": "[[[\"Tkachuk\", \"Barkov\", \"Reinhart\"], [\"Verhaeghe\", \"Bennett\", \"Tkachuk\"], [\"Luostarinen\", \"Lundell\", \"Marchand\"], [\"Hathaway\", \"Eller\", \"Vilmanis\"]], [[\"Forsling\", \"Ekblad\"], [\"Mikkola\", \"Jones\"], [\"Balinskis\", \"Gudas\"]], [\"Markstrom\"], [\"Tkachuk\", \"Barkov\", \"Reinhart\", \"Jones\", \"Tkachuk\"]]",
-    "source": "https://x.com/darraghfla/status/2139035808816677125",
-    "updated_at": "2027-01-01T18:12:13.018Z"
+    "signature": "[[[\"Tkachuk\", \"Barkov\", \"Reinhart\"], [\"Verhaeghe\", \"Bennett\", \"Tkachuk\"], [\"Luostarinen\", \"Lundell\", \"Marchand\"], [\"Hathaway\", \"Eller\", \"Vilmanis\"]], [[\"Forsling\", \"Ekblad\"], [\"Mikkola\", \"Jones\"], [\"Balinskis\", \"Gudas\"]], [\"Schmid\"], [\"Tkachuk\", \"Barkov\", \"Reinhart\", \"Jones\", \"Tkachuk\"]]",
+    "source": "https://x.com/darraghfla/status/2139068001060033013",
+    "updated_at": "2027-01-01T18:43:39.072Z"
   },
   "LAK": {
     "goalie": "Forsberg",
@@ -410,8 +410,9 @@
     "updated_at": "2027-01-01T04:48:19.378Z"
   },
   "NSH": {
-    "goalie": "Saros",
+    "goalie": "Annunen",
     "players": [
+      "Colton",
       "Drury",
       "Edstrom",
       "Forsberg",
@@ -421,7 +422,6 @@
       "Kerfoot",
       "Marchessault",
       "Niederreiter",
-      "O'Reilly",
       "Perbix",
       "Pinchuk",
       "Schaefer",
@@ -431,9 +431,9 @@
       "Wilsby",
       "Wright"
     ],
-    "signature": "[[[\"Stamkos\", \"O'Reilly\", \"Niederreiter\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Pinchuk\", \"Kerfoot\", \"Marchessault\"], [\"Schaefer\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Perbix\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"O'Reilly\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020628",
-    "updated_at": "2026-12-30T14:25:29.240Z"
+    "signature": "[[[\"Colton\", \"Stamkos\", \"Schaefer\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Pinchuk\", \"Kerfoot\", \"Marchessault\"], [\"Niederreiter\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Perbix\"], [\"Hague\", \"Struble\"]], [\"Annunen\"], [\"Forsberg\", \"Kerfoot\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
+    "source": "https://x.com/brooksbratten/status/2139068159369875836",
+    "updated_at": "2027-01-01T18:43:09.892Z"
   },
   "NYI": {
     "goalie": "Sorokin",
