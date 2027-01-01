@@ -152,8 +152,8 @@
       "Whitecloud"
     ],
     "signature": "[[[\"Huberdeau\", \"Pospisil\", \"Gridin\"], [\"Sharangovich\", \"Backlund\", \"Coronato\"], [\"Farabee\", \"Frost\", \"Suniev\"], [\"Strome\", \"Castagna\", \"Klapka\"]], [[\"Middleton\", \"Nemec\"], [\"Hanley\", \"Whitecloud\"], [\"Kuznetsov\", \"Parekh\"]], [\"Wolf\"], [\"Coronato\", \"Frost\", \"Farabee\", \"Gridin\", \"Nemec\"]]",
-    "source": "https://x.com/dwillsnhl/status/2138796473391456364",
-    "updated_at": "2027-01-01T00:43:39.127Z"
+    "source": "https://www.nhl.com/gamecenter/2026020648",
+    "updated_at": "2027-01-01T15:51:33.358Z"
   },
   "CHI": {
     "goalie": "Knight",
@@ -543,6 +543,7 @@
   "PIT": {
     "goalie": "Murashov",
     "players": [
+      "Calvert",
       "Crosby",
       "Dewar",
       "Girard",
@@ -561,9 +562,9 @@
       "Stastney",
       "van Riemsdyk"
     ],
-    "signature": "[[[\"Robertson\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Soderblom\", \"Dewar\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"van Riemsdyk\", \"Letang\"]], [\"Murashov\"], [\"Rust\", \"Crosby\", \"Novak\", \"Karlsson\", \"Malkin\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020642",
-    "updated_at": "2027-01-01T15:25:57.162Z"
+    "signature": "[[[\"Robertson\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Soderblom\", \"Dewar\", \"Calvert\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"van Riemsdyk\", \"Letang\"]], [\"Murashov\"], [\"Rust\", \"Crosby\", \"Novak\", \"Karlsson\", \"Malkin\"]]",
+    "source": "",
+    "updated_at": "2027-01-01T15:52:28.597Z"
   },
   "SEA": {
     "goalie": "Daccord",
@@ -796,8 +797,8 @@
       "Scheifele"
     ],
     "signature": "[[[\"Connor\", \"Scheifele\", \"Bj\\u00f6rck\"], [\"Perfetti\", \"Barron\", \"Mercer\"], [\"Gregor\", \"Lowry\", \"Iafallo\"], [\"Koepke\", \"Namestnikov\", \"Bauer\"]], [[\"Morrissey\", \"Salomonsson\"], [\"Samberg\", \"Pionk\"], [\"Ferraro\", \"DeMelo\"]], [\"Skinner\"], [\"Bj\\u00f6rck\", \"Scheifele\", \"Perfetti\", \"Morrissey\", \"Connor\"]]",
-    "source": "https://x.com/MitchellClinton/status/2138691948672381058",
-    "updated_at": "2026-12-31T18:10:41.936Z"
+    "source": "https://www.nhl.com/gamecenter/2026020648",
+    "updated_at": "2027-01-01T15:50:58.930Z"
   },
   "WSH": {
     "goalie": "Lindgren",
