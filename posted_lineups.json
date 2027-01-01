@@ -5554,35 +5554,22 @@
     "via": "Sheng Peng"
    },
    "gameday": {
-    "at": "2027-01-01T20:36:27+00:00",
-    "defense": [
-     [
-      "Nurse",
-      "Cagnoni"
-     ],
-     [
-      "Dickinson",
-      "Trouba"
-     ],
-     [
-      "Orlov",
-      "Allan"
-     ]
-    ],
+    "at": "2027-01-01T22:31:24+00:00",
+    "defense": [],
     "extra": [],
     "forwards": [
      [
-      "Stenberg",
+      "Marchment",
       "Celebrini",
       "Smith"
      ],
      [
-      "Marchment",
+      "Stenberg",
       "Wennberg",
-      "Sherwood"
+      "Toffoli"
      ],
      [
-      "Toffoli",
+      "Sherwood",
       "Misa",
       "Graf"
      ],
@@ -5593,8 +5580,8 @@
      ]
     ],
     "goalie": "",
-    "info_at": "2027-01-01T20:36:11+00:00",
-    "ref": "2139098380223881593",
+    "info_at": "2027-01-01T22:31:12+00:00",
+    "ref": "2139127328982937845",
     "via": "@Real_Max_Miller"
    },
    "nhlcom": {
