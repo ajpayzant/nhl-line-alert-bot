@@ -5551,6 +5551,50 @@
    }
   },
   "SEA": {
+   "dfo": {
+    "at": "2027-01-01T23:25:46+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Montour"
+     ],
+     [
+      "Mahura",
+      "Larsson"
+     ],
+     [
+      "Lindgren",
+      "Ottavainen"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "McMann",
+      "Wood",
+      "Samoskevich"
+     ],
+     [
+      "McCann",
+      "Stephenson",
+      "Winterton"
+     ],
+     [
+      "Meyers",
+      "Gaudreau",
+      "Melanson"
+     ]
+    ],
+    "goalie": "Daccord",
+    "info_at": "2027-01-01T19:26:10+00:00",
+    "ref": "2139080760258883650",
+    "via": "@CirclingSports"
+   },
    "gameday": {
     "at": "2027-01-01T19:30:39+00:00",
     "defense": [
@@ -5806,6 +5850,50 @@
    }
   },
   "TOR": {
+   "dfo": {
+    "at": "2027-01-01T23:25:46+00:00",
+    "defense": [
+     [
+      "McCabe",
+      "Raddysh"
+     ],
+     [
+      "Rielly",
+      "Stecher"
+     ],
+     [
+      "Ekman-Larsson",
+      "Tanev"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cowan",
+      "Matthews",
+      "Nylander"
+     ],
+     [
+      "Marchenko",
+      "Tavares",
+      "Sissons"
+     ],
+     [
+      "McKenna",
+      "Blueger",
+      "Roslovic"
+     ],
+     [
+      "Duhaime",
+      "?Raty",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Bobrovsky",
+    "info_at": "2027-01-01T20:54:02+00:00",
+    "ref": "2139102874965885267",
+    "via": "Jonas Siegel"
+   },
    "gameday": {
     "at": "2027-01-01T21:02:22+00:00",
     "defense": [],
