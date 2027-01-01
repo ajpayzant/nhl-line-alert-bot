@@ -5111,6 +5111,50 @@
    }
   },
   "PHI": {
+   "dfo": {
+    "at": "2027-01-01T20:50:40+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "York",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Bump",
+      "Dvorak",
+      "Konecny"
+     ],
+     [
+      "Zegras",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Foerster",
+      "Barkey",
+      "Knuble"
+     ],
+     [
+      "Acciari",
+      "Couturier",
+      "Martone"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2027-01-01T20:36:15+00:00",
+    "ref": "2139098400360661486",
+    "via": "Jackie Spiegel"
+   },
    "gameday": {
     "at": "2027-01-01T20:37:30+00:00",
     "defense": [
@@ -5334,7 +5378,7 @@
   },
   "SJS": {
    "dfo": {
-    "at": "2027-01-01T19:00:46+00:00",
+    "at": "2027-01-01T20:50:40+00:00",
     "defense": [
      [
       "Nurse",
@@ -5368,14 +5412,14 @@
      ],
      [
       "Goodrow",
-      "Giles",
+      "Gaudette",
       "Lund"
      ]
     ],
     "goalie": "Nedeljkovic",
-    "info_at": "2026-12-31T19:13:32+00:00",
-    "ref": "2138715193492349278",
-    "via": "Max Miller"
+    "info_at": "2027-01-01T20:36:05+00:00",
+    "ref": "2139098358379860378",
+    "via": "Sheng Peng"
    },
    "gameday": {
     "at": "2027-01-01T20:36:27+00:00",
