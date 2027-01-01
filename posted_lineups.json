@@ -4273,6 +4273,39 @@
     "info_at": "2027-01-01T18:53:03+00:00"
    }
   },
+  "BUF": {
+   "gameday": {
+    "at": "2027-01-01T19:20:31+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Zucker",
+      "Kulich",
+      "Quinn"
+     ],
+     [
+      "Krebs",
+      "Kozak",
+      "Helenius"
+     ],
+     [
+      "Malenstyn",
+      "Carrick",
+      "Danforth"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2027-01-01T19:19:18+00:00",
+    "ref": "2139079033866613148",
+    "via": "@ByMHarrington"
+   }
+  },
   "CHI": {
    "nhlcom": {
     "at": "2027-01-01T15:40:55+00:00",
