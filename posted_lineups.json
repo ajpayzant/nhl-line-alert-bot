@@ -4361,6 +4361,37 @@
     "info_at": "2027-01-01T16:01:05+00:00",
     "ref": "2139029149322731699",
     "via": "Ansar Khan"
+   },
+   "gameday": {
+    "at": "2027-01-01T16:39:30+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Kasper",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ],
+     [
+      "James",
+      "Danielson",
+      "Mazur"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2027-01-01T16:38:15+00:00",
+    "ref": "2139038505107853409",
+    "via": "@AnsarKhanMLive"
    }
   },
   "FLA": {
