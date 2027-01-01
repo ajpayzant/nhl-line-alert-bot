@@ -65,17 +65,17 @@
       "Krebs",
       "Kulich",
       "Malenstyn",
-      "Polin",
       "Power",
+      "Quinn",
       "Schneider",
       "Thompson",
       "Timmins",
       "Zellweger",
       "Zucker"
     ],
-    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Zucker\", \"Kulich\", \"Helenius\"], [\"Krebs\", \"Kozak\", \"Danforth\"], [\"Malenstyn\", \"Carrick\", \"Polin\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Crevier\"]], [\"Luukkonen\"], [\"Thompson\", \"Benson\", \"Doan\", \"Dahlin\", \"Kulich\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020638",
-    "updated_at": "2026-12-31T13:03:49.467Z"
+    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Zucker\", \"Kulich\", \"Quinn\"], [\"Krebs\", \"Kozak\", \"Helenius\"], [\"Malenstyn\", \"Carrick\", \"Danforth\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Crevier\"]], [\"Luukkonen\"], [\"Doan\", \"Benson\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "source": "https://x.com/ByMHarrington/status/2139075408683213192",
+    "updated_at": "2027-01-01T21:46:59.395Z"
   },
   "CAR": {
     "goalie": "Kochetkov",
