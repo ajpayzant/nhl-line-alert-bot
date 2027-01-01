@@ -5245,6 +5245,50 @@
     "ref": "2138715193492349278",
     "via": "Max Miller"
    },
+   "gameday": {
+    "at": "2027-01-01T20:36:27+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Cagnoni"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Allan"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Marchment",
+      "Wennberg",
+      "Sherwood"
+     ],
+     [
+      "Toffoli",
+      "Misa",
+      "Graf"
+     ],
+     [
+      "Goodrow",
+      "Gaudette",
+      "Lund"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2027-01-01T20:36:11+00:00",
+    "ref": "2139098380223881593",
+    "via": "@Real_Max_Miller"
+   },
    "nhlcom": {
     "at": "2027-01-01T15:40:55+00:00",
     "defense": [
