@@ -4392,6 +4392,92 @@
     "info_at": "2027-01-01T16:38:15+00:00",
     "ref": "2139038505107853409",
     "via": "@AnsarKhanMLive"
+   },
+   "nhlcom": {
+    "at": "2027-01-01T19:12:25+00:00",
+    "defense": [
+     [
+      "Johansson",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Faulk"
+     ],
+     [
+      "Chiarot",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Kasper",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ],
+     [
+      "James",
+      "Danielson",
+      "Mazur"
+     ]
+    ],
+    "goalie": "Postava",
+    "info_at": "2027-01-01T19:12:21+00:00"
+   }
+  },
+  "EDM": {
+   "nhlcom": {
+    "at": "2027-01-01T19:12:25+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Walman",
+      "?Brown"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Savoie",
+      "Michaels",
+      "Brazeau"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2027-01-01T19:12:21+00:00"
    }
   },
   "FLA": {
