@@ -4185,6 +4185,358 @@
   }
  },
  "2027-01-01": {
+  "ANA": {
+   "nhlcom": {
+    "at": "2027-01-01T15:40:55+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Hinds",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Nesterenko",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Myatovic",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Wahlberg",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Brossoit",
+    "info_at": "2027-01-01T15:39:54+00:00"
+   }
+  },
+  "BOS": {
+   "nhlcom": {
+    "at": "2027-01-01T15:40:55+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Lohrei",
+      "Jokiharju"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Geekie",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Peterka",
+      "Poitras",
+      "Khusnutdinov"
+     ],
+     [
+      "Mittelstadt",
+      "Minten",
+      "Hagens"
+     ],
+     [
+      "Jeannot",
+      "Ivan",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "DiPietro",
+    "info_at": "2027-01-01T15:39:54+00:00"
+   }
+  },
+  "CHI": {
+   "nhlcom": {
+    "at": "2027-01-01T15:40:55+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Kane",
+      "Greene",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Commesso",
+    "info_at": "2027-01-01T15:39:54+00:00"
+   }
+  },
+  "FLA": {
+   "nhlcom": {
+    "at": "2027-01-01T15:40:55+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Hathaway",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2027-01-01T15:39:54+00:00"
+   }
+  },
+  "MIN": {
+   "nhlcom": {
+    "at": "2027-01-01T15:40:55+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Spurgeon"
+     ],
+     [
+      "Brodin",
+      "Faber"
+     ],
+     [
+      "Maatta",
+      "Kiersted"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Hartman",
+      "Shabanov"
+     ],
+     [
+      "Yurov",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Foligno",
+      "Foligno",
+      "Lorenz"
+     ]
+    ],
+    "goalie": "Wallstedt",
+    "info_at": "2027-01-01T15:39:54+00:00"
+   }
+  },
+  "NJD": {
+   "nhlcom": {
+    "at": "2027-01-01T15:40:55+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Kovacevic"
+     ],
+     [
+      "Siegenthaler",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Boqvist",
+      "Glass",
+      "Bratt"
+     ],
+     [
+      "Mantha",
+      "Rodrigues",
+      "Lombardi"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2027-01-01T15:39:54+00:00"
+   }
+  },
+  "NSH": {
+   "nhlcom": {
+    "at": "2027-01-01T15:40:55+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Perbix"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stamkos",
+      "O'Reilly",
+      "Forsberg"
+     ],
+     [
+      "Colton",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Pinchuk",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "O'Hara",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2027-01-01T15:39:54+00:00"
+   }
+  },
+  "PHI": {
+   "nhlcom": {
+    "at": "2027-01-01T15:40:55+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Benoit",
+      "Drysdale"
+     ],
+     [
+      "Bonk",
+      "York"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Bump",
+      "Dvorak",
+      "Konecny"
+     ],
+     [
+      "Zegras",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Foerster",
+      "Barkey",
+      "Knuble"
+     ],
+     [
+      "Martone",
+      "Couturier",
+      "Acciari"
+     ]
+    ],
+    "goalie": "Woll",
+    "info_at": "2027-01-01T15:39:54+00:00"
+   }
+  },
   "PIT": {
    "dfo": {
     "at": "2027-01-01T13:55:35+00:00",
@@ -4229,6 +4581,92 @@
     "info_at": "2026-12-31T18:37:52+00:00",
     "ref": "2138706216880574799",
     "via": "@penguins"
+   },
+   "nhlcom": {
+    "at": "2027-01-01T15:40:55+00:00",
+    "defense": [
+     [
+      "Stastney",
+      "Karlsson"
+     ],
+     [
+      "Girard",
+      "Korczak"
+     ],
+     [
+      "van Riemsdyk",
+      "Letang"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Robertson",
+      "Crosby",
+      "Rust"
+     ],
+     [
+      "Novak",
+      "Kindel",
+      "Malkin"
+     ],
+     [
+      "McGroarty",
+      "Lapierre",
+      "Koivunen"
+     ],
+     [
+      "Soderblom",
+      "Zonnon",
+      "Dewar"
+     ]
+    ],
+    "goalie": "Murashov",
+    "info_at": "2027-01-01T15:39:54+00:00"
+   }
+  },
+  "SJS": {
+   "nhlcom": {
+    "at": "2027-01-01T15:40:55+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Marchment",
+      "Wennberg",
+      "Sherwood"
+     ],
+     [
+      "Toffoli",
+      "Misa",
+      "Graf"
+     ],
+     [
+      "Goodrow",
+      "Giles",
+      "Lund"
+     ]
+    ],
+    "goalie": "Nedeljkovic",
+    "info_at": "2027-01-01T15:39:54+00:00"
    }
   }
  }
