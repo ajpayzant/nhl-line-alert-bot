@@ -4910,6 +4910,50 @@
    }
   },
   "MIN": {
+   "gameday": {
+    "at": "2027-01-01T22:38:26+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Spurgeon"
+     ],
+     [
+      "Brodin",
+      "Faber"
+     ],
+     [
+      "Maatta",
+      "Kiersted"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Yurov",
+      "Shabanov"
+     ],
+     [
+      "Foligno",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Lorenz",
+      "Hartman",
+      "Foligno"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2027-01-01T22:38:13+00:00",
+    "ref": "2139129091114820006",
+    "via": "@RussoHockey"
+   },
    "nhlcom": {
     "at": "2027-01-01T15:40:55+00:00",
     "defense": [
