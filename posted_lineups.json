@@ -4186,6 +4186,50 @@
  },
  "2027-01-01": {
   "ANA": {
+   "dfo": {
+    "at": "2027-01-01T20:45:57+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Hinds",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Nesterenko",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Myatovic",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Wahlberg",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Brossoit",
+    "info_at": "2027-01-01T20:36:20+00:00",
+    "ref": "2139098420375884266",
+    "via": "Zach Cavanagh"
+   },
    "gameday": {
     "at": "2027-01-01T20:37:29+00:00",
     "defense": [
