@@ -541,7 +541,7 @@
     "updated_at": "2027-01-01T04:46:55.844Z"
   },
   "PIT": {
-    "goalie": "Silovs",
+    "goalie": "Murashov",
     "players": [
       "Crosby",
       "Dewar",
@@ -562,7 +562,7 @@
       "Zonnon",
       "van Riemsdyk"
     ],
-    "signature": "[[[\"Robertson\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Soderblom\", \"Zonnon\", \"Dewar\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"van Riemsdyk\", \"Letang\"]], [\"Silovs\"], [\"Rust\", \"Crosby\", \"Novak\", \"Karlsson\", \"Malkin\"]]",
+    "signature": "[[[\"Robertson\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Soderblom\", \"Zonnon\", \"Dewar\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"van Riemsdyk\", \"Letang\"]], [\"Murashov\"], [\"Rust\", \"Crosby\", \"Novak\", \"Karlsson\", \"Malkin\"]]",
     "source": "https://x.com/penguins/status/2138706216880574799",
     "updated_at": "2026-12-31T18:41:27.719Z"
   },
