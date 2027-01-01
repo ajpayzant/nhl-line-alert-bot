@@ -4230,6 +4230,50 @@
    }
   },
   "BOS": {
+   "dfo": {
+    "at": "2027-01-01T19:50:36+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Lohrei",
+      "Jokiharju"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Geekie",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Peterka",
+      "Poitras",
+      "Khusnutdinov"
+     ],
+     [
+      "Mittelstadt",
+      "Minten",
+      "Hagens"
+     ],
+     [
+      "Jeannot",
+      "Ivan",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "Swayman",
+    "info_at": "2027-01-01T19:45:03+00:00",
+    "ref": "2139085513307176975",
+    "via": "@NHLBruins"
+   },
    "nhlcom": {
     "at": "2027-01-01T18:53:27+00:00",
     "defense": [

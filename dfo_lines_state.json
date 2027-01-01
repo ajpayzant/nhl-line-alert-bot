@@ -26,7 +26,7 @@
     "updated_at": "2026-12-31T19:11:38.112Z"
   },
   "BOS": {
-    "goalie": "DiPietro",
+    "goalie": "Swayman",
     "players": [
       "Aspirot",
       "Brunet",
@@ -47,9 +47,9 @@
       "Poitras",
       "Zacha"
     ],
-    "signature": "[[[\"Geekie\", \"Zacha\", \"Pastrnak\"], [\"Khusnutdinov\", \"Poitras\", \"Peterka\"], [\"Mittelstadt\", \"Minten\", \"Hagens\"], [\"Jeannot\", \"Ivan\", \"Kastelic\"]], [[\"Aspirot\", \"McAvoy\"], [\"Lohrei\", \"Jokiharju\"], [\"Brunet\", \"Clifton\"]], [\"DiPietro\"], [\"Peterka\", \"Zacha\", \"Geekie\", \"Pastrnak\", \"McAvoy\"]]",
-    "source": "https://x.com/jackstudley13/status/2138666786283196668?Dk=PPJ4w5AFaj09817hapw&s=20",
-    "updated_at": "2026-12-31T17:56:08.641Z"
+    "signature": "[[[\"Geekie\", \"Zacha\", \"Pastrnak\"], [\"Peterka\", \"Poitras\", \"Khusnutdinov\"], [\"Mittelstadt\", \"Minten\", \"Hagens\"], [\"Jeannot\", \"Ivan\", \"Kastelic\"]], [[\"Aspirot\", \"McAvoy\"], [\"Lohrei\", \"Jokiharju\"], [\"Brunet\", \"Clifton\"]], [\"Swayman\"], [\"Peterka\", \"Zacha\", \"Geekie\", \"Pastrnak\", \"McAvoy\"]]",
+    "source": "https://x.com/NHLBruins/status/2139085513307176975",
+    "updated_at": "2027-01-01T19:46:36.343Z"
   },
   "BUF": {
     "goalie": "Luukkonen",
