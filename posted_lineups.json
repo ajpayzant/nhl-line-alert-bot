@@ -5198,7 +5198,7 @@
     "via": "Robert Tiffin"
    },
    "gameday": {
-    "at": "2026-12-31T16:36:28+00:00",
+    "at": "2027-01-01T01:39:28+00:00",
     "defense": [
      [
       "Lindell",
@@ -5218,7 +5218,7 @@
      [
       "Seguin",
       "Hintz",
-      "Hryckowian"
+      "Kiviranta"
      ],
      [
       "Hryckowian",
@@ -5226,19 +5226,19 @@
       "Benn"
      ],
      [
-      "Kiviranta",
+      "Bäck",
       "Steel",
       "Blackwell"
      ],
      [
       "Perron",
-      "Bäck",
-      "Seminoff"
+      "Seminoff",
+      "Hryckowian"
      ]
     ],
     "goalie": "DeSmith",
-    "info_at": "2026-12-31T16:36:03+00:00",
-    "ref": "2138675560914014467",
+    "info_at": "2027-01-01T01:39:06+00:00",
+    "ref": "2138812227394421089",
     "via": "@RobertTiffin"
    },
    "nhlcom": {
@@ -5725,6 +5725,50 @@
     "info_at": "2026-12-31T17:32:55+00:00",
     "ref": "2138689874421252532",
     "via": "Vince Mercogliano"
+   },
+   "gameday": {
+    "at": "2027-01-01T01:39:27+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Morrow"
+     ],
+     [
+      "Robertson",
+      "Durzi"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Perreault",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Kartye",
+      "Miller",
+      "Dorofeyev"
+     ],
+     [
+      "Cuylle",
+      "McLeod",
+      "Tarasenko"
+     ],
+     [
+      "Veleno",
+      "Laba",
+      "Chmelar"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2027-01-01T01:38:56+00:00",
+    "ref": "2138812183308103823",
+    "via": "@MollieeWalkerr"
    },
    "nhlcom": {
     "at": "2026-12-31T18:47:28+00:00",
