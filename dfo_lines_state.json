@@ -100,8 +100,8 @@
       "Walker"
     ],
     "signature": "[[[\"Carrier\", \"Aho\", \"Svechnikov\"], [\"Hall\", \"Stankoven\", \"Blake\"], [\"Ehlers\", \"Staal\", \"Jarvis\"], [\"Robinson\", \"Jankowski\", \"Martinook\"]], [[\"Slavin\", \"Chatfield\"], [\"Miller\", \"Walker\"], [\"Gostisbehere\", \"Nikishin\"]], [\"Kochetkov\"], [\"Svechnikov\", \"Aho\", \"Blake\", \"Jarvis\", \"Gostisbehere\"]]",
-    "source": "https://x.com/WaltRuff/status/2138706363953906034",
-    "updated_at": "2026-12-31T18:51:50.123Z"
+    "source": "https://www.nhl.com/gamecenter/2026020643",
+    "updated_at": "2027-01-01T15:28:18.401Z"
   },
   "CBJ": {
     "goalie": "Talbot",
@@ -254,9 +254,9 @@
       "Seider",
       "Wallinder"
     ],
-    "signature": "[[[\"DeBrincat\", \"Finnie\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Kasper\", \"Copp\", \"Raymond\"], [\"Compher\", \"Dach\", \"Kolesar\"], [\"James\", \"Danielson\", \"Mazur\"]], [[\"Johansson\", \"Seider\"], [\"Edvinsson\", \"Faulk\"], [\"Wallinder\", \"Johansson\"]], [\"Postava\"], [\"DeBrincat\", \"Copp\", \"Raymond\", \"Edvinsson\", \"Seider\"]]",
-    "source": "https://x.com/DetroitRedWings/status/2138711659543748750",
-    "updated_at": "2026-12-31T19:08:07.444Z"
+    "signature": "[[[\"DeBrincat\", \"Finnie\", \"Brandsegg-Nyg\\u00e5rd\"], [\"Kasper\", \"Copp\", \"Raymond\"], [\"Compher\", \"Dach\", \"Kolesar\"], [\"James\", \"Danielson\", \"Mazur\"]], [[\"Johansson\", \"Seider\"], [\"Edvinsson\", \"Faulk\"], [\"Wallinder\", \"Johansson\"]], [\"Postava\"], [\"DeBrincat\", \"Finnie\", \"Raymond\", \"Faulk\", \"Seider\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020643",
+    "updated_at": "2027-01-01T15:30:09.628Z"
   },
   "EDM": {
     "goalie": "Levi",
@@ -511,8 +511,8 @@
       "Zub"
     ],
     "signature": "[[[\"Zetterlund\", \"St\\u00fctzle\", \"Cozens\"], [\"Burakovsky\", \"Pinto\", \"Batherson\"], [\"Amadio\", \"Greig\", \"Giroux\"], [\"Cousins\", \"Halliday\", \"Hodgson\"]], [[\"Sanderson\", \"Zub\"], [\"Chabot\", \"Spence\"], [\"Kleven\", \"Matinpalo\"]], [\"Ullmark\"], [\"Greig\", \"St\\u00fctzle\", \"Batherson\", \"Burakovsky\", \"Sanderson\"]]",
-    "source": "https://x.com/GraemeNichols/status/2138708773610885173",
-    "updated_at": "2026-12-31T18:52:10.555Z"
+    "source": "https://www.nhl.com/gamecenter/2026020642",
+    "updated_at": "2027-01-01T15:27:03.987Z"
   },
   "PHI": {
     "goalie": "Woll",
@@ -559,12 +559,11 @@
       "Rust",
       "Soderblom",
       "Stastney",
-      "Zonnon",
       "van Riemsdyk"
     ],
-    "signature": "[[[\"Robertson\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Soderblom\", \"Zonnon\", \"Dewar\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"van Riemsdyk\", \"Letang\"]], [\"Murashov\"], [\"Rust\", \"Crosby\", \"Novak\", \"Karlsson\", \"Malkin\"]]",
-    "source": "https://x.com/penguins/status/2138706216880574799",
-    "updated_at": "2026-12-31T18:41:27.719Z"
+    "signature": "[[[\"Robertson\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Soderblom\", \"Dewar\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"van Riemsdyk\", \"Letang\"]], [\"Murashov\"], [\"Rust\", \"Crosby\", \"Novak\", \"Karlsson\", \"Malkin\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020642",
+    "updated_at": "2027-01-01T15:25:57.162Z"
   },
   "SEA": {
     "goalie": "Daccord",
