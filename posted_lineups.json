@@ -4571,6 +4571,50 @@
    }
   },
   "NSH": {
+   "gameday": {
+    "at": "2027-01-01T18:43:24+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Perbix"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Colton",
+      "Stamkos",
+      "Schaefer"
+     ],
+     [
+      "Forsberg",
+      "Wright",
+      "Hoglander"
+     ],
+     [
+      "Pinchuk",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Niederreiter",
+      "Drury",
+      "Edstrom"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2027-01-01T18:42:03+00:00",
+    "ref": "2139069658724462748",
+    "via": "@KieserNick"
+   },
    "nhlcom": {
     "at": "2027-01-01T15:40:55+00:00",
     "defense": [
