@@ -4439,6 +4439,50 @@
     "ref": "2139068001060033013",
     "via": "Rob Darragh"
    },
+   "gameday": {
+    "at": "2027-01-01T18:58:40+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Gudas"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Hathaway",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Schmid",
+    "info_at": "2027-01-01T18:57:18+00:00",
+    "ref": "2139073496411955210",
+    "via": "@darraghfla"
+   },
    "nhlcom": {
     "at": "2027-01-01T15:40:55+00:00",
     "defense": [
