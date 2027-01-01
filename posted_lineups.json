@@ -5682,6 +5682,52 @@
     "info_at": "2026-12-31T13:51:13+00:00"
    }
   },
+  "NJD": {
+   "dfo": {
+    "at": "2027-01-01T04:51:40+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Kovacevic"
+     ],
+     [
+      "Siegenthaler",
+      "Hamilton"
+     ],
+     [
+      "Chisholm",
+      "Dillon"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Meier",
+      "Hughes",
+      "Brown"
+     ],
+     [
+      "Gritsyuk",
+      "Hischier",
+      "Evangelista"
+     ],
+     [
+      "Boqvist",
+      "Glass",
+      "Bratt"
+     ],
+     [
+      "Mantha",
+      "Lombardi",
+      "Rodrigues"
+     ]
+    ],
+    "goalie": "Hellebuyck",
+    "info_at": "2026-12-31T20:40:55+00:00",
+    "ref": "2138737184152920364",
+    "via": "Amanda Stein"
+   }
+  },
   "NYR": {
    "dfo": {
     "at": "2027-01-01T02:01:45+00:00",
@@ -5904,7 +5950,7 @@
   },
   "PHI": {
    "dfo": {
-    "at": "2026-12-31T19:11:41+00:00",
+    "at": "2027-01-01T04:51:40+00:00",
     "defense": [
      [
       "Sanheim",
@@ -5943,9 +5989,9 @@
      ]
     ],
     "goalie": "Woll",
-    "info_at": "2026-12-31T19:04:08+00:00",
-    "ref": "2138712830711054742",
-    "via": "Charlie O'Connor"
+    "info_at": "2026-12-31T19:08:22+00:00",
+    "ref": "2138713892608168202",
+    "via": "Jackie Spiegel"
    },
    "gameday": {
     "at": "2026-12-31T19:19:31+00:00",
