@@ -5641,6 +5641,39 @@
     "ref": "2139050780329988480",
     "via": "@Erik_Erlendsson"
    }
+  },
+  "TOR": {
+   "gameday": {
+    "at": "2027-01-01T21:02:22+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Cowan",
+      "Matthews",
+      "Nylander"
+     ],
+     [
+      "Marchenko",
+      "Tavares",
+      "Sissons"
+     ],
+     [
+      "McKenna",
+      "Blueger",
+      "Roslovic"
+     ],
+     [
+      "Duhaime",
+      "?Raty",
+      "Joshua"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2027-01-01T21:01:34+00:00",
+    "ref": "2139104769474216186",
+    "via": "@jonassiegel"
+   }
   }
  }
 }
