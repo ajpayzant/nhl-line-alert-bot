@@ -4395,6 +4395,50 @@
    }
   },
   "FLA": {
+   "dfo": {
+    "at": "2027-01-01T18:15:56+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Gudas"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Hathaway",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2027-01-01T16:27:32+00:00",
+    "ref": "2139035808816677125",
+    "via": "Projected"
+   },
    "nhlcom": {
     "at": "2027-01-01T15:40:55+00:00",
     "defense": [
