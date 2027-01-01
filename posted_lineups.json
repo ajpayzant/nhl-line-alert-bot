@@ -4307,6 +4307,50 @@
    }
   },
   "CHI": {
+   "dfo": {
+    "at": "2027-01-01T19:40:39+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Teravainen",
+      "Greene",
+      "Kane"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2027-01-01T19:37:00+00:00",
+    "ref": "2139083486808215611",
+    "via": "Kalen Lumpkins"
+   },
    "gameday": {
     "at": "2027-01-01T19:37:26+00:00",
     "defense": [
