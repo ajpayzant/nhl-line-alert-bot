@@ -4747,6 +4747,50 @@
    }
   },
   "TBL": {
+   "dfo": {
+    "at": "2027-01-01T17:55:43+00:00",
+    "defense": [
+     [
+      "Moser",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "Hedman",
+      "D'Astous"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Guentzel",
+      "Point",
+      "Goncalves"
+     ],
+     [
+      "Hagel",
+      "Cirelli",
+      "James"
+     ],
+     [
+      "Mikheyev",
+      "Girgensons",
+      "Holmberg"
+     ],
+     [
+      "Viel",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Vasilevskiy",
+    "info_at": "2027-01-01T17:10:21+00:00",
+    "ref": "2139046581269639630",
+    "via": "Eduardo Encina"
+   },
    "gameday": {
     "at": "2027-01-01T17:27:27+00:00",
     "defense": [
