@@ -214,11 +214,11 @@
       "Benn",
       "Bichsel",
       "Blackwell",
+      "Capobianco",
       "Harley",
       "Heiskanen",
       "Hintz",
       "Hryckowian",
-      "Hyry",
       "Johnston",
       "Kiviranta",
       "Lindell",
@@ -229,9 +229,9 @@
       "Seminoff",
       "Steel"
     ],
-    "signature": "[[[\"Seguin\", \"Hintz\", \"Hyry\"], [\"Hryckowian\", \"Johnston\", \"Benn\"], [\"Kiviranta\", \"Steel\", \"Blackwell\"], [\"Perron\", \"Back\", \"Seminoff\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Bichsel\", \"Myers\"]], [\"DeSmith\"], [\"Johnston\", \"Hintz\", \"Benn\", \"Heiskanen\", \"Hryckowian\"]]",
-    "source": "https://x.com/RobertTiffin/status/2138674841590902795",
-    "updated_at": "2026-12-31T18:03:18.027Z"
+    "signature": "[[[\"Seguin\", \"Hintz\", \"Kiviranta\"], [\"Hryckowian\", \"Johnston\", \"Benn\"], [\"Back\", \"Steel\", \"Blackwell\"], [\"Perron\", \"Seminoff\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Bichsel\", \"Myers\"]], [\"DeSmith\"], [\"Johnston\", \"Hintz\", \"Benn\", \"Heiskanen\", \"Hryckowian\"], [\"Capobianco\"]]",
+    "source": "https://x.com/RobertTiffin/status/2138811656574742733",
+    "updated_at": "2027-01-01T01:55:48.352Z"
   },
   "DET": {
     "goalie": "Postava",
@@ -486,8 +486,8 @@
       "Zibanejad"
     ],
     "signature": "[[[\"Perreault\", \"Zibanejad\", \"Lafreni\\u00e8re\"], [\"Kartye\", \"Miller\", \"Dorofeyev\"], [\"Cuylle\", \"McLeod\", \"Tarasenko\"], [\"Veleno\", \"Laba\", \"Chmelar\"]], [[\"Gavrikov\", \"Fox\"], [\"Pettersson\", \"Morrow\"], [\"Robertson\", \"Durzi\"]], [\"Korpisalo\"], [\"Lafreni\\u00e8re\", \"Miller\", \"Perreault\", \"Zibanejad\", \"Fox\"]]",
-    "source": "https://x.com/vzmercogliano/status/2138689874421252532",
-    "updated_at": "2026-12-31T18:05:49.003Z"
+    "source": "https://x.com/MollieeWalkerr/status/2138811249463071190",
+    "updated_at": "2027-01-01T01:57:04.712Z"
   },
   "OTT": {
     "goalie": "Ullmark",

@@ -5154,7 +5154,7 @@
   },
   "DAL": {
    "dfo": {
-    "at": "2026-12-31T18:07:02+00:00",
+    "at": "2027-01-01T02:01:44+00:00",
     "defense": [
      [
       "Lindell",
@@ -5169,12 +5169,14 @@
       "Myers"
      ]
     ],
-    "extra": [],
+    "extra": [
+     "Capobianco"
+    ],
     "forwards": [
      [
       "Seguin",
       "Hintz",
-      "Hyry"
+      "Kiviranta"
      ],
      [
       "Hryckowian",
@@ -5182,19 +5184,18 @@
       "Benn"
      ],
      [
-      "Kiviranta",
+      "Bäck",
       "Steel",
       "Blackwell"
      ],
      [
       "Perron",
-      "Bäck",
       "Seminoff"
      ]
     ],
     "goalie": "DeSmith",
-    "info_at": "2026-12-31T16:33:11+00:00",
-    "ref": "2138674841590902795",
+    "info_at": "2027-01-01T01:36:50+00:00",
+    "ref": "2138811656574742733",
     "via": "Robert Tiffin"
    },
    "gameday": {
@@ -5683,7 +5684,7 @@
   },
   "NYR": {
    "dfo": {
-    "at": "2026-12-31T18:07:02+00:00",
+    "at": "2027-01-01T02:01:45+00:00",
     "defense": [
      [
       "Gavrikov",
@@ -5722,9 +5723,9 @@
      ]
     ],
     "goalie": "Korpisalo",
-    "info_at": "2026-12-31T17:32:55+00:00",
-    "ref": "2138689874421252532",
-    "via": "Vince Mercogliano"
+    "info_at": "2027-01-01T01:35:13+00:00",
+    "ref": "2138811249463071190",
+    "via": "Mollie Walker"
    },
    "gameday": {
     "at": "2027-01-01T01:39:27+00:00",
