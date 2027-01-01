@@ -4186,6 +4186,50 @@
  },
  "2027-01-01": {
   "ANA": {
+   "gameday": {
+    "at": "2027-01-01T20:37:29+00:00",
+    "defense": [
+     [
+      "LaCombe",
+      "Moore"
+     ],
+     [
+      "Solberg",
+      "Luneau"
+     ],
+     [
+      "Hinds",
+      "Helleson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Nesterenko",
+      "Carlsson",
+      "Gauthier"
+     ],
+     [
+      "Killorn",
+      "Granlund",
+      "Sennecke"
+     ],
+     [
+      "Myatovic",
+      "Poehling",
+      "Caulfield"
+     ],
+     [
+      "Greer",
+      "Wahlberg",
+      "Colangelo"
+     ]
+    ],
+    "goalie": "Brossoit",
+    "info_at": "2027-01-01T20:36:56+00:00",
+    "ref": "2139098572033536196",
+    "via": "@Derek_Lee27"
+   },
    "nhlcom": {
     "at": "2027-01-01T15:40:55+00:00",
     "defense": [
@@ -5023,6 +5067,50 @@
    }
   },
   "PHI": {
+   "gameday": {
+    "at": "2027-01-01T20:37:30+00:00",
+    "defense": [
+     [
+      "Sanheim",
+      "Ristolainen"
+     ],
+     [
+      "Drysdale",
+      "Benoit"
+     ],
+     [
+      "York",
+      "Bonk"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Bump",
+      "Dvorak",
+      "Konecny"
+     ],
+     [
+      "Zegras",
+      "Cates",
+      "Michkov"
+     ],
+     [
+      "Knuble",
+      "Barkey",
+      "Foerster"
+     ],
+     [
+      "Acciari",
+      "Couturier",
+      "Martone"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2027-01-01T20:37:02+00:00",
+    "ref": "2139098595832045577",
+    "via": "@charlieo_conn"
+   },
    "nhlcom": {
     "at": "2027-01-01T15:40:55+00:00",
     "defense": [
