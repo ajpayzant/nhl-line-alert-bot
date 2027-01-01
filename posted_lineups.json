@@ -5552,7 +5552,7 @@
   },
   "MTL": {
    "dfo": {
-    "at": "2026-12-31T18:36:58+00:00",
+    "at": "2027-01-01T04:21:39+00:00",
     "defense": [
      [
       "Hutson",
@@ -6081,6 +6081,50 @@
    }
   },
   "SJS": {
+   "dfo": {
+    "at": "2027-01-01T04:21:39+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Cagnoni"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Kesselring"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Marchment",
+      "Wennberg",
+      "Sherwood"
+     ],
+     [
+      "Toffoli",
+      "Misa",
+      "Graf"
+     ],
+     [
+      "Goodrow",
+      "Giles",
+      "Lund"
+     ]
+    ],
+    "goalie": "Nedeljkovic",
+    "info_at": "2026-12-31T19:13:32+00:00",
+    "ref": "2138715193492349278",
+    "via": "Max Miller"
+   },
    "gameday": {
     "at": "2026-12-31T19:18:30+00:00",
     "defense": [
