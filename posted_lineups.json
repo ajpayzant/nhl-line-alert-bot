@@ -5130,6 +5130,50 @@
    }
   },
   "NYI": {
+   "dfo": {
+    "at": "2027-01-01T21:45:36+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "DeAngelo"
+     ],
+     [
+      "?George",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Finley",
+      "Barzal",
+      "Holmstrom"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Maccelli"
+     ],
+     [
+      "Palat",
+      "Pageau",
+      "Chaffee"
+     ],
+     [
+      "MacLean",
+      "Cizikas",
+      "?Foudy"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2027-01-01T19:18:09+00:00",
+    "ref": "2139078745139134848",
+    "via": "Andrew Gross"
+   },
    "gameday": {
     "at": "2027-01-01T19:35:21+00:00",
     "defense": [
