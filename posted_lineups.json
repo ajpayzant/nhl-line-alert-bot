@@ -4826,6 +4826,48 @@
     "info_at": "2027-01-01T20:36:05+00:00",
     "ref": "2139098358379860378",
     "via": "Sheng Peng"
+   },
+   "nhlcom": {
+    "at": "2027-01-02T15:36:45+00:00",
+    "defense": [
+     [
+      "Nurse",
+      "Kesselring"
+     ],
+     [
+      "Dickinson",
+      "Trouba"
+     ],
+     [
+      "Orlov",
+      "Cagnoni"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Stenberg",
+      "Celebrini",
+      "Smith"
+     ],
+     [
+      "Marchment",
+      "Wennberg",
+      "Sherwood"
+     ],
+     [
+      "Toffoli",
+      "Misa",
+      "Graf"
+     ],
+     [
+      "Goodrow",
+      "Gaudette",
+      "Lund"
+     ]
+    ],
+    "goalie": "Askarov",
+    "info_at": "2027-01-02T15:35:52+00:00"
    }
   },
   "TOR": {
@@ -4872,6 +4914,48 @@
     "info_at": "2027-01-01T20:54:02+00:00",
     "ref": "2139102874965885267",
     "via": "Jonas Siegel"
+   },
+   "nhlcom": {
+    "at": "2027-01-02T15:36:45+00:00",
+    "defense": [
+     [
+      "Rielly",
+      "Raddysh"
+     ],
+     [
+      "McCabe",
+      "Stecher"
+     ],
+     [
+      "Ekman-Larsson",
+      "Tanev"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Cowan",
+      "Matthews",
+      "Nylander"
+     ],
+     [
+      "Marchenko",
+      "Tavares",
+      "Sissons"
+     ],
+     [
+      "McKenna",
+      "Blueger",
+      "Roslovic"
+     ],
+     [
+      "Duhaime",
+      "Räty",
+      "Joshua"
+     ]
+    ],
+    "goalie": "Stolarz",
+    "info_at": "2027-01-02T15:35:52+00:00"
    }
   }
  }
