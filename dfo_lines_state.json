@@ -496,7 +496,6 @@
       "Chabot",
       "Cousins",
       "Cozens",
-      "Giroux",
       "Greig",
       "Halliday",
       "Hodgson",
@@ -506,12 +505,13 @@
       "Sanderson",
       "Spence",
       "St\u00fctzle",
+      "Tomasino",
       "Zetterlund",
       "Zub"
     ],
-    "signature": "[[[\"Zetterlund\", \"St\\u00fctzle\", \"Cozens\"], [\"Burakovsky\", \"Pinto\", \"Batherson\"], [\"Amadio\", \"Greig\", \"Giroux\"], [\"Cousins\", \"Halliday\", \"Hodgson\"]], [[\"Sanderson\", \"Zub\"], [\"Chabot\", \"Spence\"], [\"Kleven\", \"Matinpalo\"]], [\"Ullmark\"], [\"Greig\", \"St\\u00fctzle\", \"Batherson\", \"Burakovsky\", \"Sanderson\"]]",
-    "source": "https://x.com/jackson_starr_/status/2139376541498786131",
-    "updated_at": "2027-01-02T15:06:47.379Z"
+    "signature": "[[[\"Zetterlund\", \"St\\u00fctzle\", \"Cozens\"], [\"Burakovsky\", \"Pinto\", \"Batherson\"], [\"Amadio\", \"Greig\", \"Tomasino\"], [\"Cousins\", \"Halliday\", \"Hodgson\"]], [[\"Sanderson\", \"Zub\"], [\"Chabot\", \"Spence\"], [\"Kleven\", \"Matinpalo\"]], [\"Ullmark\"], [\"Greig\", \"St\\u00fctzle\", \"Batherson\", \"Burakovsky\", \"Sanderson\"]]",
+    "source": "https://x.com/Senators/status/2139387234620981745",
+    "updated_at": "2027-01-02T15:50:19.409Z"
   },
   "PHI": {
     "goalie": "Woll",
@@ -795,7 +795,7 @@
       "Samberg",
       "Scheifele"
     ],
-    "signature": "[[[\"Connor\", \"Scheifele\", \"Iafallo\"], [\"Perfetti\", \"Barron\", \"Mercer\"], [\"Gregor\", \"Lowry\", \"Bj\\u00f6rck\"], [\"Koepke\", \"Namestnikov\", \"Bauer\"]], [[\"Morrissey\", \"Pionk\"], [\"Samberg\", \"Salomonsson\"], [\"Ferraro\", \"DeMelo\"]], [\"Daws\"], [\"Bj\\u00f6rck\", \"Scheifele\", \"Perfetti\", \"Morrissey\", \"Connor\"]]",
+    "signature": "[[[\"Connor\", \"Scheifele\", \"Iafallo\"], [\"Perfetti\", \"Barron\", \"Mercer\"], [\"Gregor\", \"Lowry\", \"Bj\\u00f6rck\"], [\"Koepke\", \"Namestnikov\", \"Bauer\"]], [[\"Morrissey\", \"Pionk\"], [\"Samberg\", \"Salomonsson\"], [\"Ferraro\", \"DeMelo\"]], [\"Daws\"], [\"Barron\", \"Scheifele\", \"Perfetti\", \"Morrissey\", \"Connor\"]]",
     "source": "https://x.com/ConnorHrabchak1/status/2139385260735652258",
     "updated_at": "2027-01-02T15:43:37.839Z"
   },
