@@ -6130,6 +6130,50 @@
    }
   },
   "VAN": {
+   "dfo": {
+    "at": "2027-01-02T18:30:43+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Hronek"
+     ],
+     [
+      "Brisebois",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Ohgren",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Fix-Wolansky",
+      "Quillan",
+      "Lekkerimäki"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Gallagher"
+     ]
+    ],
+    "goalie": "Meriläinen",
+    "info_at": "2027-01-02T18:02:34+00:00",
+    "ref": "2139422112037105907",
+    "via": "Brendan Batchelor"
+   },
    "gameday": {
     "at": "2027-01-02T18:10:28+00:00",
     "defense": [
