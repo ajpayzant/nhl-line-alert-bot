@@ -5089,6 +5089,50 @@
    }
   },
   "MTL": {
+   "gameday": {
+    "at": "2027-01-02T17:43:31+00:00",
+    "defense": [
+     [
+      "Matheson",
+      "Carrier"
+     ],
+     [
+      "Hutson",
+      "Dobson"
+     ],
+     [
+      "Xhekaj",
+      "Reinbacher"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Bolduc"
+     ],
+     [
+      "Newhook",
+      "Danault",
+      "Kapanen"
+     ],
+     [
+      "Kreider",
+      "Evans",
+      "Anderson"
+     ],
+     [
+      "Xhekaj",
+      "Beck",
+      "Berard"
+     ]
+    ],
+    "goalie": "Fowler",
+    "info_at": "2027-01-02T17:42:12+00:00",
+    "ref": "2139416985117086059",
+    "via": "@EricEngels"
+   },
    "nhlcom": {
     "at": "2027-01-02T16:20:41+00:00",
     "defense": [
