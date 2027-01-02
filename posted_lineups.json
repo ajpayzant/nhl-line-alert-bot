@@ -5748,6 +5748,50 @@
     "info_at": "2027-01-01T19:26:10+00:00",
     "ref": "2139080760258883650",
     "via": "@CirclingSports"
+   },
+   "gameday": {
+    "at": "2027-01-02T18:18:44+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Montour"
+     ],
+     [
+      "Mahura",
+      "Larsson"
+     ],
+     [
+      "Lindgren",
+      "Ottavainen"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "McCann",
+      "Stephenson",
+      "Winterton"
+     ],
+     [
+      "McMann",
+      "Wood",
+      "Samoskevich"
+     ],
+     [
+      "Meyers",
+      "Gaudreau",
+      "Melanson"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2027-01-02T18:17:56+00:00",
+    "ref": "2139425979474866228",
+    "via": "@Benton_Mike"
    }
   },
   "SJS": {
