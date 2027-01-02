@@ -4382,6 +4382,52 @@
     "via": "Mike Harrington"
    }
   },
+  "CAR": {
+   "dfo": {
+    "at": "2027-01-02T15:45:49+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2027-01-02T15:29:15+00:00",
+    "ref": "2139383528403915233",
+    "via": "Walt Ruff"
+   }
+  },
   "CBJ": {
    "dfo": {
     "at": "2027-01-02T15:40:42+00:00",
@@ -5002,6 +5048,52 @@
     ],
     "goalie": "Stolarz",
     "info_at": "2027-01-02T15:35:52+00:00"
+   }
+  },
+  "WPG": {
+   "dfo": {
+    "at": "2027-01-02T15:45:49+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Pionk"
+     ],
+     [
+      "Samberg",
+      "Salomonsson"
+     ],
+     [
+      "Ferraro",
+      "DeMelo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Iafallo"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Gregor",
+      "Lowry",
+      "Björck"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Daws",
+    "info_at": "2027-01-02T15:36:08+00:00",
+    "ref": "2139385260735652258",
+    "via": "Connor Hrabchak"
    }
   }
  }
