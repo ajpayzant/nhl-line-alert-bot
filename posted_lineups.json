@@ -4645,6 +4645,50 @@
    }
   },
   "CGY": {
+   "dfo": {
+    "at": "2027-01-02T17:15:43+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Nemec"
+     ],
+     [
+      "Hanley",
+      "Whitecloud"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Farabee",
+      "Frost",
+      "Suniev"
+     ],
+     [
+      "Strome",
+      "Castagna",
+      "?Gallant"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2027-01-02T16:55:48+00:00",
+    "ref": "2139405310423134707",
+    "via": "Derek Wills"
+   },
    "gameday": {
     "at": "2027-01-02T17:07:41+00:00",
     "defense": [
@@ -5135,6 +5179,50 @@
    }
   },
   "NYR": {
+   "dfo": {
+    "at": "2027-01-02T17:15:43+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Morrow"
+     ],
+     [
+      "Robertson",
+      "Durzi"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Perreault",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Cuylle",
+      "Miller",
+      "Kartye"
+     ],
+     [
+      "Tarasenko",
+      "McLeod",
+      "Chmelar"
+     ],
+     [
+      "Veleno",
+      "Laba",
+      "Sasson"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2027-01-02T16:22:35+00:00",
+    "ref": "2139396950617420271",
+    "via": "Peter Baugh"
+   },
    "gameday": {
     "at": "2027-01-02T16:25:51+00:00",
     "defense": [
