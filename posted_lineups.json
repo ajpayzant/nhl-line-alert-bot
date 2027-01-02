@@ -4334,6 +4334,48 @@
     "info_at": "2027-01-01T19:45:03+00:00",
     "ref": "2139085513307176975",
     "via": "@NHLBruins"
+   },
+   "nhlcom": {
+    "at": "2027-01-02T17:07:42+00:00",
+    "defense": [
+     [
+      "Aspirot",
+      "McAvoy"
+     ],
+     [
+      "Lohrei",
+      "Jokiharju"
+     ],
+     [
+      "Brunet",
+      "Clifton"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Geekie",
+      "Zacha",
+      "Pastrnak"
+     ],
+     [
+      "Peterka",
+      "Poitras",
+      "Khusnutdinov"
+     ],
+     [
+      "Mittelstadt",
+      "Minten",
+      "Hagens"
+     ],
+     [
+      "Jeannot",
+      "Kuraly",
+      "Kastelic"
+     ]
+    ],
+    "goalie": "DiPietro",
+    "info_at": "2027-01-02T17:06:30+00:00"
    }
   },
   "BUF": {
@@ -4558,6 +4600,94 @@
     "info_at": "2027-01-02T16:10:19+00:00",
     "ref": "2139393861025714621",
     "via": "@BrianHedger"
+   },
+   "nhlcom": {
+    "at": "2027-01-02T17:07:42+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Mateychuk"
+     ],
+     [
+      "Christiansen",
+      "Gudbranson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Sillinger",
+      "Fantilli",
+      "Garland"
+     ],
+     [
+      "Monahan",
+      "Coyle",
+      "Nichushkin"
+     ],
+     [
+      "Pyyhtia",
+      "Lundeström",
+      "Williams"
+     ]
+    ],
+    "goalie": "Greaves",
+    "info_at": "2027-01-02T17:06:30+00:00"
+   }
+  },
+  "CGY": {
+   "gameday": {
+    "at": "2027-01-02T17:07:41+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Nemec"
+     ],
+     [
+      "Hanley",
+      "Whitecloud"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Farabee",
+      "Frost",
+      "Suniev"
+     ],
+     [
+      "Strome",
+      "Castagna",
+      "?Gallant"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2027-01-02T17:07:10+00:00",
+    "ref": "2139408168111276525",
+    "via": "@dwillsnhl"
    }
   },
   "DAL": {
