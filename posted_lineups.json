@@ -4560,6 +4560,52 @@
     "via": "@BrianHedger"
    }
   },
+  "DAL": {
+   "gameday": {
+    "at": "2027-01-02T16:36:23+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Bichsel",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Seguin",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Steel",
+      "Blackwell"
+     ],
+     [
+      "Perron",
+      "Bäck",
+      "Seminoff"
+     ]
+    ],
+    "goalie": "DeSmith",
+    "info_at": "2027-01-02T16:35:36+00:00",
+    "ref": "2139400225617846466",
+    "via": "@RobertTiffin"
+   }
+  },
   "DET": {
    "nhlcom": {
     "at": "2027-01-02T15:25:35+00:00",
