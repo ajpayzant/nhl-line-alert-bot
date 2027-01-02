@@ -4734,6 +4734,50 @@
     "via": "@dwillsnhl"
    }
   },
+  "CHI": {
+   "nhlcom": {
+    "at": "2027-01-02T18:00:50+00:00",
+    "defense": [
+     [
+      "Vlasic",
+      "Rinzel"
+     ],
+     [
+      "Kaiser",
+      "Cole"
+     ],
+     [
+      "Del Mastro",
+      "Levshunov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Frondell",
+      "Kantserov",
+      "Bertuzzi"
+     ],
+     [
+      "Moore",
+      "Nazar",
+      "Donato"
+     ],
+     [
+      "Kane",
+      "Greene",
+      "Teravainen"
+     ],
+     [
+      "Smith",
+      "Glendening",
+      "Mangiapane"
+     ]
+    ],
+    "goalie": "Knight",
+    "info_at": "2027-01-02T18:00:13+00:00"
+   }
+  },
   "DAL": {
    "dfo": {
     "at": "2027-01-02T16:40:43+00:00",
@@ -4822,6 +4866,48 @@
     "info_at": "2027-01-02T16:35:36+00:00",
     "ref": "2139400225617846466",
     "via": "@RobertTiffin"
+   },
+   "nhlcom": {
+    "at": "2027-01-02T18:00:50+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Bichsel",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Seguin",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Steel",
+      "Blackwell"
+     ],
+     [
+      "Perron",
+      "Bäck",
+      "Seminoff"
+     ]
+    ],
+    "goalie": "DeSmith",
+    "info_at": "2027-01-02T18:00:13+00:00"
    }
   },
   "DET": {

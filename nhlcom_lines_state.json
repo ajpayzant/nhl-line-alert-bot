@@ -1,5 +1,5 @@
 {
- "article_updated": "2027-01-02T17:28:54.826Z",
+ "article_updated": "2027-01-02T18:00:13.099Z",
  "lineups": {
   "2026-12-30:BOS": {
    "article_updated": "2026-12-30T18:00:45.297Z",
@@ -2129,6 +2129,103 @@
     "Dante Fabbro"
    ]
   },
+  "2027-01-02:CHI": {
+   "article_updated": "2027-01-02T18:00:13.099Z",
+   "defense": [
+    [
+     "Alex Vlasic",
+     "Sam Rinzel"
+    ],
+    [
+     "Wyatt Kaiser",
+     "Ian Cole"
+    ],
+    [
+     "Ethan Del Mastro",
+     "Artyom Levshunov"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Anton Frondell",
+     "Roman Kantserov",
+     "Tyler Bertuzzi"
+    ],
+    [
+     "Oliver Moore",
+     "Frank Nazar",
+     "Ryan Donato"
+    ],
+    [
+     "Patrick Kane",
+     "Ryan Greene",
+     "Teuvo Teravainen"
+    ],
+    [
+     "Cole Smith",
+     "Luke Glendening",
+     "Andrew Mangiapane"
+    ]
+   ],
+   "goalies": [
+    "Spencer Knight",
+    "Drew Commesso"
+   ],
+   "scratched": [
+    "Dillon Boucher",
+    "Kevin Korchinski",
+    "Jordan Greenway"
+   ]
+  },
+  "2027-01-02:DAL": {
+   "article_updated": "2027-01-02T18:00:13.099Z",
+   "defense": [
+    [
+     "Esa Lindell",
+     "Miro Heiskanen"
+    ],
+    [
+     "Thomas Harley",
+     "Nils Lundkvist"
+    ],
+    [
+     "Lian Bichsel",
+     "Tyler Myers"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Tyler Seguin",
+     "Roope Hintz",
+     "Arttu Hyry"
+    ],
+    [
+     "Justin Hryckowian",
+     "Wyatt Johnston",
+     "Jamie Benn"
+    ],
+    [
+     "Joel Kiviranta",
+     "Sam Steel",
+     "Colin Blackwell"
+    ],
+    [
+     "David Perron",
+     "Oskar Bäck",
+     "Matthew Seminoff"
+    ]
+   ],
+   "goalies": [
+    "Casey DeSmith",
+    "Cal Petersen"
+   ],
+   "scratched": [
+    "Kyle Capobianco",
+    "Dylan Hryckowian"
+   ]
+  },
   "2027-01-02:DET": {
    "article_updated": "2027-01-02T15:25:07.3Z",
    "defense": [
@@ -2958,6 +3055,222 @@
     ],
     [
      "Cam Talbot",
+     "G"
+    ]
+   ],
+   "CHI": [
+    [
+     "Connor Bedard",
+     "C"
+    ],
+    [
+     "Tyler Bertuzzi",
+     "L"
+    ],
+    [
+     "Dillon Boucher",
+     "L"
+    ],
+    [
+     "Ryan Donato",
+     "C"
+    ],
+    [
+     "Anton Frondell",
+     "C"
+    ],
+    [
+     "Luke Glendening",
+     "C"
+    ],
+    [
+     "Ryan Greene",
+     "C"
+    ],
+    [
+     "Jordan Greenway",
+     "L"
+    ],
+    [
+     "Patrick Kane",
+     "R"
+    ],
+    [
+     "Roman Kantserov",
+     "R"
+    ],
+    [
+     "Andrew Mangiapane",
+     "L"
+    ],
+    [
+     "Oliver Moore",
+     "C"
+    ],
+    [
+     "Frank Nazar",
+     "C"
+    ],
+    [
+     "Cole Smith",
+     "R"
+    ],
+    [
+     "Teuvo Teravainen",
+     "C"
+    ],
+    [
+     "Bowen Byram",
+     "D"
+    ],
+    [
+     "Ian Cole",
+     "D"
+    ],
+    [
+     "Ethan Del Mastro",
+     "D"
+    ],
+    [
+     "Wyatt Kaiser",
+     "D"
+    ],
+    [
+     "Kevin Korchinski",
+     "D"
+    ],
+    [
+     "Artyom Levshunov",
+     "D"
+    ],
+    [
+     "Sam Rinzel",
+     "D"
+    ],
+    [
+     "Alex Vlasic",
+     "D"
+    ],
+    [
+     "Drew Commesso",
+     "G"
+    ],
+    [
+     "Spencer Knight",
+     "G"
+    ]
+   ],
+   "DAL": [
+    [
+     "Jamie Benn",
+     "L"
+    ],
+    [
+     "Colin Blackwell",
+     "C"
+    ],
+    [
+     "Oskar Bäck",
+     "C"
+    ],
+    [
+     "Matt Duchene",
+     "C"
+    ],
+    [
+     "Radek Faksa",
+     "C"
+    ],
+    [
+     "Roope Hintz",
+     "C"
+    ],
+    [
+     "Dylan Hryckowian",
+     "R"
+    ],
+    [
+     "Justin Hryckowian",
+     "C"
+    ],
+    [
+     "Arttu Hyry",
+     "R"
+    ],
+    [
+     "Wyatt Johnston",
+     "C"
+    ],
+    [
+     "Joel Kiviranta",
+     "L"
+    ],
+    [
+     "David Perron",
+     "L"
+    ],
+    [
+     "Mikko Rantanen",
+     "R"
+    ],
+    [
+     "Jason Robertson",
+     "L"
+    ],
+    [
+     "Tyler Seguin",
+     "C"
+    ],
+    [
+     "Matthew Seminoff",
+     "R"
+    ],
+    [
+     "Sam Steel",
+     "C"
+    ],
+    [
+     "Lian Bichsel",
+     "D"
+    ],
+    [
+     "Kyle Burroughs",
+     "D"
+    ],
+    [
+     "Kyle Capobianco",
+     "D"
+    ],
+    [
+     "Thomas Harley",
+     "D"
+    ],
+    [
+     "Miro Heiskanen",
+     "D"
+    ],
+    [
+     "Esa Lindell",
+     "D"
+    ],
+    [
+     "Nils Lundkvist",
+     "D"
+    ],
+    [
+     "Tyler Myers",
+     "D"
+    ],
+    [
+     "Casey DeSmith",
+     "G"
+    ],
+    [
+     "Jake Oettinger",
+     "G"
+    ],
+    [
+     "Cal Petersen",
      "G"
     ]
    ],
