@@ -4955,24 +4955,34 @@
     "via": "Michael Russo"
    },
    "gameday": {
-    "at": "2027-01-02T00:12:51+00:00",
+    "at": "2027-01-02T01:08:25+00:00",
     "defense": [],
     "extra": [],
     "forwards": [
      [
+      "Shabanov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
       "Kaprizov",
-      "Yurov",
-      "Shabanov"
+      "Hartman",
+      "Brink"
      ],
      [
       "Coleman",
-      "Eriksson Ek",
-      "Boldy"
+      "Yurov",
+      "Foligno"
+     ],
+     [
+      "Lorenz",
+      "McCarron",
+      "Foligno"
      ]
     ],
     "goalie": "",
-    "info_at": "2027-01-02T00:11:15+00:00",
-    "ref": "2139152504034410709",
+    "info_at": "2027-01-02T01:08:09+00:00",
+    "ref": "2139166822956146705",
     "via": "@RussoHockey"
    },
    "nhlcom": {
