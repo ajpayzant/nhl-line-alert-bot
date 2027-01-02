@@ -4561,6 +4561,50 @@
    }
   },
   "DAL": {
+   "dfo": {
+    "at": "2027-01-02T16:40:43+00:00",
+    "defense": [
+     [
+      "Lindell",
+      "Heiskanen"
+     ],
+     [
+      "Harley",
+      "Lundkvist"
+     ],
+     [
+      "Bichsel",
+      "Myers"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Seguin",
+      "Hintz",
+      "Hyry"
+     ],
+     [
+      "Hryckowian",
+      "Johnston",
+      "Benn"
+     ],
+     [
+      "Kiviranta",
+      "Steel",
+      "Blackwell"
+     ],
+     [
+      "Perron",
+      "Bäck",
+      "Seminoff"
+     ]
+    ],
+    "goalie": "DeSmith",
+    "info_at": "2027-01-02T16:31:37+00:00",
+    "ref": "2139399221086499150",
+    "via": "Robert Tiffin"
+   },
    "gameday": {
     "at": "2027-01-02T16:36:23+00:00",
     "defense": [

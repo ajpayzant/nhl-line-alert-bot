@@ -208,7 +208,7 @@
     "updated_at": "2027-01-01T15:48:16.347Z"
   },
   "DAL": {
-    "goalie": "Oettinger",
+    "goalie": "DeSmith",
     "players": [
       "Back",
       "Benn",
@@ -218,6 +218,7 @@
       "Heiskanen",
       "Hintz",
       "Hryckowian",
+      "Hyry",
       "Johnston",
       "Kiviranta",
       "Lindell",
@@ -228,9 +229,9 @@
       "Seminoff",
       "Steel"
     ],
-    "signature": "[[[\"Seguin\", \"Hintz\", \"Kiviranta\"], [\"Hryckowian\", \"Johnston\", \"Benn\"], [\"Back\", \"Steel\", \"Blackwell\"], [\"Perron\", \"Seminoff\", \"Hryckowian\"]], [[\"Harley\", \"Heiskanen\"], [\"Lindell\", \"Lundkvist\"], [\"Bichsel\", \"Myers\"]], [\"Oettinger\"], [\"Johnston\", \"Hintz\", \"Benn\", \"Heiskanen\", \"Seguin\"]]",
-    "source": "https://www.nhl.com/gamecenter/2026020649",
-    "updated_at": "2027-01-01T16:00:46.053Z"
+    "signature": "[[[\"Seguin\", \"Hintz\", \"Hyry\"], [\"Hryckowian\", \"Johnston\", \"Benn\"], [\"Kiviranta\", \"Steel\", \"Blackwell\"], [\"Perron\", \"Back\", \"Seminoff\"]], [[\"Lindell\", \"Heiskanen\"], [\"Harley\", \"Lundkvist\"], [\"Bichsel\", \"Myers\"]], [\"DeSmith\"], [\"Johnston\", \"Hintz\", \"Benn\", \"Heiskanen\", \"Seguin\"]]",
+    "source": "https://x.com/RobertTiffin/status/2139399221086499150",
+    "updated_at": "2027-01-02T16:39:42.828Z"
   },
   "DET": {
     "goalie": "Postava",
