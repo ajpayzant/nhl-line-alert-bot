@@ -4472,6 +4472,50 @@
     "info_at": "2027-01-02T15:34:17+00:00",
     "ref": "2139384795990028547",
     "via": "Mark Scheig"
+   },
+   "gameday": {
+    "at": "2027-01-02T16:10:32+00:00",
+    "defense": [
+     [
+      "Werenski",
+      "Severson"
+     ],
+     [
+      "Provorov",
+      "Mateychuk"
+     ],
+     [
+      "Christiansen",
+      "Gudbranson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Knies",
+      "Del Bel Belluz",
+      "Johnson"
+     ],
+     [
+      "Monahan",
+      "Coyle",
+      "Nichushkin"
+     ],
+     [
+      "Sillinger",
+      "Fantilli",
+      "Garland"
+     ],
+     [
+      "Pyyhtia",
+      "Lundeström",
+      "Williams"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2027-01-02T16:10:19+00:00",
+    "ref": "2139393861025714621",
+    "via": "@BrianHedger"
    }
   },
   "DET": {
@@ -4563,6 +4607,50 @@
    }
   },
   "FLA": {
+   "dfo": {
+    "at": "2027-01-02T16:10:45+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Hathaway",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Schmid",
+    "info_at": "2027-01-02T15:57:22+00:00",
+    "ref": "2139390603255587010",
+    "via": "Projected"
+   },
    "nhlcom": {
     "at": "2027-01-02T15:25:35+00:00",
     "defense": [
@@ -5094,6 +5182,50 @@
     "info_at": "2027-01-02T15:36:08+00:00",
     "ref": "2139385260735652258",
     "via": "Connor Hrabchak"
+   },
+   "gameday": {
+    "at": "2027-01-02T16:10:31+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Pionk"
+     ],
+     [
+      "Samberg",
+      "Salomonsson"
+     ],
+     [
+      "Ferraro",
+      "DeMelo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Iafallo"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Gregor",
+      "Lowry",
+      "Björck"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Daws",
+    "info_at": "2027-01-02T16:09:52+00:00",
+    "ref": "2139393747846668681",
+    "via": "@WiebesWorld"
    }
   }
  }
