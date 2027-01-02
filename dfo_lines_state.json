@@ -26,7 +26,7 @@
     "updated_at": "2027-01-01T20:42:38.992Z"
   },
   "BOS": {
-    "goalie": "Swayman",
+    "goalie": "DiPietro",
     "players": [
       "Aspirot",
       "Brunet",
@@ -47,12 +47,12 @@
       "Poitras",
       "Zacha"
     ],
-    "signature": "[[[\"Geekie\", \"Zacha\", \"Pastrnak\"], [\"Peterka\", \"Poitras\", \"Khusnutdinov\"], [\"Mittelstadt\", \"Minten\", \"Hagens\"], [\"Jeannot\", \"Ivan\", \"Kastelic\"]], [[\"Aspirot\", \"McAvoy\"], [\"Lohrei\", \"Jokiharju\"], [\"Brunet\", \"Clifton\"]], [\"Swayman\"], [\"Peterka\", \"Zacha\", \"Geekie\", \"Pastrnak\", \"McAvoy\"]]",
+    "signature": "[[[\"Geekie\", \"Zacha\", \"Pastrnak\"], [\"Peterka\", \"Poitras\", \"Khusnutdinov\"], [\"Mittelstadt\", \"Minten\", \"Hagens\"], [\"Jeannot\", \"Ivan\", \"Kastelic\"]], [[\"Aspirot\", \"McAvoy\"], [\"Lohrei\", \"Jokiharju\"], [\"Brunet\", \"Clifton\"]], [\"DiPietro\"], [\"Peterka\", \"Zacha\", \"Geekie\", \"Pastrnak\", \"McAvoy\"]]",
     "source": "https://x.com/NHLBruins/status/2139085513307176975",
     "updated_at": "2027-01-01T19:46:36.343Z"
   },
   "BUF": {
-    "goalie": "Luukkonen",
+    "goalie": "Lyon",
     "players": [
       "Benson",
       "Carrick",
@@ -73,7 +73,7 @@
       "Zellweger",
       "Zucker"
     ],
-    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Zucker\", \"Kulich\", \"Quinn\"], [\"Krebs\", \"Kozak\", \"Helenius\"], [\"Malenstyn\", \"Carrick\", \"Danforth\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Crevier\"]], [\"Luukkonen\"], [\"Doan\", \"Benson\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
+    "signature": "[[[\"Benson\", \"Thompson\", \"Doan\"], [\"Zucker\", \"Kulich\", \"Quinn\"], [\"Krebs\", \"Kozak\", \"Helenius\"], [\"Malenstyn\", \"Carrick\", \"Danforth\"]], [[\"Zellweger\", \"Dahlin\"], [\"Power\", \"Schneider\"], [\"Timmins\", \"Crevier\"]], [\"Lyon\"], [\"Doan\", \"Benson\", \"Quinn\", \"Thompson\", \"Dahlin\"]]",
     "source": "https://x.com/ByMHarrington/status/2139075408683213192",
     "updated_at": "2027-01-01T21:46:59.395Z"
   },
@@ -385,7 +385,7 @@
     "updated_at": "2027-01-01T15:34:06.587Z"
   },
   "NJD": {
-    "goalie": "Hellebuyck",
+    "goalie": "Allen",
     "players": [
       "Boqvist",
       "Bratt",
@@ -405,12 +405,12 @@
       "Rodrigues",
       "Siegenthaler"
     ],
-    "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Evangelista\"], [\"Boqvist\", \"Glass\", \"Bratt\"], [\"Mantha\", \"Lombardi\", \"Rodrigues\"]], [[\"Hughes\", \"Kovacevic\"], [\"Siegenthaler\", \"Hamilton\"], [\"Chisholm\", \"Dillon\"]], [\"Hellebuyck\"], [\"Bratt\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
+    "signature": "[[[\"Meier\", \"Hughes\", \"Brown\"], [\"Gritsyuk\", \"Hischier\", \"Evangelista\"], [\"Boqvist\", \"Glass\", \"Bratt\"], [\"Mantha\", \"Lombardi\", \"Rodrigues\"]], [[\"Hughes\", \"Kovacevic\"], [\"Siegenthaler\", \"Hamilton\"], [\"Chisholm\", \"Dillon\"]], [\"Allen\"], [\"Bratt\", \"Hischier\", \"Brown\", \"Hughes\", \"Hughes\"]]",
     "source": "https://x.com/NJDevils/status/2139099442515218732",
     "updated_at": "2027-01-01T20:56:53.736Z"
   },
   "NSH": {
-    "goalie": "Annunen",
+    "goalie": "Saros",
     "players": [
       "Colton",
       "Drury",
@@ -431,7 +431,7 @@
       "Wilsby",
       "Wright"
     ],
-    "signature": "[[[\"Colton\", \"Stamkos\", \"Schaefer\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Pinchuk\", \"Kerfoot\", \"Marchessault\"], [\"Niederreiter\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Perbix\"], [\"Hague\", \"Struble\"]], [\"Annunen\"], [\"Forsberg\", \"Kerfoot\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
+    "signature": "[[[\"Colton\", \"Stamkos\", \"Schaefer\"], [\"Forsberg\", \"Wright\", \"Hoglander\"], [\"Pinchuk\", \"Kerfoot\", \"Marchessault\"], [\"Niederreiter\", \"Drury\", \"Edstrom\"]], [[\"Josi\", \"Wilsby\"], [\"Skjei\", \"Perbix\"], [\"Hague\", \"Struble\"]], [\"Saros\"], [\"Forsberg\", \"Kerfoot\", \"Marchessault\", \"Stamkos\", \"Josi\"]]",
     "source": "https://x.com/brooksbratten/status/2139068159369875836",
     "updated_at": "2027-01-01T18:43:09.892Z"
   },
@@ -566,7 +566,7 @@
     "updated_at": "2027-01-01T23:56:05.103Z"
   },
   "SEA": {
-    "goalie": "Daccord",
+    "goalie": "Grubauer",
     "players": [
       "Beniers",
       "Dunn",
@@ -587,12 +587,12 @@
       "Winterton",
       "Wood"
     ],
-    "signature": "[[[\"Kakko\", \"Beniers\", \"Eberle\"], [\"McMann\", \"Wood\", \"Samoskevich\"], [\"McCann\", \"Stephenson\", \"Winterton\"], [\"Meyers\", \"Gaudreau\", \"Melanson\"]], [[\"Dunn\", \"Montour\"], [\"Mahura\", \"Larsson\"], [\"Lindgren\", \"Ottavainen\"]], [\"Daccord\"], [\"Eberle\", \"Beniers\", \"McCann\", \"Stephenson\", \"Dunn\"]]",
+    "signature": "[[[\"Kakko\", \"Beniers\", \"Eberle\"], [\"McMann\", \"Wood\", \"Samoskevich\"], [\"McCann\", \"Stephenson\", \"Winterton\"], [\"Meyers\", \"Gaudreau\", \"Melanson\"]], [[\"Dunn\", \"Montour\"], [\"Mahura\", \"Larsson\"], [\"Lindgren\", \"Ottavainen\"]], [\"Grubauer\"], [\"Eberle\", \"Beniers\", \"McCann\", \"Stephenson\", \"Dunn\"]]",
     "source": "https://x.com/CirclingSports/status/2139080760258883650",
     "updated_at": "2027-01-01T23:24:15.429Z"
   },
   "SJS": {
-    "goalie": "Nedeljkovic",
+    "goalie": "Askarov",
     "players": [
       "Allan",
       "Cagnoni",
@@ -613,7 +613,7 @@
       "Trouba",
       "Wennberg"
     ],
-    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Marchment\", \"Wennberg\", \"Sherwood\"], [\"Toffoli\", \"Misa\", \"Graf\"], [\"Goodrow\", \"Gaudette\", \"Lund\"]], [[\"Nurse\", \"Cagnoni\"], [\"Dickinson\", \"Trouba\"], [\"Orlov\", \"Allan\"]], [\"Nedeljkovic\"], [\"Stenberg\", \"Wennberg\", \"Smith\", \"Celebrini\", \"Cagnoni\"]]",
+    "signature": "[[[\"Stenberg\", \"Celebrini\", \"Smith\"], [\"Marchment\", \"Wennberg\", \"Sherwood\"], [\"Toffoli\", \"Misa\", \"Graf\"], [\"Goodrow\", \"Gaudette\", \"Lund\"]], [[\"Nurse\", \"Cagnoni\"], [\"Dickinson\", \"Trouba\"], [\"Orlov\", \"Allan\"]], [\"Askarov\"], [\"Stenberg\", \"Wennberg\", \"Smith\", \"Celebrini\", \"Cagnoni\"]]",
     "source": "https://x.com/Sheng_Peng/status/2139098358379860378",
     "updated_at": "2027-01-01T20:50:27.604Z"
   },
@@ -670,7 +670,7 @@
     "updated_at": "2027-01-02T00:42:05.415Z"
   },
   "TOR": {
-    "goalie": "Bobrovsky",
+    "goalie": "Stolarz",
     "players": [
       "Blueger",
       "Cowan",
@@ -691,7 +691,7 @@
       "Tanev",
       "Tavares"
     ],
-    "signature": "[[[\"Cowan\", \"Matthews\", \"Nylander\"], [\"Marchenko\", \"Tavares\", \"Sissons\"], [\"McKenna\", \"Blueger\", \"Roslovic\"], [\"Duhaime\", \"Raty\", \"Joshua\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Ekman-Larsson\", \"Tanev\"]], [\"Bobrovsky\"], [\"Marchenko\", \"Nylander\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
+    "signature": "[[[\"Cowan\", \"Matthews\", \"Nylander\"], [\"Marchenko\", \"Tavares\", \"Sissons\"], [\"McKenna\", \"Blueger\", \"Roslovic\"], [\"Duhaime\", \"Raty\", \"Joshua\"]], [[\"McCabe\", \"Raddysh\"], [\"Rielly\", \"Stecher\"], [\"Ekman-Larsson\", \"Tanev\"]], [\"Stolarz\"], [\"Marchenko\", \"Nylander\", \"McKenna\", \"Raddysh\", \"Matthews\"]]",
     "source": "https://x.com/jonassiegel/status/2139102874965885267",
     "updated_at": "2027-01-01T23:25:13.131Z"
   },
