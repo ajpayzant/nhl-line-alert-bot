@@ -5971,6 +5971,34 @@
     "info_at": "2027-01-02T15:35:52+00:00"
    }
   },
+  "UTA": {
+   "gameday": {
+    "at": "2027-01-02T18:09:36+00:00",
+    "defense": [],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Schmaltz",
+      "Crouse"
+     ],
+     [
+      "Lee",
+      "Trocheck",
+      "Borikov"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "Stenlund"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2027-01-02T18:09:02+00:00",
+    "ref": "2139423738022244639",
+    "via": "@houston_brogan"
+   }
+  },
   "WPG": {
    "dfo": {
     "at": "2027-01-02T15:55:40+00:00",
