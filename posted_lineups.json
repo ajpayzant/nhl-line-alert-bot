@@ -5000,6 +5000,50 @@
     "info_at": "2027-01-02T15:25:07+00:00"
    }
   },
+  "MIN": {
+   "nhlcom": {
+    "at": "2027-01-02T17:29:22+00:00",
+    "defense": [
+     [
+      "Hughes",
+      "Spurgeon"
+     ],
+     [
+      "Brodin",
+      "Faber"
+     ],
+     [
+      "Maatta",
+      "Kiersted"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kaprizov",
+      "Eriksson Ek",
+      "Boldy"
+     ],
+     [
+      "Coleman",
+      "Yurov",
+      "Shabanov"
+     ],
+     [
+      "Foligno",
+      "McCarron",
+      "Brink"
+     ],
+     [
+      "Lorenz",
+      "Hartman",
+      "Foligno"
+     ]
+    ],
+    "goalie": "Gustavsson",
+    "info_at": "2027-01-02T17:28:54+00:00"
+   }
+  },
   "MTL": {
    "nhlcom": {
     "at": "2027-01-02T16:20:41+00:00",
@@ -5577,6 +5621,48 @@
     "goalie": "Hofer",
     "info_at": "2027-01-02T17:09:30+00:00",
     "via": "St. Louis Blues"
+   },
+   "nhlcom": {
+    "at": "2027-01-02T17:29:22+00:00",
+    "defense": [
+     [
+      "Broberg",
+      "Parayko"
+     ],
+     [
+      "Barron",
+      "Mailloux"
+     ],
+     [
+      "Fowler",
+      "Carlo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Neighbours",
+      "Thomas",
+      "Snuggerud"
+     ],
+     [
+      "McMichael",
+      "McTavish",
+      "Berggren"
+     ],
+     [
+      "Kaskimaki",
+      "Holloway",
+      "Buchnevich"
+     ],
+     [
+      "Toropchenko",
+      "Suter",
+      "Johnston"
+     ]
+    ],
+    "goalie": "Hofer",
+    "info_at": "2027-01-02T17:28:54+00:00"
    }
   },
   "TOR": {
