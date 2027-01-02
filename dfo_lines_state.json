@@ -649,11 +649,11 @@
       "Carlson",
       "Cernak",
       "Cirelli",
+      "Crozier",
       "D'Astous",
       "Girgensons",
       "Goncalves",
       "Guentzel",
-      "Hagel",
       "Hedman",
       "Holmberg",
       "James",
@@ -665,9 +665,9 @@
       "Sabourin",
       "Viel"
     ],
-    "signature": "[[[\"Guentzel\", \"Point\", \"Goncalves\"], [\"Hagel\", \"Cirelli\", \"James\"], [\"Mikheyev\", \"Girgensons\", \"Holmberg\"], [\"Viel\", \"Mercuri\", \"Sabourin\"]], [[\"Moser\", \"Carlson\"], [\"McDonagh\", \"Cernak\"], [\"Hedman\", \"D'Astous\"]], [\"Vasilevskiy\"], [\"Point\", \"Cirelli\", \"Guentzel\", \"Hagel\", \"Carlson\"]]",
+    "signature": "[[[\"Guentzel\", \"Point\", \"Goncalves\"], [\"Cirelli\", \"James\"], [\"Mikheyev\", \"Girgensons\", \"Holmberg\"], [\"Viel\", \"Mercuri\", \"Sabourin\"]], [[\"Moser\", \"Carlson\"], [\"McDonagh\", \"Cernak\"], [\"Hedman\", \"D'Astous\"]], [\"Vasilevskiy\"], [\"Point\", \"Cirelli\", \"Guentzel\", \"Goncalves\", \"Carlson\"], [\"Crozier\"]]",
     "source": "https://x.com/EddieInTheYard/status/2139046581269639630",
-    "updated_at": "2027-01-01T17:50:37.647Z"
+    "updated_at": "2027-01-02T00:42:05.415Z"
   },
   "TOR": {
     "goalie": "Bobrovsky",

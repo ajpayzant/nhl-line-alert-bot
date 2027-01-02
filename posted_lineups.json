@@ -5738,7 +5738,7 @@
   },
   "TBL": {
    "dfo": {
-    "at": "2027-01-01T17:55:43+00:00",
+    "at": "2027-01-02T00:45:47+00:00",
     "defense": [
      [
       "Moser",
@@ -5753,7 +5753,9 @@
       "D'Astous"
      ]
     ],
-    "extra": [],
+    "extra": [
+     "Crozier"
+    ],
     "forwards": [
      [
       "Guentzel",
@@ -5761,7 +5763,6 @@
       "Goncalves"
      ],
      [
-      "Hagel",
       "Cirelli",
       "James"
      ],
