@@ -4422,6 +4422,48 @@
     "info_at": "2027-01-01T19:04:54+00:00",
     "ref": "2139075408683213192",
     "via": "Mike Harrington"
+   },
+   "nhlcom": {
+    "at": "2027-01-02T18:44:21+00:00",
+    "defense": [
+     [
+      "Zellweger",
+      "Dahlin"
+     ],
+     [
+      "Power",
+      "Schneider"
+     ],
+     [
+      "Timmins",
+      "Crevier"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Benson",
+      "Thompson",
+      "Doan"
+     ],
+     [
+      "Zucker",
+      "Kulich",
+      "Quinn"
+     ],
+     [
+      "Krebs",
+      "Kozak",
+      "Helenius"
+     ],
+     [
+      "Malenstyn",
+      "Carrick",
+      "Danforth"
+     ]
+    ],
+    "goalie": "Lyon",
+    "info_at": "2027-01-02T18:43:52+00:00"
    }
   },
   "CAR": {
@@ -6053,6 +6095,51 @@
     ],
     "goalie": "Hofer",
     "info_at": "2027-01-02T17:28:54+00:00"
+   }
+  },
+  "TBL": {
+   "nhlcom": {
+    "at": "2027-01-02T18:44:21+00:00",
+    "defense": [
+     [
+      "Moser",
+      "Carlson"
+     ],
+     [
+      "McDonagh",
+      "Cernak"
+     ],
+     [
+      "Hedman",
+      "D'Astous"
+     ]
+    ],
+    "extra": [
+     "Crozier"
+    ],
+    "forwards": [
+     [
+      "Guentzel",
+      "Point",
+      "Goncalves"
+     ],
+     [
+      "Cirelli",
+      "James"
+     ],
+     [
+      "Holmberg",
+      "Girgensons",
+      "Mikheyev"
+     ],
+     [
+      "Viel",
+      "Mercuri",
+      "Sabourin"
+     ]
+    ],
+    "goalie": "Vasilevskiy",
+    "info_at": "2027-01-02T18:43:52+00:00"
    }
   },
   "TOR": {
