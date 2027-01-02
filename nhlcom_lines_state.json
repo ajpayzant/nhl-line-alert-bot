@@ -1,5 +1,5 @@
 {
- "article_updated": "2027-01-02T18:13:19.796Z",
+ "article_updated": "2027-01-02T18:36:02.813Z",
  "lineups": {
   "2026-12-30:BOS": {
    "article_updated": "2026-12-30T18:00:45.297Z",
@@ -2562,6 +2562,55 @@
     "Cole O'Hara"
    ]
   },
+  "2027-01-02:NYI": {
+   "article_updated": "2027-01-02T18:36:02.813Z",
+   "defense": [
+    [
+     "Logan Stanley",
+     "Matthew Schaefer"
+    ],
+    [
+     "Adam Pelech",
+     "Tony DeAngelo"
+    ],
+    [
+     "Isaiah George",
+     "Scott Mayfield"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Quinn Finley",
+     "Mathew Barzal",
+     "Simon Holmstrom"
+    ],
+    [
+     "Emil Heineman",
+     "Brayden Schenn",
+     "Matias Maccelli"
+    ],
+    [
+     "Ondrej Palat",
+     "Jean-Gabriel Pageau",
+     "Mitchell Chaffee"
+    ],
+    [
+     "Kyle MacLean",
+     "Casey Cizikas",
+     "Liam Foudy"
+    ]
+   ],
+   "goalies": [
+    "Ilya Sorokin",
+    "Semyon Varlamov"
+   ],
+   "scratched": [
+    "Tony DeAngelo",
+    "Matthew Kessel",
+    "Pierre Engvall"
+   ]
+  },
   "2027-01-02:OTT": {
    "article_updated": "2027-01-02T16:57:08.713Z",
    "defense": [
@@ -2607,6 +2656,55 @@
    ],
    "scratched": [
     "Claude Giroux"
+   ]
+  },
+  "2027-01-02:SEA": {
+   "article_updated": "2027-01-02T18:36:02.813Z",
+   "defense": [
+    [
+     "Vince Dunn",
+     "Brandon Montour"
+    ],
+    [
+     "Josh Mahura",
+     "Adam Larsson"
+    ],
+    [
+     "Ryan Lindgren",
+     "Ville Ottavainen"
+    ]
+   ],
+   "extra": [],
+   "forwards": [
+    [
+     "Kaapo Kakko",
+     "Matty Beniers",
+     "Jordan Eberle"
+    ],
+    [
+     "Jared McCann",
+     "Chandler Stephenson",
+     "Ryan Winterton"
+    ],
+    [
+     "Bobby McMann",
+     "Matthew Wood",
+     "Mackie Samoskevich"
+    ],
+    [
+     "Jacob Melanson",
+     "Frederick Gaudreau",
+     "Ben Meyers"
+    ]
+   ],
+   "goalies": [
+    "Philipp Grubauer",
+    "Joey Daccord"
+   ],
+   "scratched": [
+    "Cale Fleury",
+    "Curtis Douglas",
+    "Jagger Firkus"
    ]
   },
   "2027-01-02:SJS": {
@@ -4081,6 +4179,124 @@
      "G"
     ]
    ],
+   "NYI": [
+    [
+     "Mathew Barzal",
+     "C"
+    ],
+    [
+     "Mitchell Chaffee",
+     "R"
+    ],
+    [
+     "Casey Cizikas",
+     "C"
+    ],
+    [
+     "Anthony Duclair",
+     "L"
+    ],
+    [
+     "Victor Eklund",
+     "R"
+    ],
+    [
+     "Pierre Engvall",
+     "L"
+    ],
+    [
+     "Quinn Finley",
+     "L"
+    ],
+    [
+     "Liam Foudy",
+     "C"
+    ],
+    [
+     "Emil Heineman",
+     "L"
+    ],
+    [
+     "Simon Holmstrom",
+     "R"
+    ],
+    [
+     "Bo Horvat",
+     "C"
+    ],
+    [
+     "Matias Maccelli",
+     "L"
+    ],
+    [
+     "Kyle MacLean",
+     "C"
+    ],
+    [
+     "Jean-Gabriel Pageau",
+     "C"
+    ],
+    [
+     "Ondrej Palat",
+     "L"
+    ],
+    [
+     "Kyle Palmieri",
+     "C"
+    ],
+    [
+     "Brayden Schenn",
+     "C"
+    ],
+    [
+     "Tony DeAngelo",
+     "D"
+    ],
+    [
+     "Isaiah George",
+     "D"
+    ],
+    [
+     "Ben Hutton",
+     "D"
+    ],
+    [
+     "Matthew Kessel",
+     "D"
+    ],
+    [
+     "Scott Mayfield",
+     "D"
+    ],
+    [
+     "Adam Pelech",
+     "D"
+    ],
+    [
+     "Ryan Pulock",
+     "D"
+    ],
+    [
+     "Alexander Romanov",
+     "D"
+    ],
+    [
+     "Matthew Schaefer",
+     "D"
+    ],
+    [
+     "Logan Stanley",
+     "D"
+    ],
+    [
+     "Ilya Sorokin",
+     "G"
+    ],
+    [
+     "Semyon Varlamov",
+     "G"
+    ]
+   ],
    "OTT": [
     [
      "Michael Amadio",
@@ -4172,6 +4388,108 @@
     ],
     [
      "Linus Ullmark",
+     "G"
+    ]
+   ],
+   "SEA": [
+    [
+     "Matty Beniers",
+     "C"
+    ],
+    [
+     "Berkly Catton",
+     "C"
+    ],
+    [
+     "Curtis Douglas",
+     "C"
+    ],
+    [
+     "Jordan Eberle",
+     "R"
+    ],
+    [
+     "Jagger Firkus",
+     "R"
+    ],
+    [
+     "Frederick Gaudreau",
+     "C"
+    ],
+    [
+     "Kaapo Kakko",
+     "R"
+    ],
+    [
+     "Jared McCann",
+     "L"
+    ],
+    [
+     "Bobby McMann",
+     "C"
+    ],
+    [
+     "Jacob Melanson",
+     "R"
+    ],
+    [
+     "Ben Meyers",
+     "C"
+    ],
+    [
+     "Mackie Samoskevich",
+     "R"
+    ],
+    [
+     "Chandler Stephenson",
+     "C"
+    ],
+    [
+     "Ryan Winterton",
+     "C"
+    ],
+    [
+     "Matthew Wood",
+     "R"
+    ],
+    [
+     "Vince Dunn",
+     "D"
+    ],
+    [
+     "Ryker Evans",
+     "D"
+    ],
+    [
+     "Cale Fleury",
+     "D"
+    ],
+    [
+     "Adam Larsson",
+     "D"
+    ],
+    [
+     "Ryan Lindgren",
+     "D"
+    ],
+    [
+     "Josh Mahura",
+     "D"
+    ],
+    [
+     "Brandon Montour",
+     "D"
+    ],
+    [
+     "Ville Ottavainen",
+     "D"
+    ],
+    [
+     "Joey Daccord",
+     "G"
+    ],
+    [
+     "Philipp Grubauer",
      "G"
     ]
    ],

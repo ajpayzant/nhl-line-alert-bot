@@ -5482,6 +5482,50 @@
     "info_at": "2027-01-02T16:35:21+00:00"
    }
   },
+  "NYI": {
+   "nhlcom": {
+    "at": "2027-01-02T18:38:28+00:00",
+    "defense": [
+     [
+      "Stanley",
+      "Schaefer"
+     ],
+     [
+      "Pelech",
+      "DeAngelo"
+     ],
+     [
+      "George",
+      "Mayfield"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Finley",
+      "Barzal",
+      "Holmstrom"
+     ],
+     [
+      "Heineman",
+      "Schenn",
+      "Maccelli"
+     ],
+     [
+      "Palat",
+      "Pageau",
+      "Chaffee"
+     ],
+     [
+      "MacLean",
+      "Cizikas",
+      "Foudy"
+     ]
+    ],
+    "goalie": "Sorokin",
+    "info_at": "2027-01-02T18:36:02+00:00"
+   }
+  },
   "NYR": {
    "dfo": {
     "at": "2027-01-02T17:15:43+00:00",
@@ -5792,6 +5836,48 @@
     "info_at": "2027-01-02T18:17:56+00:00",
     "ref": "2139425979474866228",
     "via": "@Benton_Mike"
+   },
+   "nhlcom": {
+    "at": "2027-01-02T18:38:28+00:00",
+    "defense": [
+     [
+      "Dunn",
+      "Montour"
+     ],
+     [
+      "Mahura",
+      "Larsson"
+     ],
+     [
+      "Lindgren",
+      "Ottavainen"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Kakko",
+      "Beniers",
+      "Eberle"
+     ],
+     [
+      "McCann",
+      "Stephenson",
+      "Winterton"
+     ],
+     [
+      "McMann",
+      "Wood",
+      "Samoskevich"
+     ],
+     [
+      "Melanson",
+      "Gaudreau",
+      "Meyers"
+     ]
+    ],
+    "goalie": "Grubauer",
+    "info_at": "2027-01-02T18:36:02+00:00"
    }
   },
   "SJS": {
