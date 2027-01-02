@@ -4732,6 +4732,48 @@
     "info_at": "2027-01-02T17:07:10+00:00",
     "ref": "2139408168111276525",
     "via": "@dwillsnhl"
+   },
+   "nhlcom": {
+    "at": "2027-01-02T18:15:43+00:00",
+    "defense": [
+     [
+      "Middleton",
+      "Nemec"
+     ],
+     [
+      "Hanley",
+      "Whitecloud"
+     ],
+     [
+      "Kuznetsov",
+      "Parekh"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Huberdeau",
+      "Pospisil",
+      "Gridin"
+     ],
+     [
+      "Farabee",
+      "Frost",
+      "Suniev"
+     ],
+     [
+      "Sharangovich",
+      "Backlund",
+      "Coronato"
+     ],
+     [
+      "Strome",
+      "Castagna",
+      "?Gallant"
+     ]
+    ],
+    "goalie": "Wolf",
+    "info_at": "2027-01-02T18:13:19+00:00"
    }
   },
   "CHI": {
@@ -6123,6 +6165,48 @@
     "info_at": "2027-01-02T16:09:52+00:00",
     "ref": "2139393747846668681",
     "via": "@WiebesWorld"
+   },
+   "nhlcom": {
+    "at": "2027-01-02T18:15:43+00:00",
+    "defense": [
+     [
+      "Morrissey",
+      "Pionk"
+     ],
+     [
+      "Samberg",
+      "Salomonsson"
+     ],
+     [
+      "Ferraro",
+      "DeMelo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Connor",
+      "Scheifele",
+      "Iafallo"
+     ],
+     [
+      "Perfetti",
+      "Barron",
+      "Mercer"
+     ],
+     [
+      "Gregor",
+      "Lowry",
+      "Björck"
+     ],
+     [
+      "Koepke",
+      "Namestnikov",
+      "Bauer"
+     ]
+    ],
+    "goalie": "Daws",
+    "info_at": "2027-01-02T18:13:19+00:00"
    }
   },
   "WSH": {
