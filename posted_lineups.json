@@ -4914,7 +4914,7 @@
   },
   "FLA": {
    "dfo": {
-    "at": "2027-01-02T16:10:45+00:00",
+    "at": "2027-01-02T17:45:56+00:00",
     "defense": [
      [
       "Forsling",
@@ -4947,15 +4947,15 @@
       "Marchand"
      ],
      [
-      "Hathaway",
+      "Imama",
       "Eller",
-      "Vilmanis"
+      "Hathaway"
      ]
     ],
-    "goalie": "Schmid",
-    "info_at": "2027-01-02T15:57:22+00:00",
-    "ref": "2139390603255587010",
-    "via": "Projected"
+    "goalie": "Markstrom",
+    "info_at": "2027-01-02T17:39:41+00:00",
+    "ref": "2139416352041443495",
+    "via": "Jameson Olive"
    },
    "gameday": {
     "at": "2027-01-02T17:42:24+00:00",
@@ -5089,6 +5089,50 @@
    }
   },
   "MTL": {
+   "dfo": {
+    "at": "2027-01-02T17:45:56+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Dobson"
+     ],
+     [
+      "Matheson",
+      "Carrier"
+     ],
+     [
+      "Xhekaj",
+      "Reinbacher"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Bolduc"
+     ],
+     [
+      "Newhook",
+      "Danault",
+      "Kapanen"
+     ],
+     [
+      "Kreider",
+      "Evans",
+      "Anderson"
+     ],
+     [
+      "Xhekaj",
+      "Beck",
+      "Berard"
+     ]
+    ],
+    "goalie": "Fowler",
+    "info_at": "2027-01-02T17:40:53+00:00",
+    "ref": "2139416656312996112",
+    "via": "Patrick Friolet"
+   },
    "gameday": {
     "at": "2027-01-02T17:43:31+00:00",
     "defense": [
