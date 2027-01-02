@@ -356,8 +356,8 @@
       "Yurov"
     ],
     "signature": "[[[\"Kaprizov\", \"Eriksson Ek\", \"Boldy\"], [\"Coleman\", \"Yurov\", \"Shabanov\"], [\"Foligno\", \"McCarron\", \"Brink\"], [\"Lorenz\", \"Hartman\", \"Foligno\"]], [[\"Hughes\", \"Spurgeon\"], [\"Brodin\", \"Faber\"], [\"Maatta\", \"Kiersted\"]], [\"Wallstedt\"], [\"Boldy\", \"Eriksson Ek\", \"Shabanov\", \"Hughes\", \"Kaprizov\"]]",
-    "source": "https://x.com/RussoHockey/status/2139128481523130639",
-    "updated_at": "2027-01-01T22:40:55.674Z"
+    "source": "https://www.nhl.com/gamecenter/2026020654",
+    "updated_at": "2027-01-02T14:25:59.977Z"
   },
   "MTL": {
     "goalie": "Fowler",
@@ -561,9 +561,9 @@
       "Stastney",
       "Zonnon"
     ],
-    "signature": "[[[\"Novak\", \"Crosby\", \"Robertson\"], [\"Koivunen\", \"Kindel\", \"Rust\"], [\"Lapierre\", \"Zonnon\", \"McGroarty\"], [\"Soderblom\", \"Dewar\", \"Calvert\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"Carlile\", \"Letang\"]], [\"Murashov\"], [\"Rust\", \"Kindel\", \"Novak\", \"Karlsson\", \"Crosby\"]]",
-    "source": "https://x.com/penguins/status/2139129101827052008",
-    "updated_at": "2027-01-01T23:56:05.103Z"
+    "signature": "[[[\"Novak\", \"Crosby\", \"Robertson\"], [\"Koivunen\", \"Kindel\", \"Rust\"], [\"Lapierre\", \"Zonnon\", \"McGroarty\"], [\"Soderblom\", \"Dewar\", \"Calvert\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"Carlile\", \"Letang\"]], [\"Murashov\"], [\"Rust\", \"Crosby\", \"Novak\", \"Karlsson\", \"Koivunen\"]]",
+    "source": "https://www.nhl.com/gamecenter/2026020654",
+    "updated_at": "2027-01-02T14:27:12.719Z"
   },
   "SEA": {
     "goalie": "Grubauer",
