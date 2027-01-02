@@ -4426,6 +4426,48 @@
     "info_at": "2027-01-02T15:29:15+00:00",
     "ref": "2139383528403915233",
     "via": "Walt Ruff"
+   },
+   "nhlcom": {
+    "at": "2027-01-02T16:35:42+00:00",
+    "defense": [
+     [
+      "Slavin",
+      "Chatfield"
+     ],
+     [
+      "Miller",
+      "Walker"
+     ],
+     [
+      "Gostisbehere",
+      "Nikishin"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Carrier",
+      "Aho",
+      "Svechnikov"
+     ],
+     [
+      "Hall",
+      "Stankoven",
+      "Blake"
+     ],
+     [
+      "Ehlers",
+      "Staal",
+      "Jarvis"
+     ],
+     [
+      "Robinson",
+      "Jankowski",
+      "Martinook"
+     ]
+    ],
+    "goalie": "Kochetkov",
+    "info_at": "2027-01-02T16:35:21+00:00"
    }
   },
   "CBJ": {
@@ -4828,6 +4870,48 @@
     "info_at": "2027-01-01T18:36:05+00:00",
     "ref": "2139068159369875836",
     "via": "Brooks Bratten"
+   },
+   "nhlcom": {
+    "at": "2027-01-02T16:35:42+00:00",
+    "defense": [
+     [
+      "Josi",
+      "Wilsby"
+     ],
+     [
+      "Skjei",
+      "Perbix"
+     ],
+     [
+      "Hague",
+      "Struble"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Hoglander",
+      "Wright",
+      "Forsberg"
+     ],
+     [
+      "Stamkos",
+      "Kerfoot",
+      "Marchessault"
+     ],
+     [
+      "Colton",
+      "Drury",
+      "Edstrom"
+     ],
+     [
+      "Schaefer",
+      "Pinchuk",
+      "Niederreiter"
+     ]
+    ],
+    "goalie": "Saros",
+    "info_at": "2027-01-02T16:35:21+00:00"
    }
   },
   "NYR": {
