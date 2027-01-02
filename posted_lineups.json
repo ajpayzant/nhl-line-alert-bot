@@ -5138,6 +5138,48 @@
     "info_at": "2027-01-02T15:08:18+00:00",
     "ref": "2139378254444200419",
     "via": "@Jackson_Starr_"
+   },
+   "nhlcom": {
+    "at": "2027-01-02T16:59:28+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zetterlund",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Burakovsky",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Tomasino"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Hodgson"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2027-01-02T16:57:08+00:00"
    }
   },
   "SEA": {
@@ -5450,6 +5492,50 @@
     "info_at": "2027-01-02T16:09:52+00:00",
     "ref": "2139393747846668681",
     "via": "@WiebesWorld"
+   }
+  },
+  "WSH": {
+   "nhlcom": {
+    "at": "2027-01-02T16:59:28+00:00",
+    "defense": [
+     [
+      "Chychrun",
+      "Roy"
+     ],
+     [
+      "Fehérváry",
+      "Sandin"
+     ],
+     [
+      "Hutson",
+      "Desharnais"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Ovechkin",
+      "Strome",
+      "Beauvillier"
+     ],
+     [
+      "Protas",
+      "Dubois",
+      "Wilson"
+     ],
+     [
+      "Leonard",
+      "Protas",
+      "Tuch"
+     ],
+     [
+      "Miroshnichenko",
+      "Sourdif",
+      "Kyrou"
+     ]
+    ],
+    "goalie": "Thompson",
+    "info_at": "2027-01-02T16:57:08+00:00"
    }
   }
  }
