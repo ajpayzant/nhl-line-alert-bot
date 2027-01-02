@@ -4830,6 +4830,52 @@
     "via": "Brooks Bratten"
    }
   },
+  "NYR": {
+   "gameday": {
+    "at": "2027-01-02T16:25:51+00:00",
+    "defense": [
+     [
+      "Gavrikov",
+      "Fox"
+     ],
+     [
+      "Pettersson",
+      "Morrow"
+     ],
+     [
+      "Robertson",
+      "Durzi"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Perreault",
+      "Zibanejad",
+      "Lafrenière"
+     ],
+     [
+      "Cuylle",
+      "Miller",
+      "Kartye"
+     ],
+     [
+      "Tarasenko",
+      "McLeod",
+      "Chmelar"
+     ],
+     [
+      "Veleno",
+      "Laba",
+      "Sasson"
+     ]
+    ],
+    "goalie": "Korpisalo",
+    "info_at": "2027-01-02T16:25:26+00:00",
+    "ref": "2139397668287775067",
+    "via": "@Peter_Baugh"
+   }
+  },
   "OTT": {
    "dfo": {
     "at": "2027-01-02T15:55:40+00:00",
