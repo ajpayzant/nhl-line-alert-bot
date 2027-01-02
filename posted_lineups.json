@@ -6300,6 +6300,48 @@
     "info_at": "2027-01-02T18:09:02+00:00",
     "ref": "2139423738022244639",
     "via": "@houston_brogan"
+   },
+   "nhlcom": {
+    "at": "2027-01-02T19:15:43+00:00",
+    "defense": [
+     [
+      "Sergachev",
+      "Weegar"
+     ],
+     [
+      "Simashev",
+      "Peeke"
+     ],
+     [
+      "Schmidt",
+      "Marino"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Keller",
+      "Schmaltz",
+      "Crouse"
+     ],
+     [
+      "Yamamoto",
+      "Cooley",
+      "Guenther"
+     ],
+     [
+      "Lee",
+      "Trocheck",
+      "Borikov"
+     ],
+     [
+      "McBain",
+      "Hayton",
+      "Stenlund"
+     ]
+    ],
+    "goalie": "Cossa",
+    "info_at": "2027-01-02T19:14:03+00:00"
    }
   },
   "VAN": {
@@ -6380,6 +6422,48 @@
     "info_at": "2027-01-02T18:10:03+00:00",
     "ref": "2139423994067480851",
     "via": "@BatchHockey"
+   },
+   "nhlcom": {
+    "at": "2027-01-02T19:15:43+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Hronek"
+     ],
+     [
+      "Brisebois",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Ohgren",
+      "Rossi",
+      "Boeser"
+     ],
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Fix-Wolansky",
+      "Quillan",
+      "Lekkerimäki"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Gallagher"
+     ]
+    ],
+    "goalie": "Meriläinen",
+    "info_at": "2027-01-02T19:14:03+00:00"
    }
   },
   "VGK": {
