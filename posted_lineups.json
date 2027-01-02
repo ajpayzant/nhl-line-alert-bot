@@ -4382,6 +4382,178 @@
     "via": "Mike Harrington"
    }
   },
+  "DET": {
+   "nhlcom": {
+    "at": "2027-01-02T15:25:35+00:00",
+    "defense": [
+     [
+      "Johansson",
+      "Seider"
+     ],
+     [
+      "Edvinsson",
+      "Faulk"
+     ],
+     [
+      "Chiarot",
+      "Johansson"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "DeBrincat",
+      "Finnie",
+      "Brandsegg-Nygård"
+     ],
+     [
+      "Kasper",
+      "Copp",
+      "Raymond"
+     ],
+     [
+      "Compher",
+      "Dach",
+      "Kolesar"
+     ],
+     [
+      "James",
+      "Danielson",
+      "Mazur"
+     ]
+    ],
+    "goalie": "Postava",
+    "info_at": "2027-01-02T15:25:07+00:00"
+   }
+  },
+  "EDM": {
+   "nhlcom": {
+    "at": "2027-01-02T15:25:35+00:00",
+    "defense": [
+     [
+      "Ekholm",
+      "Bouchard"
+     ],
+     [
+      "Shea",
+      "Murphy"
+     ],
+     [
+      "Walman",
+      "Brown"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Podkolzin",
+      "McDavid",
+      "Draisaitl"
+     ],
+     [
+      "Dach",
+      "Nugent-Hopkins",
+      "Kapanen"
+     ],
+     [
+      "Formenton",
+      "Dickinson",
+      "Joseph"
+     ],
+     [
+      "Savoie",
+      "Michaels",
+      "Brazeau"
+     ]
+    ],
+    "goalie": "Levi",
+    "info_at": "2027-01-02T15:25:07+00:00"
+   }
+  },
+  "FLA": {
+   "nhlcom": {
+    "at": "2027-01-02T15:25:35+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Hathaway",
+      "Eller",
+      "Vilmanis"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2027-01-02T15:25:07+00:00"
+   }
+  },
+  "MTL": {
+   "nhlcom": {
+    "at": "2027-01-02T15:25:35+00:00",
+    "defense": [
+     [
+      "Hutson",
+      "Dobson"
+     ],
+     [
+      "Matheson",
+      "Reinbacher"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Caufield",
+      "Suzuki",
+      "Bolduc"
+     ],
+     [
+      "Newhook",
+      "Danault",
+      "Kapanen"
+     ],
+     [
+      "Kreider",
+      "Evans",
+      "Anderson"
+     ],
+     [
+      "Xhekaj",
+      "Beck",
+      "Berard"
+     ]
+    ],
+    "goalie": "Fowler",
+    "info_at": "2027-01-02T15:25:07+00:00"
+   }
+  },
   "NJD": {
    "dfo": {
     "at": "2027-01-02T13:30:50+00:00",
