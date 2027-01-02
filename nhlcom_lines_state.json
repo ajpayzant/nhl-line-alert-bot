@@ -1,5 +1,5 @@
 {
- "article_updated": "2027-01-02T15:35:52.459Z",
+ "article_updated": "2027-01-02T16:19:39.287Z",
  "lineups": {
   "2026-12-30:BOS": {
    "article_updated": "2026-12-30T18:00:45.297Z",
@@ -2129,7 +2129,7 @@
    ]
   },
   "2027-01-02:MTL": {
-   "article_updated": "2027-01-02T15:25:07.3Z",
+   "article_updated": "2027-01-02T16:19:39.287Z",
    "defense": [
     [
      "Lane Hutson",
@@ -2137,6 +2137,10 @@
     ],
     [
      "Mike Matheson",
+     "Alexandre Carrier"
+    ],
+    [
+     "Arber Xhekaj",
      "David Reinbacher"
     ]
    ],
