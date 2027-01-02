@@ -4475,6 +4475,50 @@
    }
   },
   "OTT": {
+   "dfo": {
+    "at": "2027-01-02T15:15:41+00:00",
+    "defense": [
+     [
+      "Sanderson",
+      "Zub"
+     ],
+     [
+      "Chabot",
+      "Spence"
+     ],
+     [
+      "Kleven",
+      "Matinpalo"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Zetterlund",
+      "Stützle",
+      "Cozens"
+     ],
+     [
+      "Burakovsky",
+      "Pinto",
+      "Batherson"
+     ],
+     [
+      "Amadio",
+      "Greig",
+      "Giroux"
+     ],
+     [
+      "Cousins",
+      "Halliday",
+      "Hodgson"
+     ]
+    ],
+    "goalie": "Ullmark",
+    "info_at": "2027-01-02T15:01:29+00:00",
+    "ref": "2139376541498786131",
+    "via": "Jackson Starr"
+   },
    "gameday": {
     "at": "2027-01-02T15:09:26+00:00",
     "defense": [
