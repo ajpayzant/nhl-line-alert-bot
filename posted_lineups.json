@@ -4957,6 +4957,50 @@
     "ref": "2139390603255587010",
     "via": "Projected"
    },
+   "gameday": {
+    "at": "2027-01-02T17:42:24+00:00",
+    "defense": [
+     [
+      "Forsling",
+      "Ekblad"
+     ],
+     [
+      "Mikkola",
+      "Jones"
+     ],
+     [
+      "Balinskis",
+      "Kulikov"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "Tkachuk",
+      "Barkov",
+      "Reinhart"
+     ],
+     [
+      "Verhaeghe",
+      "Bennett",
+      "Tkachuk"
+     ],
+     [
+      "Luostarinen",
+      "Lundell",
+      "Marchand"
+     ],
+     [
+      "Imama",
+      "Eller",
+      "Hathaway"
+     ]
+    ],
+    "goalie": "Markstrom",
+    "info_at": "2027-01-02T17:41:50+00:00",
+    "ref": "2139416895145292217",
+    "via": "@J_McPherson1126"
+   },
    "nhlcom": {
     "at": "2027-01-02T15:25:35+00:00",
     "defense": [
