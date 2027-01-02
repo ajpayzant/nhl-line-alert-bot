@@ -5464,7 +5464,7 @@
   },
   "PIT": {
    "dfo": {
-    "at": "2027-01-01T13:55:35+00:00",
+    "at": "2027-01-02T00:00:46+00:00",
     "defense": [
      [
       "Stastney",
@@ -5475,36 +5475,36 @@
       "Korczak"
      ],
      [
-      "van Riemsdyk",
+      "Carlile",
       "Letang"
      ]
     ],
     "extra": [],
     "forwards": [
      [
-      "Robertson",
+      "Novak",
       "Crosby",
+      "Robertson"
+     ],
+     [
+      "Koivunen",
+      "Kindel",
       "Rust"
      ],
      [
-      "Novak",
-      "Kindel",
-      "Malkin"
-     ],
-     [
-      "McGroarty",
       "Lapierre",
-      "Koivunen"
+      "Zonnon",
+      "McGroarty"
      ],
      [
       "Soderblom",
-      "Zonnon",
-      "Dewar"
+      "Dewar",
+      "Calvert"
      ]
     ],
     "goalie": "Murashov",
-    "info_at": "2026-12-31T18:37:52+00:00",
-    "ref": "2138706216880574799",
+    "info_at": "2027-01-01T22:38:15+00:00",
+    "ref": "2139129101827052008",
     "via": "@penguins"
    },
    "nhlcom": {

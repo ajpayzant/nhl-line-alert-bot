@@ -542,6 +542,8 @@
   "PIT": {
     "goalie": "Murashov",
     "players": [
+      "Calvert",
+      "Carlile",
       "Crosby",
       "Dewar",
       "Girard",
@@ -551,19 +553,17 @@
       "Korczak",
       "Lapierre",
       "Letang",
-      "Malkin",
       "McGroarty",
       "Novak",
       "Robertson",
       "Rust",
       "Soderblom",
       "Stastney",
-      "Zonnon",
-      "van Riemsdyk"
+      "Zonnon"
     ],
-    "signature": "[[[\"Robertson\", \"Crosby\", \"Rust\"], [\"Novak\", \"Kindel\", \"Malkin\"], [\"McGroarty\", \"Lapierre\", \"Koivunen\"], [\"Soderblom\", \"Zonnon\", \"Dewar\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"van Riemsdyk\", \"Letang\"]], [\"Murashov\"], [\"Rust\", \"Crosby\", \"Novak\", \"Karlsson\", \"Malkin\"]]",
-    "source": "",
-    "updated_at": "2027-01-01T17:57:15.413Z"
+    "signature": "[[[\"Novak\", \"Crosby\", \"Robertson\"], [\"Koivunen\", \"Kindel\", \"Rust\"], [\"Lapierre\", \"Zonnon\", \"McGroarty\"], [\"Soderblom\", \"Dewar\", \"Calvert\"]], [[\"Stastney\", \"Karlsson\"], [\"Girard\", \"Korczak\"], [\"Carlile\", \"Letang\"]], [\"Murashov\"], [\"Rust\", \"Kindel\", \"Novak\", \"Karlsson\", \"Crosby\"]]",
+    "source": "https://x.com/penguins/status/2139129101827052008",
+    "updated_at": "2027-01-01T23:56:05.103Z"
   },
   "SEA": {
     "goalie": "Daccord",
