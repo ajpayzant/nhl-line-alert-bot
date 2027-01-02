@@ -5999,6 +5999,42 @@
     "via": "@houston_brogan"
    }
   },
+  "VAN": {
+   "gameday": {
+    "at": "2027-01-02T18:10:28+00:00",
+    "defense": [
+     [
+      "Oleksiak",
+      "Hronek"
+     ],
+     [
+      "Brisebois",
+      "Willander"
+     ],
+     [
+      "Kudryavtsev",
+      "Schenn"
+     ]
+    ],
+    "extra": [],
+    "forwards": [
+     [
+      "O'Connor",
+      "Mueller",
+      "Karlsson"
+     ],
+     [
+      "Cotter",
+      "Wouters",
+      "Gallagher"
+     ]
+    ],
+    "goalie": "",
+    "info_at": "2027-01-02T18:10:03+00:00",
+    "ref": "2139423994067480851",
+    "via": "@BatchHockey"
+   }
+  },
   "WPG": {
    "dfo": {
     "at": "2027-01-02T15:55:40+00:00",
